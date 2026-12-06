@@ -66,5 +66,5 @@ Non. La maison suffit pour débuter, un parc ou une barre de traction permettent
 Les deux développent la force. La calisthenics apporte en plus le contrôle du corps, l’équilibre et des figures à apprendre ; la musculation permet de charger précisément chaque muscle. Beaucoup de pratiquants combinent les deux.
 
 ::: cta La calisthenics, du parc à votre poche
-Le Parcours de KALIST vous fait progresser de Beginner à Expert, avec 94 mouvements animés et sept parcours de figures.
+Le Parcours de KALIST vous fait progresser de Beginner à Expert, avec 130 mouvements animés et sept parcours de figures.
 :::

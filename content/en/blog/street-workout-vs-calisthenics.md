@@ -66,5 +66,5 @@ No. Home is enough to start, and a park or a pull-up bar lets you go further. Se
 Both build strength. Calisthenics adds body control, balance and skills to learn; weight training lets you load each muscle precisely. Many people combine the two.
 
 ::: cta Calisthenics, from the park to your pocket
-The KALIST Journey takes you from Beginner to Expert, with 94 animated movements and seven skill paths.
+The KALIST Journey takes you from Beginner to Expert, with 130 animated movements and seven skill paths.
 :::

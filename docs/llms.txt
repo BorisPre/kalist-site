@@ -31,5 +31,7 @@ KALIST is a calisthenics app for Android and iPhone (French, English, Spanish, G
 - [Street workout vs calisthenics: what’s the difference?](https://borispre.github.io/kalist-site/en/blog/street-workout-vs-calisthenics/): Street workout and calisthenics both mean bodyweight training. Their origins, differences, disciplines and how to get started with either.
 
 ## Reference
-- [Exercices de calisthenics : 94 mouvements animés](https://borispre.github.io/kalist-site/exercices/): Liste des exercices de calisthenics du débutant à l’avancé : pompes, tractions, dips, gainage, jambes, anneaux et figures, avec animation et muscles travaillés.
-- [Calisthenics exercises: 94 animated movements](https://borispre.github.io/kalist-site/en/exercises/): Calisthenics exercise list from beginner to advanced: push-ups, pull-ups, dips, core, legs, rings and skills, each with an animation and the muscles worked.
+- [Exercices de calisthenics : 130 mouvements animés](https://borispre.github.io/kalist-site/exercices/): Liste des exercices de calisthenics du débutant à l’avancé : pompes, tractions, dips, gainage, jambes, anneaux et figures, avec animation et muscles travaillés.
+- [Calisthenics exercises: 130 animated movements](https://borispre.github.io/kalist-site/en/exercises/): Calisthenics exercise list from beginner to advanced: push-ups, pull-ups, dips, core, legs, rings and skills, each with an animation and the muscles worked.
+
+Each of the 130 exercises also has its own page in French and English (technique, muscles, common mistakes, safety, the camera coach's checks and its place in the progressions): https://borispre.github.io/kalist-site/exercices/<slug>/ and https://borispre.github.io/kalist-site/en/exercises/<slug>/. Full list with URLs in https://borispre.github.io/kalist-site/content.json (exercises[].url_fr, url_en).

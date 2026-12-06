@@ -52,13 +52,23 @@ const twin=item=>all.find(x=>x.ref&&x.ref===item.ref&&x.lang!==item.lang);
 
 // ---------- Small pieces ----------
 const S=lang=>STRINGS[lang];
+// "Objectif : …" in French, "Goal: …" in English.
+const colon=lang=>lang==='fr'?' : ':': ';
 const levelChip=(m,lang)=>`<span class="chip lv${m.level}">${esc(m[lang].level)}</span>`;
 const targetText=(m,lang)=>m.hold?S(lang).secs(m.target):S(lang).reps(m.target);
+// Exercise pages: /exercices/<slug>/ and /en/exercises/<slug>/ (slugs fixed by `npm run sync`, see data/movements.json).
+const exPath=(m,lang)=>`${S(lang).paths.exercises}${m.slug[lang]}/`;
+// Article links written /exercices/#id or /en/exercises/#id (AURA's convention) lead to the exercise's own page.
+const mdUrl=href=>{const hit=href.match(/^\/(exercices|en\/exercises)\/#([\w-]+)$/),m=hit&&byId[hit[2]];return m?url(exPath(m,hit[1]==='exercices'?'fr':'en')):url(href);};
+function moveCard(id,lang,label=''){
+  const m=byId[id];if(!m)throw Error(`Mouvement inconnu : ${id}`);
+  return `<a class="guide-card" href="${url(exPath(m,lang))}">${plate(id,lang,{auto:true,button:false})}<h3>${esc(m[lang].name)}</h3><div class="meta">${label?`<span class="chip lime">${esc(label)}</span>`:''}${levelChip(m,lang)}<span class="chip">${targetText(m,lang)}</span></div></a>`;
+}
 function plate(id,lang,{auto=false,eager=false,button=true}={}){
   const m=byId[id];if(!m)throw Error(`Mouvement inconnu : ${id}`);
   const name=m[lang].name;
   const alt=lang==='fr'?`Illustration anatomique du mouvement ${name}`:`Anatomical illustration of the ${name}`;
-  return `<div class="plate"${auto?' data-auto':''}><img src="${url(`/assets/media/${m.media.peak}`)}" alt="${esc(alt)}" width="${m.media.width}" height="${m.media.height}" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async"><video muted loop playsinline preload="none" data-src="${url(`/assets/media/${m.media.video}`)}" aria-hidden="true"></video>${button?`<button class="play" type="button" aria-label="${esc(S(lang).library.play)} : ${esc(name)}">${ICON.play}</button>`:''}</div>`;
+  return `<div class="plate"${auto?' data-auto':''}><img src="${url(`/assets/media/${m.media.peak}`)}" alt="${esc(alt)}" width="${m.media.width}" height="${m.media.height}" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async"><video muted loop playsinline preload="none" data-src="${url(`/assets/media/${m.media.video}`)}" aria-hidden="true"></video>${button?`<button class="play" type="button" aria-label="${esc(S(lang).library.play)}${colon(lang)}${esc(name)}">${ICON.play}</button>`:''}</div>`;
 }
 function storeCta(lang,{primary=true}={}){
   const s=S(lang).store,{googlePlay,appStore}=config.stores;
@@ -162,13 +172,14 @@ function containers(lang,item){
     const s=S(lang);
     if(name==='step'){
       const m=byId[args];if(!m)throw Error(`${item.path} : mouvement inconnu « ${args} »`);step++;
-      return `<section class="step" id="${m.id}"><div>${plate(m.id,lang,{auto:true})}</div><div><span class="step-num">${s.guide.step} ${step}</span><h3>${esc(m[lang].name)}</h3><ul class="chips"><li>${levelChip(m,lang)}</li><li><span class="chip">${esc(m[lang].equipment)}</span></li><li><span class="chip lime">${s.guide.target} : ${targetText(m,lang)}</span></li></ul>${inner}<p class="muscles">${s.guide.muscles} : ${esc(m[lang].muscles.join(', '))}</p></div></section>`;
+      return `<section class="step" id="${m.id}"><div>${plate(m.id,lang,{auto:true})}</div><div><span class="step-num">${s.guide.step} ${step}</span><h3>${esc(m[lang].name)}</h3><ul class="chips"><li>${levelChip(m,lang)}</li><li><span class="chip">${esc(m[lang].equipment)}</span></li><li><span class="chip lime">${s.guide.target}${colon(lang)}${targetText(m,lang)}</span></li></ul>${inner}<p class="muscles">${s.guide.muscles}${colon(lang)}${esc(m[lang].muscles.join(', '))}</p><a class="more" href="${url(exPath(m,lang))}">${s.exercise.see}${colon(lang)}${esc(m[lang].name)} →</a></div></section>`;
     }
     if(name==='note')return `<div class="note">${inner}</div>`;
     if(name==='cta')return `<div class="in-app"><div><h3>${esc(args||s.guide.inApp)}</h3>${inner||`<p>${s.guide.inAppLead}</p>`}${storeCta(lang)}</div>${phone(lang,'mouvement',{alt:''})}</div>`;
     if(name==='moves'){
       const ids=args.split(',').map(x=>x.trim()).filter(Boolean);
-      return `<div class="grid three moves-inline">${ids.map(id=>{const m=byId[id];if(!m)throw Error(`${item.path} : mouvement inconnu « ${id} »`);return `<a class="guide-card" href="${url(s.paths.exercises)}#${id}">${plate(id,lang,{auto:true,button:false})}<h3>${esc(m[lang].name)}</h3><div class="meta">${levelChip(m,lang)}<span class="chip">${targetText(m,lang)}</span></div></a>`;}).join('')}</div>`;
+      for(const id of ids)if(!byId[id])throw Error(`${item.path} : mouvement inconnu « ${id} »`);
+      return `<div class="grid three moves-inline">${ids.map(id=>moveCard(id,lang)).join('')}</div>`;
     }
     return `<div class="${esc(name)}">${inner}</div>`;
   };
@@ -207,7 +218,7 @@ for(const lang of LANGS){
 </div></section>
 <section class="block band"><div class="wrap">
 <div class="block-head"><div><span class="eyebrow">${s.libraryBlock.eyebrow}</span><h2>${s.libraryBlock.title}</h2><p class="lead">${s.libraryBlock.lead}</p></div><a class="btn ghost" href="${url(s.paths.exercises)}">${s.libraryBlock.cta}${ICON.arrow}</a></div>
-<div class="grid three">${showcase.map(id=>`<a class="guide-card" href="${url(s.paths.exercises)}#${id}">${plate(id,lang,{auto:true,button:false})}<h3>${esc(byId[id][lang].name)}</h3><div class="meta">${levelChip(byId[id],lang)}<span class="chip">${esc(byId[id][lang].category)}</span></div></a>`).join('')}</div>
+<div class="grid three">${showcase.map(id=>`<a class="guide-card" href="${url(exPath(byId[id],lang))}">${plate(id,lang,{auto:true,button:false})}<h3>${esc(byId[id][lang].name)}</h3><div class="meta">${levelChip(byId[id],lang)}<span class="chip">${esc(byId[id][lang].category)}</span></div></a>`).join('')}</div>
 </div></section>
 <section class="block"><div class="wrap privacy"><div class="shield">${ICON.shield}</div><div><span class="eyebrow">${s.privacy.eyebrow}</span><h2>${s.privacy.title}</h2><p class="lead" style="margin-top:14px">${s.privacy.lead}</p></div></div></section>
 ${c.blog.length?`<section class="block band"><div class="wrap">
@@ -221,7 +232,7 @@ ${c.blog.length?`<section class="block band"><div class="wrap">
 <section class="block band cta-final"><div class="wrap"><h2>${s.finalCta.title}</h2><p class="lead">${s.finalCta.lead}</p>${storeCta(lang)}</div></section>`;
   add({lang,path:home(lang),alternates:{fr:'/',en:'/en/'},section:'home',
     title:lang==='fr'?'KALIST — Application de calisthenics et street workout':'KALIST — Calisthenics app: programs, skills and camera coach',
-    description:lang==='fr'?'Application de calisthenics : programmes au poids du corps, 94 mouvements animés, parcours de figures et coach caméra sur votre téléphone.':'Calisthenics app: bodyweight programs, 94 animated movements, skill paths from first pull-up to front lever, and an on-device camera coach.',
+    description:lang==='fr'?`Application de calisthenics : programmes au poids du corps, ${movements.length} mouvements animés, parcours de figures et coach caméra sur votre téléphone.`:`Calisthenics app: bodyweight programs, ${movements.length} animated movements, skill paths from first pull-up to front lever, and an on-device camera coach.`,
     preload:`<link rel="preload" as="image" href="${url('/assets/img/hero-1600.webp')}" imagesrcset="${url('/assets/img/hero-960.webp')} 960w, ${url('/assets/img/hero-1600.webp')} 1600w" imagesizes="100vw" fetchpriority="high">`,
     ld:[{'@type':'MobileApplication','@id':abs('/#app'),name:'KALIST',operatingSystem:'Android, iOS',applicationCategory:'HealthApplication',inLanguage:['fr','en','es','de','zh'],description:s.tagline,publisher:{'@id':abs('/#org')},image:abs('/assets/img/icon-512.png')},faqLd(s.faq)],
     html});
@@ -243,7 +254,7 @@ for(const lang of LANGS){
   const s=S(lang);
   for(const kind of ['guides','blog']){
     for(const item of content[lang][kind]){
-      const md=markdown(item.body,{lang,url,container:containers(lang,item)});
+      const md=markdown(item.body,{lang,url:mdUrl,container:containers(lang,item)});
       item.md=md;
       const t=twin(item);
       const alternates={[lang]:item.path,...(t?{[t.lang]:t.path}:{})};
@@ -310,18 +321,68 @@ for(const lang of LANGS){
   const guideFor=id=>{const p=paths.find(x=>x.steps.includes(id));const g=p&&content[lang].guides.find(x=>x.skill===p.id);return g;};
   const levelNames=[0,1,2].map(l=>movements.find(m=>m.level===l)[lang].level);
   const cards=[0,1,2].map(level=>`<div class="level-head" data-level="${level}"><h2>${esc(levelNames[level])}</h2><span class="chip">${movements.filter(m=>m.level===level).length} ${L.count}</span></div>`+
-    movements.filter(m=>m.level===level).map(m=>{const g=guideFor(m.id);return `<article class="move" id="${m.id}" data-cat="${m.category}" data-level="${m.level}">${plate(m.id,lang)}<h3>${esc(m[lang].name)}</h3><div class="meta">${levelChip(m,lang)}<span class="chip">${esc(m[lang].category)}</span><span class="chip">${esc(m[lang].equipment)}</span></div><p>${esc(m[lang].cue)}</p><p class="muscles">${L.target} : ${targetText(m,lang)} · ${s.guide.muscles} : ${esc(m[lang].muscles.join(', '))}</p>${g?`<a class="more" href="${url(g.path)}">${L.partOf} : ${esc(g.short||g.title)} →</a>`:''}</article>`;}).join('')).join('');
+    movements.filter(m=>m.level===level).map(m=>{const g=guideFor(m.id);return `<article class="move" id="${m.id}" data-cat="${m.category}" data-level="${m.level}">${plate(m.id,lang)}<h3><a href="${url(exPath(m,lang))}">${esc(m[lang].name)}</a></h3><div class="meta">${levelChip(m,lang)}<span class="chip">${esc(m[lang].category)}</span><span class="chip">${esc(m[lang].equipment)}</span></div><p>${esc(m[lang].cue)}</p><p class="muscles">${L.target}${colon(lang)}${targetText(m,lang)} · ${s.guide.muscles}${colon(lang)}${esc(m[lang].muscles.join(', '))}</p><a class="more" href="${url(exPath(m,lang))}">${s.exercise.see} →</a>${g?`<a class="more" href="${url(g.path)}">${L.partOf}${colon(lang)}${esc(g.short||g.title)} →</a>`:''}</article>`;}).join('')).join('');
   add({lang,path,alternates:{fr:'/exercices/',en:'/en/exercises/'},section:'exercises',
-    title:lang==='fr'?'Exercices de calisthenics : 94 mouvements animés | KALIST':'Calisthenics exercises: 94 animated movements | KALIST',
+    title:lang==='fr'?`Exercices de calisthenics : ${movements.length} mouvements animés | KALIST`:`Calisthenics exercises: ${movements.length} animated movements | KALIST`,
     description:lang==='fr'?'Liste des exercices de calisthenics du débutant à l’avancé : pompes, tractions, dips, gainage, jambes, anneaux et figures, avec animation et muscles travaillés.':'Calisthenics exercise list from beginner to advanced: push-ups, pull-ups, dips, core, legs, rings and skills, each with an animation and the muscles worked.',
     ld:[crumbsLd(trail),{'@type':'CollectionPage',name:s.libraryBlock.title,inLanguage:lang,url:abs(path)}],
-    html:`<header class="page-head"><div class="wrap">${crumbs(lang,trail)}<span class="eyebrow">${s.libraryBlock.eyebrow}</span><h1>${esc(lang==='fr'?'Exercices de calisthenics : 94 mouvements animés':'Calisthenics exercises: 94 animated movements')}</h1><p class="lead">${esc(s.libraryBlock.lead)}</p></div></header>
+    html:`<header class="page-head"><div class="wrap">${crumbs(lang,trail)}<span class="eyebrow">${s.libraryBlock.eyebrow}</span><h1>${esc(lang==='fr'?`Exercices de calisthenics : ${movements.length} mouvements animés`:`Calisthenics exercises: ${movements.length} animated movements`)}</h1><p class="lead">${esc(s.libraryBlock.lead)}</p></div></header>
 <section class="block" style="padding-top:40px"><div class="wrap">
 <div role="group" aria-label="${L.category}" class="filters"><button type="button" data-filter="cat" data-value="all" aria-pressed="true">${L.all}</button>${cats.map(c=>`<button type="button" data-filter="cat" data-value="${c}" aria-pressed="false">${esc(movements.find(m=>m.category===c)[lang].category)}</button>`).join('')}</div>
 <div role="group" aria-label="${L.level}" class="filters"><button type="button" data-filter="level" data-value="all" aria-pressed="true">${L.allLevels}</button>${levelNames.map((n,i)=>`<button type="button" data-filter="level" data-value="${i}" aria-pressed="false">${esc(n)}</button>`).join('')}</div>
 <p class="result-count" data-count data-template="{n} ${L.count}" aria-live="polite">${movements.length} ${L.count}</p>
 <div class="library" data-library>${cards}</div>
 </div></section>`});
+}
+
+// ---------- One page per exercise ----------
+// Text comes from the app (`npm run sync`): technique, mistakes, safety and the camera coach's checks.
+const fit=(list,max)=>list.find(t=>t.length<=max)??list.at(-1);
+for(const lang of LANGS){
+  const s=S(lang),E=s.exercise,lib=s.paths.exercises;
+  for(const m of movements){
+    const t=m[lang],name=t.name,path=exPath(m,lang);
+    const trail=[[s.home,home(lang)],[s.crumbs.exercises,lib],[name,path]];
+    const target=targetText(m,lang),muscles=t.muscles.map(x=>x.toLowerCase()).join(', ');
+    const steps=t.steps;
+    const inPaths=paths.filter(p=>p.steps.includes(m.id)).map(p=>{const i=p.steps.indexOf(m.id);return {p,i,prev:p.steps[i-1],next:p.steps[i+1],guide:content[lang].guides.find(g=>g.skill===p.id)};});
+    const near=new Set([m.id,...inPaths.flatMap(x=>[x.prev,x.next])]);
+    const at=movements.indexOf(m);
+    const related=movements.filter(x=>x.category===m.category&&!near.has(x.id))
+      .sort((a,b)=>Math.abs(a.level-m.level)-Math.abs(b.level-m.level)||Math.abs(movements.indexOf(a)-at)-Math.abs(movements.indexOf(b)-at)).slice(0,3);
+    const coach=t.coach.rows.length>0;
+    const sections=[
+      ['steps',E.steps,`<ol>${steps.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`],
+      ['muscles',E.muscles,`<p>${esc(E.musclesLead)}</p><ul>${t.muscles.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`],
+      ['mistakes',E.mistakes,`<ul>${t.mistakes.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="note"><p><strong>${E.safety}</strong> ${esc(t.safety)}</p></div>`],
+      coach?['coach',E.coach,`<p>${esc(E.coachLead)}</p><p>${esc(t.coach.intro)}</p><ul class="coach-rows">${t.coach.rows.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`]:null,
+      inPaths.length?['progression',E.progression,inPaths.map(x=>`<p>${E.inPath(x.guide?`<a href="${url(x.guide.path)}">${esc(x.p[lang])}</a>`:esc(x.p[lang]),x.i+1,x.p.steps.length)}</p>${x.prev||x.next?`<div class="grid three moves-inline">${x.prev?moveCard(x.prev,lang,E.before):''}${x.next?moveCard(x.next,lang,E.after):''}</div>`:''}`).join('')]:null
+    ].filter(Boolean);
+    const html=`
+<header class="page-head"><div class="wrap">
+${crumbs(lang,trail)}
+<div class="article-hero"><div>
+<span class="eyebrow">${esc(E.eyebrow)} · ${esc(t.category)}</span>
+<h1>${esc(name)}</h1>
+<p class="lead">${esc(t.description)}</p>
+<div class="meta-row">${levelChip(m,lang)}<span class="chip">${esc(t.equipment)}</span><span class="chip lime">${s.guide.target}${colon(lang)}${target}</span></div>
+</div>${plate(m.id,lang,{auto:true,eager:true})}</div>
+</div></header>
+<div class="wrap article">
+<article class="prose">
+${sections.map(([id,title,body])=>`<h2 id="${E.ids[id]}">${esc(title)}</h2>\n${body}`).join('\n')}
+<div class="in-app"><div><h3>${E.inApp}</h3><p>${coach?E.inAppCoach:E.inAppLead}</p>${storeCta(lang)}</div>${phone(lang,'mouvement',{alt:''})}</div>
+</article>
+<aside><nav class="toc" aria-label="${s.guide.toc}"><strong>${s.guide.toc}</strong>${sections.map(([id,title])=>`<a href="#${E.ids[id]}">${esc(title)}</a>`).join('')}</nav></aside>
+</div>
+${related.length?`<section class="block band"><div class="wrap">
+<div class="block-head"><div><h2>${E.similar}</h2></div><a class="btn ghost" href="${url(lib)}">${s.libraryBlock.cta}${ICON.arrow}</a></div>
+<div class="grid three">${related.map(x=>moveCard(x.id,lang)).join('')}</div>
+</div></section>`:''}`;
+    add({lang,path,alternates:{fr:exPath(m,'fr'),en:exPath(m,'en')},section:'exercises',exercise:m,
+      title:fit(E.titles(name),65),ogTitle:name,description:fit(E.descriptions({name,muscles,target,level:t.level.toLowerCase()}),160),
+      image:ogImage(lib,lang),ld:[crumbsLd(trail)],html});
+  }
 }
 
 // ---------- Legal pages (same text as in the app) ----------
@@ -373,7 +434,7 @@ ${items.map(p=>`<item><title>${esc(p.item.title)}</title><link>${abs(p.path)}</l
 }
 // Structured content for AI agents (AURA) and for llms.txt readers.
 const articles=pages.filter(p=>p.item).map(p=>({lang:p.lang,type:p.item.kind==='guides'?'guide':'article',title:p.item.title,description:p.item.description,keyword:p.item.keyword||'',tags:p.item.tags||[],url:abs(p.path),translation:Object.entries(p.alternates).filter(([l])=>l!==p.lang).map(([,a])=>abs(a))[0]||null,date:p.item.date,updated:p.item.updated||p.item.date,markdown:p.item.body.trim()}));
-await writeFile(join(OUT,'content.json'),JSON.stringify({site:abs('/'),generated:today,app:'KALIST',articles,exercises:movements.map(m=>({id:m.id,url_fr:abs(`/exercices/#${m.id}`),url_en:abs(`/en/exercises/#${m.id}`),...Object.fromEntries(LANGS.map(l=>[l,{name:m[l].name,level:m[l].level,category:m[l].category,equipment:m[l].equipment,cue:m[l].cue,muscles:m[l].muscles,target:targetText(m,l)}]))}))},null,1));
+await writeFile(join(OUT,'content.json'),JSON.stringify({site:abs('/'),generated:today,app:'KALIST',articles,exercises:movements.map(m=>({id:m.id,url_fr:abs(exPath(m,'fr')),url_en:abs(exPath(m,'en')),...Object.fromEntries(LANGS.map(l=>[l,{name:m[l].name,level:m[l].level,category:m[l].category,equipment:m[l].equipment,cue:m[l].cue,description:m[l].description,steps:m[l].steps,mistakes:m[l].mistakes,safety:m[l].safety,muscles:m[l].muscles,target:targetText(m,l),coach:m[l].coach.rows}]))}))},null,1));
 const line=p=>`- [${p.item?.title??p.title.replace(/ \| KALIST$/,'')}](${abs(p.path)}): ${p.description}`;
 await writeFile(join(OUT,'llms.txt'),`# KALIST
 
@@ -391,8 +452,11 @@ ${pages.filter(p=>p.item?.kind==='guides'&&p.lang==='en').map(line).join('\n')}
 ${pages.filter(p=>p.item?.kind==='blog').map(line).join('\n')}
 
 ## Reference
-${pages.filter(p=>['exercises'].includes(p.section)&&!p.item).map(line).join('\n')}
+${pages.filter(p=>['exercises'].includes(p.section)&&!p.item&&!p.exercise).map(line).join('\n')}
+
+Each of the ${movements.length} exercises also has its own page in French and English (technique, muscles, common mistakes, safety, the camera coach's checks and its place in the progressions): ${abs(S('fr').paths.exercises)}<slug>/ and ${abs(S('en').paths.exercises)}<slug>/. Full list with URLs in ${abs('/content.json')} (exercises[].url_fr, url_en).
 `);
-await writeFile(join(ROOT,'data/og-manifest.json'),JSON.stringify(pages.filter(p=>!p.noindex).map(p=>({key:ogKey(p.path),lang:p.lang,title:p.ogTitle??p.title.replace(/ \| KALIST$/,'').replace(/^KALIST — /,''),eyebrow:p.item?(p.item.kind==='guides'?S(p.lang).guide.eyebrow:S(p.lang).blog.eyebrow):p.section==='exercises'?S(p.lang).libraryBlock.eyebrow:'',image:p.item?(p.item.hero||p.item.image||paths.find(x=>x.id===p.item.skill)?.steps.at(-1)):null})),null,1));
+// Exercise pages reuse the library's share image (one picture per exercise would add hundreds of files).
+await writeFile(join(ROOT,'data/og-manifest.json'),JSON.stringify(pages.filter(p=>!p.noindex&&!p.exercise).map(p=>({key:ogKey(p.path),lang:p.lang,title:p.ogTitle??p.title.replace(/ \| KALIST$/,'').replace(/^KALIST — /,''),eyebrow:p.item?(p.item.kind==='guides'?S(p.lang).guide.eyebrow:S(p.lang).blog.eyebrow):p.section==='exercises'?S(p.lang).libraryBlock.eyebrow:'',image:p.item?(p.item.hero||p.item.image||paths.find(x=>x.id===p.item.skill)?.steps.at(-1)):null})),null,1));
 const size=async dir=>{let t=0;for(const e of await readdir(dir,{withFileTypes:true})){const f=join(dir,e.name);t+=e.isDirectory()?await size(f):(await stat(f)).size;}return t;};
 console.log(`${pages.length} pages écrites dans ${config.out}/ (${Math.round(await size(OUT)/1e6)} Mo), ${indexed.length} dans le sitemap`);

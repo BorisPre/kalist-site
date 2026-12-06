@@ -6,7 +6,7 @@ Ce site sert à faire connaître KALIST et la calisthenics, en français et en a
 
 | Source | Adresse | Usage |
 |---|---|---|
-| Tout le contenu structuré | `/content.json` | Articles (Markdown complet), guides, 94 exercices FR/EN |
+| Tout le contenu structuré | `/content.json` | Articles (Markdown complet), guides, 130 exercices FR/EN avec l’adresse de leur page |
 | Flux RSS français | `/feed.xml` | Nouveaux articles et guides |
 | Flux RSS anglais | `/en/feed.xml` | Idem en anglais |
 | Résumé pour les IA | `/llms.txt` | Liste des pages avec une phrase chacune |
@@ -82,9 +82,9 @@ git add -A && git commit -m "Article : abdos calisthenics" && git push
 
 - **Une intention par article** : une question précise, un mot-clé principal dans le titre, le premier paragraphe, un H2 et la description.
 - **800 à 1 500 mots**, des H2 qui répondent chacun à une sous-question, des listes et des tableaux pour les programmes.
-- **Liens internes** : au moins un guide de progression, la bibliothèque d’exercices (`/exercices/#id`) et un autre article.
+- **Liens internes** : au moins un guide de progression, la page d’un exercice (`/exercices/#id` : le build le remplace par l’adresse de sa page, `/exercices/<slug>/`) et un autre article.
 - **Santé** : conseils généraux, jamais de promesse de résultat chiffrée ni de diagnostic. Formulations prudentes (« souvent », « selon votre point de départ »), rappel de s’arrêter en cas de douleur.
-- **Vérité sur l’app** : 94 mouvements, 24 programmes (4 gratuits), 7 parcours, coach caméra sur l’appareil, aucune image envoyée, 5 langues. Pas de prix tant qu’ils ne sont pas fixés dans les stores. Pas de communauté ni de ligues (masquées dans l’app pour l’instant).
+- **Vérité sur l’app** : 130 mouvements, 24 programmes (4 gratuits), 7 parcours, coach caméra sur l’appareil, aucune image envoyée, 5 langues. Pas de prix tant qu’ils ne sont pas fixés dans les stores. Pas de communauté ni de ligues (masquées dans l’app pour l’instant).
 - **Anglais** : adapter, pas traduire mot à mot. Les recherches anglaises utilisent d’autres formulations (« progression », « for beginners », « how to »).
 - **Ton** : tutoiement interdit en français (vouvoiement, comme dans l’app), phrases courtes, concret.
 
