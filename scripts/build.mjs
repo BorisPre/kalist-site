@@ -406,6 +406,8 @@ for(const dir of ['img','media','fonts','og'])if(existsSync(join(ROOT,'assets',d
 await cp(join(ROOT,'src/site.css'),join(OUT,'assets/site.css'));
 await cp(join(ROOT,'src/site.js'),join(OUT,'assets/site.js'));
 await writeFile(join(OUT,'.nojekyll'),'');
+// static/: files served as they are at the site root (Search Console verification file…).
+if(existsSync(join(ROOT,'static')))await cp(join(ROOT,'static'),OUT,{recursive:true});
 // Own domain: written for GitHub Pages' branch publishing (the rm() above empties docs/ on every build); harmless with Actions.
 const host=new URL(config.siteUrl).hostname;
 if(!host.endsWith('.github.io'))await writeFile(join(OUT,'CNAME'),host+'\n');
