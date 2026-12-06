@@ -1,8 +1,9 @@
 // Everything that changes when the site moves (own domain) or the app goes live.
 export default {
-  // Public address, without a trailing slash. With an own domain: 'https://kalist.fr' and basePath ''.
-  siteUrl: 'https://borispre.github.io/kalist-site',
-  basePath: '/kalist-site',
+  // Public address, without a trailing slash. Back to GitHub's address: 'https://borispre.github.io/kalist-site' and basePath '/kalist-site'.
+  // An own domain also writes docs/CNAME at build time.
+  siteUrl: 'https://kalist.fr',
+  basePath: '',
   out: 'docs',
   defaultLang: 'fr',
   // Store pages, empty until the app is published. The buttons switch from "coming soon" to "download" by themselves.

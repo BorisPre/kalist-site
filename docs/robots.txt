@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://borispre.github.io/kalist-site/sitemap.xml
+Sitemap: https://kalist.fr/sitemap.xml

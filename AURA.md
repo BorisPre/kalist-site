@@ -12,7 +12,7 @@ Ce site sert à faire connaître KALIST et la calisthenics, en français et en a
 | Résumé pour les IA | `/llms.txt` | Liste des pages avec une phrase chacune |
 | Plan du site | `/sitemap.xml` | Toutes les pages, avec leurs traductions |
 
-Toutes ces adresses commencent par `https://borispre.github.io/kalist-site`.
+Toutes ces adresses commencent par `https://kalist.fr`.
 
 ## 2. Ajouter un article
 
@@ -140,8 +140,8 @@ Rythme réaliste : un article par semaine en français, sa version anglaise la s
 
 ## 5. Suivi
 
-1. Ajoutez la propriété du site dans [Google Search Console](https://search.google.com/search-console) (méthode « balise HTML » : collez la valeur dans `site.config.mjs › googleSiteVerification`, puis rebuild).
-2. Envoyez le sitemap : `https://borispre.github.io/kalist-site/sitemap.xml`.
+1. Propriété [Google Search Console](https://search.google.com/search-console) de type « Domaine » pour `kalist.fr` (enregistrement DNS TXT). L’ancienne propriété github.io peut rester : elle montrera la bascule.
+2. Envoyez le sitemap : `https://kalist.fr/sitemap.xml`.
 3. Après quelques semaines, l’onglet « Performances » montre les vraies requêtes : enrichissez les pages qui apparaissent en positions 8 à 20.
 
-Un nom de domaine (par exemple `kalist.fr`) améliorera la confiance et la mémorisation : changez `siteUrl` et `basePath` dans `site.config.mjs`, ajoutez le domaine dans GitHub Pages, puis rebuild.
+Le site est servi sur `kalist.fr` (`site.config.mjs › siteUrl`, `basePath: ''`).

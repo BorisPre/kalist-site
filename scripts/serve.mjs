@@ -1,4 +1,4 @@
-// npm run serve — local preview of docs/ at the same address layout as GitHub Pages (http://localhost:4300/kalist-site/).
+// npm run serve — local preview of docs/ at the same address layout as GitHub Pages (http://localhost:4300/ + basePath).
 import {createServer} from 'node:http';
 import {readFile,stat} from 'node:fs/promises';
 import {resolve,dirname,join,extname} from 'node:path';
