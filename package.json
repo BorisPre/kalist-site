@@ -13,6 +13,7 @@
     "build": "node scripts/build.mjs",
     "og": "node scripts/og.mjs",
     "serve": "node scripts/serve.mjs",
-    "check": "node scripts/check.mjs"
+    "check": "node scripts/check.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
   }
 }

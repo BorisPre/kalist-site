@@ -9,6 +9,8 @@ export default {
   // Store pages, empty until the app is published. The buttons switch from "coming soon" to "download" by themselves.
   stores: { googlePlay: '', appStore: '' },
   // Google Search Console › HTML tag verification: paste the content="…" value here.
+  // IndexNow (Bing, Yandex…): public key, served as /<key>.txt by the build. `npm run indexnow` sends changed pages.
+  indexNowKey: '6025e531af955fedf41cf1138e73449e',
   googleSiteVerification: 'cPLIB4TgHCZYfot05AmqXGCK6n7qOlc94ZWebAOGtj8',
   email: 'kalist.support@gmail.com',
   publisher: 'Boris Prempain — EI',

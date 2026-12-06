@@ -411,11 +411,17 @@ if(existsSync(join(ROOT,'static')))await cp(join(ROOT,'static'),OUT,{recursive:t
 // Own domain: written for GitHub Pages' branch publishing (the rm() above empties docs/ on every build); harmless with Actions.
 const host=new URL(config.siteUrl).hostname;
 if(!host.endsWith('.github.io'))await writeFile(join(OUT,'CNAME'),host+'\n');
+const pageHashes={};
 for(const page of pages){
   const file=page.path.endsWith('/')?join(OUT,page.path,'index.html'):join(OUT,page.path);
   await mkdir(dirname(file),{recursive:true});
-  await writeFile(file,layout(page));
+  const html=layout(page);
+  await writeFile(file,html);
+  if(!page.noindex)pageHashes[page.path]=createHash('sha1').update(html).digest('hex').slice(0,12);
 }
+// IndexNow: what changed since the version online (scripts/indexnow.mjs), and the key file that proves the site is ours.
+await writeFile(join(OUT,'page-hashes.json'),JSON.stringify(pageHashes,null,0));
+if(config.indexNowKey)await writeFile(join(OUT,`${config.indexNowKey}.txt`),config.indexNowKey);
 const indexed=pages.filter(p=>!p.noindex);
 const lastmod=p=>p.item?.updated||p.item?.date||today;
 await writeFile(join(OUT,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>

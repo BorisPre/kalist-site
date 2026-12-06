@@ -1,10 +1,11 @@
 # Reconstruit le site (docs/) à chaque nouvel article ou changement de contenu, puis publie sur GitHub Pages.
-# Les articles publiés depuis AURA arrivent dans content/fr/blog/ : ce workflow les met en ligne en une à deux minutes.
+# Les articles publiés depuis AURA arrivent dans content/fr/blog/ : ce workflow les met en ligne en une à deux minutes,
+# puis prévient Bing et les autres moteurs IndexNow des pages nouvelles, modifiées ou supprimées.
 name: Reconstruire le site
 on:
   push:
     branches: [main]
-    paths: ["content/**", "data/**", "src/**", "site.config.mjs"]
+    paths: ["content/**", "data/**", "src/**", "static/**", "site.config.mjs"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -19,6 +20,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
+      - name: Pages en ligne avant ce push (IndexNow)
+        run: node scripts/indexnow.mjs snapshot --ref "${{ github.event.before }}" --out "$RUNNER_TEMP/previous.json"
       - run: npm run build
       - name: Images de partage
         continue-on-error: true
@@ -30,3 +33,6 @@ jobs:
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add docs assets/og
           git diff --cached --quiet || (git commit -m "Site reconstruit" && git push)
+      - name: Prévenir Bing (IndexNow)
+        continue-on-error: true
+        run: node scripts/indexnow.mjs submit --previous "$RUNNER_TEMP/previous.json"

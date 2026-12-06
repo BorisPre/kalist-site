@@ -143,5 +143,6 @@ Rythme réaliste : un article par semaine en français, sa version anglaise la s
 1. Propriété [Google Search Console](https://search.google.com/search-console) de type « Domaine » pour `kalist.fr` (enregistrement DNS TXT). L’ancienne propriété github.io peut rester : elle montrera la bascule.
 2. Envoyez le sitemap : `https://kalist.fr/sitemap.xml`.
 3. Après quelques semaines, l’onglet « Performances » montre les vraies requêtes : enrichissez les pages qui apparaissent en positions 8 à 20.
+4. Bing (et Yandex, Seznam, Naver) est prévenu tout seul par IndexNow : après chaque publication, le workflow envoie les pages nouvelles, modifiées ou supprimées. Envoi manuel : `npm run build && npm run indexnow -- submit --all`. Les envois apparaissent dans Bing Webmaster Tools › IndexNow.
 
 Le site est servi sur `kalist.fr` (`site.config.mjs › siteUrl`, `basePath: ''`).
