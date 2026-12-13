@@ -72,6 +72,8 @@ Le [programme calisthenics débutant](/blog/programme-calisthenics-debutant/) pl
 Arrêtez en cas de douleur lombaire. Une sensation de travail abdominal est normale ; une douleur dans le bas du dos signale le plus souvent une position perdue. En cas de doute ou de douleur persistante, demandez l'avis d'un professionnel de santé.
 :::
 
+Le gainage fait partie du renforcement musculaire recommandé par [les recommandations d'activité physique de l'OMS](https://www.who.int/news-room/fact-sheets/detail/physical-activity). [la promotion de l'activité physique et sportive par la haute autorité de santé](https://www.has-sante.fr/jcms/c_2872647/fr/promotion-de-l-activite-physique-et-sportive) et [la Fédération française de gymnastique](https://www.ffgym.fr/) offrent des repères complémentaires pour pratiquer de façon progressive et encadrée.
+
 ## Questions fréquentes
 
 ### Hollow body ou gainage avant : lequel choisir ?
