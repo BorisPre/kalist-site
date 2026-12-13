@@ -76,6 +76,8 @@ Si vous manquez de temps, gardez les étapes 1 et 3 : deux minutes de poignets e
 Une douleur articulaire vive pendant l'échauffement est un signal d'arrêt, pas un obstacle à traverser. Réduisez l'amplitude, changez d'exercice, et demandez un avis médical si la gêne persiste d'une séance à l'autre.
 :::
 
+Pour aller plus loin sur la préparation à l'effort, consultez [la promotion de l'activité physique et sportive par la Haute Autorité de santé](https://www.has-sante.fr/jcms/c_2872647/fr/promotion-de-l-activite-physique-et-sportive) et [les recommandations d'activité physique de l'OMS](https://www.who.int/news-room/fact-sheets/detail/physical-activity). Les ressources de [le ministère chargé des Sports](https://www.sports.gouv.fr/) rappellent également les bénéfices d'une pratique régulière et progressive.
+
 ## Questions fréquentes
 
 ### Combien de temps doit durer l'échauffement en calisthenics ?
