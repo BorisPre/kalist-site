@@ -84,6 +84,8 @@ La [première traction](/guides/premiere-traction/) devient alors un objectif en
 
 Pour vous entraîner chez vous avec peu de matériel, l'article [calisthenics à la maison sans matériel](/blog/calisthenics-maison-sans-materiel/) détaille l'installation minimale, et la [bibliothèque d'exercices](/exercices/) permet de filtrer les mouvements par niveau et par matériel.
 
+L'OMS détaille à la fois [le vieillissement en bonne santé](https://www.who.int/news-room/fact-sheets/detail/ageing-and-health) et [les recommandations d'activité physique de l'OMS](https://www.who.int/news-room/fact-sheets/detail/physical-activity). En France, [la promotion de l'activité physique et sportive par la Haute Autorité de santé](https://www.has-sante.fr/jcms/c_2872647/fr/promotion-de-l-activite-physique-et-sportive) aide à adapter l'activité à son état de forme et à ses antécédents.
+
 ## Questions fréquentes
 
 ### Peut-on vraiment progresser en calisthenics après 40 ans ?
