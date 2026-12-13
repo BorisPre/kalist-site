@@ -273,7 +273,15 @@ for(const lang of LANGS){
       const minutes=readMinutes(md.words);
       const p=paths.find(x=>x.id===item.skill);
       const toc=md.headings.filter(h=>h.level===2);
-      const related=kind==='guides'?content[lang].guides.filter(g=>g!==item).slice(0,3):content[lang].guides.slice(0,3);
+      // Blog : articles proches d'abord (tags communs), puis les plus récents. Guides : les autres guides.
+      const sharedTags=x=>(x.tags||[]).filter(t=>(item.tags||[]).includes(t)).length;
+      const related=kind==='guides'
+        ? content[lang].guides.filter(g=>g!==item).slice(0,3)
+        : content[lang].blog.filter(x=>x!==item).sort((a,b)=>sharedTags(b)-sharedTags(a)).slice(0,3);
+      // Précédent / suivant dans la collection (blog trié du plus récent au plus ancien).
+      const coll=content[lang][kind],idx=coll.indexOf(item);
+      const newer=idx>0?coll[idx-1]:null,older=idx>=0&&idx<coll.length-1?coll[idx+1]:null;
+      const prevNext=kind==='blog'&&(older||newer)?`<nav class="prev-next" aria-label="${s.blog.navLabel}">${older?`<a href="${url(older.path)}" rel="prev"><span>← ${s.blog.prev}</span><strong>${esc(older.title)}</strong></a>`:'<span></span>'}${newer?`<a class="next" href="${url(newer.path)}" rel="next"><span>${s.blog.next} →</span><strong>${esc(newer.title)}</strong></a>`:''}</nav>`:'';
       const html=`
 <header class="page-head"><div class="wrap">
 ${crumbs(lang,trail)}
@@ -285,12 +293,12 @@ ${crumbs(lang,trail)}
 </div>${item.cover?cover(item,{eager:true,credit:true}):plate(hero,lang,{auto:true,eager:true})}</div>
 </div></header>
 <div class="wrap article">
-<article class="prose">${md.html}</article>
+<article class="prose">${md.html}${prevNext}</article>
 <aside>${toc.length>2?`<nav class="toc" aria-label="${s.guide.toc}"><strong>${s.guide.toc}</strong>${toc.map(h=>`<a href="#${h.id}">${esc(h.text)}</a>`).join('')}</nav>`:''}</aside>
 </div>
 <section class="block band"><div class="wrap">
-<div class="block-head"><div><h2>${s.guide.related}</h2></div><a class="btn ghost" href="${url(s.paths.guides)}">${s.guidesBlock.all}${ICON.arrow}</a></div>
-<div class="grid three">${related.map(g=>guideCard(g,lang)).join('')}</div>
+<div class="block-head"><div><h2>${kind==='guides'?s.guide.related:s.blog.related}</h2></div><a class="btn ghost" href="${url(kind==='guides'?s.paths.guides:s.paths.blog)}">${kind==='guides'?s.guidesBlock.all:s.blog.all}${ICON.arrow}</a></div>
+<div class="grid three">${related.map(g=>kind==='guides'?guideCard(g,lang):postCard(g,lang,'h3')).join('')}</div>
 </div></section>`;
       add({lang,path:item.path,alternates,section,ogType:'article',
         title:`${item.seo_title||item.title} | KALIST`,ogTitle:item.title,description:item.description,
