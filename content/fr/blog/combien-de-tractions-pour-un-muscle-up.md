@@ -75,6 +75,8 @@ Gardez les tentatives de muscle-up complet pour le début de séance, quand vous
 Arrêtez la séance en cas de douleur vive à l'épaule, au coude ou au poignet. Une gêne qui persiste mérite l'avis d'un professionnel de santé. Échauffez-vous avant les tractions explosives et vérifiez la stabilité de votre barre.
 :::
 
+Pour replacer ce travail de force dans une pratique régulière, vous pouvez consulter [les recommandations d'activité physique de l'OMS](https://www.who.int/news-room/fact-sheets/detail/physical-activity) et les ressources de [la Fédération française de gymnastique](https://www.ffgym.fr/), dont les disciplines aux agrès sont proches des tractions et des dips. [la promotion de l'activité physique et sportive par la haute autorité de santé](https://www.has-sante.fr/jcms/c_2872647/fr/promotion-de-l-activite-physique-et-sportive) rappelle aussi l'intérêt d'une activité progressive et adaptée à votre niveau.
+
 ## Questions fréquentes
 
 ### Faut-il 15 tractions avant de commencer le muscle-up ?
