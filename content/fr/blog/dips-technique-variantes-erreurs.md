@@ -68,6 +68,8 @@ Les dips servent aussi un objectif précis : la sortie du muscle-up. Si c'est vo
 Arrêtez les dips en cas de douleur vive à l'épaule, au coude ou au sternum. Une gêne qui persiste malgré une amplitude réduite mérite l'avis d'un professionnel de santé. Vérifiez la stabilité de vos appuis avant chaque série.
 :::
 
+Les dips demandent une progression prudente, surtout pour les épaules : [la promotion de l'activité physique et sportive par la haute autorité de santé](https://www.has-sante.fr/jcms/c_2872647/fr/promotion-de-l-activite-physique-et-sportive) et [les recommandations d'activité physique de l'OMS](https://www.who.int/news-room/fact-sheets/detail/physical-activity) donnent le cadre d'une activité adaptée, et [la Fédération française de gymnastique](https://www.ffgym.fr/) peut vous orienter vers une pratique encadrée aux agrès.
+
 ## Questions fréquentes
 
 ### Les dips sont-ils dangereux pour les épaules ?
