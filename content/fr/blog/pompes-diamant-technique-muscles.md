@@ -70,6 +70,8 @@ Associez les pompes diamant à un exercice de tirage dans la même semaine — t
 Une douleur vive au poignet, au coude ou à l'épaule n'est pas un signe de bonne séance : arrêtez, facilitez la variante et, si la gêne persiste, demandez l'avis d'un professionnel de santé. Échauffez les poignets avant les séries au sol.
 :::
 
+Une [étude d'électromyographie comparant pompes classiques, diamant et larges](https://pmc.ncbi.nlm.nih.gov/articles/PMC13029269/) permet de voir comment la position des mains modifie le travail des pectoraux et des triceps. Pour le cadre général, voyez aussi [les recommandations d'activité physique de l'OMS](https://www.who.int/news-room/fact-sheets/detail/physical-activity) et [la promotion de l'activité physique et sportive par la Haute Autorité de santé](https://www.has-sante.fr/jcms/c_2872647/fr/promotion-de-l-activite-physique-et-sportive).
+
 ## Questions fréquentes
 
 ### Les pompes diamant sont-elles meilleures que les pompes classiques ?
