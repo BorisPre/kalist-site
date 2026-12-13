@@ -27,12 +27,19 @@ description: Résumé pour Google et les réseaux, 120 à 155 caractères.
 keyword: mot-clé principal
 tags: [tag1, tag2]
 image: pullup
+cover: blog/abdos-calisthenics.webp
+cover_alt: "Gainage sur les avant-bras, corps aligné"
+cover_credit: "Photo : Pexels"
 ref: post-abdos
 date: 2026-12-01
 ---
 ```
 
-- `image` : l’identifiant d’un mouvement (liste dans `data/movements.json`, champ `id`). Son illustration sert de visuel.
+- `image` : l’identifiant d’un mouvement (liste dans `data/movements.json`, champ `id`). Son illustration animée sert de visuel dans le corps de l’article et de repli si l’article n’a pas de photo de couverture.
+- `cover` (recommandé pour le blog) : photo de couverture 16/9, chemin relatif à `assets/img/` (convention : `blog/<slug>.webp`, 1600 × 900, WebP, moins de 250 Ko). Elle remplace l’illustration sur les cartes du blog, en haut de l’article et dans l’image de partage (`npm run og`). Les illustrations de mouvements restent dans le corps de l’article.
+- `cover_alt` : texte alternatif de la couverture, obligatoire dès que `cover` est présent (le build échoue sinon) — décrivez la photo, dans la langue de l’article.
+- `cover_credit` : mention affichée en petit sous la photo (ex. « Photo : Pexels »). Obligatoire si la licence l’exige (CC BY, CC BY-SA…).
+- **Licences des photos** : uniquement des images libres pour un usage commercial (Pexels, CC0, CC BY, CC BY-SA…). Chaque photo ajoutée doit être inscrite dans `credits-images.md` à la racine du dépôt (source, lien, licence) ; le build le copie dans `docs/credits-images.md`. Les personnes photographiées ne sont ni des clients KALIST ni des ambassadeurs : ne jamais les présenter comme tels.
 - `ref` : le même identifiant dans la version française et la version anglaise. C’est ce qui relie les deux traductions pour Google.
 - `updated` (facultatif) : date de mise à jour, à ajouter quand vous révisez un article.
 

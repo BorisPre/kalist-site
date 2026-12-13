@@ -14,7 +14,7 @@ const TYPES={'.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml','.tt
 const logo=await readFile(join(ROOT,'assets/img/icon.svg'),'utf8');
 const page=entry=>{
   const home=entry.key==='home'||entry.key==='en';
-  const visual=entry.image?`<div class="plate"><img src="/assets/media/${entry.image}-peak.webp"></div>`:home?'':`<div class="phone"><img src="/assets/img/app-${entry.lang}-mouvement.webp"></div>`;
+  const visual=entry.cover?'':entry.image?`<div class="plate"><img src="/assets/media/${entry.image}-peak.webp"></div>`:home?'':`<div class="phone"><img src="/assets/img/app-${entry.lang}-mouvement.webp"></div>`;
   const tag=entry.lang==='fr'?'Application de calisthenics':'Calisthenics app';
   return `<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{font-family:Barlow;src:url('/assets/fonts/barlow.ttf');font-weight:600 900}
@@ -22,7 +22,7 @@ const page=entry=>{
 .bg{position:absolute;inset:0;background:radial-gradient(700px 420px at 92% 10%,rgba(139,92,246,.45),transparent 65%),radial-gradient(500px 300px at 0% 100%,rgba(198,245,104,.12),transparent 70%)}
 .photo{position:absolute;inset:0;background:url('/assets/img/hero-1600.webp') 75% 40%/cover}
 .photo::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#07070c 0%,rgba(7,7,12,.9) 40%,rgba(7,7,12,.2) 80%)}
-.content{position:absolute;left:72px;top:64px;bottom:64px;width:${visual?'640px':home?'700px':'1050px'};display:flex;flex-direction:column}
+.content{position:absolute;left:72px;top:64px;bottom:64px;width:${visual?'640px':(home||entry.cover)?'700px':'1050px'};display:flex;flex-direction:column}
 .brand{display:flex;align-items:center;gap:16px;font:900 34px/1 Barlow,sans-serif;letter-spacing:.14em}.brand svg{width:58px;height:58px;border-radius:14px}
 .eyebrow{margin-top:auto;font:800 20px/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#b9a3ff;margin-bottom:18px}
 h1{font:800 ${entry.title.length>60?58:68}px/1.02 Barlow,sans-serif;margin:0;letter-spacing:-.01em}
@@ -31,7 +31,7 @@ h1{font:800 ${entry.title.length>60?58:68}px/1.02 Barlow,sans-serif;margin:0;let
 .plate img{width:100%;height:100%;object-fit:contain}
 .phone{position:absolute;right:110px;top:70px;width:280px;height:540px;border-radius:40px;padding:10px;background:linear-gradient(145deg,#2b2940,#0e0e17)}
 .phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:32px}
-</style></head><body>${home?'<div class="photo"></div>':'<div class="bg"></div>'}${visual}
+</style></head><body>${entry.cover?`<div class="photo" style="background-image:url('/assets/img/${entry.cover}')"></div>`:home?'<div class="photo"></div>':'<div class="bg"></div>'}${visual}
 <div class="content"><div class="brand">${logo.replace('<svg ','<svg ')}<span>KALIST</span></div>
 <div class="eyebrow">${esc(entry.eyebrow||tag)}</div><h1>${esc(entry.title)}</h1><div class="foot"><i></i>${esc(tag)} · Android & iPhone</div></div></body></html>`;
 };

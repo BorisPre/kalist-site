@@ -5,6 +5,9 @@ description: A beginner calisthenics program with two workouts, A and B, alterna
 keyword: beginner calisthenics program
 tags: [program, beginner, bodyweight, full body]
 image: australian-row
+cover: blog/programme-calisthenics-debutant.webp
+cover_alt: "Beginner coached through a squat at an outdoor calisthenics park"
+cover_credit: "Photo: Pexels"
 ref: post-beginner-program
 date: 2026-11-22
 ---

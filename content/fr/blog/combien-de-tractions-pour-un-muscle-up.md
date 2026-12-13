@@ -5,6 +5,9 @@ description: Combien de tractions pour faire un muscle-up ? Le repère utile, le
 keyword: combien de tractions pour faire un muscle-up
 tags: [muscle-up, tractions, barre, progression]
 image: muscle-up
+cover: blog/combien-de-tractions-pour-un-muscle-up.webp
+cover_alt: "Athlète en haut d'un muscle-up, buste au-dessus de la barre, sur fond de ciel"
+cover_credit: "Photo : Pexels"
 ref: post-pullups-for-muscle-up
 date: 2026-12-13
 ---

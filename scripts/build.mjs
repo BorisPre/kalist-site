@@ -70,6 +70,15 @@ function plate(id,lang,{auto=false,eager=false,button=true}={}){
   const alt=lang==='fr'?`Illustration anatomique du mouvement ${name}`:`Anatomical illustration of the ${name}`;
   return `<div class="plate"${auto?' data-auto':''}><img src="${url(`/assets/media/${m.media.peak}`)}" alt="${esc(alt)}" width="${m.media.width}" height="${m.media.height}" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async"><video muted loop playsinline preload="none" data-src="${url(`/assets/media/${m.media.video}`)}" aria-hidden="true"></video>${button?`<button class="play" type="button" aria-label="${esc(S(lang).library.play)}${colon(lang)}${esc(name)}">${ICON.play}</button>`:''}</div>`;
 }
+
+// Photo cover (front matter: cover: blog/<slug>.webp, cover_alt, optional cover_credit).
+// Falls back to the movement plate when absent; plates stay in the article body.
+function cover(item,{eager=false,credit=false}={}){
+  if(!item.cover_alt)throw Error(`cover sans cover_alt : ${item.path}`);
+  if(!existsSync(join(ROOT,'assets/img',item.cover)))throw Error(`cover introuvable : assets/img/${item.cover} (${item.path})`);
+  const img=`<img src="${url(`/assets/img/${item.cover}`)}" alt="${esc(item.cover_alt)}" width="1600" height="900" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async">`;
+  return credit&&item.cover_credit?`<figure class="cover">${img}<figcaption>${esc(item.cover_credit)}</figcaption></figure>`:`<div class="cover">${img}</div>`;
+}
 function storeCta(lang,{primary=true}={}){
   const s=S(lang).store,{googlePlay,appStore}=config.stores;
   if(googlePlay||appStore)return `<div class="store">${googlePlay?`<a class="btn primary" href="${googlePlay}" rel="noopener">${ICON.phone}${s.googlePlay}</a>`:''}${appStore?`<a class="btn ${googlePlay?'ghost':'primary'}" href="${appStore}" rel="noopener">${ICON.phone}${s.appStore}</a>`:''}</div>`;
@@ -246,7 +255,7 @@ function guideCard(g,lang){
 }
 function postCard(p,lang,tag='h2'){
   const s=S(lang);
-  return `<a class="post-card" href="${url(p.path)}">${plate(p.image||'pushup',lang,{button:false})}<div><time datetime="${p.date}">${s.date(p.date)}</time><${tag}>${esc(p.title)}</${tag}><p>${esc(p.description)}</p></div></a>`;
+  return `<a class="post-card" href="${url(p.path)}">${p.cover?cover(p):plate(p.image||'pushup',lang,{button:false})}<div><time datetime="${p.date}">${s.date(p.date)}</time><${tag}>${esc(p.title)}</${tag}><p>${esc(p.description)}</p></div></a>`;
 }
 
 // ---------- Guides and blog articles ----------
@@ -273,7 +282,7 @@ ${crumbs(lang,trail)}
 <h1>${esc(item.title)}</h1>
 <p class="lead">${esc(item.description)}</p>
 <div class="meta-row">${p?`<span class="chip lime">${p.steps.length} ${s.guide.steps}</span>`:''}<span class="chip">${minutes} ${s.guide.read}</span><span class="chip"><span>${s.guide.updated} <time datetime="${item.updated||item.date}">${s.date(item.updated||item.date)}</time></span></span></div>
-</div>${plate(hero,lang,{auto:true,eager:true})}</div>
+</div>${item.cover?cover(item,{eager:true,credit:true}):plate(hero,lang,{auto:true,eager:true})}</div>
 </div></header>
 <div class="wrap article">
 <article class="prose">${md.html}</article>
@@ -408,6 +417,8 @@ await cp(join(ROOT,'src/site.js'),join(OUT,'assets/site.js'));
 await writeFile(join(OUT,'.nojekyll'),'');
 // static/: files served as they are at the site root (Search Console verification file…).
 if(existsSync(join(ROOT,'static')))await cp(join(ROOT,'static'),OUT,{recursive:true});
+// Image credits (source at the repo root, since the build empties docs/): served at /credits-images.md.
+if(existsSync(join(ROOT,'credits-images.md')))await cp(join(ROOT,'credits-images.md'),join(OUT,'credits-images.md'));
 // Own domain: written for GitHub Pages' branch publishing (the rm() above empties docs/ on every build); harmless with Actions.
 const host=new URL(config.siteUrl).hostname;
 if(!host.endsWith('.github.io'))await writeFile(join(OUT,'CNAME'),host+'\n');
@@ -444,7 +455,7 @@ ${items.map(p=>`<item><title>${esc(p.item.title)}</title><link>${abs(p.path)}</l
   await writeFile(join(OUT,lang==='fr'?'feed.xml':'en/feed.xml'),feed);
 }
 // Structured content for AI agents (AURA) and for llms.txt readers.
-const articles=pages.filter(p=>p.item).map(p=>({lang:p.lang,type:p.item.kind==='guides'?'guide':'article',title:p.item.title,description:p.item.description,keyword:p.item.keyword||'',tags:p.item.tags||[],url:abs(p.path),translation:Object.entries(p.alternates).filter(([l])=>l!==p.lang).map(([,a])=>abs(a))[0]||null,date:p.item.date,updated:p.item.updated||p.item.date,markdown:p.item.body.trim()}));
+const articles=pages.filter(p=>p.item).map(p=>({lang:p.lang,type:p.item.kind==='guides'?'guide':'article',title:p.item.title,description:p.item.description,keyword:p.item.keyword||'',tags:p.item.tags||[],url:abs(p.path),translation:Object.entries(p.alternates).filter(([l])=>l!==p.lang).map(([,a])=>abs(a))[0]||null,date:p.item.date,updated:p.item.updated||p.item.date,cover:p.item.cover?abs('/assets/img/'+p.item.cover):null,cover_alt:p.item.cover_alt||null,markdown:p.item.body.trim()}));
 await writeFile(join(OUT,'content.json'),JSON.stringify({site:abs('/'),generated:today,app:'KALIST',articles,exercises:movements.map(m=>({id:m.id,url_fr:abs(exPath(m,'fr')),url_en:abs(exPath(m,'en')),...Object.fromEntries(LANGS.map(l=>[l,{name:m[l].name,level:m[l].level,category:m[l].category,equipment:m[l].equipment,cue:m[l].cue,description:m[l].description,steps:m[l].steps,mistakes:m[l].mistakes,safety:m[l].safety,muscles:m[l].muscles,target:targetText(m,l),coach:m[l].coach.rows}]))}))},null,1));
 const line=p=>`- [${p.item?.title??p.title.replace(/ \| KALIST$/,'')}](${abs(p.path)}): ${p.description}`;
 await writeFile(join(OUT,'llms.txt'),`# KALIST
@@ -468,6 +479,6 @@ ${pages.filter(p=>['exercises'].includes(p.section)&&!p.item&&!p.exercise).map(l
 Each of the ${movements.length} exercises also has its own page in French and English (technique, muscles, common mistakes, safety, the camera coach's checks and its place in the progressions): ${abs(S('fr').paths.exercises)}<slug>/ and ${abs(S('en').paths.exercises)}<slug>/. Full list with URLs in ${abs('/content.json')} (exercises[].url_fr, url_en).
 `);
 // Exercise pages reuse the library's share image (one picture per exercise would add hundreds of files).
-await writeFile(join(ROOT,'data/og-manifest.json'),JSON.stringify(pages.filter(p=>!p.noindex&&!p.exercise).map(p=>({key:ogKey(p.path),lang:p.lang,title:p.ogTitle??p.title.replace(/ \| KALIST$/,'').replace(/^KALIST — /,''),eyebrow:p.item?(p.item.kind==='guides'?S(p.lang).guide.eyebrow:S(p.lang).blog.eyebrow):p.section==='exercises'?S(p.lang).libraryBlock.eyebrow:'',image:p.item?(p.item.hero||p.item.image||paths.find(x=>x.id===p.item.skill)?.steps.at(-1)):null})),null,1));
+await writeFile(join(ROOT,'data/og-manifest.json'),JSON.stringify(pages.filter(p=>!p.noindex&&!p.exercise).map(p=>({key:ogKey(p.path),lang:p.lang,title:p.ogTitle??p.title.replace(/ \| KALIST$/,'').replace(/^KALIST — /,''),eyebrow:p.item?(p.item.kind==='guides'?S(p.lang).guide.eyebrow:S(p.lang).blog.eyebrow):p.section==='exercises'?S(p.lang).libraryBlock.eyebrow:'',image:p.item?(p.item.hero||p.item.image||paths.find(x=>x.id===p.item.skill)?.steps.at(-1)):null,cover:p.item?.cover??null})),null,1));
 const size=async dir=>{let t=0;for(const e of await readdir(dir,{withFileTypes:true})){const f=join(dir,e.name);t+=e.isDirectory()?await size(f):(await stat(f)).size;}return t;};
 console.log(`${pages.length} pages écrites dans ${config.out}/ (${Math.round(await size(OUT)/1e6)} Mo), ${indexed.length} dans le sitemap`);

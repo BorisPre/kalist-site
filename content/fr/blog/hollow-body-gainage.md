@@ -5,6 +5,9 @@ description: Hollow body : technique de la position creuse, progressions, erreur
 keyword: hollow body
 tags: [gainage, abdominaux, hollow, technique]
 image: hollow
+cover: blog/hollow-body-gainage.webp
+cover_alt: "Gainage sur les avant-bras, corps aligné, regard vers l'objectif"
+cover_credit: "Photo : Pexels"
 ref: post-hollow-body
 date: 2026-12-13
 ---
