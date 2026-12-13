@@ -81,6 +81,8 @@ Associez-le à un exercice de poussée — pompes, dips assistés — pour équi
 Testez la stabilité de votre appui avant chaque séance, surtout avec une table ou une barre de porte. Arrêtez en cas de douleur vive à l'épaule ou au coude, et demandez un avis médical si la gêne persiste.
 :::
 
+Ce mouvement de tirage s'inscrit dans les recommandations générales de renforcement musculaire présentées par [les recommandations d'activité physique de l'OMS](https://www.who.int/news-room/fact-sheets/detail/physical-activity). Vous trouverez aussi des repères de pratique encadrée auprès de [la Fédération française de gymnastique](https://www.ffgym.fr/) et dans [la promotion de l'activité physique et sportive par la Haute Autorité de santé](https://www.has-sante.fr/jcms/c_2872647/fr/promotion-de-l-activite-physique-et-sportive).
+
 ## Questions fréquentes
 
 ### Les tractions australiennes remplacent-elles les tractions classiques ?
