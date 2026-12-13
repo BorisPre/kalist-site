@@ -5,6 +5,9 @@ description: Street workout and calisthenics both mean bodyweight training. Thei
 keyword: street workout vs calisthenics
 tags: [street workout, calisthenics, definition, beginner]
 image: muscle-up
+cover: blog/street-workout-ou-calisthenics.webp
+cover_alt: "Athlete holding a human flag on a street workout structure"
+cover_credit: "Photo: Pexels"
 ref: post-street-workout
 date: 2026-11-20
 ---

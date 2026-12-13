@@ -4,216 +4,303 @@
   "lang": "fr",
   "title": "Application de calisthenics et street workout",
   "eyebrow": "",
-  "image": null
+  "image": null,
+  "cover": null
  },
  {
   "key": "en",
   "lang": "en",
   "title": "Calisthenics app: programs, skills and camera coach",
   "eyebrow": "",
-  "image": null
+  "image": null,
+  "cover": null
  },
  {
   "key": "guides-premiere-traction",
   "lang": "fr",
   "title": "Réussir sa première traction : la progression complète",
   "eyebrow": "Guide de progression",
-  "image": "pullup"
+  "image": "pullup",
+  "cover": null
  },
  {
   "key": "guides-muscle-up",
   "lang": "fr",
   "title": "Apprendre le muscle-up : prérequis et progression étape par étape",
   "eyebrow": "Guide de progression",
-  "image": "muscle-up"
+  "image": "muscle-up",
+  "cover": null
  },
  {
   "key": "guides-front-lever",
   "lang": "fr",
   "title": "Front lever : la progression complète, du hollow body au front lever",
   "eyebrow": "Guide de progression",
-  "image": "front-lever"
+  "image": "front-lever",
+  "cover": null
  },
  {
   "key": "guides-planche",
   "lang": "fr",
   "title": "Planche calisthenics : progression du tuck à la planche complète",
   "eyebrow": "Guide de progression",
-  "image": "full-planche"
+  "image": "full-planche",
+  "cover": null
  },
  {
   "key": "guides-handstand",
   "lang": "fr",
   "title": "Apprendre le handstand : la progression vers l’équilibre sur les mains",
   "eyebrow": "Guide de progression",
-  "image": "handstand"
+  "image": "handstand",
+  "cover": null
  },
  {
   "key": "guides-l-sit",
   "lang": "fr",
   "title": "L-sit : la progression pour débutants, du gainage au V-sit",
   "eyebrow": "Guide de progression",
-  "image": "lsit"
+  "image": "lsit",
+  "cover": null
  },
  {
   "key": "guides-pistol-squat",
   "lang": "fr",
   "title": "Pistol squat : la progression pour réussir le squat sur une jambe",
   "eyebrow": "Guide de progression",
-  "image": "pistol"
+  "image": "pistol",
+  "cover": null
+ },
+ {
+  "key": "blog-calisthenics-apres-40-ans",
+  "lang": "fr",
+  "title": "Calisthenics après 40 ans : par où commencer",
+  "eyebrow": "Blog calisthenics",
+  "image": "australian-row",
+  "cover": "blog/calisthenics-apres-40-ans.webp"
+ },
+ {
+  "key": "blog-combien-de-tractions-pour-un-muscle-up",
+  "lang": "fr",
+  "title": "Combien de tractions pour faire un muscle-up ?",
+  "eyebrow": "Blog calisthenics",
+  "image": "muscle-up",
+  "cover": "blog/combien-de-tractions-pour-un-muscle-up.webp"
+ },
+ {
+  "key": "blog-dips-technique-variantes-erreurs",
+  "lang": "fr",
+  "title": "Dips : technique, variantes et erreurs à éviter",
+  "eyebrow": "Blog calisthenics",
+  "image": "dip",
+  "cover": "blog/dips-technique-variantes-erreurs.webp"
+ },
+ {
+  "key": "blog-echauffement-calisthenics-poignets-epaules",
+  "lang": "fr",
+  "title": "Échauffement calisthenics : poignets et épaules",
+  "eyebrow": "Blog calisthenics",
+  "image": "wrist-prep",
+  "cover": "blog/echauffement-calisthenics-poignets-epaules.webp"
+ },
+ {
+  "key": "blog-hollow-body-gainage",
+  "lang": "fr",
+  "title": "Hollow body : l'exercice de gainage de base",
+  "eyebrow": "Blog calisthenics",
+  "image": "hollow",
+  "cover": "blog/hollow-body-gainage.webp"
+ },
+ {
+  "key": "blog-pompes-diamant-technique-muscles",
+  "lang": "fr",
+  "title": "Pompes diamant : technique et muscles travaillés",
+  "eyebrow": "Blog calisthenics",
+  "image": "diamond-pushup",
+  "cover": "blog/pompes-diamant-technique-muscles.webp"
+ },
+ {
+  "key": "blog-tractions-australiennes-guide-complet",
+  "lang": "fr",
+  "title": "Tractions australiennes : le guide complet",
+  "eyebrow": "Blog calisthenics",
+  "image": "australian-row",
+  "cover": "blog/tractions-australiennes-guide-complet.webp"
  },
  {
   "key": "blog-programme-calisthenics-debutant",
   "lang": "fr",
   "title": "Programme calisthenics débutant : 3 séances par semaine pour bien démarrer",
   "eyebrow": "Blog calisthenics",
-  "image": "australian-row"
+  "image": "australian-row",
+  "cover": "blog/programme-calisthenics-debutant.webp"
  },
  {
   "key": "blog-calisthenics-maison-sans-materiel",
   "lang": "fr",
   "title": "Calisthenics à la maison sans matériel : 12 exercices pour commencer",
   "eyebrow": "Blog calisthenics",
-  "image": "pushup"
+  "image": "pushup",
+  "cover": "blog/calisthenics-maison-sans-materiel.webp"
  },
  {
   "key": "blog-street-workout-ou-calisthenics",
   "lang": "fr",
   "title": "Street workout ou calisthenics : quelle différence ?",
   "eyebrow": "Blog calisthenics",
-  "image": "muscle-up"
+  "image": "muscle-up",
+  "cover": "blog/street-workout-ou-calisthenics.webp"
  },
  {
   "key": "en-guides-first-pull-up",
   "lang": "en",
   "title": "How to do your first pull-up: a 5-step progression",
   "eyebrow": "Progression guide",
-  "image": "pullup"
+  "image": "pullup",
+  "cover": null
  },
  {
   "key": "en-guides-muscle-up-progression",
   "lang": "en",
   "title": "Muscle-up progression: prerequisites and the 6 steps to your first rep",
   "eyebrow": "Progression guide",
-  "image": "muscle-up"
+  "image": "muscle-up",
+  "cover": null
  },
  {
   "key": "en-guides-front-lever-progression",
   "lang": "en",
   "title": "Front lever progression: from hollow body to full front lever",
   "eyebrow": "Progression guide",
-  "image": "front-lever"
+  "image": "front-lever",
+  "cover": null
  },
  {
   "key": "en-guides-planche-progression",
   "lang": "en",
   "title": "Planche progression: from tuck planche to full planche",
   "eyebrow": "Progression guide",
-  "image": "full-planche"
+  "image": "full-planche",
+  "cover": null
  },
  {
   "key": "en-guides-handstand-progression",
   "lang": "en",
   "title": "Handstand progression: how to learn to balance on your hands",
   "eyebrow": "Progression guide",
-  "image": "handstand"
+  "image": "handstand",
+  "cover": null
  },
  {
   "key": "en-guides-l-sit-progression",
   "lang": "en",
   "title": "L-sit progression for beginners: from plank to V-sit",
   "eyebrow": "Progression guide",
-  "image": "lsit"
+  "image": "lsit",
+  "cover": null
  },
  {
   "key": "en-guides-pistol-squat-progression",
   "lang": "en",
   "title": "Pistol squat progression: how to master the one-leg squat",
   "eyebrow": "Progression guide",
-  "image": "pistol"
+  "image": "pistol",
+  "cover": null
  },
  {
   "key": "en-blog-beginner-calisthenics-program",
   "lang": "en",
   "title": "Beginner calisthenics program: a 3-day plan to get started",
   "eyebrow": "Calisthenics blog",
-  "image": "australian-row"
+  "image": "australian-row",
+  "cover": "blog/programme-calisthenics-debutant.webp"
  },
  {
   "key": "en-blog-calisthenics-at-home-no-equipment",
   "lang": "en",
   "title": "Calisthenics at home with no equipment: 12 exercises to start",
   "eyebrow": "Calisthenics blog",
-  "image": "pushup"
+  "image": "pushup",
+  "cover": "blog/calisthenics-maison-sans-materiel.webp"
  },
  {
   "key": "en-blog-street-workout-vs-calisthenics",
   "lang": "en",
   "title": "Street workout vs calisthenics: what’s the difference?",
   "eyebrow": "Calisthenics blog",
-  "image": "muscle-up"
+  "image": "muscle-up",
+  "cover": "blog/street-workout-ou-calisthenics.webp"
  },
  {
   "key": "guides",
   "lang": "fr",
   "title": "Guides de progression calisthenics",
   "eyebrow": "",
-  "image": null
+  "image": null,
+  "cover": null
  },
  {
   "key": "blog",
   "lang": "fr",
   "title": "Blog calisthenics et street workout",
   "eyebrow": "",
-  "image": null
+  "image": null,
+  "cover": null
  },
  {
   "key": "en-guides",
   "lang": "en",
   "title": "Calisthenics progression guides",
   "eyebrow": "",
-  "image": null
+  "image": null,
+  "cover": null
  },
  {
   "key": "en-blog",
   "lang": "en",
   "title": "Calisthenics blog: advice and programs",
   "eyebrow": "",
-  "image": null
+  "image": null,
+  "cover": null
  },
  {
   "key": "exercices",
   "lang": "fr",
   "title": "Exercices de calisthenics : 130 mouvements animés",
   "eyebrow": "Bibliothèque",
-  "image": null
+  "image": null,
+  "cover": null
  },
  {
   "key": "en-exercises",
   "lang": "en",
   "title": "Calisthenics exercises: 130 animated movements",
   "eyebrow": "Library",
-  "image": null
+  "image": null,
+  "cover": null
  },
  {
   "key": "legal-privacy",
   "lang": "fr",
   "title": "Politique de confidentialité / Privacy policy",
   "eyebrow": "",
-  "image": null
+  "image": null,
+  "cover": null
  },
  {
   "key": "legal-terms",
   "lang": "fr",
   "title": "Conditions d’utilisation / Terms of use",
   "eyebrow": "",
-  "image": null
+  "image": null,
+  "cover": null
  },
  {
   "key": "legal-support",
   "lang": "fr",
   "title": "Assistance / Support",
   "eyebrow": "",
-  "image": null
+  "image": null,
+  "cover": null
  }
 ]

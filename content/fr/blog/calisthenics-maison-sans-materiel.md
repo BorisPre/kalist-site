@@ -5,6 +5,9 @@ description: 12 exercices de calisthenics à faire à la maison sans matériel, 
 keyword: calisthenics maison sans matériel
 tags: [maison, sans matériel, débutant, circuit]
 image: pushup
+cover: blog/calisthenics-maison-sans-materiel.webp
+cover_alt: "Femme en pompes inclinées sur un canapé, à la maison, sans matériel"
+cover_credit: "Photo : Pexels"
 ref: post-home
 date: 2026-11-21
 ---

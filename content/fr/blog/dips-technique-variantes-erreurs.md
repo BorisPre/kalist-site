@@ -5,6 +5,9 @@ description: Dips : technique aux barres parallèles, amplitude sûre pour les �
 keyword: dips
 tags: [dips, poussée, triceps, pectoraux]
 image: dip
+cover: blog/dips-technique-variantes-erreurs.webp
+cover_alt: "Homme en dips aux barres parallèles dans un parc"
+cover_credit: "Photo : Pexels"
 ref: post-dips-guide
 date: 2026-12-13
 ---

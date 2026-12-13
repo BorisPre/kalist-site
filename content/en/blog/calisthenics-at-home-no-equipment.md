@@ -5,6 +5,9 @@ description: 12 calisthenics exercises you can do at home with no equipment, for
 keyword: calisthenics at home no equipment
 tags: [home workout, no equipment, beginner, circuit]
 image: pushup
+cover: blog/calisthenics-maison-sans-materiel.webp
+cover_alt: "Woman doing incline push-ups on a sofa at home, no equipment"
+cover_credit: "Photo: Pexels"
 ref: post-home
 date: 2026-11-21
 ---
