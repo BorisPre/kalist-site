@@ -9,7 +9,9 @@
    "australian-row",
    "negative-pullup",
    "pullup"
-  ]
+  ],
+  "es": "Primera dominada",
+  "de": "Erster Klimmzug"
  },
  {
   "id": "lsit",
@@ -22,7 +24,9 @@
    "one-leg-lsit",
    "lsit",
    "vsit"
-  ]
+  ],
+  "es": "L-sit",
+  "de": "L-Sit"
  },
  {
   "id": "handstand",
@@ -35,7 +39,9 @@
    "wall-handstand",
    "chest-wall",
    "handstand"
-  ]
+  ],
+  "es": "Handstand",
+  "de": "Handstand"
  },
  {
   "id": "muscle",
@@ -48,7 +54,9 @@
    "explosive-pullup",
    "straight-dip",
    "muscle-up"
-  ]
+  ],
+  "es": "Muscle-up",
+  "de": "Muscle-up"
  },
  {
   "id": "front",
@@ -61,7 +69,9 @@
    "advanced-front",
    "one-leg-front",
    "front-lever"
-  ]
+  ],
+  "es": "Front lever",
+  "de": "Front Lever"
  },
  {
   "id": "planche",
@@ -75,7 +85,9 @@
    "advanced-tuck",
    "straddle-planche",
    "full-planche"
-  ]
+  ],
+  "es": "Planche",
+  "de": "Planche"
  },
  {
   "id": "pistol",
@@ -88,6 +100,8 @@
    "cossack",
    "assisted-pistol",
    "pistol"
-  ]
+  ],
+  "es": "Pistol squat",
+  "de": "Pistol Squat"
  }
 ]
