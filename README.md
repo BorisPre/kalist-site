@@ -1,6 +1,6 @@
 # Site KALIST
 
-Site public de l’application KALIST, en français et en anglais : présentation de l’app, sept guides de progression (première traction, muscle-up, front lever, planche, handstand, L-sit, pistol squat), bibliothèque des 94 exercices animés, blog, pages légales.
+Site public de l’application KALIST, en français, anglais, espagnol et allemand (hreflang fr/en/es/de) : présentation de l’app, sept guides de progression (première traction, muscle-up, front lever, planche, handstand, L-sit, pistol squat), bibliothèque des 130 exercices animés, blog, pages légales.
 
 Publié par GitHub Pages depuis le dossier `docs/` de la branche `main` : https://borispre.github.io/kalist-site/
 
