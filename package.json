@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "KALIST public website: app presentation, calisthenics guides, exercise library and blog (FR/EN).",
+  "description": "KALIST public website: app presentation, calisthenics guides, exercise library and blog (FR/EN/ES/DE).",
   "engines": {
     "node": ">=24"
   },
