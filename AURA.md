@@ -1,14 +1,16 @@
 # Guide éditorial KALIST — pour AURA et pour vous
 
-Ce site sert à faire connaître KALIST et la calisthenics, en français et en anglais. Chaque article doit répondre à une vraie question de recherche, renvoyer vers les guides et la bibliothèque, puis présenter l’application.
+Ce site sert à faire connaître KALIST et la calisthenics, en français, anglais, espagnol et allemand (hreflang fr/en/es/de, x-default fr). Chaque article doit répondre à une vraie question de recherche, renvoyer vers les guides et la bibliothèque, puis présenter l’application.
 
 ## 1. Où lire le contenu existant
 
 | Source | Adresse | Usage |
 |---|---|---|
-| Tout le contenu structuré | `/content.json` | Articles (Markdown complet), guides, 130 exercices FR/EN avec l’adresse de leur page |
+| Tout le contenu structuré | `/content.json` | Articles (Markdown complet), guides, 130 exercices FR/EN/ES/DE avec l’adresse de leur page |
 | Flux RSS français | `/feed.xml` | Nouveaux articles et guides |
 | Flux RSS anglais | `/en/feed.xml` | Idem en anglais |
+| Flux RSS espagnol | `/es/feed.xml` | Idem en espagnol |
+| Flux RSS allemand | `/de/feed.xml` | Idem en allemand |
 | Résumé pour les IA | `/llms.txt` | Liste des pages avec une phrase chacune |
 | Plan du site | `/sitemap.xml` | Toutes les pages, avec leurs traductions |
 
@@ -16,7 +18,7 @@ Toutes ces adresses commencent par `https://kalist.fr`.
 
 ## 2. Ajouter un article
 
-1. Créez un fichier Markdown dans `content/fr/blog/` (ou `content/en/blog/`). Le nom du fichier devient l’adresse : `content/fr/blog/abdos-calisthenics.md` → `/blog/abdos-calisthenics/`.
+1. Créez un fichier Markdown dans `content/fr/blog/` (ou `content/en/blog/`, `content/es/blog/`, `content/de/blog/` ; guides : `content/<lang>/guides/`). Le nom du fichier devient l’adresse : `content/fr/blog/abdos-calisthenics.md` → `/blog/abdos-calisthenics/`.
 2. Commencez par l’en-tête :
 
 ```
@@ -40,13 +42,13 @@ date: 2026-12-01
 - `cover_alt` : texte alternatif de la couverture, obligatoire dès que `cover` est présent (le build échoue sinon) — décrivez la photo, dans la langue de l’article.
 - `cover_credit` : mention affichée en petit sous la photo (ex. « Photo : Pexels »). Obligatoire si la licence l’exige (CC BY, CC BY-SA…).
 - **Licences des photos** : uniquement des images libres pour un usage commercial (Pexels, CC0, CC BY, CC BY-SA…). Chaque photo ajoutée doit être inscrite dans `credits-images.md` à la racine du dépôt (source, lien, licence) ; le build le copie dans `docs/credits-images.md`. Les personnes photographiées ne sont ni des clients KALIST ni des ambassadeurs : ne jamais les présenter comme tels.
-- `ref` : le même identifiant dans la version française et la version anglaise. C’est ce qui relie les deux traductions pour Google.
+- `ref` : le même identifiant dans toutes les versions (fr/en/es/de). C’est ce qui relie les traductions pour Google (hreflang).
 - `updated` (facultatif) : date de mise à jour, à ajouter quand vous révisez un article.
 
 3. Rédigez en Markdown :
    - `## Titre de section` et `### Sous-titre` ; un seul `#` est interdit (le H1 vient du `title`) ;
    - listes `- ` et `1. `, **gras**, *italique*, [liens](/guides/front-lever/), tableaux `| a | b |` ;
-   - une section `## Questions fréquentes` (ou `## Frequently asked questions`) avec une question par `###` : elle devient automatiquement une FAQ structurée pour Google.
+   - une section `## Questions fréquentes` (ou `## Frequently asked questions`, `## Preguntas frecuentes`, `## Häufige Fragen`) avec une question par `###` : elle devient automatiquement une FAQ structurée pour Google.
 
 4. Blocs spéciaux :
 
@@ -92,6 +94,7 @@ git add -A && git commit -m "Article : abdos calisthenics" && git push
 - **Liens internes** : au moins un guide de progression, la page d’un exercice (`/exercices/#id` : le build le remplace par l’adresse de sa page, `/exercices/<slug>/`) et un autre article.
 - **Santé** : conseils généraux, jamais de promesse de résultat chiffrée ni de diagnostic. Formulations prudentes (« souvent », « selon votre point de départ »), rappel de s’arrêter en cas de douleur.
 - **Vérité sur l’app** : 130 mouvements, 24 programmes (4 gratuits), 7 parcours, coach caméra sur l’appareil, aucune image envoyée, 5 langues. Pas de prix tant qu’ils ne sont pas fixés dans les stores. Pas de communauté ni de ligues (masquées dans l’app pour l’instant).
+- **Anglais, espagnol, allemand** : adapter, pas traduire mot à mot. URLs : ES `/es/`, `/es/guias/`, `/es/ejercicios/`, `/es/blog/` ; DE `/de/`, `/de/anleitungen/`, `/de/uebungen/`, `/de/blog/`. Chaque version traduite garde le même `ref`.
 - **Anglais** : adapter, pas traduire mot à mot. Les recherches anglaises utilisent d’autres formulations (« progression », « for beginners », « how to »).
 - **Ton** : tutoiement interdit en français (vouvoiement, comme dans l’app), phrases courtes, concret.
 

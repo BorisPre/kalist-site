@@ -32,7 +32,7 @@ for(const [path,{html,ids}] of pages){
   for(const m of html.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/g))if(/<(button|a)\b/.test(m[1]))errors.push(`${at} élément interactif dans un lien : ${m[0].slice(0,80)}`);
   for(const m of html.matchAll(/<img\b[^>]*>/g))if(!/\salt="/.test(m[0]))errors.push(`${at} image sans alt : ${m[0].slice(0,80)}`);
   // hreflang pairs must point back at each other
-  for(const m of html.matchAll(/<link rel="alternate" hreflang="(fr|en)" href="([^"]+)"/g)){
+  for(const m of html.matchAll(/<link rel="alternate" hreflang="(fr|en|es|de)" href="([^"]+)"/g)){
     const target=m[2].replace(config.siteUrl,'');
     const other=pages.get(target);
     if(!other){errors.push(`${at} hreflang ${m[1]} vers une page absente ${target}`);continue;}
