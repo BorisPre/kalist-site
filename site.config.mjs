@@ -6,8 +6,8 @@ export default {
   basePath: '',
   out: 'docs',
   defaultLang: 'fr',
-  // Store pages, empty until the app is published. The buttons switch from "coming soon" to "download" by themselves.
-  stores: { googlePlay: '', appStore: '' },
+  // Store pages. Google Play is live (UTM-tagged for site attribution); appStore stays empty until iOS is published, so the site only says iOS is coming soon.
+  stores: { googlePlay: 'https://play.google.com/store/apps/details?id=app.kalist.training&utm_source=kalist.fr&utm_medium=website&utm_campaign=google-play', appStore: '' },
   // Google Search Console › HTML tag verification: paste the content="…" value here.
   // IndexNow (Bing, Yandex…): public key, served as /<key>.txt by the build. `npm run indexnow` sends changed pages.
   indexNowKey: '6025e531af955fedf41cf1138e73449e',
