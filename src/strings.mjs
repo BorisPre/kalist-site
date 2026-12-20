@@ -9,10 +9,10 @@ export const STRINGS = {
     paths: { guides: '/guides/', exercises: '/exercices/', blog: '/blog/' },
     tagline: 'Application de calisthenics : programmes au poids du corps, parcours de figures et coach caméra sur l’appareil.',
     store: {
-      soon: 'Bientôt sur Google Play et l’App Store',
-      notify: 'Être prévenu du lancement',
-      notifySubject: 'Prévenez-moi du lancement de KALIST',
-      googlePlay: 'Télécharger sur Google Play', appStore: 'Télécharger sur l’App Store'
+      soon: 'Bientôt sur iOS',
+      notify: 'Être prévenu pour iOS',
+      notifySubject: 'Prévenez-moi du lancement iOS de KALIST',
+      googlePlay: 'Disponible sur Google Play', appStore: 'Télécharger sur l’App Store'
     },
     hero: {
       eyebrow: 'Application de calisthenics',
@@ -45,9 +45,9 @@ export const STRINGS = {
       ['KALIST est-elle gratuite ?', 'Oui. La version gratuite comprend toute la bibliothèque de mouvements, le suivi des séances, le Parcours, quatre programmes et trois analyses caméra par mois. KALIST Premium, en abonnement, débloque les 24 programmes, la création de séances et les analyses sans limite.'],
       ['Faut-il du matériel ?', 'Non pour commencer : de nombreux mouvements se font sans matériel. Une barre de traction, des barres parallèles (parallettes) ou des anneaux ouvrent ensuite les figures de tirage et d’équilibre. Chaque fiche indique le matériel utile.'],
       ['Mes vidéos sont-elles envoyées sur internet ?', 'Non. Le coach analyse l’image de la caméra directement sur votre téléphone. Les vidéos ne sont enregistrées que si vous l’activez, et elles ne quittent l’appareil que si vous les partagez vous-même.'],
-      ['Quand sort l’application ?', 'KALIST arrive sur Google Play et l’App Store. Écrivez-nous pour être prévenu du lancement : kalist.support@gmail.com.']
+      ['Où télécharger KALIST ?', 'KALIST est disponible sur Google Play pour Android. La version iOS arrive bientôt. Une question : kalist.support@gmail.com.']
     ],
-    finalCta: { title: 'Prêt à passer à la figure suivante ?', lead: 'KALIST arrive bientôt sur Android et iPhone. Gratuit, en français, anglais, espagnol, allemand et chinois.' },
+    finalCta: { title: 'Prêt à passer à la figure suivante ?', lead: 'KALIST est disponible sur Google Play, iOS bientôt. Gratuit, en français, anglais, espagnol, allemand et chinois.' },
     guide: { eyebrow: 'Guide de progression', steps: 'étapes', step: 'Étape', target: 'Objectif', muscles: 'Muscles', read: 'min de lecture', updated: 'Mis à jour le', toc: 'Sommaire', related: 'Autres guides', inApp: 'Ce parcours est dans KALIST', inAppLead: 'Suivez chaque étape avec son animation, enregistrez vos séries et laissez le coach caméra compter vos répétitions.', animation: 'Animation', seeGuide: 'Voir le guide' },
     exercise: {
       eyebrow: 'Exercice', see: 'Voir la fiche', steps: 'Exécution pas à pas', muscles: 'Muscles travaillés', mistakes: 'Erreurs fréquentes', safety: 'Sécurité :',
@@ -79,10 +79,10 @@ export const STRINGS = {
     paths: { guides: '/en/guides/', exercises: '/en/exercises/', blog: '/en/blog/' },
     tagline: 'Calisthenics app: bodyweight programs, a skill journey and an on-device camera coach.',
     store: {
-      soon: 'Coming soon to Google Play and the App Store',
-      notify: 'Get notified at launch',
-      notifySubject: 'Let me know when KALIST launches',
-      googlePlay: 'Get it on Google Play', appStore: 'Download on the App Store'
+      soon: 'Coming soon to iOS',
+      notify: 'Get notified for iOS',
+      notifySubject: 'Let me know when KALIST launches on iOS',
+      googlePlay: 'Available on Google Play', appStore: 'Download on the App Store'
     },
     hero: {
       eyebrow: 'Calisthenics app',
@@ -115,9 +115,9 @@ export const STRINGS = {
       ['Is KALIST free?', 'Yes. The free version includes the full movement library, workout tracking, the Journey, four programs and three camera analyses per month. KALIST Premium, a subscription, unlocks all 24 programs, custom workouts and unlimited analyses.'],
       ['Do I need equipment?', 'Not to start: many movements need nothing at all. A pull-up bar, parallettes or rings then open up the pulling and balance skills. Every exercise page lists the equipment it uses.'],
       ['Are my videos uploaded?', 'No. The coach analyses the camera image directly on your phone. Videos are only recorded if you turn recording on, and they only leave the device if you share them yourself.'],
-      ['When does the app launch?', 'KALIST is coming to Google Play and the App Store. Email us to hear about the launch: kalist.support@gmail.com.']
+      ['Where can I download KALIST?', 'KALIST is available on Google Play for Android. The iOS version is coming soon. Questions: kalist.support@gmail.com.']
     ],
-    finalCta: { title: 'Ready for your next skill?', lead: 'KALIST is coming soon to Android and iPhone. Free, in English, French, Spanish, German and Chinese.' },
+    finalCta: { title: 'Ready for your next skill?', lead: 'KALIST is available on Google Play, with iOS coming soon. Free, in English, French, Spanish, German and Chinese.' },
     guide: { eyebrow: 'Progression guide', steps: 'steps', step: 'Step', target: 'Goal', muscles: 'Muscles', read: 'min read', updated: 'Updated', toc: 'Contents', related: 'More guides', inApp: 'This path is in KALIST', inAppLead: 'Follow every step with its animation, log your sets and let the camera coach count your reps.', animation: 'Animation', seeGuide: 'Read the guide' },
     exercise: {
       eyebrow: 'Exercise', see: 'See the exercise', steps: 'Step-by-step form', muscles: 'Muscles worked', mistakes: 'Common mistakes', safety: 'Safety:',
@@ -148,7 +148,7 @@ export const STRINGS = {
     switchTo: 'Español', switchLabel: 'Leer esta página en español',
     paths: { guides: '/es/guias/', exercises: '/es/ejercicios/', blog: '/es/blog/' },
     tagline: 'App de calistenia: programas con el peso corporal, rutas de figuras y entrenador con cámara en el dispositivo.',
-    store: { soon: 'Muy pronto en Google Play y App Store', notify: 'Avísame del lanzamiento', notifySubject: 'Avísame del lanzamiento de KALIST', googlePlay: 'Descargar en Google Play', appStore: 'Descargar en App Store' },
+    store: { soon: 'Muy pronto en iOS', notify: 'Avísame para iOS', notifySubject: 'Avísame del lanzamiento iOS de KALIST', googlePlay: 'Disponible en Google Play', appStore: 'Descargar en App Store' },
     hero: { eyebrow: 'App de calistenia', title: 'La app de calistenia que te lleva de la primera flexión al front lever', lead: `Programas con el peso corporal, ${N} movimientos animados y un entrenador con cámara que cuenta tus repeticiones directamente en tu teléfono.`, secondary: 'Ver las guías de progresión', alt: 'Atleta en L-sit sobre barras paralelas en una sala de entrenamiento' },
     stats: [[String(N), 'movimientos animados'], ['24', 'programas'], ['7', 'rutas de figuras'], ['5', 'idiomas']],
     features: { eyebrow: 'Qué hace KALIST', title: 'Todo para progresar con el peso corporal', items: [
@@ -167,8 +167,8 @@ export const STRINGS = {
       ['¿KALIST es gratis?', 'Sí. La versión gratuita incluye toda la biblioteca de movimientos, el seguimiento de sesiones, la Ruta, cuatro programas y tres análisis con cámara al mes. KALIST Premium, por suscripción, desbloquea los 24 programas, la creación de sesiones y los análisis sin límite.'],
       ['¿Hace falta material?', 'No para empezar: muchos movimientos se hacen sin material. Una barra de dominadas, unas paralelas o unas anillas abren después las figuras de tirón y equilibrio. Cada ficha indica el material útil.'],
       ['¿Mis vídeos se envían a internet?', 'No. El entrenador analiza la imagen de la cámara directamente en tu teléfono. Los vídeos solo se graban si lo activas, y solo salen del dispositivo si tú los compartes.'],
-      ['¿Cuándo sale la app?', 'KALIST llega a Google Play y App Store. Escríbenos para que te avisemos del lanzamiento: kalist.support@gmail.com.']],
-    finalCta: { title: '¿Listo para la siguiente figura?', lead: 'KALIST llega muy pronto a Android y iPhone. Gratis, en español, francés, inglés, alemán y chino.' },
+      ['¿Dónde descargar KALIST?', 'KALIST está disponible en Google Play para Android. La versión iOS llegará muy pronto. Preguntas: kalist.support@gmail.com.']],
+    finalCta: { title: '¿Listo para la siguiente figura?', lead: 'KALIST está disponible en Google Play, iOS muy pronto. Gratis, en español, francés, inglés, alemán y chino.' },
     guide: { eyebrow: 'Guía de progresión', steps: 'pasos', step: 'Paso', target: 'Objetivo', muscles: 'Músculos', read: 'min de lectura', updated: 'Actualizado el', toc: 'Índice', related: 'Otras guías', inApp: 'Esta ruta está en KALIST', inAppLead: 'Sigue cada paso con su animación, registra tus series y deja que el entrenador con cámara cuente tus repeticiones.', animation: 'Animación', seeGuide: 'Ver la guía' },
     exercise: { eyebrow: 'Ejercicio', see: 'Ver la ficha', steps: 'Ejecución paso a paso', muscles: 'Músculos trabajados', mistakes: 'Errores frecuentes', safety: 'Seguridad:', musclesLead: 'Los músculos principales que trabaja este ejercicio:', coach: 'Qué comprueba el entrenador con cámara', coachLead: 'En KALIST, el entrenador sigue tus articulaciones con la cámara, directamente en el teléfono. Para este ejercicio aplica estas referencias.', progression: 'Progresión', before: 'Paso anterior', after: 'Paso siguiente', similar: 'Ejercicios parecidos', inPath: (link, i, n) => `Paso ${i} de ${n} de la ruta ${link}.`, inApp: 'Este ejercicio está en KALIST', inAppLead: 'Encuéntralo con su animación y registra tus series en tus sesiones.', inAppCoach: 'Encuéntralo con su animación, registra tus series y deja que el entrenador con cámara compruebe tu ejecución.', ids: { steps: 'ejecucion', muscles: 'musculos', mistakes: 'errores', coach: 'entrenador', progression: 'progresion' }, titles: name => [`${name}: técnica y músculos trabajados | KALIST`, `${name}: técnica y músculos | KALIST`, `${name} | KALIST`], descriptions: ({ name, muscles, target, level }) => [`${name}: ejecución paso a paso, músculos trabajados (${muscles}), errores frecuentes y objetivo de ${target}.`, `${name}: ejecución paso a paso, músculos trabajados (${muscles}) y errores frecuentes.`, `${name}: ejecución paso a paso, músculos trabajados y errores frecuentes. Nivel ${level}.`] },
     library: { all: 'Todos', allLevels: 'Todos los niveles', count: 'movimientos', play: 'Reproducir la animación', partOf: 'En la guía', target: 'Objetivo', filters: 'Filtrar los ejercicios', category: 'Categoría', level: 'Nivel' },
@@ -186,7 +186,7 @@ export const STRINGS = {
     switchTo: 'Deutsch', switchLabel: 'Diese Seite auf Deutsch lesen',
     paths: { guides: '/de/anleitungen/', exercises: '/de/uebungen/', blog: '/de/blog/' },
     tagline: 'Calisthenics-App: Trainingspläne mit dem eigenen Körpergewicht, Skill-Pfade und Kamera-Coach auf dem Gerät.',
-    store: { soon: 'Bald bei Google Play und im App Store', notify: 'Beim Start benachrichtigen', notifySubject: 'Benachrichtige mich zum KALIST-Start', googlePlay: 'Bei Google Play laden', appStore: 'Im App Store laden' },
+    store: { soon: 'Bald für iOS', notify: 'Für iOS benachrichtigen', notifySubject: 'Benachrichtige mich zum iOS-Start von KALIST', googlePlay: 'Verfügbar bei Google Play', appStore: 'Im App Store laden' },
     hero: { eyebrow: 'Calisthenics-App', title: 'Die Calisthenics-App, die dich vom ersten Liegestütz zum Front Lever bringt', lead: `Trainingspläne mit dem eigenen Körpergewicht, ${N} animierte Bewegungen und ein Kamera-Coach, der deine Wiederholungen direkt auf deinem Handy zählt.`, secondary: 'Progressions-Anleitungen ansehen', alt: 'Athlet im L-Sit auf Parallelbarren in einer Trainingshalle' },
     stats: [[String(N), 'animierte Bewegungen'], ['24', 'Programme'], ['7', 'Skill-Pfade'], ['5', 'Sprachen']],
     features: { eyebrow: 'Was KALIST kann', title: 'Alles, um mit dem eigenen Körpergewicht stärker zu werden', items: [
@@ -205,8 +205,8 @@ export const STRINGS = {
       ['Ist KALIST kostenlos?', 'Ja. Die kostenlose Version enthält die ganze Bewegungsbibliothek, Trainings-Tracking, den Pfad, vier Programme und drei Kamera-Analysen pro Monat. KALIST Premium, als Abo, schaltet alle 24 Programme, eigene Workouts und unbegrenzte Analysen frei.'],
       ['Brauche ich Ausrüstung?', 'Nicht zum Start: Viele Bewegungen gehen ganz ohne. Eine Klimmzugstange, Parallettes oder Ringe öffnen danach die Zug- und Balance-Skills. Jede Übungsseite nennt die nötige Ausrüstung.'],
       ['Werden meine Videos hochgeladen?', 'Nein. Der Coach analysiert das Kamerabild direkt auf deinem Handy. Videos werden nur aufgenommen, wenn du das einschaltest, und verlassen das Gerät nur, wenn du sie selbst teilst.'],
-      ['Wann startet die App?', 'KALIST kommt zu Google Play und in den App Store. Schreib uns, damit wir dich zum Start informieren: kalist.support@gmail.com.']],
-    finalCta: { title: 'Bereit für deinen nächsten Skill?', lead: 'KALIST kommt bald für Android und iPhone. Kostenlos, auf Deutsch, Französisch, Englisch, Spanisch und Chinesisch.' },
+      ['Wo kann ich KALIST laden?', 'KALIST ist bei Google Play für Android verfügbar. Die iOS-Version kommt bald. Fragen: kalist.support@gmail.com.']],
+    finalCta: { title: 'Bereit für deinen nächsten Skill?', lead: 'KALIST ist bei Google Play verfügbar, iOS kommt bald. Kostenlos, auf Deutsch, Französisch, Englisch, Spanisch und Chinesisch.' },
     guide: { eyebrow: 'Progressions-Anleitung', steps: 'Schritte', step: 'Schritt', target: 'Ziel', muscles: 'Muskeln', read: 'Min. Lesezeit', updated: 'Aktualisiert am', toc: 'Inhalt', related: 'Weitere Anleitungen', inApp: 'Dieser Pfad ist in KALIST', inAppLead: 'Folge jedem Schritt mit seiner Animation, trage deine Sätze ein und lass den Kamera-Coach deine Wiederholungen zählen.', animation: 'Animation', seeGuide: 'Anleitung lesen' },
     exercise: { eyebrow: 'Übung', see: 'Übung ansehen', steps: 'Ausführung Schritt für Schritt', muscles: 'Beanspruchte Muskeln', mistakes: 'Häufige Fehler', safety: 'Sicherheit:', musclesLead: 'Die wichtigsten Muskeln, die diese Übung beansprucht:', coach: 'Was der Kamera-Coach prüft', coachLead: 'In KALIST verfolgt der Coach deine Gelenke über die Kamera, direkt auf dem Handy. Für diese Übung nutzt er diese Prüfungen.', progression: 'Progression', before: 'Vorheriger Schritt', after: 'Nächster Schritt', similar: 'Ähnliche Übungen', inPath: (link, i, n) => `Schritt ${i} von ${n} im Pfad ${link}.`, inApp: 'Diese Übung ist in KALIST', inAppLead: 'Finde sie mit ihrer Animation und trage deine Sätze in deine Workouts ein.', inAppCoach: 'Finde sie mit ihrer Animation, trage deine Sätze ein und lass den Kamera-Coach deine Ausführung prüfen.', ids: { steps: 'ausfuehrung', muscles: 'muskeln', mistakes: 'fehler', coach: 'coach', progression: 'progression' }, titles: name => [`${name}: Technik und beanspruchte Muskeln | KALIST`, `${name}: Technik und Muskeln | KALIST`, `${name} | KALIST`], descriptions: ({ name, muscles, target, level }) => [`${name}: Ausführung Schritt für Schritt, beanspruchte Muskeln (${muscles}), häufige Fehler und Ziel ${target}.`, `${name}: Ausführung Schritt für Schritt, beanspruchte Muskeln (${muscles}) und häufige Fehler.`, `${name}: Ausführung Schritt für Schritt, beanspruchte Muskeln und häufige Fehler. Level ${level}.`] },
     library: { all: 'Alle', allLevels: 'Alle Level', count: 'Bewegungen', play: 'Animation abspielen', partOf: 'In der Anleitung', target: 'Ziel', filters: 'Übungen filtern', category: 'Kategorie', level: 'Level' },
