@@ -2,7 +2,7 @@
 
 > Calisthenics app: bodyweight programs, a skill journey and an on-device camera coach. Application de calisthenics : programmes au poids du corps, parcours de figures et coach caméra sur l’appareil. App de calistenia: programas con el peso corporal, rutas de figuras y entrenador con cámara en el dispositivo. Calisthenics-App: Trainingspläne mit dem eigenen Körpergewicht, Skill-Pfade und Kamera-Coach auf dem Gerät.
 
-KALIST is a calisthenics app for Android and iPhone (French, English, Spanish, German, Simplified Chinese). Camera analysis runs on the device; no account, ads or tracking. Publisher: Boris Prempain — EI, contact kalist.support@gmail.com. Structured content: https://kalist.fr/content.json
+KALIST is a calisthenics app available on Google Play for Android (https://play.google.com/store/apps/details?id=app.kalist.training&utm_source=kalist.fr&utm_medium=website&utm_campaign=google-play); the iOS version is coming soon and is not yet on the App Store. Languages: French, English, Spanish, German, Simplified Chinese. Camera analysis runs on the device; no account, ads or tracking. Publisher: Boris Prempain — EI, contact kalist.support@gmail.com. Structured content: https://kalist.fr/content.json
 
 ## Guides (FR)
 - [Réussir sa première traction : la progression complète](https://kalist.fr/guides/premiere-traction/): Réussir sa première traction en 5 étapes : suspension, tirage australien, négatives, puis traction stricte. Objectifs, fréquence et erreurs à éviter.
