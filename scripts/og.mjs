@@ -16,6 +16,7 @@ const page=entry=>{
   const home=entry.key==='home'||entry.key==='en';
   const visual=entry.cover?'':entry.image?`<div class="plate"><img src="/assets/media/${entry.image}-peak.webp"></div>`:home?'':`<div class="phone"><img src="/assets/img/app-${entry.lang}-mouvement.webp"></div>`;
   const tag=entry.lang==='fr'?'Application de calisthenics':'Calisthenics app';
+  const store={fr:'Disponible sur Google Play · iOS bientôt',en:'Available on Google Play · iOS coming soon',es:'Disponible en Google Play · iOS muy pronto',de:'Verfügbar bei Google Play · iOS bald'}[entry.lang]||'Google Play';
   return `<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{font-family:Barlow;src:url('/assets/fonts/barlow.ttf');font-weight:600 900}
 *{box-sizing:border-box}body{margin:0;width:1200px;height:630px;overflow:hidden;background:#07070c;color:#f3f1ff;font-family:Inter,-apple-system,'Segoe UI',sans-serif;position:relative}
@@ -33,7 +34,7 @@ h1{font:800 ${entry.title.length>60?58:68}px/1.02 Barlow,sans-serif;margin:0;let
 .phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:32px}
 </style></head><body>${entry.cover?`<div class="photo" style="background-image:url('/assets/img/${entry.cover}')"></div>`:home?'<div class="photo"></div>':'<div class="bg"></div>'}${visual}
 <div class="content"><div class="brand">${logo.replace('<svg ','<svg ')}<span>KALIST</span></div>
-<div class="eyebrow">${esc(entry.eyebrow||tag)}</div><h1>${esc(entry.title)}</h1><div class="foot"><i></i>${esc(tag)} · Android & iPhone</div></div></body></html>`;
+<div class="eyebrow">${esc(entry.eyebrow||tag)}</div><h1>${esc(entry.title)}</h1><div class="foot"><i></i>${esc(tag)} · ${esc(store)}</div></div></body></html>`;
 };
 const server=createServer(async(req,res)=>{
   const u=new URL(req.url,'http://x');
