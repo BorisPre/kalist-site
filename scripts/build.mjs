@@ -82,12 +82,12 @@ function cover(item,{eager=false,credit=false}={}){
 }
 function storeCta(lang,{primary=true}={}){
   const s=S(lang).store,{googlePlay,appStore}=config.stores;
-  if(googlePlay||appStore)return `<div class="store">${googlePlay?`<a class="btn primary" href="${googlePlay}" rel="noopener">${ICON.phone}${s.googlePlay}</a>`:''}${appStore?`<a class="btn ${googlePlay?'ghost':'primary'}" href="${appStore}" rel="noopener">${ICON.phone}${s.appStore}</a>`:''}</div>`;
+  if(googlePlay||appStore)return `<div class="store">${googlePlay?`<a class="btn primary" href="${esc(googlePlay)}" rel="noopener">${ICON.phone}${s.googlePlay}</a>`:''}${appStore?`<a class="btn ${googlePlay?'ghost':'primary'}" href="${esc(appStore)}" rel="noopener">${ICON.phone}${s.appStore}</a>`:''}${googlePlay&&!appStore?`<span class="soon">${s.soon}</span>`:''}</div>`;
   return `<div class="store"><a class="btn ${primary?'primary':'ghost'}" href="mailto:${config.email}?subject=${encodeURIComponent(s.notifySubject)}">${ICON.mail}${s.notify}</a><span class="soon">${s.soon}</span></div>`;
 }
 function headerCta(lang){
   const s=S(lang).store,{googlePlay,appStore}=config.stores,link=googlePlay||appStore;
-  return link?`<a class="btn primary small" href="${link}" rel="noopener">${{fr:'Télécharger',en:'Download',es:'Descargar',de:'Laden'}[lang]}</a>`:`<a class="btn primary small" href="mailto:${config.email}?subject=${encodeURIComponent(s.notifySubject)}">${{fr:'Être prévenu',en:'Get notified',es:'Avísame',de:'Benachrichtigen'}[lang]}</a>`;
+  return link?`<a class="btn primary small" href="${esc(link)}" rel="noopener">${{fr:'Télécharger',en:'Download',es:'Descargar',de:'Laden'}[lang]}</a>`:`<a class="btn primary small" href="mailto:${config.email}?subject=${encodeURIComponent(s.notifySubject)}">${{fr:'Être prévenu',en:'Get notified',es:'Avísame',de:'Benachrichtigen'}[lang]}</a>`;
 }
 const phone=(lang,shot,{tilt=false,eager=false,alt=''}={})=>`<div class="phone${tilt?' tilt':''}"><img src="${url(`/assets/img/app-${['fr','en'].includes(lang)?lang:'en'}-${shot}.webp`)}" alt="${esc(alt)}" width="600" height="1067" ${eager?'':'loading="lazy" '}decoding="async"></div>`;
 const crumbs=(lang,items)=>`<ol class="crumbs">${items.map(([label,path],i)=>`<li>${i<items.length-1?`<a href="${url(path)}">${esc(label)}</a>`:`<span aria-current="page">${esc(label)}</span>`}</li>`).join('')}</ol>`;
@@ -244,7 +244,7 @@ ${c.blog.length?`<section class="block band"><div class="wrap">
     title:{fr:'KALIST — Application de calisthenics et street workout',en:'KALIST — Calisthenics app: programs, skills and camera coach',es:'KALIST — App de calistenia: programas, figuras y entrenador con cámara',de:'KALIST — Calisthenics-App: Programme, Skills und Kamera-Coach'}[lang],
     description:{fr:`Application de calisthenics : programmes au poids du corps, ${movements.length} mouvements animés, parcours de figures et coach caméra sur votre téléphone.`,en:`Calisthenics app: bodyweight programs, ${movements.length} animated movements, skill paths from first pull-up to front lever, and an on-device camera coach.`,es:`App de calistenia: programas con el peso corporal, ${movements.length} movimientos animados, rutas de figuras de la primera dominada al front lever y entrenador con cámara en el dispositivo.`,de:`Calisthenics-App: Trainingspläne mit dem eigenen Körpergewicht, ${movements.length} animierte Bewegungen, Skill-Pfade vom ersten Klimmzug zum Front Lever und Kamera-Coach auf dem Gerät.`}[lang],
     preload:`<link rel="preload" as="image" href="${url('/assets/img/hero-1600.webp')}" imagesrcset="${url('/assets/img/hero-960.webp')} 960w, ${url('/assets/img/hero-1600.webp')} 1600w" imagesizes="100vw" fetchpriority="high">`,
-    ld:[{'@type':'MobileApplication','@id':abs('/#app'),name:'KALIST',operatingSystem:'Android, iOS',applicationCategory:'HealthApplication',inLanguage:['fr','en','es','de','zh'],description:s.tagline,publisher:{'@id':abs('/#org')},image:abs('/assets/img/icon-512.png')},faqLd(s.faq)],
+    ld:[{'@type':'MobileApplication','@id':abs('/#app'),name:'KALIST',operatingSystem:'Android',downloadUrl:config.stores.googlePlay,installUrl:config.stores.googlePlay,applicationCategory:'HealthApplication',inLanguage:['fr','en','es','de','zh'],description:s.tagline,publisher:{'@id':abs('/#org')},image:abs('/assets/img/icon-512.png')},faqLd(s.faq)],
     html});
 }
 
@@ -470,7 +470,7 @@ await writeFile(join(OUT,'llms.txt'),`# KALIST
 
 > ${S('en').tagline} ${S('fr').tagline} ${S('es').tagline} ${S('de').tagline}
 
-KALIST is a calisthenics app for Android and iPhone (French, English, Spanish, German, Simplified Chinese). Camera analysis runs on the device; no account, ads or tracking. Publisher: ${config.publisher}, contact ${config.email}. Structured content: ${abs('/content.json')}
+KALIST is a calisthenics app available on Google Play for Android (${config.stores.googlePlay}); the iOS version is coming soon and is not yet on the App Store. Languages: French, English, Spanish, German, Simplified Chinese. Camera analysis runs on the device; no account, ads or tracking. Publisher: ${config.publisher}, contact ${config.email}. Structured content: ${abs('/content.json')}
 
 ## Guides (FR)
 ${pages.filter(p=>p.item?.kind==='guides'&&p.lang==='fr').map(line).join('\n')}
