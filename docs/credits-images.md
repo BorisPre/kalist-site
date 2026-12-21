@@ -29,3 +29,4 @@ Les personnes photographiées ne sont ni des clients ni des ambassadeurs de KALI
 
 Ajout d'une photo : vérifier la licence (usage commercial libre), l'inscrire dans ce tableau,
 renseigner `cover`, `cover_alt` et `cover_credit` dans l'en-tête de l'article (voir `AURA.md`).
+| Pompes : 10 variantes du débutant à l’avancé (FR/EN/ES/DE) | `blog/pompes-10-variantes-debutant-avance.webp` | https://www.pexels.com/photo/man-push-up-on-white-floor-176782/ | Licence Pexels |
