@@ -22,7 +22,7 @@ In the mirror, though, expect little: four weeks rarely transform a silhouette. 
 If you train two to three times a week with progression — a harder variation, one more rep, a slower tempo — the numbers move clearly:
 
 - your [push-up](/en/blog/push-up-progression-beginner-to-advanced/) sets often gain several repetitions;
-- pulling movements climb step by step, as in the [first pull-up guide](/en/guides/first-pull-up-progression/);
+- pulling movements climb step by step, as in the [first pull-up guide](/en/guides/first-pull-up/);
 - holds (plank, hollow body) get longer and cleaner.
 
 This is also the phase where many quit: the novelty fades and the mirror has not caught up. That is exactly when a written log helps: record variation, sets and reps at every session, as the [beginner calisthenics program](/en/blog/beginner-calisthenics-program/) suggests.
@@ -58,7 +58,7 @@ Joint pain that lingers, fatigue that two rest days do not clear, worsening slee
 
 ### How long until my first pull-up?
 
-It depends entirely on your starting point. Someone who already holds a 30-second active hang may get there in a few weeks of progression; a complete beginner should think in months. The [first pull-up guide](/en/guides/first-pull-up-progression/) lays out the intermediate steps.
+It depends entirely on your starting point. Someone who already holds a 30-second active hang may get there in a few weeks of progression; a complete beginner should think in months. The [first pull-up guide](/en/guides/first-pull-up/) lays out the intermediate steps.
 
 ### Why am I getting stronger but not looking different?
 

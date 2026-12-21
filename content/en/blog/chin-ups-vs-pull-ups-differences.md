@@ -37,7 +37,7 @@ In other words: if you manage eight chin-ups and five pull-ups, you have not "re
 
 ## Which one should a beginner start with?
 
-If you are starting from zero, begin with the grip that lets you work cleanly right now: often underhand, or neutral if your elbows are sensitive. Build the base with [Australian pull-ups](/en/blog/australian-pull-ups-complete-guide/) and negative pull-ups, then add the overhand grip once the strength is there. The [first pull-up guide](/en/guides/first-pull-up-progression/) follows exactly this logic, step by step.
+If you are starting from zero, begin with the grip that lets you work cleanly right now: often underhand, or neutral if your elbows are sensitive. Build the base with [Australian pull-ups](/en/blog/australian-pull-ups-complete-guide/) and negative pull-ups, then add the overhand grip once the strength is there. The [first pull-up guide](/en/guides/first-pull-up/) follows exactly this logic, step by step.
 
 If your goal is the muscle-up, overhand becomes non-negotiable: the transition over the bar happens with palms facing away. Train it early, even assisted, to learn the path.
 
