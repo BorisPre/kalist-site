@@ -5,6 +5,9 @@ description: "Combien de temps tenir la planche pour qu'elle serve vraiment : re
 keyword: planche combien de temps tenir
 tags: [gainage, planche, technique, progression]
 image: plank
+cover: blog/planche-combien-de-temps-tenir.webp
+cover_alt: "Planche sur les avant-bras, corps aligné, sur un tapis bleu"
+cover_credit: "Photo : Pexels"
 ref: post-plank-hold
 date: 2026-12-21
 ---

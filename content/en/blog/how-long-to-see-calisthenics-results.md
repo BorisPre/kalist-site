@@ -5,6 +5,9 @@ description: "Calisthenics results timeline: what changes in 4, 8 and 12 weeks, 
 keyword: how long to see calisthenics results
 tags: [progression, results, program, beginner]
 image: pushup
+cover: blog/combien-de-temps-resultats-calisthenics.webp
+cover_alt: "Shirtless athlete supporting himself on parallel bars at a street workout park"
+cover_credit: "Photo: Pexels"
 ref: post-results-time
 date: 2026-12-21
 ---

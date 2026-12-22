@@ -5,6 +5,9 @@ description: "Parques de street workout: leer las estructuras, construir una ses
 keyword: parque street workout entrenamiento
 tags: [street workout, parque, dominadas, fondos]
 image: pullup
+cover: blog/parc-street-workout-comment-sentrainer.webp
+cover_alt: "Dominada en la barra de un parque de street workout al atardecer"
+cover_credit: "Foto: Pexels"
 ref: post-street-workout-park
 date: 2026-12-21
 ---

@@ -5,6 +5,9 @@ description: "Klimmzüge im Untergriff oder Obergriff: beanspruchte Muskeln, Sch
 keyword: klimmzuege supination pronation
 tags: [klimmzuege, griff, technik]
 image: pullup
+cover: blog/tractions-supination-ou-pronation.webp
+cover_alt: "Klimmzug im Obergriff von hinten, Hände weit an der Stange"
+cover_credit: "Foto: Pexels"
 ref: post-chinup-vs-pullup
 date: 2026-12-21
 ---

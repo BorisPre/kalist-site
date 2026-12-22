@@ -5,6 +5,9 @@ description: "Résultats en calisthenics : ce qui change en 4, 8 et 12 semaines,
 keyword: combien de temps résultats calisthenics
 tags: [progression, résultats, programme, débutant]
 image: pushup
+cover: blog/combien-de-temps-resultats-calisthenics.webp
+cover_alt: "Athlète torse nu en appui sur des barres parallèles dans un parc de street workout"
+cover_credit: "Photo : Pexels"
 ref: post-results-time
 date: 2026-12-21
 ---

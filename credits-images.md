@@ -30,3 +30,9 @@ Les personnes photographiées ne sont ni des clients ni des ambassadeurs de KALI
 Ajout d'une photo : vérifier la licence (usage commercial libre), l'inscrire dans ce tableau,
 renseigner `cover`, `cover_alt` et `cover_credit` dans l'en-tête de l'article (voir `AURA.md`).
 | Pompes : 10 variantes du débutant à l’avancé (FR/EN/ES/DE) | `blog/pompes-10-variantes-debutant-avance.webp` | https://www.pexels.com/photo/man-push-up-on-white-floor-176782/ | Licence Pexels |
+| Combien de temps pour voir des résultats en calisthenics ? (FR/EN/ES/DE) | `blog/combien-de-temps-resultats-calisthenics.webp` | https://www.pexels.com/photo/13993574/ | Licence Pexels |
+| Calisthenics ou musculation : que choisir ? (FR/EN/ES/DE) | `blog/calisthenics-ou-musculation-que-choisir.webp` | https://www.pexels.com/photo/6390236/ | Licence Pexels |
+| Parc de street workout : comment s'y entraîner (FR/EN/ES/DE) | `blog/parc-street-workout-comment-sentrainer.webp` | https://www.pexels.com/photo/8691949/ | Licence Pexels |
+| Tractions supination ou pronation (FR/EN/ES/DE) | `blog/tractions-supination-ou-pronation.webp` | https://www.pexels.com/photo/11327777/ | Licence Pexels |
+| Squat bulgare au poids du corps : technique (FR/EN/ES/DE) | `blog/squat-bulgare-poids-du-corps-technique.webp` | https://www.pexels.com/photo/38576467/ | Licence Pexels |
+| Planche : combien de temps tenir (FR/EN/ES/DE) | `blog/planche-combien-de-temps-tenir.webp` | https://www.pexels.com/photo/6303467/ | Licence Pexels |
