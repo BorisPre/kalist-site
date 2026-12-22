@@ -5,6 +5,9 @@ description: "Chin-ups vs pull-ups: muscles worked, difficulty, elbow and should
 keyword: chin-ups vs pull-ups
 tags: [pull-ups, chin-ups, technique]
 image: pullup
+cover: blog/tractions-supination-ou-pronation.webp
+cover_alt: "Overhand-grip pull-up seen from behind, hands wide on the bar"
+cover_credit: "Photo: Pexels"
 ref: post-chinup-vs-pullup
 date: 2026-12-21
 ---

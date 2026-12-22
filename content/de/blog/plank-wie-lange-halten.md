@@ -5,6 +5,9 @@ description: "Plank richtig halten: Richtwerte nach Niveau, die Technik, die meh
 keyword: plank wie lange halten
 tags: [rumpf, plank, technik, progression]
 image: plank
+cover: blog/planche-combien-de-temps-tenir.webp
+cover_alt: "Unterarmstütz mit gerader Körperlinie auf einer blauen Matte"
+cover_credit: "Foto: Pexels"
 ref: post-plank-hold
 date: 2026-12-21
 ---

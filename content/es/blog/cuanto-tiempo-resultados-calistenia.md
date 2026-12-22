@@ -5,6 +5,9 @@ description: "Resultados en calistenia: qué cambia en 4, 8 y 12 semanas, las se
 keyword: cuánto tiempo resultados calistenia
 tags: [progresión, resultados, programa, principiante]
 image: pushup
+cover: blog/combien-de-temps-resultats-calisthenics.webp
+cover_alt: "Atleta sin camiseta apoyado en barras paralelas en un parque de street workout"
+cover_credit: "Foto: Pexels"
 ref: post-results-time
 date: 2026-12-21
 ---

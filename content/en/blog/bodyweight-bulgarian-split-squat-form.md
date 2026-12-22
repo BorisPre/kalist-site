@@ -5,6 +5,9 @@ description: "Bodyweight Bulgarian split squat: foot placement, bench height, th
 keyword: bodyweight Bulgarian split squat
 tags: [legs, squat, technique, single-leg]
 image: bulgarian-split
+cover: blog/squat-bulgare-poids-du-corps-technique.webp
+cover_alt: "Bodyweight Bulgarian split squat, rear foot raised on a bench"
+cover_credit: "Photo: Pexels"
 ref: post-bulgarian-split-squat
 date: 2026-12-21
 ---

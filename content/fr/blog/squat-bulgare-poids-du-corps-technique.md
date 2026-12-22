@@ -5,6 +5,9 @@ description: "Squat bulgare au poids du corps : placement du pied, hauteur du su
 keyword: squat bulgare poids du corps
 tags: [jambes, squat, technique, unilatéral]
 image: bulgarian-split
+cover: blog/squat-bulgare-poids-du-corps-technique.webp
+cover_alt: "Squat bulgare au poids du corps, pied arrière surélevé sur un banc"
+cover_credit: "Photo : Pexels"
 ref: post-bulgarian-split-squat
 date: 2026-12-21
 ---

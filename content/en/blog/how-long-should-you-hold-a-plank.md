@@ -5,6 +5,9 @@ description: "How long to hold a plank for it to actually work: benchmarks by le
 keyword: how long should you hold a plank
 tags: [core, plank, technique, progression]
 image: plank
+cover: blog/planche-combien-de-temps-tenir.webp
+cover_alt: "Forearm plank with a straight body line on a blue mat"
+cover_credit: "Photo: Pexels"
 ref: post-plank-hold
 date: 2026-12-21
 ---

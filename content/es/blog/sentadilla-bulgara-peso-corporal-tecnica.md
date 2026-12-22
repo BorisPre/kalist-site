@@ -5,6 +5,9 @@ description: "Sentadilla búlgara con peso corporal: colocación del pie, altura
 keyword: sentadilla búlgara peso corporal
 tags: [piernas, sentadilla, técnica, unilateral]
 image: bulgarian-split
+cover: blog/squat-bulgare-poids-du-corps-technique.webp
+cover_alt: "Sentadilla búlgara con peso corporal, pie trasero elevado sobre un banco"
+cover_credit: "Foto: Pexels"
 ref: post-bulgarian-split-squat
 date: 2026-12-21
 ---

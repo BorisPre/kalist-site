@@ -5,6 +5,9 @@ description: "Calisthenics oder Krafttraining: Kosten, Progression, Muskelaufbau
 keyword: calisthenics oder krafttraining
 tags: [vergleich, krafttraining, programm, anfaenger]
 image: pullup
+cover: blog/calisthenics-ou-musculation-que-choisir.webp
+cover_alt: "Reihe sechseckiger Kurzhanteln auf einer Ablage im Kraftraum"
+cover_credit: "Foto: Pexels"
 ref: post-calisthenics-vs-weights
 date: 2026-12-21
 ---
