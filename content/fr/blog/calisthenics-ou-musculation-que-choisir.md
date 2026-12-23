@@ -6,7 +6,7 @@ keyword: calisthenics ou musculation
 tags: [comparatif, musculation, programme, débutant]
 image: pullup
 cover: blog/calisthenics-ou-musculation-que-choisir.webp
-cover_alt: "Rangée d'haltères hexagonaux alignés sur un support en salle de musculation"
+cover_alt: "Rangée d'haltères hexagonaux alignés sur un support en salle de musculation — calisthenics ou musculation"
 cover_credit: "Photo : Pexels"
 ref: post-calisthenics-vs-weights
 date: 2026-12-21
