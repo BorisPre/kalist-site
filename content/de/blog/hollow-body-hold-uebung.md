@@ -6,7 +6,7 @@ keyword: hollow body hold
 tags: [rumpf, bauchmuskeln, hollow, technik]
 image: hollow
 cover: blog/hollow-body-gainage.webp
-cover_alt: "Plank auf den Unterarmen, Körper in einer Linie, Blick in die Kamera"
+cover_alt: "Plank auf den Unterarmen, Körper in einer Linie, Blick in die Kamera — hollow body hold"
 cover_credit: "Foto: Pexels"
 ref: post-hollow-body
 date: 2026-12-13
