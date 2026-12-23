@@ -6,7 +6,7 @@ keyword: barra de dominadas de puerta
 tags: [material, dominadas, casa, principiantes]
 image: pullup
 cover: blog/barre-traction-porte-choisir-installer.webp
-cover_alt: "Barra de dominadas instalada en el marco de una puerta, con anillas colgadas al fondo"
+cover_alt: "Barra de dominadas instalada en el marco de una puerta, con anillas colgadas al fondo — barra de dominadas de puerta"
 cover_credit: "Foto: Buidhe, CC BY-SA 4.0, vía Wikimedia Commons"
 ref: post-barre-traction-porte
 date: 2026-12-16
