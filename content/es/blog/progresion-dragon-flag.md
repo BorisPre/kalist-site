@@ -6,7 +6,7 @@ keyword: progresión dragon flag
 tags: [dragon flag, core, abdominales, progresión]
 image: dragon-flag
 cover: blog/dragon-flag-progression.webp
-cover_alt: "Hombre apoyado en barras paralelas, con las piernas extendidas levantadas delante de él en un parque"
+cover_alt: "Hombre apoyado en barras paralelas, con las piernas extendidas levantadas delante de él en un parque — progresión dragon flag"
 cover_credit: "Foto: Pexels"
 ref: post-dragon-flag
 date: 2026-12-16
