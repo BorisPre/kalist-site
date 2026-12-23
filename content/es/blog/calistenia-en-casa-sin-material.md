@@ -16,6 +16,8 @@ Sin gimnasio, sin barra, sin problema: la calistenia funciona muy bien **en casa
 
 Aquí tienes 12 ejercicios con peso corporal agrupados por zonas, seguidos de un circuito de 20 minutos que los combina. Todos están en la biblioteca de KALIST con su animación y consejos de técnica.
 
+![Ilustración del movimiento Flexión de brazos — calistenia en casa sin material](/assets/media/pushup-peak.webp)
+
 ## Tren superior: empuje
 
 ::: moves knee-pushup, pushup, pike-pushup
@@ -49,6 +51,9 @@ Aquí tienes 12 ejercicios con peso corporal agrupados por zonas, seguidos de un
 10. **Plancha lateral**: caderas altas, cuerpo en línea.
 11. **Hollow body**: la posición base de todas las habilidades, zona lumbar pegada al suelo.
 12. **Dead bug**: brazo y pierna opuestos se extienden despacio, la zona lumbar se queda abajo.
+
+
+![Ilustración del movimiento Sentadilla con peso corporal — calistenia en casa sin material](/assets/media/squat-peak.webp)
 
 ## El circuito de 20 minutos
 
