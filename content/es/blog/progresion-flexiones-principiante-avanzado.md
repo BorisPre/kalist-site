@@ -6,7 +6,7 @@ keyword: progresión de flexiones
 tags: [flexiones, empuje, progresión, técnica]
 image: pushup
 cover: blog/pompes-10-variantes-debutant-avance.webp
-cover_alt: "Flexión clásica en el suelo, cuerpo alineado de los talones a la cabeza"
+cover_alt: "Flexión clásica en el suelo, cuerpo alineado de los talones a la cabeza — progresión de flexiones"
 cover_credit: "Foto: Pexels"
 ref: post-pushup-progression
 date: 2026-12-21
