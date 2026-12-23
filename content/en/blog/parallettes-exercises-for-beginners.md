@@ -6,7 +6,7 @@ keyword: parallettes exercises for beginners
 tags: [parallettes, equipment, L-sit, beginner]
 image: lsit
 cover: blog/parallettes-exercices-debutant.webp
-cover_alt: "Man in red shorts holding an L-sit on chrome parallettes indoors"
+cover_alt: "Man in red shorts holding an L-sit on chrome parallettes indoors — parallettes exercises for beginners"
 cover_credit: "Photo: Pexels"
 ref: post-parallettes
 date: 2026-12-16
