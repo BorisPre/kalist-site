@@ -6,7 +6,7 @@ keyword: progresión bandera humana
 tags: [bandera humana, human flag, hombros, progresión]
 image: human-flag
 cover: blog/drapeau-humain-progression.webp
-cover_alt: "Hombre aguantando una bandera humana horizontal en una escalera metálica en un parque"
+cover_alt: "Hombre aguantando una bandera humana horizontal en una escalera metálica en un parque — progresión bandera humana"
 cover_credit: "Foto: Daniel Kaiser, CC BY-SA 3.0, vía Wikimedia Commons"
 ref: post-drapeau-humain
 date: 2026-12-16
