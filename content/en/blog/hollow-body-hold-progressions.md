@@ -6,7 +6,7 @@ keyword: hollow body hold
 tags: [core, abs, hollow, technique]
 image: hollow
 cover: blog/hollow-body-gainage.webp
-cover_alt: "Forearm plank, body aligned, looking toward the camera"
+cover_alt: "Forearm plank, body aligned, looking toward the camera — hollow body hold"
 cover_credit: "Photo: Pexels"
 ref: post-hollow-body
 date: 2026-12-13
