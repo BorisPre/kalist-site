@@ -16,6 +16,8 @@ A well-chosen **doorway pull-up bar** turns a door frame into a complete trainin
 
 This guide compares the types of bars, the criteria that really matter, and the safety checks before your first hang. It is the reference piece of equipment for following the [first pull-up guide](/en/guides/first-pull-up/) at home.
 
+![Pull-up movement illustration — doorway pull-up bar](/assets/media/pullup-peak.webp)
+
 ## The three types of doorway pull-up bars
 
 | Type | Principle | Strengths | Limits |
@@ -47,6 +49,9 @@ Avoid choosing on price alone: a bar that flexes or whose pads slip quickly disc
 ::: note
 Never hang from a bar whose fixing seems doubtful. If you hear cracking, or see slipping or frame deformation, stop immediately and review the installation or the model chosen.
 :::
+
+
+![Dead hang movement illustration — doorway pull-up bar](/assets/media/dead-hang-peak.webp)
 
 ## Your first exercises on the bar
 
