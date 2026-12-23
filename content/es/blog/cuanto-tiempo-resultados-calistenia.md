@@ -6,7 +6,7 @@ keyword: cuánto tiempo resultados calistenia
 tags: [progresión, resultados, programa, principiante]
 image: pushup
 cover: blog/combien-de-temps-resultats-calisthenics.webp
-cover_alt: "Atleta sin camiseta apoyado en barras paralelas en un parque de street workout"
+cover_alt: "Atleta sin camiseta apoyado en barras paralelas en un parque de street workout — cuánto tiempo resultados calistenia"
 cover_credit: "Foto: Pexels"
 ref: post-results-time
 date: 2026-12-21
