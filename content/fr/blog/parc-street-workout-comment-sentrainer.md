@@ -14,6 +14,8 @@ date: 2026-12-21
 
 Un **parc de street workout** met à disposition, gratuitement et en plein air, presque tout ce qu'il faut pour s'entraîner au poids du corps : barres de traction de plusieurs hauteurs, barres parallèles, bancs, parfois anneaux ou espaliers. Encore faut-il savoir lire ces agrès et organiser sa séance, au lieu d'enchaîner les exercices au hasard. Voici une méthode simple, de la première visite aux progressions avancées.
 
+![Illustration du mouvement Traction pronation — parc street workout entraînement](/assets/media/pullup-peak.webp)
+
 ## Lire le parc : à quoi sert chaque agrès
 
 - **Barre haute** : tractions, suspension, relevés de jambes. C'est l'agrès central du tirage.
@@ -36,6 +38,9 @@ Une séance équilibrée au parc suit toujours la même logique : échauffement,
 
 ::: moves pullup, dip, australian-row, squat
 :::
+
+
+![Illustration du mouvement Dips aux barres — parc street workout entraînement](/assets/media/dip-peak.webp)
 
 ## Progresser au parc, semaine après semaine
 
