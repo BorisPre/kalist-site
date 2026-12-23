@@ -14,6 +14,8 @@ date: 2026-12-21
 
 „Wie lange dauert es, bis man etwas sieht?" ist die erste Frage fast aller Calisthenics-Anfänger, und die ehrliche Antwort hat zwei Teile: Die ersten Kraftzuwächse kommen schnell, oft innerhalb weniger Wochen; sichtbare Veränderungen brauchen länger und hängen vor allem von Ihrer Regelmäßigkeit ab. Kein seriöses Programm kann Ihnen ein Datum versprechen, aber man kann beschreiben, was Phase für Phase geschieht, wenn das Training regelmäßig stattfindet.
 
+![Illustration der Übung Liegestütz — calisthenics ergebnisse wie lange](/assets/media/pushup-peak.webp)
+
 ## Was sich in den ersten 4 Wochen verändert
 
 Im ersten Monat ist der Fortschritt vor allem neuronal: Ihr Körper lernt die Bewegungen. Ein wackeliger Liegestütz wird stabil, der erste [Klimmzug](/de/uebungen/#pullup) gelingt manchmal plötzlich, Ihre [Plank](/de/uebungen/#plank) verdoppelt sich. Das ist noch keine neue Muskelmasse, sondern Koordination – und ein echtes Ergebnis, das alles Weitere erst möglich macht.
@@ -36,6 +38,9 @@ Nach zwei bis drei regelmäßigen Monaten bemerkt Ihr Umfeld oft etwas: definier
 
 ::: moves pushup, pullup, squat, plank
 :::
+
+
+![Illustration der Übung Klimmzug — calisthenics ergebnisse wie lange](/assets/media/pullup-peak.webp)
 
 ## 4 Zeichen, dass Sie wirklich Fortschritte machen
 
