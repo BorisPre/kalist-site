@@ -6,7 +6,7 @@ keyword: progresión back lever
 tags: [back lever, tirón, hombros, progresión]
 image: back-lever
 cover: blog/back-lever-progression.webp
-cover_alt: "Hombre en blanco y negro aguantando un back lever horizontal en anillas en el exterior"
+cover_alt: "Hombre en blanco y negro aguantando un back lever horizontal en anillas en el exterior — progresión back lever"
 cover_credit: "Foto: Ondra7575, CC BY-SA 4.0, vía Wikimedia Commons"
 ref: post-back-lever
 date: 2026-12-16
