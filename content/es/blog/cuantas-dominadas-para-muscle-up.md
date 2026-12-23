@@ -6,7 +6,7 @@ keyword: cuántas dominadas para hacer un muscle-up
 tags: [muscle-up, dominadas, barra, progresión]
 image: muscle-up
 cover: blog/combien-de-tractions-pour-un-muscle-up.webp
-cover_alt: "Atleta en lo alto de un muscle-up, con el torso por encima de la barra, sobre un fondo de cielo"
+cover_alt: "Atleta en lo alto de un muscle-up, con el torso por encima de la barra, sobre un fondo de cielo — cuántas dominadas para hacer un muscle-up"
 cover_credit: "Foto: Pexels"
 ref: post-pullups-for-muscle-up
 date: 2026-12-13
