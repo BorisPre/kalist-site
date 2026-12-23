@@ -16,6 +16,8 @@ La **dragon flag progression** apprend à tenir le corps tendu et incliné, en a
 
 Si vous tenez déjà un [hollow body](/blog/hollow-body-gainage/) propre et quelques relevés de jambes contrôlés, vous avez les prérequis pour commencer. Voici les étapes, dans l'ordre, et les erreurs qui font cambrer le bas du dos.
 
+![Illustration du mouvement Dragon flag — dragon flag progression](/assets/media/dragon-flag-peak.webp)
+
 ## Dragon flag : la technique de la position
 
 Allongé sur un banc ou au sol, agrippez un support stable derrière votre tête — le bord du banc, une barre basse ou un meuble lourd qui ne bougera pas. Le principe :
@@ -52,6 +54,9 @@ Progressez quand la version actuelle est propre deux séances de suite. Une desc
 - **Compression assise** : jambes tendues au sol, décollez les talons sans arrondir le dos.
 
 Ces préparations servent aussi aux autres figures de levier : le [back lever](/blog/back-lever-progression/) et le [guide front lever](/guides/front-lever/) reposent sur le même verrouillage du tronc, dans des orientations différentes.
+
+
+![Illustration du mouvement Dragon flag négatif — dragon flag progression](/assets/media/dragon-negative-peak.webp)
 
 ## Comment l'intégrer à vos séances
 
