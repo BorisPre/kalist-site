@@ -14,6 +14,8 @@ date: 2026-12-21
 
 **Calisthenics oder Krafttraining**: Beide stärken dieselben Muskeln, mit entgegengesetzten Werkzeugen. Krafttraining fügt externe Last hinzu, kilo­genau einstellbar; Calisthenics spielt mit den Hebeln des eigenen Körpers. Die richtige Wahl ist daher keine Frage der Überlegenheit, sondern der Passung: zu Ihrem Budget, zu Ihrer Zeit und vor allem zu dem, was Sie in sechs Monaten noch gern tun werden.
 
+![Illustration der Übung Klimmzug — calisthenics oder krafttraining](/assets/media/pullup-peak.webp)
+
 ## Was beide Praktiken gemeinsam haben
 
 In beiden Fällen folgt der Muskel demselben Gesetz: genügend Spannung, wiederholt, mit der Zeit steigend, dazu Ruhe und eine Ernährung, die mithält. Liegestütze, Klimmzüge und [Dips](/de/blog/dips-technik-varianten-fehler/) beanspruchen Brust, Rücken, Arme und Schultern genauso wie Hantelübungen. Wer konsequent mit dem Körpergewicht trainiert und wer konsequent im Studio trainiert, baut Kraft und Umfang auf; was sich unterscheidet, ist der Weg, nicht das Ziel.
@@ -36,6 +38,9 @@ Im Gegenzug: Progression heißt, Varianten zu lernen, und die Beine sehr schwer 
 
 ::: moves pullup, pushup, dip, squat
 :::
+
+
+![Illustration der Übung Dips am Parallelbarren — calisthenics oder krafttraining](/assets/media/dip-peak.webp)
 
 ## Muskelaufbau: was wirklich zählt
 
