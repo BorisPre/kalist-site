@@ -6,7 +6,7 @@ keyword: parc street workout entraînement
 tags: [street workout, parc, tractions, dips]
 image: pullup
 cover: blog/parc-street-workout-comment-sentrainer.webp
-cover_alt: "Traction sur la barre d'un parc de street workout au coucher du soleil"
+cover_alt: "Traction sur la barre d'un parc de street workout au coucher du soleil — parc street workout entraînement"
 cover_credit: "Photo : Pexels"
 ref: post-street-workout-park
 date: 2026-12-21
