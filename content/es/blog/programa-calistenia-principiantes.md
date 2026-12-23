@@ -6,7 +6,7 @@ keyword: programa de calistenia para principiantes
 tags: [programa, principiantes, peso corporal, cuerpo completo]
 image: australian-row
 cover: blog/programme-calisthenics-debutant.webp
-cover_alt: "Principiante guiado en una sentadilla en un parque de calistenia al aire libre"
+cover_alt: "Principiante guiado en una sentadilla en un parque de calistenia al aire libre — programa de calistenia para principiantes"
 cover_credit: "Photo: Pexels"
 ref: post-beginner-program
 date: 2026-11-22
