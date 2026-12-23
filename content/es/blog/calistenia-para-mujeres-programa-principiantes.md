@@ -16,6 +16,8 @@ La **calistenia para mujeres** principiantes no pide ni gimnasio ni material com
 
 Esta guía te da un programa inicial sencillo, las referencias para tu primera dominada y tus primeras flexiones limpias, y la forma de progresar semana tras semana. Prolonga el [programa de calistenia para principiantes](/es/blog/programa-calistenia-principiantes/), que sigue siendo la página de referencia para estructurar tus sesiones.
 
+![Ilustración del movimiento Flexión inclinada — calistenia para mujeres](/assets/media/incline-pushup-peak.webp)
+
 ## Por dónde empezar en calistenia cuando eres principiante
 
 Empieza probando cuatro movimientos básicos, sin buscar el rendimiento:
@@ -53,6 +55,9 @@ La primera dominada es a menudo el objetivo que motiva, y también el que más p
 4. **Dominadas asistidas**: banda elástica o pie sobre un apoyo, reduciendo la ayuda progresivamente.
 
 Una barra de dominadas de puerta hace esta progresión mucho más sencilla en casa: nuestra guía [barra de dominadas de puerta: elegirla e instalarla](/es/blog/barra-dominadas-puerta-elegir-instalar/) te ayuda a evitar los errores de compra y de montaje.
+
+
+![Ilustración del movimiento Remo australiano — calistenia para mujeres](/assets/media/australian-row-peak.webp)
 
 ## Flexiones, sentadillas y core: las referencias técnicas
 
