@@ -16,6 +16,8 @@ Die **Human-Flag-Progression** lehrt dich, den Körper waagerecht und seitlich z
 
 Wenn du einen soliden Stütz, einige Dips und eine saubere Side Plank schaffst, kannst du mit den Stütz-Haltepositionen beginnen. Hier sind die Technik, die Reihenfolge der Progressionen und die Vorsichtsmaßnahmen.
 
+![Illustration der Übung Human Flag — human flag lernen](/assets/media/human-flag-peak.webp)
+
 ## Human Flag: die Technik der Position
 
 An einer senkrechten Stange oder einem stabilen Pfosten platzierst du die Hände mit Abstand: die untere Hand im Druckgriff, die obere im Zuggriff. Das Prinzip:
@@ -58,6 +60,9 @@ Brich bei stechendem Schmerz in Schulter, Ellbogen oder Handgelenk ab. Die Halte
 :::
 
 Um dieses Training in eine regelmäßige Praxis einzuordnen, geben [die Empfehlungen der WHO zu körperlicher Aktivität](https://www.who.int/news-room/fact-sheets/detail/physical-activity) und das [französische Sportministerium](https://www.sports.gouv.fr/) allgemeine Anhaltspunkte, und der [französische Turnverband](https://www.ffgym.fr/) stellt die Vereine vor, in denen du Turndisziplinen unter Anleitung trainieren kannst.
+
+
+![Illustration der Übung Tuck-Human-Flag — human flag lernen](/assets/media/flag-tuck-peak.webp)
 
 ## So baust du sie in dein Training ein
 
