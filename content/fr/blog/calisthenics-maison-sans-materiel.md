@@ -97,3 +97,4 @@ KALIST vous propose des programmes sans matériel, montre chaque mouvement en an
 :::
 
 Envie d’un plan complet ? Suivez le [programme calisthenics débutant](/blog/programme-calisthenics-debutant/) en trois séances par semaine.
+
