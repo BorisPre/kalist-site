@@ -6,7 +6,7 @@ keyword: liegestütze progression
 tags: [liegestütze, drücken, progression, technik]
 image: pushup
 cover: blog/pompes-10-variantes-debutant-avance.webp
-cover_alt: "Klassischer Liegestütz am Boden, Körper in einer Linie von den Fersen bis zum Kopf"
+cover_alt: "Klassischer Liegestütz am Boden, Körper in einer Linie von den Fersen bis zum Kopf — liegestütze progression"
 cover_credit: "Foto: Pexels"
 ref: post-pushup-progression
 date: 2026-12-21
