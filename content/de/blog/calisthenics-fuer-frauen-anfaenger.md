@@ -6,7 +6,7 @@ keyword: calisthenics für frauen
 tags: [anfängerinnen, frauen, trainingsplan, körpergewicht]
 image: incline-pushup
 cover: blog/calisthenics-femmes-programme-debutant.webp
-cover_alt: "Frau in oranger Leggings macht einen Liegestütz mit erhöhten Händen an einer niedrigen Stange im Park"
+cover_alt: "Frau in oranger Leggings macht einen Liegestütz mit erhöhten Händen an einer niedrigen Stange im Park — calisthenics für frauen"
 cover_credit: "Foto: Pexels"
 ref: post-calisthenics-femmes
 date: 2026-12-16
