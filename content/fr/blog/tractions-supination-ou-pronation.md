@@ -14,6 +14,8 @@ date: 2026-12-21
 
 **Supination ou pronation** : à la barre, retourner les mains change bien plus que le confort. En pronation (paumes vers l'avant), la traction — le *pull-up* — charge davantage le dos et demande plus de mobilité d'épaule. En supination (paumes vers vous), le *chin-up* recrute davantage les biceps et paraît souvent plus facile au début. Voici ce qui change vraiment, et comment choisir selon votre niveau.
 
+![Illustration du mouvement Traction pronation — tractions supination pronation](/assets/media/pullup-peak.webp)
+
 ## Les deux prises, en clair
 
 - **Pronation (pull-up)** : paumes tournées vers l'avant, pouces vers l'intérieur. Prise classique des barres de parc, largeur d'épaules ou un peu plus.
@@ -43,6 +45,9 @@ Autrement dit : si vous faites huit chin-ups et cinq pull-ups, vous n'avez pas �
 Si vous partez de zéro, commencez par celle qui vous permet de travailler proprement dès maintenant : souvent la supination, ou la prise neutre si vos coudes sont sensibles. Construisez la base avec les [tractions australiennes](/blog/tractions-australiennes-guide-complet/) et les tractions négatives, puis ajoutez la pronation quand la force est là. Le [guide première traction](/guides/premiere-traction/) suit cette logique étape par étape.
 
 Si votre objectif est le muscle-up, la pronation devient incontournable : la transition au-dessus de la barre se fait paumes vers l'avant. Travaillez-la tôt, même en assisté, pour apprendre le trajet.
+
+
+![Illustration du mouvement Traction supination — tractions supination pronation](/assets/media/chinup-peak.webp)
 
 ## Coudes et épaules : les vraies précautions
 
