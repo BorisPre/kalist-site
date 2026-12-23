@@ -6,7 +6,7 @@ keyword: how to train at a street workout park
 tags: [street workout, park, pull-ups, dips]
 image: pullup
 cover: blog/parc-street-workout-comment-sentrainer.webp
-cover_alt: "Pull-up on a street workout park bar at sunset"
+cover_alt: "Pull-up on a street workout park bar at sunset — how to train at a street workout park"
 cover_credit: "Photo: Pexels"
 ref: post-street-workout-park
 date: 2026-12-21
