@@ -16,6 +16,8 @@ The **human flag progression** teaches you to hold your body horizontal, sideway
 
 If you can hold a solid support, do a few dips and a clean side plank, you can start with support holds. Here is the technique, the order of progressions and the precautions to respect.
 
+![Human flag movement illustration — human flag progression](/assets/media/human-flag-peak.webp)
+
 ## Human flag: technique of the position
 
 On a vertical bar or a stable pole, place your hands apart: the lower hand in a pushing grip, the upper hand in a pulling grip. The principle:
@@ -58,6 +60,9 @@ Stop if you feel sharp pain in the shoulder, elbow or wrist. Holds are short and
 :::
 
 To place this work inside a regular practice, the [WHO physical activity recommendations](https://www.who.int/news-room/fact-sheets/detail/physical-activity) and the [French Ministry of Sport](https://www.sports.gouv.fr/) give general benchmarks, and the [French Gymnastics Federation](https://www.ffgym.fr/) presents the clubs where you can practise gymnastic disciplines with supervision.
+
+
+![Tuck human flag movement illustration — human flag progression](/assets/media/flag-tuck-peak.webp)
 
 ## How to fit it into your sessions
 
