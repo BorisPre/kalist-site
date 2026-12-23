@@ -6,7 +6,7 @@ keyword: turnringe übungen anfänger
 tags: [turnringe, equipment, ziehen, anfänger]
 image: ring-support
 cover: blog/anneaux-gymnastique-exercices-debuter.webp
-cover_alt: "Mann im grauen Tanktop hält zwei hölzerne Turnringe vor blauem Himmel"
+cover_alt: "Mann im grauen Tanktop hält zwei hölzerne Turnringe vor blauem Himmel — turnringe übungen anfänger"
 cover_credit: "Foto: Pexels"
 ref: post-anneaux-gymnastique
 date: 2026-12-16
