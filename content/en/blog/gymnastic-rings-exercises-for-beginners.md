@@ -6,7 +6,7 @@ keyword: gymnastic rings exercises for beginners
 tags: [rings, equipment, pulling, beginner]
 image: ring-support
 cover: blog/anneaux-gymnastique-exercices-debuter.webp
-cover_alt: "Man in a grey tank top holding two wooden gymnastic rings under a blue sky"
+cover_alt: "Man in a grey tank top holding two wooden gymnastic rings under a blue sky — gymnastic rings exercises for beginners"
 cover_credit: "Photo: Pexels"
 ref: post-anneaux-gymnastique
 date: 2026-12-16
