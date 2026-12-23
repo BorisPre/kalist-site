@@ -6,7 +6,7 @@ keyword: flexiones diamante
 tags: [flexiones, tríceps, empuje, técnica]
 image: diamond-pushup
 cover: blog/pompes-diamant-technique-muscles.webp
-cover_alt: "Flexión en el suelo vista desde arriba, con las manos juntas bajo el pecho"
+cover_alt: "Flexión en el suelo vista desde arriba, con las manos juntas bajo el pecho — flexiones diamante"
 cover_credit: "Foto: Pexels"
 ref: post-diamond-pushups
 date: 2026-12-13
