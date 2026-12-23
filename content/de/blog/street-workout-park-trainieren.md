@@ -6,7 +6,7 @@ keyword: street workout park trainieren
 tags: [street workout, park, klimmzuege, dips]
 image: pullup
 cover: blog/parc-street-workout-comment-sentrainer.webp
-cover_alt: "Klimmzug an der Stange eines Street-Workout-Parks bei Sonnenuntergang"
+cover_alt: "Klimmzug an der Stange eines Street-Workout-Parks bei Sonnenuntergang — street workout park trainieren"
 cover_credit: "Foto: Pexels"
 ref: post-street-workout-park
 date: 2026-12-21
