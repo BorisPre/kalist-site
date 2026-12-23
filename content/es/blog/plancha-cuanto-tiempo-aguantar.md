@@ -6,7 +6,7 @@ keyword: plancha cuánto tiempo aguantar
 tags: [core, plancha, técnica, progresión]
 image: plank
 cover: blog/planche-combien-de-temps-tenir.webp
-cover_alt: "Plancha sobre los antebrazos, cuerpo alineado, sobre una esterilla azul"
+cover_alt: "Plancha sobre los antebrazos, cuerpo alineado, sobre una esterilla azul — plancha cuánto tiempo aguantar"
 cover_credit: "Foto: Pexels"
 ref: post-plank-hold
 date: 2026-12-21
