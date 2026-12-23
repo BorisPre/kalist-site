@@ -6,7 +6,7 @@ keyword: chin-ups vs pull-ups
 tags: [pull-ups, chin-ups, technique]
 image: pullup
 cover: blog/tractions-supination-ou-pronation.webp
-cover_alt: "Overhand-grip pull-up seen from behind, hands wide on the bar"
+cover_alt: "Overhand-grip pull-up seen from behind, hands wide on the bar — chin-ups vs pull-ups"
 cover_credit: "Photo: Pexels"
 ref: post-chinup-vs-pullup
 date: 2026-12-21
