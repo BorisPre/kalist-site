@@ -6,7 +6,7 @@ keyword: ejercicios con anillas de gimnasia para principiantes
 tags: [anillas, material, tirón, principiantes]
 image: ring-support
 cover: blog/anneaux-gymnastique-exercices-debuter.webp
-cover_alt: "Hombre con camiseta de tirantes gris sujetando dos anillas de gimnasia de madera bajo un cielo azul"
+cover_alt: "Hombre con camiseta de tirantes gris sujetando dos anillas de gimnasia de madera bajo un cielo azul — ejercicios con anillas de gimnasia para principiantes"
 cover_credit: "Foto: Pexels"
 ref: post-anneaux-gymnastique
 date: 2026-12-16
