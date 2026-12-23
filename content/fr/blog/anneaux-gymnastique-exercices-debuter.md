@@ -6,7 +6,7 @@ keyword: anneaux de gymnastique exercices débutant
 tags: [anneaux, matériel, tirage, débutant]
 image: ring-support
 cover: blog/anneaux-gymnastique-exercices-debuter.webp
-cover_alt: "Homme en débardeur gris tenant deux anneaux de gymnastique en bois sous un ciel bleu"
+cover_alt: "Homme en débardeur gris tenant deux anneaux de gymnastique en bois sous un ciel bleu — anneaux de gymnastique exercices débutant"
 cover_credit: "Photo : Pexels"
 ref: post-anneaux-gymnastique
 date: 2026-12-16
