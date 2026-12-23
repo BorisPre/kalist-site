@@ -6,7 +6,7 @@ keyword: diamond liegestütze
 tags: [liegestütze, trizeps, drücken, technik]
 image: diamond-pushup
 cover: blog/pompes-diamant-technique-muscles.webp
-cover_alt: "Liegestütz am Boden von oben gesehen, Hände eng unter der Brust"
+cover_alt: "Liegestütz am Boden von oben gesehen, Hände eng unter der Brust — diamond liegestütze"
 cover_credit: "Foto: Pexels"
 ref: post-diamond-pushups
 date: 2026-12-13
