@@ -16,6 +16,8 @@ The **hollow body hold** is the fundamental core position of calisthenics: lying
 
 Here is the technique, progressions for every level, and the mistakes that turn the exercise into a mere leg raise.
 
+![Hollow body hold movement illustration — hollow body hold](/assets/media/hollow-peak.webp)
+
 ## Hollow body hold: technique step by step
 
 1. **Lie on your back**, arms straight overhead, legs straight.
@@ -54,6 +56,9 @@ The hollow body is not just another ab exercise: it is the base shape of core br
 The [dead bug](/en/exercises/#dead-bug) is an excellent preparation exercise: the same demand to keep the lower back pressed down, with alternating arm and leg movements. The [front plank](/en/exercises/#plank) completes the work in the other orientation.
 
 Progress when you hold the top of the range without your lower back lifting, two sessions in a row. Position quality always beats duration: 15 perfect seconds are worth more than 40 arched ones.
+
+
+![Dead bug movement illustration — hollow body hold](/assets/media/dead-bug-peak.webp)
 
 ## How to fit it into your sessions
 
