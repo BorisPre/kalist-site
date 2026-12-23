@@ -6,7 +6,7 @@ keyword: back lever progression
 tags: [back lever, pulling, shoulders, progression]
 image: back-lever
 cover: blog/back-lever-progression.webp
-cover_alt: "Man in black and white holding a horizontal back lever on rings outdoors"
+cover_alt: "Man in black and white holding a horizontal back lever on rings outdoors — back lever progression"
 cover_credit: "Photo: Ondra7575, CC BY-SA 4.0, via Wikimedia Commons"
 ref: post-back-lever
 date: 2026-12-16
