@@ -14,6 +14,8 @@ date: 2026-12-21
 
 **Combien de temps tenir la planche ?** Moins longtemps que vous le pensez — mais mieux. Une planche utile se mesure à la qualité de l'alignement, pas au chronomètre : dès que le bassin s'affaisse ou que les lombaires creusent, la série est terminée, même à vingt secondes. Voici les repères réalistes par niveau, la technique qui rend chaque seconde rentable, et comment progresser au-delà de la minute sans transformer l'exercice en test d'ennui.
 
+![Illustration du mouvement Gainage avant — planche combien de temps tenir](/assets/media/plank-peak.webp)
+
 ## Les repères par niveau
 
 - **Débutant** : 3 à 4 séries de 15 à 30 secondes propres valent mieux qu'une tenue d'une minute dégradée.
@@ -33,6 +35,9 @@ La planche est la porte d'entrée du gainage ; le [hollow body](/blog/hollow-bod
 
 ::: moves plank, side-plank, hollow, dead-bug
 :::
+
+
+![Illustration du mouvement Hollow body — planche combien de temps tenir](/assets/media/hollow-peak.webp)
 
 ## Progresser : durcir plutôt qu'allonger
 
