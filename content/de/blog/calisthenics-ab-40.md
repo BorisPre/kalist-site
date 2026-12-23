@@ -6,7 +6,7 @@ keyword: calisthenics ab 40
 tags: [anfänger, über 40, gesundheit, progression]
 image: australian-row
 cover: blog/calisthenics-apres-40-ans.webp
-cover_alt: "Mann mit grauem Bart macht einen Klimmzug an einer Stange im Street-Workout-Park"
+cover_alt: "Mann mit grauem Bart macht einen Klimmzug an einer Stange im Street-Workout-Park — calisthenics ab 40"
 cover_credit: "Foto: Pexels"
 ref: post-calisthenics-over-40
 date: 2026-12-13
