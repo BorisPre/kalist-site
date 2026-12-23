@@ -16,6 +16,8 @@ Du fragst dich, **wie viele Klimmzüge für einen Muscle-Up** du schaffen musst,
 
 Dieser Artikel hilft dir, diesen Anhaltspunkt zu deuten, dein Level zu testen, ohne dich an die Stange zu werfen, und zu wissen, woran du arbeiten solltest, wenn die Klimmzüge schon da sind, der Muscle-Up aber immer noch nicht klappt.
 
+![Illustration der Übung Strikter Muscle-up — wie viele klimmzüge für muscle up](/assets/media/muscle-up-peak.webp)
+
 ## Wie viele Klimmzüge für einen Muscle-Up: der Anhaltspunkt
 
 Der Muscle-Up reiht drei Phasen aneinander: einen kraftvollen Klimmzug, das Bringen des Oberkörpers über die Stange und dann ein Drücken wie bei einem Dip. Endet dein Klimmzug, sobald das Kinn über der Stange ist, wird die zweite Phase sehr schwierig. Du brauchst also eine Kraftreserve, nicht nur eine maximale Wiederholung.
@@ -53,6 +55,9 @@ Die Transition ist eine technische Bewegung: Die Hände drehen, die Ellbogen geh
 3. **Test des aktiven Hängens.** Bleibe hängend und ziehe die Schulterblätter nach unten, ohne die Ellbogen zu beugen. Diese Position bereitet den Zugbeginn vor und schützt eine saubere Ausführung.
 
 Scheitert ein Test, ist das kein Urteil: Es ist eine Information. Arbeite einige Wochen am schwachen Glied und teste dann unter denselben Bedingungen erneut.
+
+
+![Illustration der Übung Explosiver Klimmzug — wie viele klimmzüge für muscle up](/assets/media/explosive-pullup-peak.webp)
 
 ## So organisierst du deine Einheiten
 
