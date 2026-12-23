@@ -6,7 +6,7 @@ keyword: calistenia en casa sin material
 tags: [entrenamiento en casa, sin material, principiantes, circuito]
 image: pushup
 cover: blog/calisthenics-maison-sans-materiel.webp
-cover_alt: "Mujer haciendo flexiones inclinadas en un sofá en casa, sin material"
+cover_alt: "Mujer haciendo flexiones inclinadas en un sofá en casa, sin material — calistenia en casa sin material"
 cover_credit: "Photo: Pexels"
 ref: post-home
 date: 2026-11-21
