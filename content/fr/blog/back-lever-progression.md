@@ -6,7 +6,7 @@ keyword: back lever progression
 tags: [back lever, tirage, épaules, progression]
 image: back-lever
 cover: blog/back-lever-progression.webp
-cover_alt: "Homme en noir et blanc tenant un back lever horizontal aux anneaux en extérieur"
+cover_alt: "Homme en noir et blanc tenant un back lever horizontal aux anneaux en extérieur — back lever progression"
 cover_credit: "Photo : Ondra7575, CC BY-SA 4.0, via Wikimedia Commons"
 ref: post-back-lever
 date: 2026-12-16
