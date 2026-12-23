@@ -16,6 +16,8 @@ Les **tractions australiennes**, aussi appelées tirage australien ou *inverted 
 
 Ce guide couvre le matériel, la technique, les progressions et la place de l'exercice dans votre semaine.
 
+![Illustration du mouvement Tirage australien — tractions australiennes](/assets/media/australian-row-peak.webp)
+
 ## Le matériel pour les tractions australiennes
 
 Il vous faut un point d'appui bas et stable, à hauteur de hanche environ :
@@ -50,6 +52,9 @@ L'exercice est décrit avec son animation dans la bibliothèque : [tirage austra
 | Abdominaux, fessiers, lombaires | Maintien de l'alignement du corps incliné |
 
 Parce que le tirage est horizontal, il complète la traction verticale : les deux angles se renforcent mutuellement. Un programme équilibré contient du tirage horizontal et, dès que possible, du tirage vertical, comme l'explique le [guide première traction](/guides/premiere-traction/).
+
+
+![Illustration du mouvement Traction scapulaire — tractions australiennes](/assets/media/scapular-pullup-peak.webp)
 
 ## Régler la difficulté : les progressions
 
