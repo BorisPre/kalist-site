@@ -16,6 +16,8 @@ date: 2026-12-13
 
 Diese Anleitung behandelt Equipment, Technik, Progressionen und den Platz der Übung in deiner Woche.
 
+![Illustration der Übung Australisches Rudern — australian rows](/assets/media/australian-row-peak.webp)
+
 ## Das Equipment für Australian Rows
 
 Du brauchst eine niedrige, stabile Stütze, etwa auf Hüfthöhe:
@@ -50,6 +52,9 @@ Die Übung ist mit ihrer Animation in der Bibliothek beschrieben: [Australian Ro
 | Bauch, Gesäß, unterer Rücken | Halten der Ausrichtung des geneigten Körpers |
 
 Weil der Zug waagerecht ist, ergänzt er den senkrechten Klimmzug: Beide Winkel stärken sich gegenseitig. Ein ausgewogener Plan enthält waagerechtes Ziehen und, sobald möglich, senkrechtes Ziehen, wie die Anleitung zum [ersten Klimmzug](/de/anleitungen/erster-klimmzug/) erklärt.
+
+
+![Illustration der Übung Schulterblatt-Klimmzug — australian rows](/assets/media/scapular-pullup-peak.webp)
 
 ## Die Schwierigkeit einstellen: die Progressionen
 
