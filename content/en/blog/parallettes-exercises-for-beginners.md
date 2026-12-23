@@ -16,6 +16,8 @@ date: 2026-12-16
 
 This guide explains what parallettes are for, how to choose their height, and the first exercises to practise on them. They are the reference equipment of the [L-sit progression guide](/en/guides/l-sit-progression/), the parent page of this progression.
 
+![L-sit movement illustration — parallettes exercises for beginners](/assets/media/lsit-peak.webp)
+
 ## Why use parallettes
 
 - **Wrists in a neutral position**: gripping a bar keeps the wrist aligned, where floor push-ups bend it to a right angle. Many athletes find support positions more comfortable this way.
@@ -55,6 +57,9 @@ On medium or high parallettes, feet on the floor or on a support, lower under co
 
 ::: moves tuck-lsit, lsit, dip
 :::
+
+
+![Tuck L-sit movement illustration — parallettes exercises for beginners](/assets/media/tuck-lsit-peak.webp)
 
 ## Precautions for wrists and shoulders
 
