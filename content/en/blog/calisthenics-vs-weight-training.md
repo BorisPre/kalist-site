@@ -6,7 +6,7 @@ keyword: calisthenics vs weight training
 tags: [comparison, weights, program, beginner]
 image: pullup
 cover: blog/calisthenics-ou-musculation-que-choisir.webp
-cover_alt: "Row of hexagonal dumbbells lined up on a rack in a weight room"
+cover_alt: "Row of hexagonal dumbbells lined up on a rack in a weight room — calisthenics vs weight training"
 cover_credit: "Photo: Pexels"
 ref: post-calisthenics-vs-weights
 date: 2026-12-21
