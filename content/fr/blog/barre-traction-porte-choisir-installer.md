@@ -16,6 +16,8 @@ Une **barre de traction de porte** bien choisie transforme un encadrement de por
 
 Ce guide compare les types de barres, les critères qui comptent vraiment, et les vérifications de sécurité avant votre première suspension. C'est le matériel de référence pour suivre le [guide première traction](/guides/premiere-traction/) à la maison.
 
+![Illustration du mouvement Traction pronation — barre de traction de porte](/assets/media/pullup-peak.webp)
+
 ## Les trois types de barres de traction de porte
 
 | Type | Principe | Points forts | Limites |
@@ -47,6 +49,9 @@ Pour débuter et travailler la première traction, la barre à levier sans perce
 ::: note
 Ne vous suspendez jamais à une barre dont la fixation vous semble douteuse. En cas de craquement, de glissement ou de déformation du cadre, arrêtez immédiatement et revoyez l'installation ou le modèle choisi.
 :::
+
+
+![Illustration du mouvement Suspension passive — barre de traction de porte](/assets/media/dead-hang-peak.webp)
 
 ## Les premiers exercices sur votre barre
 
