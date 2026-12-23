@@ -16,6 +16,8 @@ date: 2026-12-16
 
 This guide gives you a simple beginner program, benchmarks for your first pull-up and your first clean push-ups, and how to progress week after week. It extends the [beginner calisthenics program](/en/blog/beginner-calisthenics-program/), which remains the reference page for structuring your sessions.
 
+![Incline push-up movement illustration — calisthenics for women beginners](/assets/media/incline-pushup-peak.webp)
+
 ## Where to start in calisthenics as a beginner
 
 Start by testing four basic movements, without chasing performance:
@@ -53,6 +55,9 @@ The first pull-up is often the motivating goal, and also the one that demands th
 4. **Assisted pull-ups**: band or foot on a support, reducing the help gradually.
 
 A doorway pull-up bar makes this progression much simpler at home: our guide on [how to choose and install a doorway pull-up bar](/en/blog/how-to-choose-a-doorway-pull-up-bar/) helps you avoid buying and fitting mistakes.
+
+
+![Australian row movement illustration — calisthenics for women beginners](/assets/media/australian-row-peak.webp)
 
 ## Push-ups, squats and core: technique benchmarks
 
