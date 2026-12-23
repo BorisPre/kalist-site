@@ -6,7 +6,7 @@ keyword: australian pull-ups
 tags: [pulling, back, beginner, low bar]
 image: australian-row
 cover: blog/tractions-australiennes-guide-complet.webp
-cover_alt: "Australian pull-up under a low bar in a park"
+cover_alt: "Australian pull-up under a low bar in a park — australian pull-ups"
 cover_credit: "Photo: Pexels"
 ref: post-australian-pullups
 date: 2026-12-13
