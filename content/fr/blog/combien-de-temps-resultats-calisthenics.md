@@ -6,7 +6,7 @@ keyword: combien de temps résultats calisthenics
 tags: [progression, résultats, programme, débutant]
 image: pushup
 cover: blog/combien-de-temps-resultats-calisthenics.webp
-cover_alt: "Athlète torse nu en appui sur des barres parallèles dans un parc de street workout"
+cover_alt: "Athlète torse nu en appui sur des barres parallèles dans un parc de street workout — combien de temps résultats calisthenics"
 cover_credit: "Photo : Pexels"
 ref: post-results-time
 date: 2026-12-21
