@@ -6,7 +6,7 @@ keyword: programme calisthenics débutant
 tags: [programme, débutant, poids du corps, full body]
 image: australian-row
 cover: blog/programme-calisthenics-debutant.webp
-cover_alt: "Débutante coachée en squat dans un parc de calisthenics en plein air"
+cover_alt: "Débutante coachée en squat dans un parc de calisthenics en plein air — programme calisthenics débutant"
 cover_credit: "Photo : Pexels"
 ref: post-beginner-program
 date: 2026-11-22
