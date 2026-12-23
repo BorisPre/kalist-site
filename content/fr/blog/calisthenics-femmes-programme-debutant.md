@@ -6,7 +6,7 @@ keyword: calisthenics pour les femmes
 tags: [débutant, femmes, programme, poids du corps]
 image: incline-pushup
 cover: blog/calisthenics-femmes-programme-debutant.webp
-cover_alt: "Femme en legging orange faisant une pompe inclinée sur une barre basse dans un parc"
+cover_alt: "Femme en legging orange faisant une pompe inclinée sur une barre basse dans un parc — calisthenics pour les femmes"
 cover_credit: "Photo : Pexels"
 ref: post-calisthenics-femmes
 date: 2026-12-16
