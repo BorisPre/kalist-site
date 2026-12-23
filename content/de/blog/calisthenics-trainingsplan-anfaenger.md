@@ -16,6 +16,8 @@ Du möchtest mit Calisthenics anfangen, weißt aber nicht, wo du beginnen sollst
 
 Er folgt denselben Prinzipien wie die Anfänger-Programme in KALIST: wenige Übungen, saubere Technik und ein Ziel, das nur steigt, wenn du bereit bist.
 
+![Illustration der Übung Australisches Rudern — calisthenics trainingsplan anfänger](/assets/media/australian-row-peak.webp)
+
 ## So funktioniert der Plan
 
 - **Ganzkörper in jeder Einheit.** Drücken, Ziehen, Beine und Rumpf: Als Anfänger bringt es die besten Ergebnisse, jeden Bereich zwei- bis dreimal pro Woche zu trainieren.
@@ -43,6 +45,9 @@ Armkreisen, Handgelenk-Rotationen, 10 langsame Kniebeugen, 10 leichte Liegestüt
 | Kniebeugen mit Körpergewicht | 3 × 12 bis 15 | 60 s |
 | Front Plank | 3 × 20 bis 30 s | 45 s |
 | Hollow Body | 2 × 15 bis 20 s | 45 s |
+
+
+![Illustration der Übung Liegestütz — calisthenics trainingsplan anfänger](/assets/media/pushup-peak.webp)
 
 ## Workout B
 
