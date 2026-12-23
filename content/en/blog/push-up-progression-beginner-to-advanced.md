@@ -6,7 +6,7 @@ keyword: push-up progression
 tags: [push-ups, push, progression, technique]
 image: pushup
 cover: blog/pompes-10-variantes-debutant-avance.webp
-cover_alt: "Standard push-up on the floor, body in one line from heels to head"
+cover_alt: "Standard push-up on the floor, body in one line from heels to head — push-up progression"
 cover_credit: "Photo: Pexels"
 ref: post-pushup-progression
 date: 2026-12-21
