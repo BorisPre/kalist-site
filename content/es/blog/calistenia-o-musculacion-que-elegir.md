@@ -14,6 +14,8 @@ date: 2026-12-21
 
 **Calistenia o musculación**: ambas fortalecen los mismos músculos, con herramientas opuestas. La musculación añade carga externa, ajustable kilo a kilo; la calistenia juega con las palancas de tu propio cuerpo. La elección correcta no es, por tanto, una cuestión de superioridad, sino de encaje: con tu presupuesto, con tu tiempo y, sobre todo, con lo que seguirás teniendo ganas de hacer dentro de seis meses.
 
+![Ilustración del movimiento Dominada — calistenia o musculación](/assets/media/pullup-peak.webp)
+
 ## Lo que ambas prácticas comparten
 
 En los dos casos, el músculo responde a la misma ley: una tensión suficiente, repetida, que aumenta con el tiempo, y después descanso y una alimentación a la altura. Flexiones, dominadas y [fondos](/es/blog/fondos-en-paralelas-tecnica-variantes/) trabajan pecho, espalda, brazos y hombros igual que los ejercicios con mancuernas. Quien entrena con peso corporal de forma constante y quien entrena en sala de forma constante construyen fuerza y volumen; lo que cambia es el camino, no el destino.
@@ -36,6 +38,9 @@ A cambio: la progresión obliga a aprender variantes, y cargar las piernas muy f
 
 ::: moves pullup, pushup, dip, squat
 :::
+
+
+![Ilustración del movimiento Fondos en barras paralelas — calistenia o musculación](/assets/media/dip-peak.webp)
 
 ## Ganar músculo: lo que de verdad importa
 
