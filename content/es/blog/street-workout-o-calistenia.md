@@ -6,7 +6,7 @@ keyword: street workout o calistenia
 tags: [street workout, calistenia, definición, principiantes]
 image: muscle-up
 cover: blog/street-workout-ou-calisthenics.webp
-cover_alt: "Atleta manteniendo una bandera humana en una estructura de street workout"
+cover_alt: "Atleta manteniendo una bandera humana en una estructura de street workout — street workout o calistenia"
 cover_credit: "Photo: Pexels"
 ref: post-street-workout
 date: 2026-11-20
