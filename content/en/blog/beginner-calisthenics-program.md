@@ -16,6 +16,8 @@ Want to start calisthenics but not sure where to begin? This **beginner calisthe
 
 It follows the same principles as the beginner programs in KALIST: few exercises, clean technique, and a target that only goes up when you’re ready.
 
+![Australian row movement illustration — beginner calisthenics program](/assets/media/australian-row-peak.webp)
+
 ## How the program works
 
 - **Full body every session.** Push, pull, legs and core: as a beginner, training each area two to three times a week gives the best results.
@@ -43,6 +45,9 @@ Arm circles, wrist rotations, 10 slow squats, 10 easy incline push-ups and a 20-
 | Bodyweight squats | 3 × 12 to 15 | 60 s |
 | Front plank | 3 × 20 to 30 s | 45 s |
 | Hollow body | 2 × 15 to 20 s | 45 s |
+
+
+![Push-up movement illustration — beginner calisthenics program](/assets/media/pushup-peak.webp)
 
 ## Workout B
 
