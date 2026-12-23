@@ -6,7 +6,7 @@ keyword: how long should you hold a plank
 tags: [core, plank, technique, progression]
 image: plank
 cover: blog/planche-combien-de-temps-tenir.webp
-cover_alt: "Forearm plank with a straight body line on a blue mat"
+cover_alt: "Forearm plank with a straight body line on a blue mat — how long should you hold a plank"
 cover_credit: "Photo: Pexels"
 ref: post-plank-hold
 date: 2026-12-21
