@@ -14,6 +14,8 @@ date: 2026-12-21
 
 Ein **Street-Workout-Park** stellt Ihnen kostenlos und unter freiem Himmel fast alles bereit, was Körpergewichtstraining braucht: Klimmzugstangen in mehreren Höhen, Barren, Bänke, manchmal Ringe oder Sprossenwände. Man muss nur die Geräte lesen und seine Einheit organisieren können, statt Übungen zufällig aneinanderzureihen. Hier ist eine einfache Methode – vom ersten Besuch bis zu fortgeschrittenen Progressionen.
 
+![Illustration der Übung Klimmzug — street workout park trainieren](/assets/media/pullup-peak.webp)
+
 ## Den Park lesen: wozu jedes Gerät dient
 
 - **Hohe Stange**: Klimmzüge, Hängen, Beinheben. Das Herzstück des Ziehens.
@@ -36,6 +38,9 @@ Eine ausgewogene Park-Einheit folgt immer derselben Logik: Aufwärmen, Ziehen, D
 
 ::: moves pullup, dip, australian-row, squat
 :::
+
+
+![Illustration der Übung Dips am Parallelbarren — street workout park trainieren](/assets/media/dip-peak.webp)
 
 ## Im Park Fortschritte machen, Woche für Woche
 
