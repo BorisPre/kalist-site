@@ -6,7 +6,7 @@ keyword: échauffement calisthenics
 tags: [échauffement, poignets, épaules, mobilité]
 image: wrist-prep
 cover: blog/echauffement-calisthenics-poignets-epaules.webp
-cover_alt: "Échauffement des poignets : mains entrelacées tendues vers l'objectif"
+cover_alt: "Échauffement des poignets : mains entrelacées tendues vers l'objectif — échauffement calisthenics"
 cover_credit: "Photo : Pexels"
 ref: post-calisthenics-warmup
 date: 2026-12-13
