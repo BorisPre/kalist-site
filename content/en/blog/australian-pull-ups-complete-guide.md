@@ -16,6 +16,8 @@ date: 2026-12-13
 
 This guide covers the equipment, technique, progressions and where the exercise fits in your week.
 
+![Australian row movement illustration — australian pull-ups](/assets/media/australian-row-peak.webp)
+
 ## Equipment for Australian pull-ups
 
 You need a low, stable support, roughly at hip height:
@@ -50,6 +52,9 @@ The exercise is shown with its animation in the library: [Australian row](/en/ex
 | Abs, glutes, lower back | Holding the inclined body alignment |
 
 Because the pull is horizontal, it complements the vertical pull-up: the two angles reinforce each other. A balanced program includes horizontal pulling and, as soon as possible, vertical pulling, as the [first pull-up guide](/en/guides/first-pull-up/) explains.
+
+
+![Scapular pull-up movement illustration — australian pull-ups](/assets/media/scapular-pullup-peak.webp)
 
 ## Adjusting the difficulty: progressions
 
