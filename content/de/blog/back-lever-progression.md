@@ -16,6 +16,8 @@ Die **Back-Lever-Progression** lehrt dich, den Körper horizontal mit dem Gesich
 
 Wenn du sauber hängen kannst und einige strikte Klimmzüge schaffst, kannst du mit den Tuck-Stufen beginnen. Hier findest du die Technik, die Reihenfolge der Progressionen und die Signale, bei denen du langsamer machen solltest.
 
+![Illustration der Übung Back Lever — back lever lernen](/assets/media/back-lever-peak.webp)
+
 ## Back Lever: die Technik der Position
 
 Du hängst an der Stange, im Ober- oder Untergriff – je nachdem, was sich für deine Schulter besser anfühlt. Das Prinzip:
@@ -58,6 +60,9 @@ Brich bei stechendem Schmerz in Schulter oder Ellbogen ab. Muskelspannung ist no
 :::
 
 Um dieses Training in eine regelmäßige Praxis einzuordnen: [Die Empfehlungen der WHO zu körperlicher Aktivität](https://www.who.int/news-room/fact-sheets/detail/physical-activity) erinnern an den Nutzen regelmäßigen Krafttrainings, und der [französische Turnverband](https://www.ffgym.fr/) stellt Disziplinen und Vereine vor, in denen du unter Anleitung trainieren kannst. Die [französische Haute Autorité de santé](https://www.has-sante.fr/jcms/c_2872647/fr/promotion-de-l-activite-physique-et-sportive) gibt außerdem Anhaltspunkte, um eine Aktivität sicher wieder aufzunehmen oder zu steigern.
+
+
+![Illustration der Übung Tuck-Back-Lever — back lever lernen](/assets/media/tuck-back-peak.webp)
 
 ## So baust du ihn in dein Training ein
 
