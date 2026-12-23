@@ -16,6 +16,8 @@ Les **anneaux de gymnastique exercices débutant** transforment une barre de tra
 
 Ce guide couvre l'installation, le réglage de la hauteur et dix exercices progressifs pour débuter. Ils prolongent le [guide première traction](/guides/premiere-traction/), la page mère du travail de tirage, et préparent à terme le [guide muscle-up](/guides/muscle-up/).
 
+![Illustration du mouvement Support aux anneaux — anneaux de gymnastique exercices débutant](/assets/media/ring-support-peak.webp)
+
 ## Installer les anneaux en sécurité
 
 - **Support** : barre de traction fixe ou de porte vérifiée, portique de parc, poutre adaptée. Le support doit supporter votre poids en mouvement, pas seulement en suspension statique. Notre guide [barre de traction de porte](/blog/barre-traction-porte-choisir-installer/) aide à vérifier la fixation.
@@ -52,6 +54,9 @@ Le [tirage aux anneaux](/exercices/#ring-row) est le point d'entrée idéal : l'
 Aux anneaux, la première compétence est la stabilité. Gardez les anneaux près du corps, tournez légèrement les paumes vers l'avant en appui, et serrez les fessiers et les abdominaux comme dans un [hollow body](/blog/hollow-body-gainage/). Si les anneaux tremblent au point de perdre la position, l'exercice est trop dur : relevez le corps, posez les pieds, ou réduisez l'amplitude.
 
 Les dips aux anneaux sont nettement plus exigeants que les dips sur barres parallèles : validez d'abord les [dips : technique, variantes et erreurs](/blog/dips-technique-variantes-erreurs/) sur support stable avant de passer aux anneaux.
+
+
+![Illustration du mouvement Dips aux anneaux — anneaux de gymnastique exercices débutant](/assets/media/ring-dip-peak.webp)
 
 ## Précautions pour les épaules
 
