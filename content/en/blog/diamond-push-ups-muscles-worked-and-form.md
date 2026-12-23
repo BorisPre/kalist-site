@@ -16,6 +16,8 @@ date: 2026-12-13
 
 Here is the full technique, the muscles actually involved, and the variations to match the exercise to your current level.
 
+![Diamond push-up movement illustration — diamond push-ups muscles worked](/assets/media/diamond-pushup-peak.webp)
+
 ## Diamond push-up form, step by step
 
 1. **Place your hands.** On the floor, thumbs and index fingers touch to draw a diamond, under your sternum rather than under your face. Fingers point forward, or slightly outward if that is more comfortable.
@@ -54,6 +56,9 @@ A possible progression, from easiest to hardest:
 - **Slow tempo**: three-second descent, short pause at the bottom, controlled press.
 
 Move from one variation to the next when you reach the top of your rep range on every set, two sessions in a row. The [beginner calisthenics program](/en/blog/beginner-calisthenics-program/) explains this rep-range logic, and the article on [calisthenics at home with no equipment](/en/blog/calisthenics-at-home-no-equipment/) shows how to fit push-ups into a complete floor session.
+
+
+![Push-up movement illustration — diamond push-ups muscles worked](/assets/media/pushup-peak.webp)
 
 ## Common mistakes
 
