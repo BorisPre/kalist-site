@@ -6,7 +6,7 @@ keyword: calistenia o musculación
 tags: [comparativa, musculación, programa, principiante]
 image: pullup
 cover: blog/calisthenics-ou-musculation-que-choisir.webp
-cover_alt: "Fila de mancuernas hexagonales alineadas en un soporte de gimnasio"
+cover_alt: "Fila de mancuernas hexagonales alineadas en un soporte de gimnasio — calistenia o musculación"
 cover_credit: "Foto: Pexels"
 ref: post-calisthenics-vs-weights
 date: 2026-12-21
