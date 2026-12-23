@@ -16,6 +16,8 @@ date: 2026-12-13
 
 Technik, Varianten und Fehler: Hier ist die komplette Anleitung, um dich zu steigern, ohne dir wehzutun.
 
+![Illustration der Übung Dips am Parallelbarren — dips ausführung](/assets/media/dip-peak.webp)
+
 ## Die Technik der Dips am Barren
 
 1. **Gehe in den Stütz.** Arme gestreckt, Schultern tief, weg von den Ohren. Spanne den Rumpf an, Beine gestreckt oder gekreuzt, ohne Schwung.
@@ -51,6 +53,9 @@ Der Bewegungsumfang ist kein Wettbewerb: Sehr tief abzusinken, Schultern vorn un
 Die [unterstützten Dips](/de/uebungen/#assisted-dip) verdienen eine Erwähnung: Mit Füßen am Boden stellst du die Hilfe kilogenau ein. Das ist oft wirksamer als ein Band, dessen Hilfe sich im Verlauf der Bewegung verändert. Reduziere die Beinhilfe Woche für Woche, bis die Füße abheben.
 
 Steigere dich, wenn du das obere Ende deines Bereichs erreichst – zum Beispiel 10 bis 12 saubere Wiederholungen – in allen Sätzen, zwei Einheiten hintereinander. Der [Calisthenics Trainingsplan für Anfänger](/de/blog/calisthenics-trainingsplan-anfaenger/) baut unterstützte Dips schon in Einheit B ein.
+
+
+![Illustration der Übung Dips mit Fußunterstützung — dips ausführung](/assets/media/assisted-dip-peak.webp)
 
 ## Die Fehler, die bremsen oder verletzen
 
