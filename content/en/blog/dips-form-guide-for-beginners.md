@@ -6,7 +6,7 @@ keyword: dips form guide for beginners
 tags: [dips, push, triceps, chest]
 image: dip
 cover: blog/dips-technique-variantes-erreurs.webp
-cover_alt: "Man doing dips on parallel bars in a park"
+cover_alt: "Man doing dips on parallel bars in a park — dips form guide for beginners"
 cover_credit: "Photo: Pexels"
 ref: post-dips-guide
 date: 2026-12-13
