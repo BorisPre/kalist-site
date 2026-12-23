@@ -6,7 +6,7 @@ keyword: how many pull-ups for a muscle-up
 tags: [muscle-up, pull-ups, bar, progression]
 image: muscle-up
 cover: blog/combien-de-tractions-pour-un-muscle-up.webp
-cover_alt: "Athlete at the top of a muscle-up, chest above the bar, against the sky"
+cover_alt: "Athlete at the top of a muscle-up, chest above the bar, against the sky — how many pull-ups for a muscle-up"
 cover_credit: "Photo: Pexels"
 ref: post-pullups-for-muscle-up
 date: 2026-12-13
