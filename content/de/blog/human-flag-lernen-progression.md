@@ -6,7 +6,7 @@ keyword: human flag lernen
 tags: [human flag, schultern, progression, street workout]
 image: human-flag
 cover: blog/drapeau-humain-progression.webp
-cover_alt: "Mann hält eine waagerechte Human Flag an einer Metallleiter in einem Park"
+cover_alt: "Mann hält eine waagerechte Human Flag an einer Metallleiter in einem Park — human flag lernen"
 cover_credit: "Foto: Daniel Kaiser, CC BY-SA 3.0, via Wikimedia Commons"
 ref: post-drapeau-humain
 date: 2026-12-16
