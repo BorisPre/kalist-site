@@ -16,6 +16,8 @@ No gym, no bar, no problem: calisthenics works very well **at home with no equip
 
 Here are 12 bodyweight exercises grouped by area, followed by a 20-minute circuit that combines them. All of them are in the KALIST library with their animation and technique cues.
 
+![Push-up movement illustration — calisthenics at home no equipment](/assets/media/pushup-peak.webp)
+
 ## Upper body: pushing
 
 ::: moves knee-pushup, pushup, pike-pushup
@@ -49,6 +51,9 @@ Here are 12 bodyweight exercises grouped by area, followed by a 20-minute circui
 10. **Side plank**: hips high, body in line.
 11. **Hollow body**: the base position of every skill, lower back pressed into the floor.
 12. **Dead bug**: opposite arm and leg extend slowly, lower back stays down.
+
+
+![Bodyweight squat movement illustration — calisthenics at home no equipment](/assets/media/squat-peak.webp)
 
 ## The 20-minute circuit
 
