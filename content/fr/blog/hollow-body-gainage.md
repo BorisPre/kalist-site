@@ -16,6 +16,8 @@ Le **hollow body** est la position de gainage fondamentale de la calisthenics : 
 
 Voici la technique, les progressions pour tous les niveaux, et les erreurs qui transforment l'exercice en simple relevé de jambes.
 
+![Illustration du mouvement Hollow body — hollow body](/assets/media/hollow-peak.webp)
+
 ## Hollow body : la technique pas à pas
 
 1. **Allongez-vous sur le dos**, bras tendus derrière la tête, jambes tendues.
@@ -54,6 +56,9 @@ Le hollow body n'est pas un exercice d'abdominaux parmi d'autres : c'est la form
 Le [dead bug](/exercices/#dead-bug) est un excellent exercice de préparation : même exigence de bas du dos plaqué, avec des mouvements alternés de bras et de jambes. Le [gainage avant](/exercices/#plank) complète le travail dans l'autre orientation.
 
 Progressez quand vous tenez le haut de la fourchette sans que le bas du dos décolle, deux séances de suite. La qualité de la position prime toujours sur la durée : 15 secondes parfaites valent mieux que 40 secondes cambrées.
+
+
+![Illustration du mouvement Dead bug — hollow body](/assets/media/dead-bug-peak.webp)
 
 ## Comment l'intégrer à vos séances
 
