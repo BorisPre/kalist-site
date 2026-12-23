@@ -16,6 +16,8 @@ Les **pompes diamant** rapprochent les mains sous la poitrine, pouces et index f
 
 Voici la technique complète, les muscles réellement sollicités, et les variantes pour adapter l'exercice à votre niveau du moment.
 
+![Illustration du mouvement Pompe diamant — pompes diamant](/assets/media/diamond-pushup-peak.webp)
+
 ## Pompes diamant : la technique pas à pas
 
 1. **Placez les mains.** Au sol, pouces et index se touchent pour dessiner un diamant, sous le sternum plutôt que sous le visage. Les doigts pointent vers l'avant, légèrement vers l'extérieur si c'est plus confortable.
@@ -54,6 +56,9 @@ Progression possible, du plus facile au plus difficile :
 - **Tempo lent** : descente en trois secondes, pause courte en bas, poussée contrôlée.
 
 Progressez d'une variante à l'autre quand vous atteignez le haut de votre fourchette de répétitions sur toutes les séries, deux séances de suite. Le [programme calisthenics débutant](/blog/programme-calisthenics-debutant/) explique cette logique de fourchettes, et l'article [calisthenics à la maison sans matériel](/blog/calisthenics-maison-sans-materiel/) montre comment placer les pompes dans une séance complète au sol.
+
+
+![Illustration du mouvement Pompe classique — pompes diamant](/assets/media/pushup-peak.webp)
 
 ## Les erreurs fréquentes
 
