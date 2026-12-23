@@ -16,6 +16,8 @@ La **progresión del back lever** enseña a mantener el cuerpo horizontal, boca 
 
 Si aguantas un cuelgue limpio y algunas dominadas estrictas, puedes empezar por las etapas agrupadas. Aquí están la técnica, el orden de las progresiones y las señales que deben hacerte frenar.
 
+![Ilustración del movimiento Back lever — progresión back lever](/assets/media/back-lever-peak.webp)
+
 ## Back lever: la técnica de la posición
 
 Colgado de la barra, con agarre en pronación o en supinación según tu comodidad de hombro, el principio es el siguiente:
@@ -58,6 +60,9 @@ Para si aparece un dolor agudo en el hombro o el codo. Una tensión muscular es 
 :::
 
 Para situar este trabajo dentro de una práctica global, [las recomendaciones de actividad física de la OMS](https://www.who.int/news-room/fact-sheets/detail/physical-activity) recuerdan el interés del fortalecimiento muscular regular, y la [Federación Francesa de Gimnasia](https://www.ffgym.fr/) presenta las disciplinas y los clubes donde practicar con supervisión. La [Alta Autoridad de Salud francesa](https://www.has-sante.fr/jcms/c_2872647/fr/promotion-de-l-activite-physique-et-sportive) también da referencias para retomar o intensificar una actividad con seguridad.
+
+
+![Ilustración del movimiento Back lever en tuck — progresión back lever](/assets/media/tuck-back-peak.webp)
 
 ## Cómo integrarlo en tus sesiones
 
