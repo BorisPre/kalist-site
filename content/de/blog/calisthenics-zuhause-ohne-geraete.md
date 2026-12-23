@@ -6,7 +6,7 @@ keyword: calisthenics zu hause ohne geräte
 tags: [training zu hause, ohne geräte, anfänger, zirkeltraining]
 image: pushup
 cover: blog/calisthenics-maison-sans-materiel.webp
-cover_alt: "Frau macht Liegestütze mit erhöhten Händen auf einem Sofa zu Hause, ohne Geräte"
+cover_alt: "Frau macht Liegestütze mit erhöhten Händen auf einem Sofa zu Hause, ohne Geräte — calisthenics zu hause ohne geräte"
 cover_credit: "Photo: Pexels"
 ref: post-home
 date: 2026-11-21
