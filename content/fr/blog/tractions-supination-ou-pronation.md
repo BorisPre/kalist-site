@@ -6,7 +6,7 @@ keyword: tractions supination pronation
 tags: [tractions, chin-up, pull-up, technique]
 image: pullup
 cover: blog/tractions-supination-ou-pronation.webp
-cover_alt: "Traction en prise pronation vue de dos, mains écartées sur la barre"
+cover_alt: "Traction en prise pronation vue de dos, mains écartées sur la barre — tractions supination pronation"
 cover_credit: "Photo : Pexels"
 ref: post-chinup-vs-pullup
 date: 2026-12-21
