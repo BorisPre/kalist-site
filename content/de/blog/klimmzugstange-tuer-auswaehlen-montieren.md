@@ -6,7 +6,7 @@ keyword: klimmzugstange tür
 tags: [equipment, klimmzüge, zu hause, anfänger]
 image: pullup
 cover: blog/barre-traction-porte-choisir-installer.webp
-cover_alt: "Klimmzugstange in einem Türrahmen montiert, Ringe im Hintergrund aufgehängt"
+cover_alt: "Klimmzugstange in einem Türrahmen montiert, Ringe im Hintergrund aufgehängt — klimmzugstange tür"
 cover_credit: "Foto: Buidhe, CC BY-SA 4.0, via Wikimedia Commons"
 ref: post-barre-traction-porte
 date: 2026-12-16
