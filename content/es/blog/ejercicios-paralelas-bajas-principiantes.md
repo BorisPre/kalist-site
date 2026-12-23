@@ -6,7 +6,7 @@ keyword: ejercicios con paralelas bajas para principiantes
 tags: [paralelas bajas, material, L-sit, principiantes]
 image: lsit
 cover: blog/parallettes-exercices-debutant.webp
-cover_alt: "Hombre con pantalón corto rojo aguantando un L-sit sobre paralelas bajas cromadas en un gimnasio"
+cover_alt: "Hombre con pantalón corto rojo aguantando un L-sit sobre paralelas bajas cromadas en un gimnasio — ejercicios con paralelas bajas para principiantes"
 cover_credit: "Foto: Pexels"
 ref: post-parallettes
 date: 2026-12-16
