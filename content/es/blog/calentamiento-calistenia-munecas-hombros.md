@@ -6,7 +6,7 @@ keyword: calentamiento de calistenia
 tags: [calentamiento, muñecas, hombros, movilidad]
 image: wrist-prep
 cover: blog/echauffement-calisthenics-poignets-epaules.webp
-cover_alt: "Calentamiento de muñecas: manos entrelazadas extendidas hacia la cámara"
+cover_alt: "Calentamiento de muñecas: manos entrelazadas extendidas hacia la cámara — calentamiento de calistenia"
 cover_credit: "Foto: Pexels"
 ref: post-calisthenics-warmup
 date: 2026-12-13
