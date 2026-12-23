@@ -6,7 +6,7 @@ keyword: australian rows
 tags: [ziehen, rücken, anfänger, niedrige stange]
 image: australian-row
 cover: blog/tractions-australiennes-guide-complet.webp
-cover_alt: "Australian Row unter einer niedrigen Stange in einem Park"
+cover_alt: "Australian Row unter einer niedrigen Stange in einem Park — australian rows"
 cover_credit: "Foto: Pexels"
 ref: post-australian-pullups
 date: 2026-12-13
