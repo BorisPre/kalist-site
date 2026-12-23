@@ -6,7 +6,7 @@ keyword: calisthenics for women beginners
 tags: [beginner, women, program, bodyweight]
 image: incline-pushup
 cover: blog/calisthenics-femmes-programme-debutant.webp
-cover_alt: "Woman in orange leggings doing an incline push-up on a low park bar"
+cover_alt: "Woman in orange leggings doing an incline push-up on a low park bar — calisthenics for women beginners"
 cover_credit: "Photo: Pexels"
 ref: post-calisthenics-femmes
 date: 2026-12-16
