@@ -6,7 +6,7 @@ keyword: parque street workout entrenamiento
 tags: [street workout, parque, dominadas, fondos]
 image: pullup
 cover: blog/parc-street-workout-comment-sentrainer.webp
-cover_alt: "Dominada en la barra de un parque de street workout al atardecer"
+cover_alt: "Dominada en la barra de un parque de street workout al atardecer — parque street workout entrenamiento"
 cover_credit: "Foto: Pexels"
 ref: post-street-workout-park
 date: 2026-12-21
