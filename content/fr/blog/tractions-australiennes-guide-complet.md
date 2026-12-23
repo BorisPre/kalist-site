@@ -6,7 +6,7 @@ keyword: tractions australiennes
 tags: [tirage, dos, débutant, barre basse]
 image: australian-row
 cover: blog/tractions-australiennes-guide-complet.webp
-cover_alt: "Traction australienne sous une barre basse dans un parc"
+cover_alt: "Traction australienne sous une barre basse dans un parc — tractions australiennes"
 cover_credit: "Photo : Pexels"
 ref: post-australian-pullups
 date: 2026-12-13
