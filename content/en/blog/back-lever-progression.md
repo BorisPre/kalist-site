@@ -16,6 +16,8 @@ The **back lever progression** teaches you to hold your body horizontal, facing 
 
 If you can hold a clean hang and do a few strict pull-ups, you can start with the tucked steps. Here is the technique, the order of progressions and the signals that should make you slow down.
 
+![Back lever movement illustration — back lever progression](/assets/media/back-lever-peak.webp)
+
 ## Back lever: technique of the position
 
 Hanging from the bar, overhand or underhand grip depending on your shoulder comfort, the principle is as follows:
@@ -58,6 +60,9 @@ Stop if you feel sharp shoulder or elbow pain. Muscle tension is normal; joint p
 :::
 
 To place this work inside a broader practice, the [WHO physical activity recommendations](https://www.who.int/news-room/fact-sheets/detail/physical-activity) underline the value of regular muscle strengthening, and the [French Gymnastics Federation](https://www.ffgym.fr/) presents the disciplines and clubs where you can practise with supervision. The [French National Authority for Health](https://www.has-sante.fr/jcms/c_2872647/fr/promotion-de-l-activite-physique-et-sportive) also gives benchmarks for resuming or intensifying activity safely.
+
+
+![Tuck back lever movement illustration — back lever progression](/assets/media/tuck-back-peak.webp)
 
 ## How to fit it into your sessions
 
