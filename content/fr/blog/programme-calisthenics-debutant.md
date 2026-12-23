@@ -16,6 +16,8 @@ Vous voulez vous lancer en calisthenics mais vous ne savez pas par où commencer
 
 Il reprend les principes des programmes débutants de KALIST : peu d’exercices, une technique propre, et une cible qui augmente seulement quand vous êtes prêt.
 
+![Illustration du mouvement Tirage australien — programme calisthenics débutant](/assets/media/australian-row-peak.webp)
+
 ## Les principes du programme
 
 - **Tout le corps à chaque séance.** Poussée, tirage, jambes et gainage : en débutant, solliciter chaque groupe deux à trois fois par semaine donne les meilleurs résultats.
@@ -43,6 +45,9 @@ Cercles de bras, rotations de poignets, 10 squats lents, 10 pompes inclinées fa
 | Squat au poids du corps | 3 × 12 à 15 | 60 s |
 | Gainage avant | 3 × 20 à 30 s | 45 s |
 | Hollow body | 2 × 15 à 20 s | 45 s |
+
+
+![Illustration du mouvement Pompe classique — programme calisthenics débutant](/assets/media/pushup-peak.webp)
 
 ## Séance B
 
