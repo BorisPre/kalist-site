@@ -16,6 +16,8 @@ Las **variantes de flexiones** forman una escalera: cada peldaño aumenta la car
 
 Aquí tienes las diez variantes que cubren casi todo el recorrido, desde la pared hasta la flexión pseudo-planche, con el nivel de cada una, lo que cambia y la prueba para subir de peldaño.
 
+![Ilustración del movimiento Flexión de brazos — progresión de flexiones](/assets/media/pushup-peak.webp)
+
 ## La técnica común a todas las variantes
 
 Estés en el peldaño que estés, cuatro puntos no cambian:
@@ -56,6 +58,9 @@ La flexión clásica es tu patrón de medida. La variante abierta desplaza parte
 ### Peldaños 7 a 10: cargar sin material
 
 Con los pies elevados, la flexión declinada carga más la parte alta del pectoral y los hombros. La flexión en pica vuelve el empuje vertical: es un paso hacia el pino, detallado en la [guía de progresión al handstand](/es/guias/progresion-handstand/). La flexión arquero prepara el trabajo a un brazo. La flexión pseudo-planche, con las manos retrasadas y los codos bloqueados arriba, abre el camino de la [guía de progresión a la planche](/es/guias/progresion-planche/): retrasa las manos centímetro a centímetro, nunca a costa de la alineación.
+
+
+![Ilustración del movimiento Flexión diamante — progresión de flexiones](/assets/media/diamond-pushup-peak.webp)
 
 ## Cómo organizar tu progresión
 
