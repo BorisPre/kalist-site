@@ -14,6 +14,8 @@ date: 2026-12-21
 
 **Calisthenics vs weight training**: both build the same muscles, with opposite tools. Weights add external load, adjustable kilo by kilo; calisthenics plays with the levers of your own body. The right choice is therefore not about superiority — it is about fit: your budget, your time constraints, and above all what you will still enjoy doing in six months.
 
+![Pull-up movement illustration — calisthenics vs weight training](/assets/media/pullup-peak.webp)
+
 ## What both practices share
 
 Either way, muscle answers the same law: enough tension, repeated, increasing over time, then rest and food that keep up. Push-ups, pull-ups and [dips](/en/blog/dips-form-guide-for-beginners/) work chest, back, arms and shoulders just as dumbbell exercises do. A consistent bodyweight trainee and a consistent gym trainee both build strength and size; what differs is the path, not the destination.
@@ -36,6 +38,9 @@ In exchange: progression means learning variations, and loading the legs very he
 
 ::: moves pullup, pushup, dip, squat
 :::
+
+
+![Parallel bar dip movement illustration — calisthenics vs weight training](/assets/media/dip-peak.webp)
 
 ## Muscle gain: what actually matters
 
