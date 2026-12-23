@@ -16,6 +16,8 @@ Commencer la **calisthenics après 40 ans** est tout à fait réaliste, à condi
 
 Voici par où commencer concrètement, semaine après semaine, sans brûler les étapes qui protègent vos articulations.
 
+![Illustration du mouvement Tirage australien — calisthenics après 40 ans](/assets/media/australian-row-peak.webp)
+
 ## Calisthenics après 40 ans : ce qui change, ce qui ne change pas
 
 Ce qui ne change pas : le principe de progression. Un muscle et un tendon répondent toujours à une charge légèrement supérieure à celle qu'ils connaissent, suivie de récupération. La force, l'équilibre et la mobilité restent entraînables.
@@ -46,6 +48,9 @@ Le [tirage australien](/exercices/#australian-row) est particulièrement adapté
 - **Une à deux répétitions en réserve** sur la plupart des séries. L'échec musculaire n'est pas nécessaire pour progresser, et il coûte cher en récupération.
 
 Les jours sans séance, marchez, mobilisez vos articulations, travaillez l'équilibre en douceur. La régularité tranquille bat les semaines héroïques suivies d'un arrêt.
+
+
+![Illustration du mouvement Squat au poids du corps — calisthenics après 40 ans](/assets/media/squat-peak.webp)
 
 ## Protéger les articulations qui comptent
 
