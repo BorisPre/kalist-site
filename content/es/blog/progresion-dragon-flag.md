@@ -16,6 +16,8 @@ La **progresión del dragon flag** enseña a mantener el cuerpo extendido e incl
 
 Si ya aguantas un [hollow body](/es/blog/hollow-body-posicion-hueca/) limpio y algunas elevaciones de piernas controladas, tienes los requisitos para empezar. Aquí están las etapas, en orden, y los errores que arquean la zona lumbar.
 
+![Ilustración del movimiento Dragon flag — progresión dragon flag](/assets/media/dragon-flag-peak.webp)
+
 ## Dragon flag: la técnica de la posición
 
 Tumbado en un banco o en el suelo, agarra un apoyo estable detrás de tu cabeza: el borde del banco, una barra baja o un mueble pesado que no se mueva. El principio:
@@ -52,6 +54,9 @@ Progresa cuando la versión actual salga limpia dos sesiones seguidas. Una bajad
 - **Compresión sentada**: piernas extendidas en el suelo, despega los talones sin redondear la espalda.
 
 Estas preparaciones también sirven para los demás ejercicios de palanca: el [back lever](/es/blog/progresion-back-lever/) y la [guía del front lever](/es/guias/progresion-front-lever/) se apoyan en el mismo bloqueo del tronco, en orientaciones distintas.
+
+
+![Ilustración del movimiento Dragon flag negativo — progresión dragon flag](/assets/media/dragon-negative-peak.webp)
 
 ## Cómo integrarlo en tus sesiones
 
