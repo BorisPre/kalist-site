@@ -16,6 +16,8 @@ Starting **calisthenics over 40** is entirely realistic, provided you adjust the
 
 Here is where to start in concrete terms, week after week, without skipping the steps that protect your joints.
 
+![Australian row movement illustration — calisthenics over 40](/assets/media/australian-row-peak.webp)
+
 ## Calisthenics over 40: what changes, what does not
 
 What does not change: the progression principle. A muscle and a tendon still respond to a load slightly greater than the one they know, followed by recovery. Strength, balance and mobility remain trainable.
@@ -46,6 +48,9 @@ The [Australian row](/en/exercises/#australian-row) is particularly well suited:
 - **One or two reps in reserve** on most sets. Muscular failure is not required to progress, and it is expensive in recovery.
 
 On non-training days, walk, mobilise your joints, work on balance gently. Quiet consistency beats heroic weeks followed by a stop.
+
+
+![Bodyweight squat movement illustration — calisthenics over 40](/assets/media/squat-peak.webp)
 
 ## Protecting the joints that matter
 
