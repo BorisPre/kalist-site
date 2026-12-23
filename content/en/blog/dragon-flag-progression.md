@@ -6,7 +6,7 @@ keyword: dragon flag progression
 tags: [dragon flag, core, abs, progression]
 image: dragon-flag
 cover: blog/dragon-flag-progression.webp
-cover_alt: "Man supported on parallel bars, straight legs raised in front of him in a park"
+cover_alt: "Man supported on parallel bars, straight legs raised in front of him in a park — dragon flag progression"
 cover_credit: "Photo: Pexels"
 ref: post-dragon-flag
 date: 2026-12-16
