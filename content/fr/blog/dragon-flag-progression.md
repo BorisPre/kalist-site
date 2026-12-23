@@ -6,7 +6,7 @@ keyword: dragon flag progression
 tags: [dragon flag, gainage, abdominaux, progression]
 image: dragon-flag
 cover: blog/dragon-flag-progression.webp
-cover_alt: "Homme en appui sur des barres parallèles, jambes tendues relevées devant lui dans un parc"
+cover_alt: "Homme en appui sur des barres parallèles, jambes tendues relevées devant lui dans un parc — dragon flag progression"
 cover_credit: "Photo : Pexels"
 ref: post-dragon-flag
 date: 2026-12-16
