@@ -6,7 +6,7 @@ keyword: pompes diamant
 tags: [pompes, triceps, poussée, technique]
 image: diamond-pushup
 cover: blog/pompes-diamant-technique-muscles.webp
-cover_alt: "Pompe au sol vue de dessus, mains rapprochées sous la poitrine"
+cover_alt: "Pompe au sol vue de dessus, mains rapprochées sous la poitrine — pompes diamant"
 cover_credit: "Photo : Pexels"
 ref: post-diamond-pushups
 date: 2026-12-13
