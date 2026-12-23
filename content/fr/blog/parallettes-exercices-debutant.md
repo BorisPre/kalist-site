@@ -16,6 +16,8 @@ Les **parallettes exercices débutant** ouvrent un champ d'entraînement que le 
 
 Ce guide explique à quoi servent les parallettes, comment choisir leur hauteur, et les premiers exercices à y pratiquer. C'est le matériel de référence du [guide L-sit](/guides/l-sit/), la page mère de cette progression.
 
+![Illustration du mouvement L-sit — parallettes exercices débutant](/assets/media/lsit-peak.webp)
+
 ## Pourquoi utiliser des parallettes
 
 - **Poignets en position neutre** : la prise sur barre garde le poignet aligné, là où les pompes au sol le plient à angle droit. Beaucoup de pratiquants trouvent les appuis plus confortables.
@@ -55,6 +57,9 @@ Sur parallettes moyennes ou hautes, pieds au sol ou sur un support, descendez en
 
 ::: moves tuck-lsit, lsit, dip
 :::
+
+
+![Illustration du mouvement L-sit groupé — parallettes exercices débutant](/assets/media/tuck-lsit-peak.webp)
 
 ## Précautions pour les poignets et les épaules
 
