@@ -6,7 +6,7 @@ keyword: calisthenics trainingsplan anfänger
 tags: [trainingsplan, anfänger, körpergewicht, ganzkörper]
 image: australian-row
 cover: blog/programme-calisthenics-debutant.webp
-cover_alt: "Anfänger wird bei einer Kniebeuge in einem Calisthenics-Park im Freien angeleitet"
+cover_alt: "Anfänger wird bei einer Kniebeuge in einem Calisthenics-Park im Freien angeleitet — calisthenics trainingsplan anfänger"
 cover_credit: "Photo: Pexels"
 ref: post-beginner-program
 date: 2026-11-22
