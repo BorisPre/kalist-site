@@ -39,7 +39,7 @@ date: 2026-12-01
 
 - `image` : l’identifiant d’un mouvement (liste dans `data/movements.json`, champ `id`). Son illustration animée sert de visuel dans le corps de l’article et de repli si l’article n’a pas de photo de couverture.
 - `cover` (recommandé pour le blog) : photo de couverture 16/9, chemin relatif à `assets/img/` (convention : `blog/<slug>.webp`, 1600 × 900, WebP, moins de 250 Ko). Elle remplace l’illustration sur les cartes du blog, en haut de l’article et dans l’image de partage (`npm run og`). Les illustrations de mouvements restent dans le corps de l’article.
-- `cover_alt` : texte alternatif de la couverture, obligatoire dès que `cover` est présent (le build échoue sinon) — décrivez la photo, dans la langue de l’article.
+- `cover_alt` : texte alternatif de la couverture, obligatoire dès que `cover` est présent (le build échoue sinon) — décrivez la photo, dans la langue de l’article, et terminez par le mot-clé principal (champ `keyword`) après un tiret cadratin : c’est le texte lu par Google pour l’image de la page.
 - `cover_credit` : mention affichée en petit sous la photo (ex. « Photo : Pexels »). Obligatoire si la licence l’exige (CC BY, CC BY-SA…).
 - **Licences des photos** : uniquement des images libres pour un usage commercial (Pexels, CC0, CC BY, CC BY-SA…). Chaque photo ajoutée doit être inscrite dans `credits-images.md` à la racine du dépôt (source, lien, licence) ; le build le copie dans `docs/credits-images.md`. Les personnes photographiées ne sont ni des clients KALIST ni des ambassadeurs : ne jamais les présenter comme tels.
 - `ref` : le même identifiant dans toutes les versions (fr/en/es/de). C’est ce qui relie les traductions pour Google (hreflang).
