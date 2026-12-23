@@ -6,7 +6,7 @@ keyword: calisthenics après 40 ans
 tags: [débutant, plus de 40 ans, santé, progression]
 image: australian-row
 cover: blog/calisthenics-apres-40-ans.webp
-cover_alt: "Homme à la barbe grise en traction sur une barre de parc de street workout"
+cover_alt: "Homme à la barbe grise en traction sur une barre de parc de street workout — calisthenics après 40 ans"
 cover_credit: "Photo : Pexels"
 ref: post-calisthenics-over-40
 date: 2026-12-13
