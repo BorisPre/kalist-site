@@ -16,6 +16,8 @@ Vous vous demandez **combien de tractions pour faire un muscle-up** il faut réu
 
 Cet article vous aide à interpréter ce repère, à tester votre niveau sans vous jeter sur la barre, et à savoir quoi travailler si les tractions sont déjà là mais que le muscle-up ne passe toujours pas.
 
+![Illustration du mouvement Muscle-up strict — combien de tractions pour faire un muscle-up](/assets/media/muscle-up-peak.webp)
+
 ## Combien de tractions pour faire un muscle-up : le repère
 
 Le muscle-up enchaîne trois phases : une traction puissante, un passage du buste au-dessus de la barre, puis une poussée comparable à un dip. Si votre traction s'arrête dès que le menton dépasse la barre, la deuxième phase devient très difficile. Vous avez donc besoin d'une marge de force, pas seulement d'une répétition maximale.
@@ -53,6 +55,9 @@ La transition est un geste technique : les mains tournent, les coudes passent de
 3. **Test de suspension active.** Restez suspendu en engageant les omoplates vers le bas, sans plier les coudes. Cette position prépare le départ du tirage et protège un geste propre.
 
 Si un test échoue, ce n'est pas un verdict : c'est une information. Travaillez le maillon faible pendant quelques semaines, puis retestez dans les mêmes conditions.
+
+
+![Illustration du mouvement Traction explosive — combien de tractions pour faire un muscle-up](/assets/media/explosive-pullup-peak.webp)
 
 ## Comment organiser vos séances
 
