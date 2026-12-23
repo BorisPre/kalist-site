@@ -6,7 +6,7 @@ keyword: squat bulgare poids du corps
 tags: [jambes, squat, technique, unilatéral]
 image: bulgarian-split
 cover: blog/squat-bulgare-poids-du-corps-technique.webp
-cover_alt: "Squat bulgare au poids du corps, pied arrière surélevé sur un banc"
+cover_alt: "Squat bulgare au poids du corps, pied arrière surélevé sur un banc — squat bulgare poids du corps"
 cover_credit: "Photo : Pexels"
 ref: post-bulgarian-split-squat
 date: 2026-12-21
