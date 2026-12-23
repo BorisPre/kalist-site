@@ -16,6 +16,8 @@ date: 2026-12-13
 
 Este artículo te ayuda a interpretar esa referencia, a probar tu nivel sin lanzarte a la barra y a saber qué trabajar si las dominadas ya están ahí pero el muscle-up sigue sin salir.
 
+![Ilustración del movimiento Muscle-up estricto — cuántas dominadas para hacer un muscle-up](/assets/media/muscle-up-peak.webp)
+
 ## Cuántas dominadas para un muscle-up: la referencia
 
 El muscle-up encadena tres fases: una dominada potente, el paso del torso por encima de la barra y un empuje comparable a un fondo. Si tu dominada se detiene en cuanto la barbilla supera la barra, la segunda fase se vuelve muy difícil. Necesitas, por tanto, un margen de fuerza, no solo una repetición máxima.
@@ -53,6 +55,9 @@ La transición es un gesto técnico: las manos giran, los codos pasan hacia atr�
 3. **Prueba de cuelgue activo.** Mantente colgado llevando los omóplatos hacia abajo, sin doblar los codos. Esta posición prepara el inicio del tirón y protege un gesto limpio.
 
 Si una prueba falla, no es un veredicto: es información. Trabaja el eslabón débil durante algunas semanas y vuelve a probar en las mismas condiciones.
+
+
+![Ilustración del movimiento Dominada explosiva — cuántas dominadas para hacer un muscle-up](/assets/media/explosive-pullup-peak.webp)
 
 ## Cómo organizar tus sesiones
 
