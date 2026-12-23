@@ -6,7 +6,7 @@ keyword: barre de traction de porte
 tags: [matériel, traction, maison, débutant]
 image: pullup
 cover: blog/barre-traction-porte-choisir-installer.webp
-cover_alt: "Barre de traction installée dans un encadrement de porte, anneaux suspendus en arrière-plan"
+cover_alt: "Barre de traction installée dans un encadrement de porte, anneaux suspendus en arrière-plan — barre de traction de porte"
 cover_credit: "Photo : Buidhe, CC BY-SA 4.0, via Wikimedia Commons"
 ref: post-barre-traction-porte
 date: 2026-12-16
