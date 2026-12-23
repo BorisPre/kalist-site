@@ -6,7 +6,7 @@ keyword: hollow body calistenia
 tags: [core, abdominales, hollow, técnica]
 image: hollow
 cover: blog/hollow-body-gainage.webp
-cover_alt: "Plancha sobre los antebrazos, cuerpo alineado, mirada hacia la cámara"
+cover_alt: "Plancha sobre los antebrazos, cuerpo alineado, mirada hacia la cámara — hollow body calistenia"
 cover_credit: "Foto: Pexels"
 ref: post-hollow-body
 date: 2026-12-13
