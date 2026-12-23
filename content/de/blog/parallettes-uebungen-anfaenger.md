@@ -6,7 +6,7 @@ keyword: parallettes übungen
 tags: [parallettes, equipment, l-sit, anfänger]
 image: lsit
 cover: blog/parallettes-exercices-debutant.webp
-cover_alt: "Mann in roter Hose hält einen L-Sit auf verchromten Parallettes in einer Halle"
+cover_alt: "Mann in roter Hose hält einen L-Sit auf verchromten Parallettes in einer Halle — parallettes übungen"
 cover_credit: "Foto: Pexels"
 ref: post-parallettes
 date: 2026-12-16
