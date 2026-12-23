@@ -14,6 +14,8 @@ date: 2026-11-20
 
 **Street Workout** oder **Calisthenics**? Beide Begriffe tauchen beim Körpergewichtstraining ständig auf, mal als Synonyme, mal als zwei verschiedene Dinge. Hier erfährst du, was sie gemeinsam haben, was sie unterscheidet und wie du deinen Einstieg wählst.
 
+![Illustration der Übung Strikter Muscle-up — street workout oder calisthenics](/assets/media/muscle-up-peak.webp)
+
 ## Calisthenics: Training mit dem eigenen Körpergewicht
 
 Das Wort **Calisthenics** kommt aus dem Griechischen: *kállos*, Schönheit, und *sthénos*, Kraft. Es bezeichnet Training, das dein eigenes Körpergewicht als Widerstand nutzt: Liegestütze, Klimmzüge, Dips, Kniebeugen und Rumpfarbeit, dann fortgeschrittenere Fähigkeiten.
@@ -31,6 +33,9 @@ Street Workout hat eigene Disziplinen:
 - **Kraft und Ausdauer**: Wiederholungs-Challenges und manchmal Training mit Zusatzgewicht.
 
 In vielen Ländern gibt es Wettkämpfe, sowohl im Freestyle als auch in der Kraft.
+
+
+![Illustration der Übung Klimmzug — street workout oder calisthenics](/assets/media/pullup-peak.webp)
 
 ## Was ist also der Unterschied?
 
