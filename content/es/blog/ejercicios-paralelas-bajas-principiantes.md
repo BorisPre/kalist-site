@@ -16,6 +16,8 @@ Los **ejercicios con paralelas bajas para principiantes** abren un campo de entr
 
 Esta guía explica para qué sirven las paralelas bajas, cómo elegir su altura y los primeros ejercicios que practicar en ellas. Es el material de referencia de la [guía del L-sit](/es/guias/progresion-l-sit/), la página madre de esta progresión.
 
+![Ilustración del movimiento L-sit — ejercicios con paralelas bajas para principiantes](/assets/media/lsit-peak.webp)
+
 ## Por qué usar paralelas bajas
 
 - **Muñecas en posición neutra**: el agarre sobre la barra mantiene la muñeca alineada, donde las flexiones en el suelo la doblan en ángulo recto. Muchos practicantes encuentran los apoyos más cómodos.
@@ -55,6 +57,9 @@ En paralelas medias o altas, con los pies en el suelo o sobre un apoyo, baja con
 
 ::: moves tuck-lsit, lsit, dip
 :::
+
+
+![Ilustración del movimiento L-sit agrupado — ejercicios con paralelas bajas para principiantes](/assets/media/tuck-lsit-peak.webp)
 
 ## Precauciones para las muñecas y los hombros
 
