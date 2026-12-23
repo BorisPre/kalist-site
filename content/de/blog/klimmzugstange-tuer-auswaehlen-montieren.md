@@ -16,6 +16,8 @@ Eine gut gewählte **Klimmzugstange für die Tür** macht aus einem Türrahmen e
 
 Diese Anleitung vergleicht die Bauarten, die wirklich wichtigen Kriterien und die Sicherheitsprüfungen vor deinem ersten Hängen. Es ist das Standard-Equipment, um die Anleitung zum [ersten Klimmzug](/de/anleitungen/erster-klimmzug/) zu Hause zu verfolgen.
 
+![Illustration der Übung Klimmzug — klimmzugstange tür](/assets/media/pullup-peak.webp)
+
 ## Die drei Arten von Tür-Klimmzugstangen
 
 | Bauart | Prinzip | Stärken | Grenzen |
@@ -47,6 +49,9 @@ Wähle nicht nur nach dem Preis: Eine Stange, die sich biegt oder deren Polster 
 ::: note
 Hänge dich niemals an eine Stange, deren Befestigung dir zweifelhaft erscheint. Bei Knacken, Rutschen oder Verformung des Rahmens brich sofort ab und überdenke Montage oder Modellwahl.
 :::
+
+
+![Illustration der Übung Passives Hängen — klimmzugstange tür](/assets/media/dead-hang-peak.webp)
 
 ## Die ersten Übungen an deiner Stange
 
