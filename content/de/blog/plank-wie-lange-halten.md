@@ -14,6 +14,8 @@ date: 2026-12-21
 
 **Wie lange sollte man die Plank halten?** Kürzer, als Sie denken – aber besser. Eine nützliche Plank misst sich an der Qualität der Ausrichtung, nicht an der Uhr: Sobald das Becken absinkt oder der untere Rücken ins Hohlkreuz fällt, ist der Satz vorbei, selbst bei zwanzig Sekunden. Hier sind realistische Richtwerte nach Niveau, die Technik, die jede Sekunde lohnend macht, und der Weg über die Minute hinaus, ohne die Übung zum Langeweile-Test werden zu lassen.
 
+![Illustration der Übung Unterarmstütz — plank wie lange halten](/assets/media/plank-peak.webp)
+
 ## Richtwerte nach Niveau
 
 - **Anfänger**: 3 bis 4 Sätze zu 15 bis 30 sauberen Sekunden schlagen ein einzelnes, verfallenes Ein-Minuten-Halten.
@@ -33,6 +35,9 @@ Die Plank ist das Tor zum Rumpftraining; der [Hollow Body](/de/blog/hollow-body-
 
 ::: moves plank, side-plank, hollow, dead-bug
 :::
+
+
+![Illustration der Übung Hollow Body Hold — plank wie lange halten](/assets/media/hollow-peak.webp)
 
 ## Fortschritt: schwerer statt länger
 
