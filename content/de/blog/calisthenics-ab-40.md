@@ -16,6 +16,8 @@ Mit **Calisthenics ab 40** anzufangen ist absolut realistisch, wenn du den Rhyth
 
 Hier erfährst du konkret, wo du anfängst, Woche für Woche, ohne die Stufen zu überspringen, die deine Gelenke schützen.
 
+![Illustration der Übung Australisches Rudern — calisthenics ab 40](/assets/media/australian-row-peak.webp)
+
 ## Calisthenics ab 40: Was sich ändert, was gleich bleibt
 
 Was gleich bleibt: das Prinzip der Progression. Ein Muskel und eine Sehne reagieren immer auf eine leicht höhere Belastung als gewohnt, gefolgt von Erholung. Kraft, Gleichgewicht und Beweglichkeit bleiben trainierbar.
@@ -46,6 +48,9 @@ Die [Australian Rows](/de/uebungen/#australian-row) eignen sich besonders: Die N
 - **Eine bis zwei Wiederholungen in Reserve** bei den meisten Sätzen. Muskelversagen ist für Fortschritte nicht nötig, und es kostet viel Erholung.
 
 An Tagen ohne Einheit: Gehe spazieren, mobilisiere deine Gelenke, übe sanft Gleichgewicht. Ruhige Regelmäßigkeit schlägt heroische Wochen, gefolgt von einer Pause.
+
+
+![Illustration der Übung Kniebeuge mit Körpergewicht — calisthenics ab 40](/assets/media/squat-peak.webp)
 
 ## Die Gelenke schützen, auf die es ankommt
 
