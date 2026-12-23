@@ -6,7 +6,7 @@ keyword: street workout calisthenics différence
 tags: [street workout, calisthenics, définition, débutant]
 image: muscle-up
 cover: blog/street-workout-ou-calisthenics.webp
-cover_alt: "Athlète en drapeau humain sur une structure de street workout"
+cover_alt: "Athlète en drapeau humain sur une structure de street workout — street workout calisthenics différence"
 cover_credit: "Photo : Pexels"
 ref: post-street-workout
 date: 2026-11-20
