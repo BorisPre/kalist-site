@@ -14,6 +14,8 @@ date: 2026-12-21
 
 **¿Cuánto tiempo hay que aguantar la plancha?** Menos del que crees —pero mejor—. Una plancha útil se mide por la calidad de la alineación, no por el cronómetro: en cuanto la cadera se hunde o la zona lumbar se arquea, la serie ha terminado, aunque vayas por los veinte segundos. Aquí tienes las referencias realistas por nivel, la técnica que hace rentable cada segundo y cómo progresar más allá del minuto sin convertir el ejercicio en un test de aburrimiento.
 
+![Ilustración del movimiento Plancha sobre antebrazos — plancha cuánto tiempo aguantar](/assets/media/plank-peak.webp)
+
 ## Referencias por nivel
 
 - **Principiante**: 3 o 4 series de 15 a 30 segundos limpios valen más que una sola posición de un minuto degradada.
@@ -33,6 +35,9 @@ La plancha es la puerta de entrada al trabajo de core; el [hollow body](/es/blog
 
 ::: moves plank, side-plank, hollow, dead-bug
 :::
+
+
+![Ilustración del movimiento Hollow body — plancha cuánto tiempo aguantar](/assets/media/hollow-peak.webp)
 
 ## Progresar: endurecer en lugar de alargar
 
