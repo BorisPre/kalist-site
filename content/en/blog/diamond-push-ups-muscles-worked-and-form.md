@@ -6,7 +6,7 @@ keyword: diamond push-ups muscles worked
 tags: [push-ups, triceps, push, technique]
 image: diamond-pushup
 cover: blog/pompes-diamant-technique-muscles.webp
-cover_alt: "Push-up seen from above, hands close together under the chest"
+cover_alt: "Push-up seen from above, hands close together under the chest — diamond push-ups muscles worked"
 cover_credit: "Photo: Pexels"
 ref: post-diamond-pushups
 date: 2026-12-13
