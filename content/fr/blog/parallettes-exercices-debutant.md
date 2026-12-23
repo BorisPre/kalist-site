@@ -6,7 +6,7 @@ keyword: parallettes exercices débutant
 tags: [parallettes, matériel, L-sit, débutant]
 image: lsit
 cover: blog/parallettes-exercices-debutant.webp
-cover_alt: "Homme en short rouge tenant un L-sit sur des parallettes chromées en salle"
+cover_alt: "Homme en short rouge tenant un L-sit sur des parallettes chromées en salle — parallettes exercices débutant"
 cover_credit: "Photo : Pexels"
 ref: post-parallettes
 date: 2026-12-16
