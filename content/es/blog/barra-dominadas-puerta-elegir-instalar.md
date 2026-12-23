@@ -16,6 +16,8 @@ Una **barra de dominadas de puerta** bien elegida convierte el marco de una puer
 
 Esta guía compara los tipos de barras, los criterios que realmente cuentan y las comprobaciones de seguridad antes de tu primer cuelgue. Es el material de referencia para seguir la [guía de la primera dominada](/es/guias/primera-dominada/) en casa.
 
+![Ilustración del movimiento Dominada — barra de dominadas de puerta](/assets/media/pullup-peak.webp)
+
 ## Los tres tipos de barras de dominadas de puerta
 
 | Tipo | Principio | Puntos fuertes | Límites |
@@ -47,6 +49,9 @@ Evita elegir solo por el precio: una barra que flexa o cuyas almohadillas resbal
 ::: note
 No te cuelgues nunca de una barra cuya fijación te parezca dudosa. En caso de crujido, deslizamiento o deformación del marco, para inmediatamente y revisa la instalación o el modelo elegido.
 :::
+
+
+![Ilustración del movimiento Colgarse de la barra — barra de dominadas de puerta](/assets/media/dead-hang-peak.webp)
 
 ## Los primeros ejercicios en tu barra
 
