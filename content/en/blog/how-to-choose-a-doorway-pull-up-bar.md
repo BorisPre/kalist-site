@@ -6,7 +6,7 @@ keyword: doorway pull-up bar
 tags: [equipment, pull-ups, home, beginner]
 image: pullup
 cover: blog/barre-traction-porte-choisir-installer.webp
-cover_alt: "Pull-up bar installed in a door frame, rings hanging in the background"
+cover_alt: "Pull-up bar installed in a door frame, rings hanging in the background — doorway pull-up bar"
 cover_credit: "Photo: Buidhe, CC BY-SA 4.0, via Wikimedia Commons"
 ref: post-barre-traction-porte
 date: 2026-12-16
