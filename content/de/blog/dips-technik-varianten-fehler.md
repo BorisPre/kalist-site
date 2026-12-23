@@ -6,7 +6,7 @@ keyword: dips ausführung
 tags: [dips, drücken, trizeps, brust]
 image: dip
 cover: blog/dips-technique-variantes-erreurs.webp
-cover_alt: "Mann macht Dips am Barren in einem Park"
+cover_alt: "Mann macht Dips am Barren in einem Park — dips ausführung"
 cover_credit: "Foto: Pexels"
 ref: post-dips-guide
 date: 2026-12-13
