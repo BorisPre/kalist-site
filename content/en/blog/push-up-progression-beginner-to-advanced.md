@@ -16,6 +16,8 @@ A **push-up progression** is a ladder: each rung adds load or instability, with 
 
 Here are the ten variations that cover most of the journey, from the wall to the pseudo-planche push-up, with the level each one targets, what it changes, and the test for moving up.
 
+![Push-up movement illustration — push-up progression](/assets/media/pushup-peak.webp)
+
 ## The form cues every variation shares
 
 Whichever rung you are on, four points stay the same:
@@ -56,6 +58,9 @@ The standard push-up is your yardstick. The wide variation shifts some work to t
 ### Rungs 7 to 10: adding load without equipment
 
 With feet raised, the decline push-up loads the upper chest and shoulders more. The pike push-up turns the press vertical: it is a step toward the handstand, covered in the [handstand progression guide](/en/guides/handstand-progression/). The archer push-up prepares one-arm work. The pseudo-planche push-up, hands walked back and elbows locked at the top, opens the road to the [planche progression guide](/en/guides/planche-progression/): move the hands back a centimetre at a time, never at the cost of your line.
+
+
+![Diamond push-up movement illustration — push-up progression](/assets/media/diamond-pushup-peak.webp)
 
 ## How to organise your progression
 
