@@ -85,6 +85,7 @@ function storeCta(lang,{primary=true}={}){
   if(googlePlay||appStore)return `<div class="store">${googlePlay?`<a class="btn primary" href="${esc(googlePlay)}" rel="noopener">${ICON.phone}${s.googlePlay}</a>`:''}${appStore?`<a class="btn ${googlePlay?'ghost':'primary'}" href="${esc(appStore)}" rel="noopener">${ICON.phone}${s.appStore}</a>`:''}${googlePlay&&!appStore?`<span class="soon">${s.soon}</span>`:''}</div>`;
   return `<div class="store"><a class="btn ${primary?'primary':'ghost'}" href="mailto:${config.email}?subject=${encodeURIComponent(s.notifySubject)}">${ICON.mail}${s.notify}</a><span class="soon">${s.soon}</span></div>`;
 }
+const finalCta=lang=>{const s=S(lang);return `<section class="block band cta-final"><div class="wrap"><h2>${s.finalCta.title}</h2><p class="lead">${s.finalCta.lead}</p>${storeCta(lang)}</div></section>`;};
 function headerCta(lang){
   const s=S(lang).store,{googlePlay,appStore}=config.stores,link=googlePlay||appStore;
   return link?`<a class="btn primary small" href="${esc(link)}" rel="noopener">${{fr:'Télécharger',en:'Download',es:'Descargar',de:'Laden'}[lang]}</a>`:`<a class="btn primary small" href="mailto:${config.email}?subject=${encodeURIComponent(s.notifySubject)}">${{fr:'Être prévenu',en:'Get notified',es:'Avísame',de:'Benachrichtigen'}[lang]}</a>`;
@@ -135,6 +136,9 @@ ${!page.noindex&&alternates.fr?`<link rel="alternate" hreflang="x-default" href=
 <meta property="og:url" content="${abs(page.path)}">
 <meta property="og:image" content="${image}">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(page.imageAlt??page.ogTitle??page.title)}">
+<meta name="twitter:image" content="${image}">
+<meta name="twitter:image:alt" content="${esc(page.imageAlt??page.ogTitle??page.title)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#07070c">
 ${config.googleSiteVerification?`<meta name="google-site-verification" content="${esc(config.googleSiteVerification)}">`:''}
@@ -239,7 +243,7 @@ ${c.blog.length?`<section class="block band"><div class="wrap">
 <div class="block-head"><div><h2>${s.faqTitle}</h2></div></div>
 <div class="faq">${s.faq.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
 </div></section>
-<section class="block band cta-final"><div class="wrap"><h2>${s.finalCta.title}</h2><p class="lead">${s.finalCta.lead}</p>${storeCta(lang)}</div></section>`;
+${finalCta(lang)}`;
   add({lang,path:home(lang),alternates:homeAlternates,section:'home',
     title:{fr:'KALIST — Application de calisthenics et street workout',en:'KALIST — Calisthenics app: programs, skills and camera coach',es:'KALIST — App de calistenia: programas, figuras y entrenador con cámara',de:'KALIST — Calisthenics-App: Programme, Skills und Kamera-Coach'}[lang],
     description:{fr:`Application de calisthenics : programmes au poids du corps, ${movements.length} mouvements animés, parcours de figures et coach caméra sur votre téléphone.`,en:`Calisthenics app: bodyweight programs, ${movements.length} animated movements, skill paths from first pull-up to front lever, and an on-device camera coach.`,es:`App de calistenia: programas con el peso corporal, ${movements.length} movimientos animados, rutas de figuras de la primera dominada al front lever y entrenador con cámara en el dispositivo.`,de:`Calisthenics-App: Trainingspläne mit dem eigenen Körpergewicht, ${movements.length} animierte Bewegungen, Skill-Pfade vom ersten Klimmzug zum Front Lever und Kamera-Coach auf dem Gerät.`}[lang],
@@ -299,9 +303,10 @@ ${crumbs(lang,trail)}
 <section class="block band"><div class="wrap">
 <div class="block-head"><div><h2>${kind==='guides'?s.guide.related:s.blog.related}</h2></div><a class="btn ghost" href="${url(kind==='guides'?s.paths.guides:s.paths.blog)}">${kind==='guides'?s.guidesBlock.all:s.blog.all}${ICON.arrow}</a></div>
 <div class="grid three">${related.map(g=>kind==='guides'?guideCard(g,lang):postCard(g,lang,'h3')).join('')}</div>
-</div></section>`;
+</div></section>${finalCta(lang)}`;
       add({lang,path:item.path,alternates,section,ogType:'article',
         title:`${item.seo_title||item.title} | KALIST`,ogTitle:item.title,description:item.description,
+        imageAlt:item.cover_alt??(item.keyword?`${item.title} — ${item.keyword}`:item.title),
         ld:[{'@type':kind==='guides'?'Article':'BlogPosting',headline:item.title,description:item.description,inLanguage:lang,
           datePublished:item.date,dateModified:item.updated||item.date,mainEntityOfPage:abs(item.path),image:abs(ogImage(item.path,lang)),
           author:{'@type':'Organization',name:'KALIST',url:abs('/')},publisher:{'@id':abs('/#org')},keywords:[item.keyword,...(item.tags||[])].filter(Boolean).join(', ')},
@@ -321,13 +326,13 @@ for(const lang of LANGS){
     description:{fr:'Sept progressions complètes et animées : première traction, muscle-up, front lever, planche, handstand, L-sit et pistol squat.',en:'Seven complete, animated progressions: first pull-up, muscle-up, front lever, planche, handstand, L-sit and pistol squat.',es:'Siete progresiones completas y animadas: primera dominada, muscle-up, front lever, planche, handstand, L-sit y pistol squat.',de:'Sieben vollständige, animierte Progressionen: erster Klimmzug, Muscle-up, Front Lever, Planche, Handstand, L-Sit und Pistol Squat.'}[lang],
     ld:[crumbsLd(gTrail),{'@type':'CollectionPage',name:s.guidesBlock.title,inLanguage:lang,url:abs(gp)}],
     html:`<header class="page-head"><div class="wrap">${crumbs(lang,gTrail)}<span class="eyebrow">${s.guidesBlock.eyebrow}</span><h1>${{fr:'Guides de progression calisthenics',en:'Calisthenics progression guides',es:'Guías de progresión de calistenia',de:'Calisthenics-Progressions-Anleitungen'}[lang]}</h1><p class="lead">${s.guidesBlock.lead}</p></div></header>
-<section class="block"><div class="wrap"><div class="grid four">${content[lang].guides.map(g=>guideCard(g,lang)).join('')}</div></div></section>`});
+<section class="block"><div class="wrap"><div class="grid four">${content[lang].guides.map(g=>guideCard(g,lang)).join('')}</div></div></section>${finalCta(lang)}`});
   add({lang,path:bp,alternates:Object.fromEntries(LANGS.map(l=>[l,STRINGS[l].paths.blog])),section:'blog',
     title:{fr:'Blog calisthenics et street workout | KALIST',en:'Calisthenics blog: advice and programs | KALIST',es:'Blog de calistenia y street workout | KALIST',de:'Calisthenics-Blog: Tipps und Trainingspläne | KALIST'}[lang],
     description:{fr:'Conseils de calisthenics pour débuter, s’entraîner à la maison sans matériel et progresser au poids du corps.',en:'Calisthenics advice to get started, train at home without equipment and progress with bodyweight training.',es:'Consejos de calistenia para empezar, entrenar en casa sin material y progresar con el peso corporal.',de:'Calisthenics-Tipps für den Start, Training zu Hause ohne Geräte und Fortschritt mit dem eigenen Körpergewicht.'}[lang],
     ld:[crumbsLd(bTrail),{'@type':'Blog',name:s.blog.eyebrow,inLanguage:lang,url:abs(bp),publisher:{'@id':abs('/#org')}}],
     html:`<header class="page-head"><div class="wrap">${crumbs(lang,bTrail)}<span class="eyebrow">${s.blogBlock.eyebrow}</span><h1>${s.blog.eyebrow}</h1><p class="lead">${esc({fr:'Débuter, s’entraîner à la maison, choisir ses exercices : des conseils concrets pour progresser au poids du corps.',en:'Getting started, training at home, choosing your exercises: practical advice to progress with bodyweight training.',es:'Empezar, entrenar en casa, elegir tus ejercicios: consejos prácticos para progresar con el peso corporal.',de:'Starten, zu Hause trainieren, Übungen wählen: praktische Tipps für Fortschritt mit dem eigenen Körpergewicht.'}[lang])}</p></div></header>
-<section class="block"><div class="wrap"><div class="grid">${content[lang].blog.map(p=>postCard(p,lang)).join('')}</div></div></section>`});
+<section class="block"><div class="wrap"><div class="grid">${content[lang].blog.map(p=>postCard(p,lang)).join('')}</div></div></section>${finalCta(lang)}`});
 }
 
 // ---------- Exercise library ----------
@@ -349,7 +354,7 @@ for(const lang of LANGS){
 <div role="group" aria-label="${L.level}" class="filters"><button type="button" data-filter="level" data-value="all" aria-pressed="true">${L.allLevels}</button>${levelNames.map((n,i)=>`<button type="button" data-filter="level" data-value="${i}" aria-pressed="false">${esc(n)}</button>`).join('')}</div>
 <p class="result-count" data-count data-template="{n} ${L.count}" aria-live="polite">${movements.length} ${L.count}</p>
 <div class="library" data-library>${cards}</div>
-</div></section>`});
+</div></section>${finalCta(lang)}`});
 }
 
 // ---------- One page per exercise ----------
@@ -409,7 +414,7 @@ for(const file of ['privacy','terms','support']){
   const articles=[...raw.matchAll(/<article[\s\S]*?<\/article>/g)].map((m,i)=>(i?m[0].replace(/<(\/?)h1>/g,'<$1h2 class="h1">').replace(/<h2 class="h1">/,'<h2 class="h1">'):m[0]).replace(/href="\.\/(\w+)\.html/g,(_,f)=>`href="${url('/legal/'+f+'.html')}`)).join('\n');
   const desc={privacy:'Politique de confidentialité de KALIST : données conservées sur l’appareil, caméra analysée localement, abonnements via RevenueCat.',terms:'Conditions d’utilisation et mentions légales de KALIST, application de calisthenics éditée par Boris Prempain — EI.',support:'Assistance KALIST : une question, un problème ou une idée ? Écrivez-nous à kalist.support@gmail.com, nous vous répondons.'}[file];
   add({lang:'fr',path:`/legal/${file}.html`,alternates:{fr:`/legal/${file}.html`},title,description:desc,
-    html:`<div class="wrap legal"><p class="langs"><a href="#fr">Français</a> · <a href="#en">English</a></p>${articles}</div>`});
+    html:`<div class="wrap legal"><p class="langs"><a href="#fr">Français</a> · <a href="#en">English</a></p>${articles}</div>${finalCta('fr')}`});
 }
 
 // ---------- 404 ----------
