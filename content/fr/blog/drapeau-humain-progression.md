@@ -16,6 +16,8 @@ La **drapeau humain progression** apprend à tenir le corps horizontal, de côt�
 
 Si vous tenez un appui solide, quelques dips et un gainage latéral propre, vous pouvez commencer par les maintiens d'appui. Voici la technique, l'ordre des progressions et les précautions à respecter.
 
+![Illustration du mouvement Drapeau humain — drapeau humain progression](/assets/media/human-flag-peak.webp)
+
 ## Drapeau humain : la technique de la position
 
 Sur une barre verticale ou un poteau stable, placez les mains à distance : la main du bas en prise qui pousse, la main du haut en prise qui tire. Le principe :
@@ -58,6 +60,9 @@ Arrêtez en cas de douleur vive à l'épaule, au coude ou au poignet. Les tenues
 :::
 
 Pour replacer ce travail dans une pratique régulière, [les recommandations d'activité physique de l'OMS](https://www.who.int/news-room/fact-sheets/detail/physical-activity) et [le ministère des Sports](https://www.sports.gouv.fr/) donnent des repères généraux, et la [Fédération française de gymnastique](https://www.ffgym.fr/) présente les clubs où pratiquer les disciplines gymniques encadré.
+
+
+![Illustration du mouvement Drapeau groupé — drapeau humain progression](/assets/media/flag-tuck-peak.webp)
 
 ## Comment l'intégrer à vos séances
 
