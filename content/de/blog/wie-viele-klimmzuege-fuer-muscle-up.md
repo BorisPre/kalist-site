@@ -6,7 +6,7 @@ keyword: wie viele klimmzüge für muscle up
 tags: [muscle-up, klimmzüge, stange, progression]
 image: muscle-up
 cover: blog/combien-de-tractions-pour-un-muscle-up.webp
-cover_alt: "Sportler oben in einem Muscle-Up, Oberkörper über der Stange, vor Himmel"
+cover_alt: "Sportler oben in einem Muscle-Up, Oberkörper über der Stange, vor Himmel — wie viele klimmzüge für muscle up"
 cover_credit: "Foto: Pexels"
 ref: post-pullups-for-muscle-up
 date: 2026-12-13
