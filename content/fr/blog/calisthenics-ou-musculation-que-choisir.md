@@ -14,6 +14,8 @@ date: 2026-12-21
 
 **Calisthenics ou musculation** : les deux renforcent les mêmes muscles, avec des outils opposés. La musculation ajoute de la charge externe, réglable au kilo près ; la calisthenics joue sur les leviers de votre propre corps. Le bon choix n'est donc pas une question de supériorité, mais d'adéquation : à votre budget, à vos contraintes de temps, et surtout à ce que vous aurez encore envie de faire dans six mois.
 
+![Illustration du mouvement Traction pronation — calisthenics ou musculation](/assets/media/pullup-peak.webp)
+
 ## Ce que les deux pratiques ont en commun
 
 Dans les deux cas, le muscle répond à la même loi : une tension suffisante, répétée, qui augmente avec le temps, puis du repos et une alimentation qui suit. Pompes, tractions et [dips](/blog/dips-technique-variantes-erreurs/) sollicitent pectoraux, dos, bras et épaules comme le feraient des exercices aux haltères. Un pratiquant de calisthenics régulier et un pratiquant de salle régulier construisent tous deux de la force et du volume ; ce qui les sépare, c'est le chemin, pas la destination.
@@ -36,6 +38,9 @@ En échange : la progression demande d'apprendre des variantes, et charger les j
 
 ::: moves pullup, pushup, dip, squat
 :::
+
+
+![Illustration du mouvement Dips aux barres — calisthenics ou musculation](/assets/media/dip-peak.webp)
 
 ## Prise de muscle : ce qui compte vraiment
 
