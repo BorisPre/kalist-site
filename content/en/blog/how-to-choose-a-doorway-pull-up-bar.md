@@ -6,7 +6,7 @@ keyword: doorway pull-up bar
 tags: [equipment, pull-ups, home, beginner]
 image: pullup
 cover: blog/barre-traction-porte-choisir-installer.webp
-cover_alt: "Pull-up bar installed in a door frame, rings hanging in the background"
+cover_alt: "Pull-up bar installed in a door frame, rings hanging in the background — doorway pull-up bar"
 cover_credit: "Photo: Buidhe, CC BY-SA 4.0, via Wikimedia Commons"
 ref: post-barre-traction-porte
 date: 2026-12-16
@@ -15,6 +15,8 @@ date: 2026-12-16
 A well-chosen **doorway pull-up bar** turns a door frame into a complete training station: hangs, pull-ups, leg raises, and even hanging rings. Badly chosen or badly installed, it damages the frame, slips, or stays in a cupboard because it blocks the way.
 
 This guide compares the types of bars, the criteria that really matter, and the safety checks before your first hang. It is the reference piece of equipment for following the [first pull-up guide](/en/guides/first-pull-up/) at home.
+
+![Pull-up movement illustration — doorway pull-up bar](/assets/media/pullup-peak.webp)
 
 ## The three types of doorway pull-up bars
 
@@ -47,6 +49,9 @@ Avoid choosing on price alone: a bar that flexes or whose pads slip quickly disc
 ::: note
 Never hang from a bar whose fixing seems doubtful. If you hear cracking, or see slipping or frame deformation, stop immediately and review the installation or the model chosen.
 :::
+
+
+![Dead hang movement illustration — doorway pull-up bar](/assets/media/dead-hang-peak.webp)
 
 ## Your first exercises on the bar
 

@@ -16,6 +16,8 @@ Les **dips** sont l'un des grands exercices de poussée au poids du corps : susp
 
 Technique, variantes et erreurs : voici le guide complet pour progresser sans vous faire mal.
 
+![Illustration du mouvement Dips aux barres — dips](/assets/media/dip-peak.webp)
+
 ## La technique des dips aux barres parallèles
 
 1. **Montez en appui.** Bras tendus, épaules basses, loin des oreilles. Engagez le gainage, jambes tendues ou croisées sans balancer.
@@ -51,6 +53,9 @@ L'amplitude n'est pas un concours : descendre très bas, épaules en avant et co
 Les [dips assistés](/exercices/#assisted-dip) méritent une mention : pieds au sol, vous réglez l'aide au kilo près. C'est souvent plus efficace qu'un élastique, dont l'aide varie au cours du mouvement. Réduisez l'aide des jambes semaine après semaine jusqu'à décoller les pieds.
 
 Progressez quand vous atteignez le haut de votre fourchette — par exemple 10 à 12 répétitions propres — sur toutes les séries, deux séances de suite. Le [programme calisthenics débutant](/blog/programme-calisthenics-debutant/) intègre les dips assistés dès la séance B.
+
+
+![Illustration du mouvement Dips assistés des pieds — dips](/assets/media/assisted-dip-peak.webp)
 
 ## Les erreurs qui font stagner ou qui blessent
 

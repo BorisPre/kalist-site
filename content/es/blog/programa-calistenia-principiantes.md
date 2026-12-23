@@ -6,7 +6,7 @@ keyword: programa de calistenia para principiantes
 tags: [programa, principiantes, peso corporal, cuerpo completo]
 image: australian-row
 cover: blog/programme-calisthenics-debutant.webp
-cover_alt: "Principiante guiado en una sentadilla en un parque de calistenia al aire libre"
+cover_alt: "Principiante guiado en una sentadilla en un parque de calistenia al aire libre — programa de calistenia para principiantes"
 cover_credit: "Photo: Pexels"
 ref: post-beginner-program
 date: 2026-11-22
@@ -15,6 +15,8 @@ date: 2026-11-22
 ¿Quieres empezar en calistenia pero no sabes por dónde? Este **programa de calistenia para principiantes** cabe en dos entrenamientos, A y B, alternados tres veces por semana. Entrena todo tu cuerpo, necesita muy poco material y te da referencias claras para progresar semana tras semana.
 
 Sigue los mismos principios que los programas para principiantes de KALIST: pocos ejercicios, técnica limpia y un objetivo que solo sube cuando estás listo.
+
+![Ilustración del movimiento Remo australiano — programa de calistenia para principiantes](/assets/media/australian-row-peak.webp)
 
 ## Cómo funciona el programa
 
@@ -43,6 +45,9 @@ Círculos de brazos, rotaciones de muñecas, 10 sentadillas lentas, 10 flexiones
 | Sentadillas con peso corporal | 3 × 12 a 15 | 60 s |
 | Plancha frontal | 3 × 20 a 30 s | 45 s |
 | Hollow body | 2 × 15 a 20 s | 45 s |
+
+
+![Ilustración del movimiento Flexión de brazos — programa de calistenia para principiantes](/assets/media/pushup-peak.webp)
 
 ## Entrenamiento B
 

@@ -6,7 +6,7 @@ keyword: how many pull-ups for a muscle-up
 tags: [muscle-up, pull-ups, bar, progression]
 image: muscle-up
 cover: blog/combien-de-tractions-pour-un-muscle-up.webp
-cover_alt: "Athlete at the top of a muscle-up, chest above the bar, against the sky"
+cover_alt: "Athlete at the top of a muscle-up, chest above the bar, against the sky — how many pull-ups for a muscle-up"
 cover_credit: "Photo: Pexels"
 ref: post-pullups-for-muscle-up
 date: 2026-12-13
@@ -15,6 +15,8 @@ date: 2026-12-13
 Wondering **how many pull-ups for a muscle-up** you should be able to do before attempting the skill? The short answer: for many athletes, a sensible starting benchmark is around 8 to 10 clean pull-ups, combined with solid dips. That is neither a guarantee nor an official threshold. Pull height, technique and the transition matter just as much as the rep count.
 
 This article helps you read that benchmark, test your level without throwing yourself at the bar, and work out what to train if the pull-ups are already there but the muscle-up still will not go.
+
+![Strict muscle-up movement illustration — how many pull-ups for a muscle-up](/assets/media/muscle-up-peak.webp)
 
 ## How many pull-ups for a muscle-up: the benchmark
 
@@ -53,6 +55,9 @@ The transition is a technical move: the hands rotate, the elbows travel behind y
 3. **Active hang test.** Hang while pulling your shoulder blades down, without bending the elbows. This position sets up the start of the pull and protects clean technique.
 
 If a test fails, it is not a verdict: it is information. Train the weak link for a few weeks, then retest under the same conditions.
+
+
+![Explosive pull-up movement illustration — how many pull-ups for a muscle-up](/assets/media/explosive-pullup-peak.webp)
 
 ## How to structure your sessions
 

@@ -6,7 +6,7 @@ keyword: parallettes übungen
 tags: [parallettes, equipment, l-sit, anfänger]
 image: lsit
 cover: blog/parallettes-exercices-debutant.webp
-cover_alt: "Mann in roter Hose hält einen L-Sit auf verchromten Parallettes in einer Halle"
+cover_alt: "Mann in roter Hose hält einen L-Sit auf verchromten Parallettes in einer Halle — parallettes übungen"
 cover_credit: "Foto: Pexels"
 ref: post-parallettes
 date: 2026-12-16
@@ -15,6 +15,8 @@ date: 2026-12-16
 **Parallettes-Übungen für Anfänger** öffnen ein Trainingsfeld, das der Boden allein nicht erlaubt: L-Sit, ohne die Füße zu berühren, tiefere Liegestütze, Stütz mit gestreckten Armen und später Druck-Fähigkeiten. Zwei kleine parallele Stangen, stabil und auf Handhöhe, reichen.
 
 Diese Anleitung erklärt, wofür Parallettes dienen, wie du ihre Höhe wählst und welche ersten Übungen du darauf trainierst. Es ist das Standard-Equipment der [L-Sit-Anleitung](/de/anleitungen/l-sit-progression/), der Mutterseite dieser Progression.
+
+![Illustration der Übung L-Sit — parallettes übungen](/assets/media/lsit-peak.webp)
 
 ## Warum Parallettes nutzen?
 
@@ -55,6 +57,9 @@ Auf mittleren oder hohen Parallettes, Füße am Boden oder auf einer Stütze, se
 
 ::: moves tuck-lsit, lsit, dip
 :::
+
+
+![Illustration der Übung Tuck L-Sit — parallettes übungen](/assets/media/tuck-lsit-peak.webp)
 
 ## Vorsicht bei Handgelenken und Schultern
 

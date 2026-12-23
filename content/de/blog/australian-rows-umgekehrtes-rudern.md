@@ -6,7 +6,7 @@ keyword: australian rows
 tags: [ziehen, rücken, anfänger, niedrige stange]
 image: australian-row
 cover: blog/tractions-australiennes-guide-complet.webp
-cover_alt: "Australian Row unter einer niedrigen Stange in einem Park"
+cover_alt: "Australian Row unter einer niedrigen Stange in einem Park — australian rows"
 cover_credit: "Foto: Pexels"
 ref: post-australian-pullups
 date: 2026-12-13
@@ -15,6 +15,8 @@ date: 2026-12-13
 **Australian Rows**, auch umgekehrtes Rudern oder *Inverted Rows* genannt, machst du unter einer niedrigen Stange, Körper geneigt, Füße am Boden. Es ist die zugänglichste Zugübung im Calisthenics: Die Schwierigkeit stellst du über die Neigung deines Körpers ein, ohne Band und ohne Maschine. Sie baut Rücken, Arme und Rumpfspannung auf und bereitet dich direkt auf den ersten Klimmzug vor.
 
 Diese Anleitung behandelt Equipment, Technik, Progressionen und den Platz der Übung in deiner Woche.
+
+![Illustration der Übung Australisches Rudern — australian rows](/assets/media/australian-row-peak.webp)
 
 ## Das Equipment für Australian Rows
 
@@ -50,6 +52,9 @@ Die Übung ist mit ihrer Animation in der Bibliothek beschrieben: [Australian Ro
 | Bauch, Gesäß, unterer Rücken | Halten der Ausrichtung des geneigten Körpers |
 
 Weil der Zug waagerecht ist, ergänzt er den senkrechten Klimmzug: Beide Winkel stärken sich gegenseitig. Ein ausgewogener Plan enthält waagerechtes Ziehen und, sobald möglich, senkrechtes Ziehen, wie die Anleitung zum [ersten Klimmzug](/de/anleitungen/erster-klimmzug/) erklärt.
+
+
+![Illustration der Übung Schulterblatt-Klimmzug — australian rows](/assets/media/scapular-pullup-peak.webp)
 
 ## Die Schwierigkeit einstellen: die Progressionen
 

@@ -6,13 +6,15 @@ keyword: calistenia o musculación
 tags: [comparativa, musculación, programa, principiante]
 image: pullup
 cover: blog/calisthenics-ou-musculation-que-choisir.webp
-cover_alt: "Fila de mancuernas hexagonales alineadas en un soporte de gimnasio"
+cover_alt: "Fila de mancuernas hexagonales alineadas en un soporte de gimnasio — calistenia o musculación"
 cover_credit: "Foto: Pexels"
 ref: post-calisthenics-vs-weights
 date: 2026-12-21
 ---
 
 **Calistenia o musculación**: ambas fortalecen los mismos músculos, con herramientas opuestas. La musculación añade carga externa, ajustable kilo a kilo; la calistenia juega con las palancas de tu propio cuerpo. La elección correcta no es, por tanto, una cuestión de superioridad, sino de encaje: con tu presupuesto, con tu tiempo y, sobre todo, con lo que seguirás teniendo ganas de hacer dentro de seis meses.
+
+![Ilustración del movimiento Dominada — calistenia o musculación](/assets/media/pullup-peak.webp)
 
 ## Lo que ambas prácticas comparten
 
@@ -36,6 +38,9 @@ A cambio: la progresión obliga a aprender variantes, y cargar las piernas muy f
 
 ::: moves pullup, pushup, dip, squat
 :::
+
+
+![Ilustración del movimiento Fondos en barras paralelas — calistenia o musculación](/assets/media/dip-peak.webp)
 
 ## Ganar músculo: lo que de verdad importa
 

@@ -6,13 +6,15 @@ keyword: street workout calisthenics différence
 tags: [street workout, calisthenics, définition, débutant]
 image: muscle-up
 cover: blog/street-workout-ou-calisthenics.webp
-cover_alt: "Athlète en drapeau humain sur une structure de street workout"
+cover_alt: "Athlète en drapeau humain sur une structure de street workout — street workout calisthenics différence"
 cover_credit: "Photo : Pexels"
 ref: post-street-workout
 date: 2026-11-20
 ---
 
 **Street workout** ou **calisthenics** ? Les deux termes reviennent sans cesse quand on s’intéresse à l’entraînement au poids du corps, parfois comme synonymes, parfois comme deux pratiques distinctes. Voici ce qui les rapproche, ce qui les distingue, et comment choisir sa façon de commencer.
+
+![Illustration du mouvement Muscle-up strict — street workout calisthenics différence](/assets/media/muscle-up-peak.webp)
 
 ## La calisthenics : l’entraînement au poids du corps
 
@@ -31,6 +33,9 @@ Le street workout a donné naissance à des disciplines spécifiques :
 - **la force et l’endurance**, avec des défis de répétitions et parfois du lesté.
 
 Des compétitions existent dans de nombreux pays, en freestyle comme en force.
+
+
+![Illustration du mouvement Traction pronation — street workout calisthenics différence](/assets/media/pullup-peak.webp)
 
 ## Alors, quelle différence ?
 

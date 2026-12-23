@@ -6,7 +6,7 @@ keyword: back lever progression
 tags: [back lever, tirage, épaules, progression]
 image: back-lever
 cover: blog/back-lever-progression.webp
-cover_alt: "Homme en noir et blanc tenant un back lever horizontal aux anneaux en extérieur"
+cover_alt: "Homme en noir et blanc tenant un back lever horizontal aux anneaux en extérieur — back lever progression"
 cover_credit: "Photo : Ondra7575, CC BY-SA 4.0, via Wikimedia Commons"
 ref: post-back-lever
 date: 2026-12-16
@@ -15,6 +15,8 @@ date: 2026-12-16
 La **back lever progression** apprend à tenir le corps horizontal, face vers le sol, suspendu à une barre ou à des anneaux, bras tendus derrière le dos. C'est une figure de tirage avancée qui sollicite fortement les épaules en extension : elle se construit lentement, avec des précautions que les figures de poussée ne demandent pas.
 
 Si vous tenez une suspension propre et quelques tractions strictes, vous pouvez commencer par les étapes groupées. Voici la technique, l'ordre des progressions et les signaux qui doivent vous faire ralentir.
+
+![Illustration du mouvement Back lever — back lever progression](/assets/media/back-lever-peak.webp)
 
 ## Back lever : la technique de la position
 
@@ -58,6 +60,9 @@ Arrêtez en cas de douleur vive à l'épaule ou au coude. Une tension musculaire
 :::
 
 Pour situer ce travail dans une pratique globale, [les recommandations d'activité physique de l'OMS](https://www.who.int/news-room/fact-sheets/detail/physical-activity) rappellent l'intérêt du renforcement musculaire régulier, et la [Fédération française de gymnastique](https://www.ffgym.fr/) présente les disciplines et les clubs où pratiquer encadré. La [Haute Autorité de santé](https://www.has-sante.fr/jcms/c_2872647/fr/promotion-de-l-activite-physique-et-sportive) donne aussi des repères pour reprendre ou intensifier une activité en sécurité.
+
+
+![Illustration du mouvement Back lever groupé — back lever progression](/assets/media/tuck-back-peak.webp)
 
 ## Comment l'intégrer à vos séances
 

@@ -6,7 +6,7 @@ keyword: dips form guide for beginners
 tags: [dips, push, triceps, chest]
 image: dip
 cover: blog/dips-technique-variantes-erreurs.webp
-cover_alt: "Man doing dips on parallel bars in a park"
+cover_alt: "Man doing dips on parallel bars in a park — dips form guide for beginners"
 cover_credit: "Photo: Pexels"
 ref: post-dips-guide
 date: 2026-12-13
@@ -15,6 +15,8 @@ date: 2026-12-13
 **Dips** are one of the great bodyweight pushing exercises: suspended between two parallel bars, you lower by bending your elbows, then press until your arms are straight. They strengthen the chest, triceps and shoulders, and they condition the top of the muscle-up. The catch: you need a range of motion your shoulders can handle.
 
 Technique, variations and mistakes: here is the complete guide to progressing without hurting yourself.
+
+![Parallel bar dip movement illustration — dips form guide for beginners](/assets/media/dip-peak.webp)
 
 ## Parallel bar dip technique
 
@@ -51,6 +53,9 @@ Depth is not a contest: descending very low, shoulders rolled forward and elbows
 [Assisted dips](/en/exercises/#assisted-dip) deserve a mention: with your feet on the floor, you adjust the help to the kilo. That is often more effective than a band, whose assistance varies through the movement. Reduce the leg help week after week until your feet leave the floor.
 
 Progress when you reach the top of your range — for example 10 to 12 clean reps — on every set, two sessions in a row. The [beginner calisthenics program](/en/blog/beginner-calisthenics-program/) includes assisted dips from workout B.
+
+
+![Foot-assisted dip movement illustration — dips form guide for beginners](/assets/media/assisted-dip-peak.webp)
 
 ## Mistakes that stall progress or cause pain
 

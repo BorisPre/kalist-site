@@ -6,7 +6,7 @@ keyword: calisthenics ab 40
 tags: [anfänger, über 40, gesundheit, progression]
 image: australian-row
 cover: blog/calisthenics-apres-40-ans.webp
-cover_alt: "Mann mit grauem Bart macht einen Klimmzug an einer Stange im Street-Workout-Park"
+cover_alt: "Mann mit grauem Bart macht einen Klimmzug an einer Stange im Street-Workout-Park — calisthenics ab 40"
 cover_credit: "Foto: Pexels"
 ref: post-calisthenics-over-40
 date: 2026-12-13
@@ -15,6 +15,8 @@ date: 2026-12-13
 Mit **Calisthenics ab 40** anzufangen ist absolut realistisch, wenn du den Rhythmus anpasst: allmählichere Progression, sorgfältiges Aufwärmen, respektierte Erholung. Das Körpergewicht hat in diesem Alter einen entscheidenden Vorteil – jede Übung gibt es in einer leichten Version, und die Schwierigkeit lässt sich fein einstellen, ohne von einer Maschine vorgegebene Last.
 
 Hier erfährst du konkret, wo du anfängst, Woche für Woche, ohne die Stufen zu überspringen, die deine Gelenke schützen.
+
+![Illustration der Übung Australisches Rudern — calisthenics ab 40](/assets/media/australian-row-peak.webp)
 
 ## Calisthenics ab 40: Was sich ändert, was gleich bleibt
 
@@ -46,6 +48,9 @@ Die [Australian Rows](/de/uebungen/#australian-row) eignen sich besonders: Die N
 - **Eine bis zwei Wiederholungen in Reserve** bei den meisten Sätzen. Muskelversagen ist für Fortschritte nicht nötig, und es kostet viel Erholung.
 
 An Tagen ohne Einheit: Gehe spazieren, mobilisiere deine Gelenke, übe sanft Gleichgewicht. Ruhige Regelmäßigkeit schlägt heroische Wochen, gefolgt von einer Pause.
+
+
+![Illustration der Übung Kniebeuge mit Körpergewicht — calisthenics ab 40](/assets/media/squat-peak.webp)
 
 ## Die Gelenke schützen, auf die es ankommt
 

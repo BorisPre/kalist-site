@@ -6,7 +6,7 @@ keyword: dips ausführung
 tags: [dips, drücken, trizeps, brust]
 image: dip
 cover: blog/dips-technique-variantes-erreurs.webp
-cover_alt: "Mann macht Dips am Barren in einem Park"
+cover_alt: "Mann macht Dips am Barren in einem Park — dips ausführung"
 cover_credit: "Foto: Pexels"
 ref: post-dips-guide
 date: 2026-12-13
@@ -15,6 +15,8 @@ date: 2026-12-13
 **Dips** gehören zu den großen Druckübungen mit dem Körpergewicht: Zwischen zwei parallelen Stangen hängend senkst du dich ab, indem du die Ellbogen beugst, und drückst dich dann hoch, bis die Arme gestreckt sind. Sie stärken Brust, Trizeps und Schultern und entscheiden über das Ende des Muscle-Up. Voraussetzung: ein Bewegungsumfang, der zu deinen Schultern passt.
 
 Technik, Varianten und Fehler: Hier ist die komplette Anleitung, um dich zu steigern, ohne dir wehzutun.
+
+![Illustration der Übung Dips am Parallelbarren — dips ausführung](/assets/media/dip-peak.webp)
 
 ## Die Technik der Dips am Barren
 
@@ -51,6 +53,9 @@ Der Bewegungsumfang ist kein Wettbewerb: Sehr tief abzusinken, Schultern vorn un
 Die [unterstützten Dips](/de/uebungen/#assisted-dip) verdienen eine Erwähnung: Mit Füßen am Boden stellst du die Hilfe kilogenau ein. Das ist oft wirksamer als ein Band, dessen Hilfe sich im Verlauf der Bewegung verändert. Reduziere die Beinhilfe Woche für Woche, bis die Füße abheben.
 
 Steigere dich, wenn du das obere Ende deines Bereichs erreichst – zum Beispiel 10 bis 12 saubere Wiederholungen – in allen Sätzen, zwei Einheiten hintereinander. Der [Calisthenics Trainingsplan für Anfänger](/de/blog/calisthenics-trainingsplan-anfaenger/) baut unterstützte Dips schon in Einheit B ein.
+
+
+![Illustration der Übung Dips mit Fußunterstützung — dips ausführung](/assets/media/assisted-dip-peak.webp)
 
 ## Die Fehler, die bremsen oder verletzen
 

@@ -6,7 +6,7 @@ keyword: variantes de pompes
 tags: [pompes, poussée, progression, technique]
 image: pushup
 cover: blog/pompes-10-variantes-debutant-avance.webp
-cover_alt: "Pompe classique au sol, corps aligné des talons à la tête"
+cover_alt: "Pompe classique au sol, corps aligné des talons à la tête — variantes de pompes"
 cover_credit: "Photo : Pexels"
 ref: post-pushup-progression
 date: 2026-12-21
@@ -15,6 +15,8 @@ date: 2026-12-21
 Les **variantes de pompes** forment une échelle : chaque marche augmente la charge ou l'instabilité, sans matériel. Encore faut-il savoir où vous en êtes. Si vos pompes classiques s'effondrent au bout de cinq répétitions, la variante archer n'est pas la suite logique ; si vous enchaînez vingt pompes propres, rester aux pompes sur les genoux ne construit plus grand-chose.
 
 Voici les dix variantes qui couvrent l'essentiel du parcours, du mur au pseudo-planche, avec pour chacune le niveau visé, ce qu'elle change et le critère pour passer à la suivante.
+
+![Illustration du mouvement Pompe classique — variantes de pompes](/assets/media/pushup-peak.webp)
 
 ## La technique commune à toutes les variantes
 
@@ -56,6 +58,9 @@ La pompe classique est votre étalon. La variante large déplace une partie du t
 ### Marches 7 à 10 : charger sans matériel
 
 Pieds surélevés, la pompe déclinée charge davantage le haut des pectoraux et les épaules. La pompe pike bascule la poussée vers le vertical : c'est une étape vers le handstand, détaillée dans le [guide handstand](/guides/handstand/). La pompe archer prépare le travail unilatéral. La pompe pseudo-planche, mains reculées et coudes verrouillés en haut, ouvre la route du [guide planche](/guides/planche/) : avancez les mains de quelques centimètres à la fois, jamais au prix de l'alignement.
+
+
+![Illustration du mouvement Pompe diamant — variantes de pompes](/assets/media/diamond-pushup-peak.webp)
 
 ## Comment organiser votre progression
 

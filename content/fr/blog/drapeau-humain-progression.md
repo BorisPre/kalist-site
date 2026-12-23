@@ -6,7 +6,7 @@ keyword: drapeau humain progression
 tags: [drapeau humain, human flag, épaules, progression]
 image: human-flag
 cover: blog/drapeau-humain-progression.webp
-cover_alt: "Homme tenant un drapeau humain horizontal sur une échelle métallique dans un parc"
+cover_alt: "Homme tenant un drapeau humain horizontal sur une échelle métallique dans un parc — drapeau humain progression"
 cover_credit: "Photo : Daniel Kaiser, CC BY-SA 3.0, via Wikimedia Commons"
 ref: post-drapeau-humain
 date: 2026-12-16
@@ -15,6 +15,8 @@ date: 2026-12-16
 La **drapeau humain progression** apprend à tenir le corps horizontal, de côté, accroché à une barre verticale : un bras pousse, l'autre tire, et le tronc verrouille l'ensemble. C'est une figure spectaculaire mais exigeante pour les épaules, qui se construit par étapes courtes et régulières.
 
 Si vous tenez un appui solide, quelques dips et un gainage latéral propre, vous pouvez commencer par les maintiens d'appui. Voici la technique, l'ordre des progressions et les précautions à respecter.
+
+![Illustration du mouvement Drapeau humain — drapeau humain progression](/assets/media/human-flag-peak.webp)
 
 ## Drapeau humain : la technique de la position
 
@@ -58,6 +60,9 @@ Arrêtez en cas de douleur vive à l'épaule, au coude ou au poignet. Les tenues
 :::
 
 Pour replacer ce travail dans une pratique régulière, [les recommandations d'activité physique de l'OMS](https://www.who.int/news-room/fact-sheets/detail/physical-activity) et [le ministère des Sports](https://www.sports.gouv.fr/) donnent des repères généraux, et la [Fédération française de gymnastique](https://www.ffgym.fr/) présente les clubs où pratiquer les disciplines gymniques encadré.
+
+
+![Illustration du mouvement Drapeau groupé — drapeau humain progression](/assets/media/flag-tuck-peak.webp)
 
 ## Comment l'intégrer à vos séances
 

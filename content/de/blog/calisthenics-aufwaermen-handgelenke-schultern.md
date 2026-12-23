@@ -6,7 +6,7 @@ keyword: calisthenics aufwärmen
 tags: [aufwärmen, handgelenke, schultern, beweglichkeit]
 image: wrist-prep
 cover: blog/echauffement-calisthenics-poignets-epaules.webp
-cover_alt: "Handgelenke aufwärmen: verschränkte Hände in Richtung Kamera gestreckt"
+cover_alt: "Handgelenke aufwärmen: verschränkte Hände in Richtung Kamera gestreckt — calisthenics aufwärmen"
 cover_credit: "Foto: Pexels"
 ref: post-calisthenics-warmup
 date: 2026-12-13
@@ -15,6 +15,8 @@ date: 2026-12-13
 Ein gutes **Calisthenics-Aufwärmen** bereitet die Gelenke vor, die die Einheit belasten wird: Handgelenke im Stütz, Schultern beim Drücken und Ziehen, Schulterblätter im Hängen. Fünf bis acht Minuten reichen, wenn du gezielt vorgehst. Das Ziel ist nicht, dich zu ermüden, sondern mit warmen Gelenken und schon in leichter Version wiederholten Bewegungen in den ersten Satz zu gehen.
 
 Hier ist eine komplette Routine, anpassbar je nachdem, ob deine Einheit auf Drücken, Ziehen oder Gleichgewicht ausgerichtet ist.
+
+![Illustration der Übung Handgelenk-Vorbereitung — calisthenics aufwärmen](/assets/media/wrist-prep-peak.webp)
 
 ## Warum Handgelenke und Schultern zuerst aufwärmen?
 
@@ -57,6 +59,9 @@ Die Vorbereitung der Handgelenke ist hier ausführlich: [Handgelenk-Vorbereitung
 | Fähigkeiten (Planche, Front Lever) | Vollständiges Aufwärmen + leichte Versionen der Fähigkeit | Die Bewegung vor der Intensität wiederholen |
 
 Gerade für den Handstand ist das Aufwärmen der Handgelenke nicht optional: Die [Handstand-Anleitung](/de/anleitungen/handstand-progression/) beginnt mit dieser Vorbereitung. Dieselbe Logik gilt für die [Planche](/de/anleitungen/planche-progression/) und den [Front Lever](/de/anleitungen/front-lever-progression/), wo die Schultern große Hebel tragen.
+
+
+![Illustration der Übung Schulterblatt-Liegestütz — calisthenics aufwärmen](/assets/media/scap-pushup-peak.webp)
 
 ## Die Reihenfolge, die funktioniert
 

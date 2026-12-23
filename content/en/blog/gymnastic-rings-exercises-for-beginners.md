@@ -6,7 +6,7 @@ keyword: gymnastic rings exercises for beginners
 tags: [rings, equipment, pulling, beginner]
 image: ring-support
 cover: blog/anneaux-gymnastique-exercices-debuter.webp
-cover_alt: "Man in a grey tank top holding two wooden gymnastic rings under a blue sky"
+cover_alt: "Man in a grey tank top holding two wooden gymnastic rings under a blue sky — gymnastic rings exercises for beginners"
 cover_credit: "Photo: Pexels"
 ref: post-anneaux-gymnastique
 date: 2026-12-16
@@ -15,6 +15,8 @@ date: 2026-12-16
 **Gymnastic rings exercises for beginners** turn a pull-up bar into a complete gym: rows, push-ups, dips and support holds, with an instability that makes the stabilising muscles work on every rep. It is also equipment that demands caution: the rings move, and your shoulders feel it.
 
 This guide covers set-up, height adjustment and ten progressive exercises to start with. They extend the [first pull-up guide](/en/guides/first-pull-up/), the parent page of pulling work, and eventually prepare the [muscle-up progression guide](/en/guides/muscle-up-progression/).
+
+![Ring support hold movement illustration — gymnastic rings exercises for beginners](/assets/media/ring-support-peak.webp)
 
 ## Setting up rings safely
 
@@ -52,6 +54,9 @@ The [ring row](/en/exercises/#ring-row) is the ideal entry point: body incline s
 On rings, the first skill is stability. Keep the rings close to your body, turn your palms slightly forward in support, and squeeze your glutes and abs as in a [hollow body](/en/blog/hollow-body-hold-progressions/). If the rings shake to the point of losing the position, the exercise is too hard: raise your body, put your feet down, or reduce the range.
 
 Ring dips are markedly more demanding than parallel bar dips: first validate the [dips form guide for beginners](/en/blog/dips-form-guide-for-beginners/) on a stable support before moving to rings.
+
+
+![Ring dip movement illustration — gymnastic rings exercises for beginners](/assets/media/ring-dip-peak.webp)
 
 ## Shoulder precautions
 

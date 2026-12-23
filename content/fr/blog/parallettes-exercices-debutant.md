@@ -6,7 +6,7 @@ keyword: parallettes exercices débutant
 tags: [parallettes, matériel, L-sit, débutant]
 image: lsit
 cover: blog/parallettes-exercices-debutant.webp
-cover_alt: "Homme en short rouge tenant un L-sit sur des parallettes chromées en salle"
+cover_alt: "Homme en short rouge tenant un L-sit sur des parallettes chromées en salle — parallettes exercices débutant"
 cover_credit: "Photo : Pexels"
 ref: post-parallettes
 date: 2026-12-16
@@ -15,6 +15,8 @@ date: 2026-12-16
 Les **parallettes exercices débutant** ouvrent un champ d'entraînement que le sol seul ne permet pas : L-sit sans toucher les pieds, pompes plus profondes, appuis bras tendus, et plus tard les figures de poussée. Deux petites barres parallèles, stables et à hauteur de main, suffisent.
 
 Ce guide explique à quoi servent les parallettes, comment choisir leur hauteur, et les premiers exercices à y pratiquer. C'est le matériel de référence du [guide L-sit](/guides/l-sit/), la page mère de cette progression.
+
+![Illustration du mouvement L-sit — parallettes exercices débutant](/assets/media/lsit-peak.webp)
 
 ## Pourquoi utiliser des parallettes
 
@@ -55,6 +57,9 @@ Sur parallettes moyennes ou hautes, pieds au sol ou sur un support, descendez en
 
 ::: moves tuck-lsit, lsit, dip
 :::
+
+
+![Illustration du mouvement L-sit groupé — parallettes exercices débutant](/assets/media/tuck-lsit-peak.webp)
 
 ## Précautions pour les poignets et les épaules
 

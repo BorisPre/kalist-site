@@ -6,7 +6,7 @@ keyword: australian pull-ups
 tags: [pulling, back, beginner, low bar]
 image: australian-row
 cover: blog/tractions-australiennes-guide-complet.webp
-cover_alt: "Australian pull-up under a low bar in a park"
+cover_alt: "Australian pull-up under a low bar in a park — australian pull-ups"
 cover_credit: "Photo: Pexels"
 ref: post-australian-pullups
 date: 2026-12-13
@@ -15,6 +15,8 @@ date: 2026-12-13
 **Australian pull-ups**, also called inverted rows, are done under a low bar, body inclined, feet on the floor. It is the most accessible pulling exercise in calisthenics: you adjust the difficulty by changing your body angle, with no band or machine. It builds the back, arms and core, and prepares you directly for your first pull-up.
 
 This guide covers the equipment, technique, progressions and where the exercise fits in your week.
+
+![Australian row movement illustration — australian pull-ups](/assets/media/australian-row-peak.webp)
 
 ## Equipment for Australian pull-ups
 
@@ -50,6 +52,9 @@ The exercise is shown with its animation in the library: [Australian row](/en/ex
 | Abs, glutes, lower back | Holding the inclined body alignment |
 
 Because the pull is horizontal, it complements the vertical pull-up: the two angles reinforce each other. A balanced program includes horizontal pulling and, as soon as possible, vertical pulling, as the [first pull-up guide](/en/guides/first-pull-up/) explains.
+
+
+![Scapular pull-up movement illustration — australian pull-ups](/assets/media/scapular-pullup-peak.webp)
 
 ## Adjusting the difficulty: progressions
 

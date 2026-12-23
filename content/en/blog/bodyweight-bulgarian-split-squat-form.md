@@ -14,6 +14,8 @@ date: 2026-12-21
 
 The **Bulgarian split squat** is the most rewarding single-leg exercise in bodyweight training: one foot on the floor, the other resting behind you on a support, and each leg works almost alone. It fixes left-right imbalances, loads the legs hard with zero equipment, and leads straight toward the pistol squat. Provided you set three things right: distance, support height and front-foot stability.
 
+![Bulgarian split squat movement illustration — bodyweight Bulgarian split squat](/assets/media/bulgarian-split-peak.webp)
+
 ## Set-up, step by step
 
 1. **The support**: a bench, step or low wall around knee height (40 to 50 cm). The higher the support, the more mobility it demands — start low.
@@ -33,6 +35,9 @@ Two adjustments shift the work:
 - **Short stride, torso upright**: the knee travels further forward, the quads dominate.
 
 Both versions are correct. Pick according to what you want to train, and keep the same set-up for a whole cycle so you can measure progress, as in the [beginner calisthenics program](/en/blog/beginner-calisthenics-program/).
+
+
+![Split squat movement illustration — bodyweight Bulgarian split squat](/assets/media/split-squat-peak.webp)
 
 ## The mistakes that ruin the exercise
 

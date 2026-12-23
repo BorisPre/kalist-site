@@ -6,13 +6,15 @@ keyword: plancha cuánto tiempo aguantar
 tags: [core, plancha, técnica, progresión]
 image: plank
 cover: blog/planche-combien-de-temps-tenir.webp
-cover_alt: "Plancha sobre los antebrazos, cuerpo alineado, sobre una esterilla azul"
+cover_alt: "Plancha sobre los antebrazos, cuerpo alineado, sobre una esterilla azul — plancha cuánto tiempo aguantar"
 cover_credit: "Foto: Pexels"
 ref: post-plank-hold
 date: 2026-12-21
 ---
 
 **¿Cuánto tiempo hay que aguantar la plancha?** Menos del que crees —pero mejor—. Una plancha útil se mide por la calidad de la alineación, no por el cronómetro: en cuanto la cadera se hunde o la zona lumbar se arquea, la serie ha terminado, aunque vayas por los veinte segundos. Aquí tienes las referencias realistas por nivel, la técnica que hace rentable cada segundo y cómo progresar más allá del minuto sin convertir el ejercicio en un test de aburrimiento.
+
+![Ilustración del movimiento Plancha sobre antebrazos — plancha cuánto tiempo aguantar](/assets/media/plank-peak.webp)
 
 ## Referencias por nivel
 
@@ -33,6 +35,9 @@ La plancha es la puerta de entrada al trabajo de core; el [hollow body](/es/blog
 
 ::: moves plank, side-plank, hollow, dead-bug
 :::
+
+
+![Ilustración del movimiento Hollow body — plancha cuánto tiempo aguantar](/assets/media/hollow-peak.webp)
 
 ## Progresar: endurecer en lugar de alargar
 

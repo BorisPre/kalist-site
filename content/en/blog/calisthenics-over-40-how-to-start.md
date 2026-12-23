@@ -6,7 +6,7 @@ keyword: calisthenics over 40
 tags: [beginner, over 40, health, progression]
 image: australian-row
 cover: blog/calisthenics-apres-40-ans.webp
-cover_alt: "Grey-bearded man doing a pull-up on a street workout park bar"
+cover_alt: "Grey-bearded man doing a pull-up on a street workout park bar — calisthenics over 40"
 cover_credit: "Photo: Pexels"
 ref: post-calisthenics-over-40
 date: 2026-12-13
@@ -15,6 +15,8 @@ date: 2026-12-13
 Starting **calisthenics over 40** is entirely realistic, provided you adjust the rhythm: more gradual progression, a careful warm-up, respected recovery. Bodyweight training has a decisive advantage at this age — every exercise exists in an easy version, and difficulty can be dialled in precisely, with no load imposed by a machine.
 
 Here is where to start in concrete terms, week after week, without skipping the steps that protect your joints.
+
+![Australian row movement illustration — calisthenics over 40](/assets/media/australian-row-peak.webp)
 
 ## Calisthenics over 40: what changes, what does not
 
@@ -46,6 +48,9 @@ The [Australian row](/en/exercises/#australian-row) is particularly well suited:
 - **One or two reps in reserve** on most sets. Muscular failure is not required to progress, and it is expensive in recovery.
 
 On non-training days, walk, mobilise your joints, work on balance gently. Quiet consistency beats heroic weeks followed by a stop.
+
+
+![Bodyweight squat movement illustration — calisthenics over 40](/assets/media/squat-peak.webp)
 
 ## Protecting the joints that matter
 

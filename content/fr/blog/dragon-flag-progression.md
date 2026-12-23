@@ -6,7 +6,7 @@ keyword: dragon flag progression
 tags: [dragon flag, gainage, abdominaux, progression]
 image: dragon-flag
 cover: blog/dragon-flag-progression.webp
-cover_alt: "Homme en appui sur des barres parallèles, jambes tendues relevées devant lui dans un parc"
+cover_alt: "Homme en appui sur des barres parallèles, jambes tendues relevées devant lui dans un parc — dragon flag progression"
 cover_credit: "Photo : Pexels"
 ref: post-dragon-flag
 date: 2026-12-16
@@ -15,6 +15,8 @@ date: 2026-12-16
 La **dragon flag progression** apprend à tenir le corps tendu et incliné, en appui sur les épaules, puis à descendre et remonter sans plier les hanches. C'est un exercice de gainage avancé : il demande un tronc capable de verrouiller le bassin pendant que tout le poids des jambes tire vers le bas.
 
 Si vous tenez déjà un [hollow body](/blog/hollow-body-gainage/) propre et quelques relevés de jambes contrôlés, vous avez les prérequis pour commencer. Voici les étapes, dans l'ordre, et les erreurs qui font cambrer le bas du dos.
+
+![Illustration du mouvement Dragon flag — dragon flag progression](/assets/media/dragon-flag-peak.webp)
 
 ## Dragon flag : la technique de la position
 
@@ -52,6 +54,9 @@ Progressez quand la version actuelle est propre deux séances de suite. Une desc
 - **Compression assise** : jambes tendues au sol, décollez les talons sans arrondir le dos.
 
 Ces préparations servent aussi aux autres figures de levier : le [back lever](/blog/back-lever-progression/) et le [guide front lever](/guides/front-lever/) reposent sur le même verrouillage du tronc, dans des orientations différentes.
+
+
+![Illustration du mouvement Dragon flag négatif — dragon flag progression](/assets/media/dragon-negative-peak.webp)
 
 ## Comment l'intégrer à vos séances
 

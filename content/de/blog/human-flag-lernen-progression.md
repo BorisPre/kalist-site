@@ -6,7 +6,7 @@ keyword: human flag lernen
 tags: [human flag, schultern, progression, street workout]
 image: human-flag
 cover: blog/drapeau-humain-progression.webp
-cover_alt: "Mann hält eine waagerechte Human Flag an einer Metallleiter in einem Park"
+cover_alt: "Mann hält eine waagerechte Human Flag an einer Metallleiter in einem Park — human flag lernen"
 cover_credit: "Foto: Daniel Kaiser, CC BY-SA 3.0, via Wikimedia Commons"
 ref: post-drapeau-humain
 date: 2026-12-16
@@ -15,6 +15,8 @@ date: 2026-12-16
 Die **Human-Flag-Progression** lehrt dich, den Körper waagerecht und seitlich zu halten, festgehalten an einer senkrechten Stange: Ein Arm drückt, der andere zieht, und der Rumpf verriegelt das Ganze. Es ist eine spektakuläre, aber für die Schultern anspruchsvolle Fähigkeit, die in kurzen, regelmäßigen Stufen entsteht.
 
 Wenn du einen soliden Stütz, einige Dips und eine saubere Side Plank schaffst, kannst du mit den Stütz-Haltepositionen beginnen. Hier sind die Technik, die Reihenfolge der Progressionen und die Vorsichtsmaßnahmen.
+
+![Illustration der Übung Human Flag — human flag lernen](/assets/media/human-flag-peak.webp)
 
 ## Human Flag: die Technik der Position
 
@@ -58,6 +60,9 @@ Brich bei stechendem Schmerz in Schulter, Ellbogen oder Handgelenk ab. Die Halte
 :::
 
 Um dieses Training in eine regelmäßige Praxis einzuordnen, geben [die Empfehlungen der WHO zu körperlicher Aktivität](https://www.who.int/news-room/fact-sheets/detail/physical-activity) und das [französische Sportministerium](https://www.sports.gouv.fr/) allgemeine Anhaltspunkte, und der [französische Turnverband](https://www.ffgym.fr/) stellt die Vereine vor, in denen du Turndisziplinen unter Anleitung trainieren kannst.
+
+
+![Illustration der Übung Tuck-Human-Flag — human flag lernen](/assets/media/flag-tuck-peak.webp)
 
 ## So baust du sie in dein Training ein
 

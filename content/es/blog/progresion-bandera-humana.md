@@ -6,7 +6,7 @@ keyword: progresión bandera humana
 tags: [bandera humana, human flag, hombros, progresión]
 image: human-flag
 cover: blog/drapeau-humain-progression.webp
-cover_alt: "Hombre aguantando una bandera humana horizontal en una escalera metálica en un parque"
+cover_alt: "Hombre aguantando una bandera humana horizontal en una escalera metálica en un parque — progresión bandera humana"
 cover_credit: "Foto: Daniel Kaiser, CC BY-SA 3.0, vía Wikimedia Commons"
 ref: post-drapeau-humain
 date: 2026-12-16
@@ -15,6 +15,8 @@ date: 2026-12-16
 La **progresión de la bandera humana** —*human flag*— enseña a mantener el cuerpo horizontal, de lado, agarrado a una barra vertical: un brazo empuja, el otro tira y el tronco bloquea el conjunto. Es un ejercicio espectacular pero exigente para los hombros, que se construye por etapas cortas y regulares.
 
 Si aguantas un apoyo sólido, algunos fondos y una plancha lateral limpia, puedes empezar por las sujeciones de apoyo. Aquí están la técnica, el orden de las progresiones y las precauciones que respetar.
+
+![Ilustración del movimiento Bandera humana — progresión bandera humana](/assets/media/human-flag-peak.webp)
 
 ## Bandera humana: la técnica de la posición
 
@@ -58,6 +60,9 @@ Para si aparece un dolor agudo en el hombro, el codo o la muñeca. Las sujecione
 :::
 
 Para situar este trabajo dentro de una práctica regular, [las recomendaciones de actividad física de la OMS](https://www.who.int/news-room/fact-sheets/detail/physical-activity) y el [Ministerio francés de Deportes](https://www.sports.gouv.fr/) dan referencias generales, y la [Federación Francesa de Gimnasia](https://www.ffgym.fr/) presenta los clubes donde practicar las disciplinas gimnásticas con supervisión.
+
+
+![Ilustración del movimiento Bandera humana en tuck — progresión bandera humana](/assets/media/flag-tuck-peak.webp)
 
 ## Cómo integrarlo en tus sesiones
 

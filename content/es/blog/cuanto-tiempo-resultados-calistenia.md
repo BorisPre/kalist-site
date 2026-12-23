@@ -6,13 +6,15 @@ keyword: cuánto tiempo resultados calistenia
 tags: [progresión, resultados, programa, principiante]
 image: pushup
 cover: blog/combien-de-temps-resultats-calisthenics.webp
-cover_alt: "Atleta sin camiseta apoyado en barras paralelas en un parque de street workout"
+cover_alt: "Atleta sin camiseta apoyado en barras paralelas en un parque de street workout — cuánto tiempo resultados calistenia"
 cover_credit: "Foto: Pexels"
 ref: post-results-time
 date: 2026-12-21
 ---
 
 «¿En cuánto tiempo voy a ver algo?» Es la primera pregunta de casi todos los principiantes en calistenia, y la respuesta honesta tiene dos partes: los primeros resultados de fuerza llegan rápido, a menudo en pocas semanas; los cambios visibles tardan más y dependen sobre todo de tu constancia. Ningún programa serio puede prometerte una fecha, pero sí podemos describir qué ocurre, fase a fase, cuando el entrenamiento es regular.
+
+![Ilustración del movimiento Flexión de brazos — cuánto tiempo resultados calistenia](/assets/media/pushup-peak.webp)
 
 ## Qué cambia en las primeras 4 semanas
 
@@ -36,6 +38,9 @@ Tras dos o tres meses constantes, tu entorno suele empezar a notar algo: hombros
 
 ::: moves pushup, pullup, squat, plank
 :::
+
+
+![Ilustración del movimiento Dominada — cuánto tiempo resultados calistenia](/assets/media/pullup-peak.webp)
 
 ## 4 señales de que estás progresando
 

@@ -6,7 +6,7 @@ keyword: fondos en paralelas
 tags: [fondos, empuje, tríceps, pectorales]
 image: dip
 cover: blog/dips-technique-variantes-erreurs.webp
-cover_alt: "Hombre haciendo fondos en barras paralelas en un parque"
+cover_alt: "Hombre haciendo fondos en barras paralelas en un parque — fondos en paralelas"
 cover_credit: "Foto: Pexels"
 ref: post-dips-guide
 date: 2026-12-13
@@ -15,6 +15,8 @@ date: 2026-12-13
 Los **fondos en paralelas** —también llamados *dips*— son uno de los grandes ejercicios de empuje con peso corporal: suspendido entre dos barras paralelas, bajas doblando los codos y después empujas hasta extender los brazos. Refuerzan los pectorales, los tríceps y los hombros, y condicionan el final del muscle-up. Aun así, hay que respetar un recorrido adaptado a tus hombros.
 
 Técnica, variantes y errores: aquí tienes la guía completa para progresar sin hacerte daño.
+
+![Ilustración del movimiento Fondos en barras paralelas — fondos en paralelas](/assets/media/dip-peak.webp)
 
 ## La técnica de los fondos en barras paralelas
 
@@ -51,6 +53,9 @@ El recorrido no es una competición: bajar muy abajo, con los hombros hacia dela
 Los [fondos asistidos](/es/ejercicios/#assisted-dip) merecen una mención: con los pies en el suelo, ajustas la ayuda al kilo. A menudo es más eficaz que una banda elástica, cuya ayuda varía a lo largo del movimiento. Reduce la ayuda de las piernas semana tras semana hasta despegar los pies.
 
 Progresa cuando alcances el máximo de tu rango —por ejemplo, 10 a 12 repeticiones limpias— en todas las series, dos sesiones seguidas. El [programa de calistenia para principiantes](/es/blog/programa-calistenia-principiantes/) integra los fondos asistidos desde la sesión B.
+
+
+![Ilustración del movimiento Fondos con ayuda de los pies — fondos en paralelas](/assets/media/assisted-dip-peak.webp)
 
 ## Los errores que estancan o lesionan
 

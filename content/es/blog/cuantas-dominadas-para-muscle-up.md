@@ -6,7 +6,7 @@ keyword: cuántas dominadas para hacer un muscle-up
 tags: [muscle-up, dominadas, barra, progresión]
 image: muscle-up
 cover: blog/combien-de-tractions-pour-un-muscle-up.webp
-cover_alt: "Atleta en lo alto de un muscle-up, con el torso por encima de la barra, sobre un fondo de cielo"
+cover_alt: "Atleta en lo alto de un muscle-up, con el torso por encima de la barra, sobre un fondo de cielo — cuántas dominadas para hacer un muscle-up"
 cover_credit: "Foto: Pexels"
 ref: post-pullups-for-muscle-up
 date: 2026-12-13
@@ -15,6 +15,8 @@ date: 2026-12-13
 ¿Te preguntas **cuántas dominadas necesitas para hacer un muscle-up** antes de intentar el ejercicio? La respuesta corta: para muchos practicantes, una referencia inicial razonable está en torno a 8 a 10 dominadas limpias, combinadas con unos fondos sólidos. No es una garantía ni un umbral oficial. La altura de la dominada, la técnica y la transición cuentan tanto como el número de repeticiones.
 
 Este artículo te ayuda a interpretar esa referencia, a probar tu nivel sin lanzarte a la barra y a saber qué trabajar si las dominadas ya están ahí pero el muscle-up sigue sin salir.
+
+![Ilustración del movimiento Muscle-up estricto — cuántas dominadas para hacer un muscle-up](/assets/media/muscle-up-peak.webp)
 
 ## Cuántas dominadas para un muscle-up: la referencia
 
@@ -53,6 +55,9 @@ La transición es un gesto técnico: las manos giran, los codos pasan hacia atr�
 3. **Prueba de cuelgue activo.** Mantente colgado llevando los omóplatos hacia abajo, sin doblar los codos. Esta posición prepara el inicio del tirón y protege un gesto limpio.
 
 Si una prueba falla, no es un veredicto: es información. Trabaja el eslabón débil durante algunas semanas y vuelve a probar en las mismas condiciones.
+
+
+![Ilustración del movimiento Dominada explosiva — cuántas dominadas para hacer un muscle-up](/assets/media/explosive-pullup-peak.webp)
 
 ## Cómo organizar tus sesiones
 

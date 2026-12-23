@@ -6,7 +6,7 @@ keyword: tractions australiennes
 tags: [tirage, dos, débutant, barre basse]
 image: australian-row
 cover: blog/tractions-australiennes-guide-complet.webp
-cover_alt: "Traction australienne sous une barre basse dans un parc"
+cover_alt: "Traction australienne sous une barre basse dans un parc — tractions australiennes"
 cover_credit: "Photo : Pexels"
 ref: post-australian-pullups
 date: 2026-12-13
@@ -15,6 +15,8 @@ date: 2026-12-13
 Les **tractions australiennes**, aussi appelées tirage australien ou *inverted rows*, se font sous une barre basse, corps incliné, pieds au sol. C'est l'exercice de tirage le plus accessible en calisthenics : la difficulté se règle en changeant l'inclinaison du corps, sans élastique ni machine. Il construit le dos, les bras et le gainage, et prépare directement à la première traction.
 
 Ce guide couvre le matériel, la technique, les progressions et la place de l'exercice dans votre semaine.
+
+![Illustration du mouvement Tirage australien — tractions australiennes](/assets/media/australian-row-peak.webp)
 
 ## Le matériel pour les tractions australiennes
 
@@ -50,6 +52,9 @@ L'exercice est décrit avec son animation dans la bibliothèque : [tirage austra
 | Abdominaux, fessiers, lombaires | Maintien de l'alignement du corps incliné |
 
 Parce que le tirage est horizontal, il complète la traction verticale : les deux angles se renforcent mutuellement. Un programme équilibré contient du tirage horizontal et, dès que possible, du tirage vertical, comme l'explique le [guide première traction](/guides/premiere-traction/).
+
+
+![Illustration du mouvement Traction scapulaire — tractions australiennes](/assets/media/scapular-pullup-peak.webp)
 
 ## Régler la difficulté : les progressions
 

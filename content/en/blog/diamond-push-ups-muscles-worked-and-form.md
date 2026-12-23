@@ -6,7 +6,7 @@ keyword: diamond push-ups muscles worked
 tags: [push-ups, triceps, push, technique]
 image: diamond-pushup
 cover: blog/pompes-diamant-technique-muscles.webp
-cover_alt: "Push-up seen from above, hands close together under the chest"
+cover_alt: "Push-up seen from above, hands close together under the chest — diamond push-ups muscles worked"
 cover_credit: "Photo: Pexels"
 ref: post-diamond-pushups
 date: 2026-12-13
@@ -15,6 +15,8 @@ date: 2026-12-13
 **Diamond push-ups** bring your hands together under your chest, thumbs and index fingers forming a diamond. This placement reduces the share of the work done by the chest and asks more of the triceps, while demanding impeccable core tension. Done well, they are a natural progression after standard push-ups; placed badly, they quickly tire the wrists and shoulders.
 
 Here is the full technique, the muscles actually involved, and the variations to match the exercise to your current level.
+
+![Diamond push-up movement illustration — diamond push-ups muscles worked](/assets/media/diamond-pushup-peak.webp)
 
 ## Diamond push-up form, step by step
 
@@ -54,6 +56,9 @@ A possible progression, from easiest to hardest:
 - **Slow tempo**: three-second descent, short pause at the bottom, controlled press.
 
 Move from one variation to the next when you reach the top of your rep range on every set, two sessions in a row. The [beginner calisthenics program](/en/blog/beginner-calisthenics-program/) explains this rep-range logic, and the article on [calisthenics at home with no equipment](/en/blog/calisthenics-at-home-no-equipment/) shows how to fit push-ups into a complete floor session.
+
+
+![Push-up movement illustration — diamond push-ups muscles worked](/assets/media/pushup-peak.webp)
 
 ## Common mistakes
 

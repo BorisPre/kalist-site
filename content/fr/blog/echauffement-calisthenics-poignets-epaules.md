@@ -6,7 +6,7 @@ keyword: échauffement calisthenics
 tags: [échauffement, poignets, épaules, mobilité]
 image: wrist-prep
 cover: blog/echauffement-calisthenics-poignets-epaules.webp
-cover_alt: "Échauffement des poignets : mains entrelacées tendues vers l'objectif"
+cover_alt: "Échauffement des poignets : mains entrelacées tendues vers l'objectif — échauffement calisthenics"
 cover_credit: "Photo : Pexels"
 ref: post-calisthenics-warmup
 date: 2026-12-13
@@ -15,6 +15,8 @@ date: 2026-12-13
 Un bon **échauffement calisthenics** prépare les articulations que la séance va charger : poignets en appui, épaules en poussée et en tirage, omoplates en suspension. Cinq à huit minutes suffisent, à condition de viser juste. L'objectif n'est pas de vous fatiguer, mais d'arriver à la première série avec des articulations chaudes et des gestes déjà répétés en version facile.
 
 Voici une routine complète, adaptable selon que votre séance est orientée poussée, tirage ou équilibre.
+
+![Illustration du mouvement Préparation des poignets — échauffement calisthenics](/assets/media/wrist-prep-peak.webp)
 
 ## Pourquoi échauffer poignets et épaules en priorité
 
@@ -57,6 +59,9 @@ La préparation des poignets est détaillée ici : [préparation des poignets](/
 | Figures (planche, front lever) | Échauffement complet + versions faciles de la figure | Répéter le geste avant l'intensité |
 
 Pour le handstand en particulier, l'échauffement des poignets n'est pas optionnel : le [guide handstand](/guides/handstand/) commence par cette préparation. Même logique pour la [planche](/guides/planche/) et le [front lever](/guides/front-lever/), où les épaules encaissent des leviers importants.
+
+
+![Illustration du mouvement Pompe scapulaire — échauffement calisthenics](/assets/media/scap-pushup-peak.webp)
 
 ## L'ordre qui fonctionne
 

@@ -6,7 +6,7 @@ keyword: pompes diamant
 tags: [pompes, triceps, poussée, technique]
 image: diamond-pushup
 cover: blog/pompes-diamant-technique-muscles.webp
-cover_alt: "Pompe au sol vue de dessus, mains rapprochées sous la poitrine"
+cover_alt: "Pompe au sol vue de dessus, mains rapprochées sous la poitrine — pompes diamant"
 cover_credit: "Photo : Pexels"
 ref: post-diamond-pushups
 date: 2026-12-13
@@ -15,6 +15,8 @@ date: 2026-12-13
 Les **pompes diamant** rapprochent les mains sous la poitrine, pouces et index formant un losange. Ce placement réduit la part des pectoraux et demande davantage aux triceps, tout en exigeant un gainage impeccable. Bien exécutées, elles constituent une progression naturelle après les pompes classiques ; mal placées, elles fatiguent vite les poignets et les épaules.
 
 Voici la technique complète, les muscles réellement sollicités, et les variantes pour adapter l'exercice à votre niveau du moment.
+
+![Illustration du mouvement Pompe diamant — pompes diamant](/assets/media/diamond-pushup-peak.webp)
 
 ## Pompes diamant : la technique pas à pas
 
@@ -54,6 +56,9 @@ Progression possible, du plus facile au plus difficile :
 - **Tempo lent** : descente en trois secondes, pause courte en bas, poussée contrôlée.
 
 Progressez d'une variante à l'autre quand vous atteignez le haut de votre fourchette de répétitions sur toutes les séries, deux séances de suite. Le [programme calisthenics débutant](/blog/programme-calisthenics-debutant/) explique cette logique de fourchettes, et l'article [calisthenics à la maison sans matériel](/blog/calisthenics-maison-sans-materiel/) montre comment placer les pompes dans une séance complète au sol.
+
+
+![Illustration du mouvement Pompe classique — pompes diamant](/assets/media/pushup-peak.webp)
 
 ## Les erreurs fréquentes
 

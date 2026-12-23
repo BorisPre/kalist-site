@@ -6,7 +6,7 @@ keyword: flexiones diamante
 tags: [flexiones, tríceps, empuje, técnica]
 image: diamond-pushup
 cover: blog/pompes-diamant-technique-muscles.webp
-cover_alt: "Flexión en el suelo vista desde arriba, con las manos juntas bajo el pecho"
+cover_alt: "Flexión en el suelo vista desde arriba, con las manos juntas bajo el pecho — flexiones diamante"
 cover_credit: "Foto: Pexels"
 ref: post-diamond-pushups
 date: 2026-12-13
@@ -15,6 +15,8 @@ date: 2026-12-13
 Las **flexiones diamante** juntan las manos bajo el pecho, con los pulgares y los índices formando un rombo. Esa colocación reduce la parte de los pectorales y exige más a los tríceps, a la vez que requiere un core impecable. Bien ejecutadas, son una progresión natural después de las flexiones clásicas; mal colocadas, cansan rápidamente las muñecas y los hombros.
 
 Aquí tienes la técnica completa, los músculos realmente implicados y las variantes para adaptar el ejercicio a tu nivel actual.
+
+![Ilustración del movimiento Flexión diamante — flexiones diamante](/assets/media/diamond-pushup-peak.webp)
 
 ## Flexiones diamante: la técnica paso a paso
 
@@ -54,6 +56,9 @@ Progresión posible, de lo más fácil a lo más difícil:
 - **Tempo lento**: bajada en tres segundos, pausa corta abajo y empuje controlado.
 
 Progresa de una variante a otra cuando alcances el máximo de tu rango de repeticiones en todas las series, dos sesiones seguidas. El [programa de calistenia para principiantes](/es/blog/programa-calistenia-principiantes/) explica esta lógica de rangos, y el artículo [calistenia en casa sin material](/es/blog/calistenia-en-casa-sin-material/) muestra cómo colocar las flexiones en una sesión completa en el suelo.
+
+
+![Ilustración del movimiento Flexión de brazos — flexiones diamante](/assets/media/pushup-peak.webp)
 
 ## Los errores frecuentes
 

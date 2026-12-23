@@ -6,7 +6,7 @@ keyword: calisthenics maison sans matériel
 tags: [maison, sans matériel, débutant, circuit]
 image: pushup
 cover: blog/calisthenics-maison-sans-materiel.webp
-cover_alt: "Femme en pompes inclinées sur un canapé, à la maison, sans matériel"
+cover_alt: "Femme en pompes inclinées sur un canapé, à la maison, sans matériel — calisthenics maison sans matériel"
 cover_credit: "Photo : Pexels"
 ref: post-home
 date: 2026-11-21
@@ -15,6 +15,8 @@ date: 2026-11-21
 Pas de salle, pas de barre, pas de problème : la calisthenics se pratique très bien **à la maison, sans matériel**. Un bout de sol, un mur et un peu de régularité suffisent pour travailler tout le corps et progresser vers des exercices plus difficiles.
 
 Voici 12 exercices au poids du corps, classés par zone, puis un circuit de 20 minutes pour les combiner. Tous sont dans la bibliothèque de KALIST, avec leur animation et leurs repères techniques.
+
+![Illustration du mouvement Pompe classique — calisthenics maison sans matériel](/assets/media/pushup-peak.webp)
 
 ## Haut du corps : la poussée
 
@@ -49,6 +51,9 @@ Voici 12 exercices au poids du corps, classés par zone, puis un circuit de 20 m
 10. **Gainage latéral** : hanches hautes, corps aligné.
 11. **Hollow body** : la position de base de toutes les figures, bas du dos plaqué au sol.
 12. **Dead bug** : bras et jambe opposés qui s’étendent lentement, bas du dos au sol.
+
+
+![Illustration du mouvement Squat au poids du corps — calisthenics maison sans matériel](/assets/media/squat-peak.webp)
 
 ## Le circuit de 20 minutes
 

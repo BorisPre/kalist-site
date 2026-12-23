@@ -6,7 +6,7 @@ keyword: hollow body hold
 tags: [rumpf, bauchmuskeln, hollow, technik]
 image: hollow
 cover: blog/hollow-body-gainage.webp
-cover_alt: "Plank auf den Unterarmen, Körper in einer Linie, Blick in die Kamera"
+cover_alt: "Plank auf den Unterarmen, Körper in einer Linie, Blick in die Kamera — hollow body hold"
 cover_credit: "Foto: Pexels"
 ref: post-hollow-body
 date: 2026-12-13
@@ -15,6 +15,8 @@ date: 2026-12-13
 Der **Hollow Body Hold** ist die grundlegende Rumpfposition im Calisthenics: auf dem Rücken liegend, unterer Rücken an den Boden gedrückt, Arme und Beine gestreckt leicht angehoben, Körper in Form einer hohlen „Banane“. Einfach in der Erscheinung, lehrt er dich, den Rumpf zu verriegeln – die Fähigkeit, die du danach im Handstand, bei sauberen Klimmzügen und im L-Sit wiederfindest.
 
 Hier sind die Technik, die Progressionen für jedes Level und die Fehler, die die Übung in ein einfaches Beinheben verwandeln.
+
+![Illustration der Übung Hollow Body Hold — hollow body hold](/assets/media/hollow-peak.webp)
 
 ## Hollow Body Hold: die Technik Schritt für Schritt
 
@@ -54,6 +56,9 @@ Der Hollow Body ist keine Bauchübung unter anderen: Er ist die Grundform des Ru
 Der [Dead Bug](/de/uebungen/#dead-bug) ist eine ausgezeichnete Vorbereitungsübung: dieselbe Anforderung an den angedrückten unteren Rücken, mit abwechselnden Arm- und Beinbewegungen. Die [Front Plank](/de/uebungen/#plank) ergänzt die Arbeit in der anderen Ausrichtung.
 
 Steigere dich, wenn du das obere Ende des Bereichs hältst, ohne dass sich der untere Rücken löst, zwei Einheiten hintereinander. Die Qualität der Position zählt immer mehr als die Dauer: 15 perfekte Sekunden sind besser als 40 im Hohlkreuz.
+
+
+![Illustration der Übung Dead Bug — hollow body hold](/assets/media/dead-bug-peak.webp)
 
 ## So baust du ihn in dein Training ein
 

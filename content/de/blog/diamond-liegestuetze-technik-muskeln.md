@@ -6,7 +6,7 @@ keyword: diamond liegestütze
 tags: [liegestütze, trizeps, drücken, technik]
 image: diamond-pushup
 cover: blog/pompes-diamant-technique-muscles.webp
-cover_alt: "Liegestütz am Boden von oben gesehen, Hände eng unter der Brust"
+cover_alt: "Liegestütz am Boden von oben gesehen, Hände eng unter der Brust — diamond liegestütze"
 cover_credit: "Foto: Pexels"
 ref: post-diamond-pushups
 date: 2026-12-13
@@ -15,6 +15,8 @@ date: 2026-12-13
 **Diamond-Liegestütze** – auch enge Liegestütze genannt – bringen die Hände unter der Brust zusammen, Daumen und Zeigefinger bilden eine Raute. Diese Position verringert den Anteil der Brust und verlangt dem Trizeps mehr ab, bei makelloser Rumpfspannung. Gut ausgeführt sind sie eine natürliche Progression nach klassischen Liegestützen; schlecht platziert ermüden sie schnell Handgelenke und Schultern.
 
 Hier sind die komplette Technik, die wirklich geforderten Muskeln und die Varianten, um die Übung an dein aktuelles Level anzupassen.
+
+![Illustration der Übung Diamant-Liegestütz — diamond liegestütze](/assets/media/diamond-pushup-peak.webp)
 
 ## Diamond-Liegestütze: die Technik Schritt für Schritt
 
@@ -54,6 +56,9 @@ Mögliche Progression, vom Leichten zum Schweren:
 - **Langsames Tempo**: Absenken in drei Sekunden, kurze Pause unten, kontrolliertes Drücken.
 
 Steigere dich von einer Variante zur nächsten, wenn du das obere Ende deines Wiederholungsbereichs in allen Sätzen erreichst, zwei Einheiten hintereinander. Der [Calisthenics Trainingsplan für Anfänger](/de/blog/calisthenics-trainingsplan-anfaenger/) erklärt diese Bereichslogik, und der Artikel [Calisthenics zu Hause ohne Geräte](/de/blog/calisthenics-zuhause-ohne-geraete/) zeigt, wie du Liegestütze in eine komplette Einheit am Boden einbaust.
+
+
+![Illustration der Übung Liegestütz — diamond liegestütze](/assets/media/pushup-peak.webp)
 
 ## Häufige Fehler
 

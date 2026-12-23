@@ -6,7 +6,7 @@ keyword: calisthenics für frauen
 tags: [anfängerinnen, frauen, trainingsplan, körpergewicht]
 image: incline-pushup
 cover: blog/calisthenics-femmes-programme-debutant.webp
-cover_alt: "Frau in oranger Leggings macht einen Liegestütz mit erhöhten Händen an einer niedrigen Stange im Park"
+cover_alt: "Frau in oranger Leggings macht einen Liegestütz mit erhöhten Händen an einer niedrigen Stange im Park — calisthenics für frauen"
 cover_credit: "Foto: Pexels"
 ref: post-calisthenics-femmes
 date: 2026-12-16
@@ -15,6 +15,8 @@ date: 2026-12-16
 **Calisthenics für Frauen**, die anfangen, braucht weder Fitnessstudio noch kompliziertes Equipment: ein freier Boden, eine niedrige Stange oder ein stabiler Tisch und ein progressiver Trainingsplan mit dem Körpergewicht. Die Bewegungen sind für alle dieselben – Liegestütze, Rudern, Kniebeugen, Rumpftraining – nur die Startversion passt sich deinem aktuellen Level an.
 
 Diese Anleitung gibt dir einen einfachen Trainingsplan für Anfängerinnen, Anhaltspunkte für deinen ersten Klimmzug und deine ersten sauberen Liegestütze und zeigt dir, wie du dich Woche für Woche steigerst. Sie ergänzt den [Calisthenics Trainingsplan für Anfänger](/de/blog/calisthenics-trainingsplan-anfaenger/), der die Referenz bleibt, um deine Einheiten zu strukturieren.
+
+![Illustration der Übung Erhöhter Liegestütz — calisthenics für frauen](/assets/media/incline-pushup-peak.webp)
 
 ## Wo du als Anfängerin im Calisthenics beginnst
 
@@ -53,6 +55,9 @@ Der erste Klimmzug ist oft das Ziel, das motiviert – und zugleich das, das am 
 4. **Unterstützte Klimmzüge**: Band oder Fuß auf einer Stütze, Hilfe schrittweise reduzieren.
 
 Eine Tür-Klimmzugstange macht diese Progression zu Hause viel einfacher: Unsere Anleitung [Klimmzugstange für die Tür: richtig auswählen und montieren](/de/blog/klimmzugstange-tuer-auswaehlen-montieren/) hilft dir, Kauf- und Montagefehler zu vermeiden.
+
+
+![Illustration der Übung Australisches Rudern — calisthenics für frauen](/assets/media/australian-row-peak.webp)
 
 ## Liegestütze, Kniebeugen und Rumpf: die Technik-Anhaltspunkte
 

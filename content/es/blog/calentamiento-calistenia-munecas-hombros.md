@@ -6,7 +6,7 @@ keyword: calentamiento de calistenia
 tags: [calentamiento, muñecas, hombros, movilidad]
 image: wrist-prep
 cover: blog/echauffement-calisthenics-poignets-epaules.webp
-cover_alt: "Calentamiento de muñecas: manos entrelazadas extendidas hacia la cámara"
+cover_alt: "Calentamiento de muñecas: manos entrelazadas extendidas hacia la cámara — calentamiento de calistenia"
 cover_credit: "Foto: Pexels"
 ref: post-calisthenics-warmup
 date: 2026-12-13
@@ -15,6 +15,8 @@ date: 2026-12-13
 Un buen **calentamiento de calistenia** prepara las articulaciones que la sesión va a cargar: muñecas en apoyo, hombros en empuje y en tirón, omóplatos en cuelgue. Cinco a ocho minutos bastan, siempre que apuntes bien. El objetivo no es cansarte, sino llegar a la primera serie con las articulaciones calientes y los gestos ya repetidos en versión fácil.
 
 Aquí tienes una rutina completa, adaptable según tu sesión sea de empuje, de tirón o de equilibrio.
+
+![Ilustración del movimiento Preparación de muñecas — calentamiento de calistenia](/assets/media/wrist-prep-peak.webp)
 
 ## Por qué calentar primero muñecas y hombros
 
@@ -57,6 +59,9 @@ La preparación de muñecas está detallada aquí: [preparación de muñecas](/e
 | Ejercicios (planche, front lever) | Calentamiento completo + versiones fáciles del ejercicio | Repetir el gesto antes de la intensidad |
 
 Para el handstand en particular, el calentamiento de muñecas no es opcional: la [guía del handstand](/es/guias/progresion-handstand/) empieza por esta preparación. La misma lógica vale para la [planche](/es/guias/progresion-planche/) y el [front lever](/es/guias/progresion-front-lever/), donde los hombros soportan palancas importantes.
+
+
+![Ilustración del movimiento Flexión escapular — calentamiento de calistenia](/assets/media/scap-pushup-peak.webp)
 
 ## El orden que funciona
 

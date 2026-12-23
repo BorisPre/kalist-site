@@ -6,7 +6,7 @@ keyword: programme calisthenics débutant
 tags: [programme, débutant, poids du corps, full body]
 image: australian-row
 cover: blog/programme-calisthenics-debutant.webp
-cover_alt: "Débutante coachée en squat dans un parc de calisthenics en plein air"
+cover_alt: "Débutante coachée en squat dans un parc de calisthenics en plein air — programme calisthenics débutant"
 cover_credit: "Photo : Pexels"
 ref: post-beginner-program
 date: 2026-11-22
@@ -15,6 +15,8 @@ date: 2026-11-22
 Vous voulez vous lancer en calisthenics mais vous ne savez pas par où commencer ? Ce **programme de calisthenics pour débutant** tient en deux séances, A et B, à alterner trois fois par semaine. Il travaille tout le corps, demande très peu de matériel et donne des repères clairs pour progresser semaine après semaine.
 
 Il reprend les principes des programmes débutants de KALIST : peu d’exercices, une technique propre, et une cible qui augmente seulement quand vous êtes prêt.
+
+![Illustration du mouvement Tirage australien — programme calisthenics débutant](/assets/media/australian-row-peak.webp)
 
 ## Les principes du programme
 
@@ -43,6 +45,9 @@ Cercles de bras, rotations de poignets, 10 squats lents, 10 pompes inclinées fa
 | Squat au poids du corps | 3 × 12 à 15 | 60 s |
 | Gainage avant | 3 × 20 à 30 s | 45 s |
 | Hollow body | 2 × 15 à 20 s | 45 s |
+
+
+![Illustration du mouvement Pompe classique — programme calisthenics débutant](/assets/media/pushup-peak.webp)
 
 ## Séance B
 

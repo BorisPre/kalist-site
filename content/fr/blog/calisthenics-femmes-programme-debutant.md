@@ -6,7 +6,7 @@ keyword: calisthenics pour les femmes
 tags: [débutant, femmes, programme, poids du corps]
 image: incline-pushup
 cover: blog/calisthenics-femmes-programme-debutant.webp
-cover_alt: "Femme en legging orange faisant une pompe inclinée sur une barre basse dans un parc"
+cover_alt: "Femme en legging orange faisant une pompe inclinée sur une barre basse dans un parc — calisthenics pour les femmes"
 cover_credit: "Photo : Pexels"
 ref: post-calisthenics-femmes
 date: 2026-12-16
@@ -15,6 +15,8 @@ date: 2026-12-16
 La **calisthenics pour les femmes** débutantes ne demande ni salle ni matériel compliqué : un sol dégagé, une barre basse ou une table solide, et un programme progressif au poids du corps. Les mouvements sont les mêmes pour toutes et tous — pompes, tirages, squats, gainage — seule la version de départ s'adapte à votre niveau du moment.
 
 Ce guide vous donne un programme débutant simple, les repères pour votre première traction et vos premières pompes propres, et la façon de progresser semaine après semaine. Il prolonge le [programme calisthenics débutant](/blog/programme-calisthenics-debutant/), qui reste la page de référence pour structurer vos séances.
+
+![Illustration du mouvement Pompe inclinée — calisthenics pour les femmes](/assets/media/incline-pushup-peak.webp)
 
 ## Par où commencer en calisthenics quand on débute
 
@@ -53,6 +55,9 @@ La première traction est souvent l'objectif qui motive, et aussi celui qui dema
 4. **Tractions assistées** : élastique ou pied sur un support, en réduisant l'aide progressivement.
 
 Une barre de traction de porte rend cette progression beaucoup plus simple à la maison : notre guide [barre de traction de porte : bien la choisir et l'installer](/blog/barre-traction-porte-choisir-installer/) vous aide à éviter les erreurs d'achat et de pose.
+
+
+![Illustration du mouvement Tirage australien — calisthenics pour les femmes](/assets/media/australian-row-peak.webp)
 
 ## Pompes, squats et gainage : les repères techniques
 

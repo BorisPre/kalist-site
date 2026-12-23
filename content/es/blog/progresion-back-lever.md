@@ -6,7 +6,7 @@ keyword: progresión back lever
 tags: [back lever, tirón, hombros, progresión]
 image: back-lever
 cover: blog/back-lever-progression.webp
-cover_alt: "Hombre en blanco y negro aguantando un back lever horizontal en anillas en el exterior"
+cover_alt: "Hombre en blanco y negro aguantando un back lever horizontal en anillas en el exterior — progresión back lever"
 cover_credit: "Foto: Ondra7575, CC BY-SA 4.0, vía Wikimedia Commons"
 ref: post-back-lever
 date: 2026-12-16
@@ -15,6 +15,8 @@ date: 2026-12-16
 La **progresión del back lever** enseña a mantener el cuerpo horizontal, boca abajo, colgado de una barra o de unas anillas, con los brazos extendidos detrás de la espalda. Es un ejercicio de tirón avanzado que solicita fuertemente los hombros en extensión: se construye despacio, con precauciones que los ejercicios de empuje no piden.
 
 Si aguantas un cuelgue limpio y algunas dominadas estrictas, puedes empezar por las etapas agrupadas. Aquí están la técnica, el orden de las progresiones y las señales que deben hacerte frenar.
+
+![Ilustración del movimiento Back lever — progresión back lever](/assets/media/back-lever-peak.webp)
 
 ## Back lever: la técnica de la posición
 
@@ -58,6 +60,9 @@ Para si aparece un dolor agudo en el hombro o el codo. Una tensión muscular es 
 :::
 
 Para situar este trabajo dentro de una práctica global, [las recomendaciones de actividad física de la OMS](https://www.who.int/news-room/fact-sheets/detail/physical-activity) recuerdan el interés del fortalecimiento muscular regular, y la [Federación Francesa de Gimnasia](https://www.ffgym.fr/) presenta las disciplinas y los clubes donde practicar con supervisión. La [Alta Autoridad de Salud francesa](https://www.has-sante.fr/jcms/c_2872647/fr/promotion-de-l-activite-physique-et-sportive) también da referencias para retomar o intensificar una actividad con seguridad.
+
+
+![Ilustración del movimiento Back lever en tuck — progresión back lever](/assets/media/tuck-back-peak.webp)
 
 ## Cómo integrarlo en tus sesiones
 

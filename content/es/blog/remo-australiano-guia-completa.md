@@ -16,6 +16,8 @@ El **remo australiano**, también llamado dominada australiana o *inverted row*,
 
 Esta guía cubre el material, la técnica, las progresiones y el lugar del ejercicio en tu semana.
 
+![Ilustración del movimiento Remo australiano — remo australiano](/assets/media/australian-row-peak.webp)
+
 ## El material para el remo australiano
 
 Necesitas un punto de apoyo bajo y estable, a la altura de la cadera aproximadamente:
@@ -50,6 +52,9 @@ El ejercicio está descrito con su animación en la biblioteca: [remo australian
 | Abdominales, glúteos, lumbares | Mantenimiento de la alineación del cuerpo inclinado |
 
 Como el tirón es horizontal, complementa la dominada vertical: ambos ángulos se refuerzan mutuamente. Un programa equilibrado contiene tirón horizontal y, en cuanto sea posible, tirón vertical, como explica la [guía de la primera dominada](/es/guias/primera-dominada/).
+
+
+![Ilustración del movimiento Dominada escapular — remo australiano](/assets/media/scapular-pullup-peak.webp)
 
 ## Ajustar la dificultad: las progresiones
 

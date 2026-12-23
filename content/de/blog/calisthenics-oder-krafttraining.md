@@ -6,13 +6,15 @@ keyword: calisthenics oder krafttraining
 tags: [vergleich, krafttraining, programm, anfaenger]
 image: pullup
 cover: blog/calisthenics-ou-musculation-que-choisir.webp
-cover_alt: "Reihe sechseckiger Kurzhanteln auf einer Ablage im Kraftraum"
+cover_alt: "Reihe sechseckiger Kurzhanteln auf einer Ablage im Kraftraum — calisthenics oder krafttraining"
 cover_credit: "Foto: Pexels"
 ref: post-calisthenics-vs-weights
 date: 2026-12-21
 ---
 
 **Calisthenics oder Krafttraining**: Beide stärken dieselben Muskeln, mit entgegengesetzten Werkzeugen. Krafttraining fügt externe Last hinzu, kilo­genau einstellbar; Calisthenics spielt mit den Hebeln des eigenen Körpers. Die richtige Wahl ist daher keine Frage der Überlegenheit, sondern der Passung: zu Ihrem Budget, zu Ihrer Zeit und vor allem zu dem, was Sie in sechs Monaten noch gern tun werden.
+
+![Illustration der Übung Klimmzug — calisthenics oder krafttraining](/assets/media/pullup-peak.webp)
 
 ## Was beide Praktiken gemeinsam haben
 
@@ -36,6 +38,9 @@ Im Gegenzug: Progression heißt, Varianten zu lernen, und die Beine sehr schwer 
 
 ::: moves pullup, pushup, dip, squat
 :::
+
+
+![Illustration der Übung Dips am Parallelbarren — calisthenics oder krafttraining](/assets/media/dip-peak.webp)
 
 ## Muskelaufbau: was wirklich zählt
 

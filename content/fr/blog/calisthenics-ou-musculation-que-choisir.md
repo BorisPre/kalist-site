@@ -6,13 +6,15 @@ keyword: calisthenics ou musculation
 tags: [comparatif, musculation, programme, débutant]
 image: pullup
 cover: blog/calisthenics-ou-musculation-que-choisir.webp
-cover_alt: "Rangée d'haltères hexagonaux alignés sur un support en salle de musculation"
+cover_alt: "Rangée d'haltères hexagonaux alignés sur un support en salle de musculation — calisthenics ou musculation"
 cover_credit: "Photo : Pexels"
 ref: post-calisthenics-vs-weights
 date: 2026-12-21
 ---
 
 **Calisthenics ou musculation** : les deux renforcent les mêmes muscles, avec des outils opposés. La musculation ajoute de la charge externe, réglable au kilo près ; la calisthenics joue sur les leviers de votre propre corps. Le bon choix n'est donc pas une question de supériorité, mais d'adéquation : à votre budget, à vos contraintes de temps, et surtout à ce que vous aurez encore envie de faire dans six mois.
+
+![Illustration du mouvement Traction pronation — calisthenics ou musculation](/assets/media/pullup-peak.webp)
 
 ## Ce que les deux pratiques ont en commun
 
@@ -36,6 +38,9 @@ En échange : la progression demande d'apprendre des variantes, et charger les j
 
 ::: moves pullup, pushup, dip, squat
 :::
+
+
+![Illustration du mouvement Dips aux barres — calisthenics ou musculation](/assets/media/dip-peak.webp)
 
 ## Prise de muscle : ce qui compte vraiment
 

@@ -6,7 +6,7 @@ keyword: ejercicios con anillas de gimnasia para principiantes
 tags: [anillas, material, tirón, principiantes]
 image: ring-support
 cover: blog/anneaux-gymnastique-exercices-debuter.webp
-cover_alt: "Hombre con camiseta de tirantes gris sujetando dos anillas de gimnasia de madera bajo un cielo azul"
+cover_alt: "Hombre con camiseta de tirantes gris sujetando dos anillas de gimnasia de madera bajo un cielo azul — ejercicios con anillas de gimnasia para principiantes"
 cover_credit: "Foto: Pexels"
 ref: post-anneaux-gymnastique
 date: 2026-12-16
@@ -15,6 +15,8 @@ date: 2026-12-16
 Los **ejercicios con anillas de gimnasia para principiantes** convierten una barra de dominadas en un gimnasio completo: remos, flexiones, fondos y apoyos, con una inestabilidad que hace trabajar los músculos estabilizadores en cada repetición. También es un material que pide prudencia: las anillas se mueven y los hombros lo notan.
 
 Esta guía cubre la instalación, el ajuste de la altura y diez ejercicios progresivos para empezar. Prolongan la [guía de la primera dominada](/es/guias/primera-dominada/), la página madre del trabajo de tirón, y preparan a la larga la [guía del muscle-up](/es/guias/progresion-muscle-up/).
+
+![Ilustración del movimiento Apoyo en anillas — ejercicios con anillas de gimnasia para principiantes](/assets/media/ring-support-peak.webp)
 
 ## Instalar las anillas con seguridad
 
@@ -52,6 +54,9 @@ El [remo en anillas](/es/ejercicios/#ring-row) es el punto de entrada ideal: la 
 En anillas, la primera competencia es la estabilidad. Mantén las anillas cerca del cuerpo, gira ligeramente las palmas hacia delante en apoyo y aprieta glúteos y abdominales como en un [hollow body](/es/blog/hollow-body-posicion-hueca/). Si las anillas tiemblan hasta perder la posición, el ejercicio es demasiado duro: levanta el cuerpo, apoya los pies o reduce el recorrido.
 
 Los fondos en anillas son claramente más exigentes que los fondos en barras paralelas: valida primero los [fondos en paralelas: técnica, variantes y errores](/es/blog/fondos-en-paralelas-tecnica-variantes/) sobre un soporte estable antes de pasar a las anillas.
+
+
+![Ilustración del movimiento Fondos en anillas — ejercicios con anillas de gimnasia para principiantes](/assets/media/ring-dip-peak.webp)
 
 ## Precauciones para los hombros
 

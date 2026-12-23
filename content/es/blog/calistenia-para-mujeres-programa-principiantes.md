@@ -6,7 +6,7 @@ keyword: calistenia para mujeres
 tags: [principiantes, mujeres, programa, peso corporal]
 image: incline-pushup
 cover: blog/calisthenics-femmes-programme-debutant.webp
-cover_alt: "Mujer con mallas naranjas haciendo una flexión inclinada sobre una barra baja en un parque"
+cover_alt: "Mujer con mallas naranjas haciendo una flexión inclinada sobre una barra baja en un parque — calistenia para mujeres"
 cover_credit: "Foto: Pexels"
 ref: post-calisthenics-femmes
 date: 2026-12-16
@@ -15,6 +15,8 @@ date: 2026-12-16
 La **calistenia para mujeres** principiantes no pide ni gimnasio ni material complicado: un suelo despejado, una barra baja o una mesa sólida y un programa progresivo con peso corporal. Los movimientos son los mismos para todas y todos —flexiones, tirones, sentadillas, core—; solo la versión de partida se adapta a tu nivel actual.
 
 Esta guía te da un programa inicial sencillo, las referencias para tu primera dominada y tus primeras flexiones limpias, y la forma de progresar semana tras semana. Prolonga el [programa de calistenia para principiantes](/es/blog/programa-calistenia-principiantes/), que sigue siendo la página de referencia para estructurar tus sesiones.
+
+![Ilustración del movimiento Flexión inclinada — calistenia para mujeres](/assets/media/incline-pushup-peak.webp)
 
 ## Por dónde empezar en calistenia cuando eres principiante
 
@@ -53,6 +55,9 @@ La primera dominada es a menudo el objetivo que motiva, y también el que más p
 4. **Dominadas asistidas**: banda elástica o pie sobre un apoyo, reduciendo la ayuda progresivamente.
 
 Una barra de dominadas de puerta hace esta progresión mucho más sencilla en casa: nuestra guía [barra de dominadas de puerta: elegirla e instalarla](/es/blog/barra-dominadas-puerta-elegir-instalar/) te ayuda a evitar los errores de compra y de montaje.
+
+
+![Ilustración del movimiento Remo australiano — calistenia para mujeres](/assets/media/australian-row-peak.webp)
 
 ## Flexiones, sentadillas y core: las referencias técnicas
 

@@ -6,13 +6,15 @@ keyword: bulgarian split squat koerpergewicht
 tags: [beine, kniebeuge, technik, einbeinig]
 image: bulgarian-split
 cover: blog/squat-bulgare-poids-du-corps-technique.webp
-cover_alt: "Bulgarische Kniebeuge mit Körpergewicht, hinterer Fuß auf einer Bank erhöht"
+cover_alt: "Bulgarische Kniebeuge mit Körpergewicht, hinterer Fuß auf einer Bank erhöht — bulgarian split squat koerpergewicht"
 cover_credit: "Foto: Pexels"
 ref: post-bulgarian-split-squat
 date: 2026-12-21
 ---
 
 Die **bulgarische Kniebeuge** ist die ergiebigste einbeinige Beinübung mit Körpergewicht: ein Fuß am Boden, der andere hinten auf einer Erhöhung, und jedes Bein arbeitet fast allein. Sie gleicht Unterschiede zwischen rechts und links aus, lädt schwer ganz ohne Material und bereitet direkt auf den Pistol Squat vor. Vorausgesetzt, drei Dinge stimmen: Abstand, Höhe der Erhöhung und Stabilität des vorderen Fußes.
+
+![Illustration der Übung Bulgarian Split Squat — bulgarian split squat koerpergewicht](/assets/media/bulgarian-split-peak.webp)
 
 ## Die Einstellung, Schritt für Schritt
 
@@ -33,6 +35,9 @@ Zwei Einstellungen verschieben die Arbeit:
 - **Kurzer Schritt, Oberkörper aufrecht**: Das Knie wandert weiter nach vorn, die Oberschenkel-Vorderseite dominiert.
 
 Beide Versionen sind korrekt. Wählen Sie nach dem, was Sie trainieren wollen, und behalten Sie dieselbe Einstellung einen ganzen Zyklus lang, um Ihren Fortschritt zu messen – wie im [Calisthenics-Trainingsplan für Anfänger](/de/blog/calisthenics-trainingsplan-anfaenger/).
+
+
+![Illustration der Übung Split Squat — bulgarian split squat koerpergewicht](/assets/media/split-squat-peak.webp)
 
 ## Die Fehler, die die Übung verderben
 

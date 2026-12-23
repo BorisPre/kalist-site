@@ -6,7 +6,7 @@ keyword: parallettes exercises for beginners
 tags: [parallettes, equipment, L-sit, beginner]
 image: lsit
 cover: blog/parallettes-exercices-debutant.webp
-cover_alt: "Man in red shorts holding an L-sit on chrome parallettes indoors"
+cover_alt: "Man in red shorts holding an L-sit on chrome parallettes indoors — parallettes exercises for beginners"
 cover_credit: "Photo: Pexels"
 ref: post-parallettes
 date: 2026-12-16
@@ -15,6 +15,8 @@ date: 2026-12-16
 **Parallettes exercises for beginners** open up a field of training that the floor alone does not allow: L-sits with feet off the ground, deeper push-ups, straight-arm support, and later pushing skills. Two small parallel bars, stable and hand-height, are enough.
 
 This guide explains what parallettes are for, how to choose their height, and the first exercises to practise on them. They are the reference equipment of the [L-sit progression guide](/en/guides/l-sit-progression/), the parent page of this progression.
+
+![L-sit movement illustration — parallettes exercises for beginners](/assets/media/lsit-peak.webp)
 
 ## Why use parallettes
 
@@ -55,6 +57,9 @@ On medium or high parallettes, feet on the floor or on a support, lower under co
 
 ::: moves tuck-lsit, lsit, dip
 :::
+
+
+![Tuck L-sit movement illustration — parallettes exercises for beginners](/assets/media/tuck-lsit-peak.webp)
 
 ## Precautions for wrists and shoulders
 

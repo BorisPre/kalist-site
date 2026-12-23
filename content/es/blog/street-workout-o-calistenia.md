@@ -6,13 +6,15 @@ keyword: street workout o calistenia
 tags: [street workout, calistenia, definición, principiantes]
 image: muscle-up
 cover: blog/street-workout-ou-calisthenics.webp
-cover_alt: "Atleta manteniendo una bandera humana en una estructura de street workout"
+cover_alt: "Atleta manteniendo una bandera humana en una estructura de street workout — street workout o calistenia"
 cover_credit: "Photo: Pexels"
 ref: post-street-workout
 date: 2026-11-20
 ---
 
 ¿**Street workout** o **calistenia**? Ambos términos aparecen constantemente en el entrenamiento con peso corporal, a veces como sinónimos y a veces como dos cosas distintas. Esto es lo que comparten, lo que los diferencia y cómo elegir tu forma de empezar.
+
+![Ilustración del movimiento Muscle-up estricto — street workout o calistenia](/assets/media/muscle-up-peak.webp)
 
 ## Calistenia: entrenar con tu peso corporal
 
@@ -31,6 +33,9 @@ El street workout tiene sus propias disciplinas:
 - **fuerza y resistencia**: retos de repeticiones y, a veces, trabajo con lastre.
 
 Existen competiciones en muchos países, tanto de freestyle como de fuerza.
+
+
+![Ilustración del movimiento Dominada — street workout o calistenia](/assets/media/pullup-peak.webp)
 
 ## Entonces, ¿cuál es la diferencia?
 

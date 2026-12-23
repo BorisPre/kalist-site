@@ -6,13 +6,15 @@ keyword: calisthenics vs weight training
 tags: [comparison, weights, program, beginner]
 image: pullup
 cover: blog/calisthenics-ou-musculation-que-choisir.webp
-cover_alt: "Row of hexagonal dumbbells lined up on a rack in a weight room"
+cover_alt: "Row of hexagonal dumbbells lined up on a rack in a weight room — calisthenics vs weight training"
 cover_credit: "Photo: Pexels"
 ref: post-calisthenics-vs-weights
 date: 2026-12-21
 ---
 
 **Calisthenics vs weight training**: both build the same muscles, with opposite tools. Weights add external load, adjustable kilo by kilo; calisthenics plays with the levers of your own body. The right choice is therefore not about superiority — it is about fit: your budget, your time constraints, and above all what you will still enjoy doing in six months.
+
+![Pull-up movement illustration — calisthenics vs weight training](/assets/media/pullup-peak.webp)
 
 ## What both practices share
 
@@ -36,6 +38,9 @@ In exchange: progression means learning variations, and loading the legs very he
 
 ::: moves pullup, pushup, dip, squat
 :::
+
+
+![Parallel bar dip movement illustration — calisthenics vs weight training](/assets/media/dip-peak.webp)
 
 ## Muscle gain: what actually matters
 

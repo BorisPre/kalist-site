@@ -6,7 +6,7 @@ keyword: calisthenics zu hause ohne geräte
 tags: [training zu hause, ohne geräte, anfänger, zirkeltraining]
 image: pushup
 cover: blog/calisthenics-maison-sans-materiel.webp
-cover_alt: "Frau macht Liegestütze mit erhöhten Händen auf einem Sofa zu Hause, ohne Geräte"
+cover_alt: "Frau macht Liegestütze mit erhöhten Händen auf einem Sofa zu Hause, ohne Geräte — calisthenics zu hause ohne geräte"
 cover_credit: "Photo: Pexels"
 ref: post-home
 date: 2026-11-21
@@ -15,6 +15,8 @@ date: 2026-11-21
 Kein Fitnessstudio, keine Stange, kein Problem: Calisthenics funktioniert sehr gut **zu Hause ohne Geräte**. Ein bisschen Boden, eine Wand und etwas Konstanz reichen, um deinen ganzen Körper zu trainieren und dich zu schwereren Übungen zu steigern.
 
 Hier sind 12 Körpergewichtsübungen, nach Bereichen gruppiert, gefolgt von einem 20-minütigen Zirkeltraining, das sie kombiniert. Alle sind in der KALIST-Bibliothek mit Animation und Technikhinweisen enthalten.
+
+![Illustration der Übung Liegestütz — calisthenics zu hause ohne geräte](/assets/media/pushup-peak.webp)
 
 ## Oberkörper: Drücken
 
@@ -49,6 +51,9 @@ Hier sind 12 Körpergewichtsübungen, nach Bereichen gruppiert, gefolgt von eine
 10. **Side Plank**: Hüfte hoch, Körper in einer Linie.
 11. **Hollow Body**: die Basisposition jeder Fähigkeit, unterer Rücken in den Boden gedrückt.
 12. **Dead Bug**: gegenüberliegender Arm und Bein strecken sich langsam, der untere Rücken bleibt unten.
+
+
+![Illustration der Übung Kniebeuge mit Körpergewicht — calisthenics zu hause ohne geräte](/assets/media/squat-peak.webp)
 
 ## Das 20-minütige Zirkeltraining
 

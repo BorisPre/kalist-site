@@ -6,13 +6,15 @@ keyword: squat bulgare poids du corps
 tags: [jambes, squat, technique, unilatéral]
 image: bulgarian-split
 cover: blog/squat-bulgare-poids-du-corps-technique.webp
-cover_alt: "Squat bulgare au poids du corps, pied arrière surélevé sur un banc"
+cover_alt: "Squat bulgare au poids du corps, pied arrière surélevé sur un banc — squat bulgare poids du corps"
 cover_credit: "Photo : Pexels"
 ref: post-bulgarian-split-squat
 date: 2026-12-21
 ---
 
 Le **squat bulgare** est l'exercice de jambes unilatéral le plus rentable au poids du corps : un pied au sol, l'autre posé derrière sur un support, et chaque jambe travaille presque seule. Il corrige les déséquilibres entre côté droit et côté gauche, charge fort sans aucun matériel, et prépare directement le pistol squat. À condition de régler trois choses : la distance, la hauteur du support et la stabilité du pied avant.
+
+![Illustration du mouvement Squat bulgare — squat bulgare poids du corps](/assets/media/bulgarian-split-peak.webp)
 
 ## Le placement, pas à pas
 
@@ -33,6 +35,9 @@ Deux réglages déplacent le travail :
 - **Pas court, buste droit** : le genou avance davantage, les quadriceps dominent.
 
 Les deux versions sont correctes. Choisissez selon ce que vous voulez travailler, et gardez le même réglage pendant tout un cycle pour mesurer vos progrès, comme dans le [programme calisthenics débutant](/blog/programme-calisthenics-debutant/).
+
+
+![Illustration du mouvement Squat en fente — squat bulgare poids du corps](/assets/media/split-squat-peak.webp)
 
 ## Les erreurs qui gâchent l'exercice
 

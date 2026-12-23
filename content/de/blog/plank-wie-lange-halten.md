@@ -6,13 +6,15 @@ keyword: plank wie lange halten
 tags: [rumpf, plank, technik, progression]
 image: plank
 cover: blog/planche-combien-de-temps-tenir.webp
-cover_alt: "Unterarmstütz mit gerader Körperlinie auf einer blauen Matte"
+cover_alt: "Unterarmstütz mit gerader Körperlinie auf einer blauen Matte — plank wie lange halten"
 cover_credit: "Foto: Pexels"
 ref: post-plank-hold
 date: 2026-12-21
 ---
 
 **Wie lange sollte man die Plank halten?** Kürzer, als Sie denken – aber besser. Eine nützliche Plank misst sich an der Qualität der Ausrichtung, nicht an der Uhr: Sobald das Becken absinkt oder der untere Rücken ins Hohlkreuz fällt, ist der Satz vorbei, selbst bei zwanzig Sekunden. Hier sind realistische Richtwerte nach Niveau, die Technik, die jede Sekunde lohnend macht, und der Weg über die Minute hinaus, ohne die Übung zum Langeweile-Test werden zu lassen.
+
+![Illustration der Übung Unterarmstütz — plank wie lange halten](/assets/media/plank-peak.webp)
 
 ## Richtwerte nach Niveau
 
@@ -33,6 +35,9 @@ Die Plank ist das Tor zum Rumpftraining; der [Hollow Body](/de/blog/hollow-body-
 
 ::: moves plank, side-plank, hollow, dead-bug
 :::
+
+
+![Illustration der Übung Hollow Body Hold — plank wie lange halten](/assets/media/hollow-peak.webp)
 
 ## Fortschritt: schwerer statt länger
 

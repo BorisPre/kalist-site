@@ -6,13 +6,15 @@ keyword: dominadas supinas o pronas
 tags: [dominadas, agarre, técnica]
 image: pullup
 cover: blog/tractions-supination-ou-pronation.webp
-cover_alt: "Dominada con agarre prono vista desde atrás, manos separadas en la barra"
+cover_alt: "Dominada con agarre prono vista desde atrás, manos separadas en la barra — dominadas supinas o pronas"
 cover_credit: "Foto: Pexels"
 ref: post-chinup-vs-pullup
 date: 2026-12-21
 ---
 
 **Agarre supino o prono**: en la barra, girar las manos cambia mucho más que la comodidad. En pronación (palmas hacia delante), la dominada clásica carga más la espalda y exige más movilidad de hombro. En supinación (palmas hacia ti), el bíceps participa más y el movimiento suele parecer más fácil al principio. Esto es lo que cambia de verdad, y cómo elegir según tu nivel.
+
+![Ilustración del movimiento Dominada — dominadas supinas o pronas](/assets/media/pullup-peak.webp)
 
 ## Los dos agarres, en claro
 
@@ -43,6 +45,9 @@ Es decir: si haces ocho dominadas supinas y cinco pronas, no has «retrocedido»
 Si partes de cero, empieza por el agarre que te permita trabajar limpio desde ya: a menudo el supino, o el neutro si tus codos son sensibles. Construye la base con el [remo australiano](/es/blog/remo-australiano-guia-completa/) y las dominadas negativas, y añade la pronación cuando tengas la fuerza.
 
 Si tu objetivo es el muscle-up, la pronación se vuelve imprescindible: la transición por encima de la barra se hace con las palmas hacia delante. Trabájala pronto, aunque sea asistida, para aprender el recorrido.
+
+
+![Ilustración del movimiento Dominada supina — dominadas supinas o pronas](/assets/media/chinup-peak.webp)
 
 ## Codos y hombros: las precauciones reales
 

@@ -6,7 +6,7 @@ keyword: liegestütze progression
 tags: [liegestütze, drücken, progression, technik]
 image: pushup
 cover: blog/pompes-10-variantes-debutant-avance.webp
-cover_alt: "Klassischer Liegestütz am Boden, Körper in einer Linie von den Fersen bis zum Kopf"
+cover_alt: "Klassischer Liegestütz am Boden, Körper in einer Linie von den Fersen bis zum Kopf — liegestütze progression"
 cover_credit: "Foto: Pexels"
 ref: post-pushup-progression
 date: 2026-12-21
@@ -15,6 +15,8 @@ date: 2026-12-21
 **Liegestütze** lassen sich wie eine Leiter aufbauen: Jede Stufe erhöht die Last oder die Instabilität, ganz ohne Geräte. Entscheidend ist, ehrlich zu wissen, auf welcher Stufe du stehst. Bricht dein klassischer Liegestütz nach fünf Wiederholungen zusammen, ist der Archer-Liegestütz nicht der nächste Schritt; schaffst du zwanzig saubere Wiederholungen, bringt dich der Liegestütz auf den Knien kaum weiter.
 
 Hier sind die zehn Varianten, die fast den ganzen Weg abdecken, von der Wand bis zum Pseudo-Planche-Liegestütz, mit Zielstufe, Unterschied und dem Kriterium für die nächste Stufe.
+
+![Illustration der Übung Liegestütz — liegestütze progression](/assets/media/pushup-peak.webp)
 
 ## Die Technik, die alle Varianten teilen
 
@@ -56,6 +58,9 @@ Der klassische Liegestütz ist dein Maßstab. Die breite Variante verlagert eine
 ### Stufen 7 bis 10: mehr Last ohne Geräte
 
 Mit erhöhten Füßen lädt der negative Liegestütz obere Brust und Schultern stärker. Der Pike-Liegestütz dreht das Drücken in die Vertikale: ein Schritt Richtung Handstand, ausführlich in der [Handstand-Anleitung](/de/anleitungen/handstand-progression/). Der Archer-Liegestütz bereitet einarmiges Arbeiten vor. Der Pseudo-Planche-Liegestütz, Hände zurückgesetzt und Ellbogen oben gestreckt, öffnet den Weg zur [Planche-Anleitung](/de/anleitungen/planche-progression/): Schiebe die Hände zentimeterweise zurück, nie auf Kosten deiner Linie.
+
+
+![Illustration der Übung Diamant-Liegestütz — liegestütze progression](/assets/media/diamond-pushup-peak.webp)
 
 ## So organisierst du deine Progression
 

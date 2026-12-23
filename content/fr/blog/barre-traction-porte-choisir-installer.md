@@ -6,7 +6,7 @@ keyword: barre de traction de porte
 tags: [matériel, traction, maison, débutant]
 image: pullup
 cover: blog/barre-traction-porte-choisir-installer.webp
-cover_alt: "Barre de traction installée dans un encadrement de porte, anneaux suspendus en arrière-plan"
+cover_alt: "Barre de traction installée dans un encadrement de porte, anneaux suspendus en arrière-plan — barre de traction de porte"
 cover_credit: "Photo : Buidhe, CC BY-SA 4.0, via Wikimedia Commons"
 ref: post-barre-traction-porte
 date: 2026-12-16
@@ -15,6 +15,8 @@ date: 2026-12-16
 Une **barre de traction de porte** bien choisie transforme un encadrement de porte en poste d'entraînement complet : suspensions, tractions, relevés de jambes, et même anneaux suspendus. Mal choisie ou mal installée, elle abîme le cadre, glisse, ou reste au placard parce qu'elle gêne le passage.
 
 Ce guide compare les types de barres, les critères qui comptent vraiment, et les vérifications de sécurité avant votre première suspension. C'est le matériel de référence pour suivre le [guide première traction](/guides/premiere-traction/) à la maison.
+
+![Illustration du mouvement Traction pronation — barre de traction de porte](/assets/media/pullup-peak.webp)
 
 ## Les trois types de barres de traction de porte
 
@@ -47,6 +49,9 @@ Pour débuter et travailler la première traction, la barre à levier sans perce
 ::: note
 Ne vous suspendez jamais à une barre dont la fixation vous semble douteuse. En cas de craquement, de glissement ou de déformation du cadre, arrêtez immédiatement et revoyez l'installation ou le modèle choisi.
 :::
+
+
+![Illustration du mouvement Suspension passive — barre de traction de porte](/assets/media/dead-hang-peak.webp)
 
 ## Les premiers exercices sur votre barre
 

@@ -6,7 +6,7 @@ keyword: human flag progression
 tags: [human flag, shoulders, progression, sideways skill]
 image: human-flag
 cover: blog/drapeau-humain-progression.webp
-cover_alt: "Man holding a horizontal human flag on a metal ladder in a park"
+cover_alt: "Man holding a horizontal human flag on a metal ladder in a park — human flag progression"
 cover_credit: "Photo: Daniel Kaiser, CC BY-SA 3.0, via Wikimedia Commons"
 ref: post-drapeau-humain
 date: 2026-12-16
@@ -15,6 +15,8 @@ date: 2026-12-16
 The **human flag progression** teaches you to hold your body horizontal, sideways, gripping a vertical bar: one arm pushes, the other pulls, and the trunk locks the whole thing together. It is a spectacular skill but demanding for the shoulders, built through short, regular steps.
 
 If you can hold a solid support, do a few dips and a clean side plank, you can start with support holds. Here is the technique, the order of progressions and the precautions to respect.
+
+![Human flag movement illustration — human flag progression](/assets/media/human-flag-peak.webp)
 
 ## Human flag: technique of the position
 
@@ -58,6 +60,9 @@ Stop if you feel sharp pain in the shoulder, elbow or wrist. Holds are short and
 :::
 
 To place this work inside a regular practice, the [WHO physical activity recommendations](https://www.who.int/news-room/fact-sheets/detail/physical-activity) and the [French Ministry of Sport](https://www.sports.gouv.fr/) give general benchmarks, and the [French Gymnastics Federation](https://www.ffgym.fr/) presents the clubs where you can practise gymnastic disciplines with supervision.
+
+
+![Tuck human flag movement illustration — human flag progression](/assets/media/flag-tuck-peak.webp)
 
 ## How to fit it into your sessions
 

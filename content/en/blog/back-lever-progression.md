@@ -6,7 +6,7 @@ keyword: back lever progression
 tags: [back lever, pulling, shoulders, progression]
 image: back-lever
 cover: blog/back-lever-progression.webp
-cover_alt: "Man in black and white holding a horizontal back lever on rings outdoors"
+cover_alt: "Man in black and white holding a horizontal back lever on rings outdoors — back lever progression"
 cover_credit: "Photo: Ondra7575, CC BY-SA 4.0, via Wikimedia Commons"
 ref: post-back-lever
 date: 2026-12-16
@@ -15,6 +15,8 @@ date: 2026-12-16
 The **back lever progression** teaches you to hold your body horizontal, facing the floor, hanging from a bar or rings with arms straight behind your back. It is an advanced pulling skill that heavily loads the shoulders in extension: it is built slowly, with precautions that pushing skills do not demand.
 
 If you can hold a clean hang and do a few strict pull-ups, you can start with the tucked steps. Here is the technique, the order of progressions and the signals that should make you slow down.
+
+![Back lever movement illustration — back lever progression](/assets/media/back-lever-peak.webp)
 
 ## Back lever: technique of the position
 
@@ -58,6 +60,9 @@ Stop if you feel sharp shoulder or elbow pain. Muscle tension is normal; joint p
 :::
 
 To place this work inside a broader practice, the [WHO physical activity recommendations](https://www.who.int/news-room/fact-sheets/detail/physical-activity) underline the value of regular muscle strengthening, and the [French Gymnastics Federation](https://www.ffgym.fr/) presents the disciplines and clubs where you can practise with supervision. The [French National Authority for Health](https://www.has-sante.fr/jcms/c_2872647/fr/promotion-de-l-activite-physique-et-sportive) also gives benchmarks for resuming or intensifying activity safely.
+
+
+![Tuck back lever movement illustration — back lever progression](/assets/media/tuck-back-peak.webp)
 
 ## How to fit it into your sessions
 

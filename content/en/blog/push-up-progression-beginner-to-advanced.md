@@ -6,7 +6,7 @@ keyword: push-up progression
 tags: [push-ups, push, progression, technique]
 image: pushup
 cover: blog/pompes-10-variantes-debutant-avance.webp
-cover_alt: "Standard push-up on the floor, body in one line from heels to head"
+cover_alt: "Standard push-up on the floor, body in one line from heels to head — push-up progression"
 cover_credit: "Photo: Pexels"
 ref: post-pushup-progression
 date: 2026-12-21
@@ -15,6 +15,8 @@ date: 2026-12-21
 A **push-up progression** is a ladder: each rung adds load or instability, with no equipment at all. The trick is knowing which rung you are actually on. If your standard push-ups fall apart after five reps, archer push-ups are not the next step; if you can do twenty clean reps, staying with knee push-ups no longer builds much.
 
 Here are the ten variations that cover most of the journey, from the wall to the pseudo-planche push-up, with the level each one targets, what it changes, and the test for moving up.
+
+![Push-up movement illustration — push-up progression](/assets/media/pushup-peak.webp)
 
 ## The form cues every variation shares
 
@@ -56,6 +58,9 @@ The standard push-up is your yardstick. The wide variation shifts some work to t
 ### Rungs 7 to 10: adding load without equipment
 
 With feet raised, the decline push-up loads the upper chest and shoulders more. The pike push-up turns the press vertical: it is a step toward the handstand, covered in the [handstand progression guide](/en/guides/handstand-progression/). The archer push-up prepares one-arm work. The pseudo-planche push-up, hands walked back and elbows locked at the top, opens the road to the [planche progression guide](/en/guides/planche-progression/): move the hands back a centimetre at a time, never at the cost of your line.
+
+
+![Diamond push-up movement illustration — push-up progression](/assets/media/diamond-pushup-peak.webp)
 
 ## How to organise your progression
 

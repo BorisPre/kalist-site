@@ -6,7 +6,7 @@ keyword: calistenia en casa sin material
 tags: [entrenamiento en casa, sin material, principiantes, circuito]
 image: pushup
 cover: blog/calisthenics-maison-sans-materiel.webp
-cover_alt: "Mujer haciendo flexiones inclinadas en un sofá en casa, sin material"
+cover_alt: "Mujer haciendo flexiones inclinadas en un sofá en casa, sin material — calistenia en casa sin material"
 cover_credit: "Photo: Pexels"
 ref: post-home
 date: 2026-11-21
@@ -15,6 +15,8 @@ date: 2026-11-21
 Sin gimnasio, sin barra, sin problema: la calistenia funciona muy bien **en casa sin material**. Un poco de suelo, una pared y algo de constancia bastan para entrenar todo tu cuerpo y progresar hacia ejercicios más duros.
 
 Aquí tienes 12 ejercicios con peso corporal agrupados por zonas, seguidos de un circuito de 20 minutos que los combina. Todos están en la biblioteca de KALIST con su animación y consejos de técnica.
+
+![Ilustración del movimiento Flexión de brazos — calistenia en casa sin material](/assets/media/pushup-peak.webp)
 
 ## Tren superior: empuje
 
@@ -49,6 +51,9 @@ Aquí tienes 12 ejercicios con peso corporal agrupados por zonas, seguidos de un
 10. **Plancha lateral**: caderas altas, cuerpo en línea.
 11. **Hollow body**: la posición base de todas las habilidades, zona lumbar pegada al suelo.
 12. **Dead bug**: brazo y pierna opuestos se extienden despacio, la zona lumbar se queda abajo.
+
+
+![Ilustración del movimiento Sentadilla con peso corporal — calistenia en casa sin material](/assets/media/squat-peak.webp)
 
 ## El circuito de 20 minutos
 

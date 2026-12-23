@@ -6,13 +6,15 @@ keyword: calisthenics ergebnisse wie lange
 tags: [progression, ergebnisse, programm, anfaenger]
 image: pushup
 cover: blog/combien-de-temps-resultats-calisthenics.webp
-cover_alt: "Athlet mit nacktem Oberkörper im Stütz an Parallelbarren in einem Street-Workout-Park"
+cover_alt: "Athlet mit nacktem Oberkörper im Stütz an Parallelbarren in einem Street-Workout-Park — calisthenics ergebnisse wie lange"
 cover_credit: "Foto: Pexels"
 ref: post-results-time
 date: 2026-12-21
 ---
 
 „Wie lange dauert es, bis man etwas sieht?" ist die erste Frage fast aller Calisthenics-Anfänger, und die ehrliche Antwort hat zwei Teile: Die ersten Kraftzuwächse kommen schnell, oft innerhalb weniger Wochen; sichtbare Veränderungen brauchen länger und hängen vor allem von Ihrer Regelmäßigkeit ab. Kein seriöses Programm kann Ihnen ein Datum versprechen, aber man kann beschreiben, was Phase für Phase geschieht, wenn das Training regelmäßig stattfindet.
+
+![Illustration der Übung Liegestütz — calisthenics ergebnisse wie lange](/assets/media/pushup-peak.webp)
 
 ## Was sich in den ersten 4 Wochen verändert
 
@@ -36,6 +38,9 @@ Nach zwei bis drei regelmäßigen Monaten bemerkt Ihr Umfeld oft etwas: definier
 
 ::: moves pushup, pullup, squat, plank
 :::
+
+
+![Illustration der Übung Klimmzug — calisthenics ergebnisse wie lange](/assets/media/pullup-peak.webp)
 
 ## 4 Zeichen, dass Sie wirklich Fortschritte machen
 

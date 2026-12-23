@@ -6,7 +6,7 @@ keyword: ejercicios con paralelas bajas para principiantes
 tags: [paralelas bajas, material, L-sit, principiantes]
 image: lsit
 cover: blog/parallettes-exercices-debutant.webp
-cover_alt: "Hombre con pantalón corto rojo aguantando un L-sit sobre paralelas bajas cromadas en un gimnasio"
+cover_alt: "Hombre con pantalón corto rojo aguantando un L-sit sobre paralelas bajas cromadas en un gimnasio — ejercicios con paralelas bajas para principiantes"
 cover_credit: "Foto: Pexels"
 ref: post-parallettes
 date: 2026-12-16
@@ -15,6 +15,8 @@ date: 2026-12-16
 Los **ejercicios con paralelas bajas para principiantes** abren un campo de entrenamiento que el suelo solo no permite: L-sit sin tocar con los pies, flexiones más profundas, apoyos con brazos extendidos y, más tarde, los ejercicios de empuje. Dos pequeñas barras paralelas, estables y a la altura de la mano, bastan.
 
 Esta guía explica para qué sirven las paralelas bajas, cómo elegir su altura y los primeros ejercicios que practicar en ellas. Es el material de referencia de la [guía del L-sit](/es/guias/progresion-l-sit/), la página madre de esta progresión.
+
+![Ilustración del movimiento L-sit — ejercicios con paralelas bajas para principiantes](/assets/media/lsit-peak.webp)
 
 ## Por qué usar paralelas bajas
 
@@ -55,6 +57,9 @@ En paralelas medias o altas, con los pies en el suelo o sobre un apoyo, baja con
 
 ::: moves tuck-lsit, lsit, dip
 :::
+
+
+![Ilustración del movimiento L-sit agrupado — ejercicios con paralelas bajas para principiantes](/assets/media/tuck-lsit-peak.webp)
 
 ## Precauciones para las muñecas y los hombros
 

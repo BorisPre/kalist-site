@@ -6,7 +6,7 @@ keyword: hollow body calistenia
 tags: [core, abdominales, hollow, técnica]
 image: hollow
 cover: blog/hollow-body-gainage.webp
-cover_alt: "Plancha sobre los antebrazos, cuerpo alineado, mirada hacia la cámara"
+cover_alt: "Plancha sobre los antebrazos, cuerpo alineado, mirada hacia la cámara — hollow body calistenia"
 cover_credit: "Foto: Pexels"
 ref: post-hollow-body
 date: 2026-12-13
@@ -15,6 +15,8 @@ date: 2026-12-13
 El **hollow body** es la posición de core fundamental de la calistenia: tumbado boca arriba, con la zona lumbar pegada al suelo, brazos y piernas extendidos ligeramente despegados y el cuerpo en forma de «plátano» hueco. Sencillo en apariencia, enseña a bloquear el tronco: la competencia que después se encuentra en el handstand, las dominadas limpias y el L-sit.
 
 Aquí tienes la técnica, las progresiones para todos los niveles y los errores que convierten el ejercicio en una simple elevación de piernas.
+
+![Ilustración del movimiento Hollow body — hollow body calistenia](/assets/media/hollow-peak.webp)
 
 ## Hollow body: la técnica paso a paso
 
@@ -54,6 +56,9 @@ El hollow body no es un ejercicio de abdominales más: es la forma básica del c
 El [dead bug](/es/ejercicios/#dead-bug) es un excelente ejercicio de preparación: la misma exigencia de zona lumbar pegada, con movimientos alternos de brazos y piernas. La [plancha frontal](/es/ejercicios/#plank) completa el trabajo en la otra orientación.
 
 Progresa cuando aguantes el máximo del rango sin que la zona lumbar se despegue, dos sesiones seguidas. La calidad de la posición prima siempre sobre la duración: 15 segundos perfectos valen más que 40 segundos arqueado.
+
+
+![Ilustración del movimiento Dead bug — hollow body calistenia](/assets/media/dead-bug-peak.webp)
 
 ## Cómo integrarlo en tus sesiones
 

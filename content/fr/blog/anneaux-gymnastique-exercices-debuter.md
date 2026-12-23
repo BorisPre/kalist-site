@@ -6,7 +6,7 @@ keyword: anneaux de gymnastique exercices débutant
 tags: [anneaux, matériel, tirage, débutant]
 image: ring-support
 cover: blog/anneaux-gymnastique-exercices-debuter.webp
-cover_alt: "Homme en débardeur gris tenant deux anneaux de gymnastique en bois sous un ciel bleu"
+cover_alt: "Homme en débardeur gris tenant deux anneaux de gymnastique en bois sous un ciel bleu — anneaux de gymnastique exercices débutant"
 cover_credit: "Photo : Pexels"
 ref: post-anneaux-gymnastique
 date: 2026-12-16
@@ -15,6 +15,8 @@ date: 2026-12-16
 Les **anneaux de gymnastique exercices débutant** transforment une barre de traction en salle complète : tirages, pompes, dips et appuis, avec une instabilité qui fait travailler les muscles stabilisateurs à chaque répétition. C'est aussi un matériel qui demande de la prudence : les anneaux bougent, et les épaules le sentent.
 
 Ce guide couvre l'installation, le réglage de la hauteur et dix exercices progressifs pour débuter. Ils prolongent le [guide première traction](/guides/premiere-traction/), la page mère du travail de tirage, et préparent à terme le [guide muscle-up](/guides/muscle-up/).
+
+![Illustration du mouvement Support aux anneaux — anneaux de gymnastique exercices débutant](/assets/media/ring-support-peak.webp)
 
 ## Installer les anneaux en sécurité
 
@@ -52,6 +54,9 @@ Le [tirage aux anneaux](/exercices/#ring-row) est le point d'entrée idéal : l'
 Aux anneaux, la première compétence est la stabilité. Gardez les anneaux près du corps, tournez légèrement les paumes vers l'avant en appui, et serrez les fessiers et les abdominaux comme dans un [hollow body](/blog/hollow-body-gainage/). Si les anneaux tremblent au point de perdre la position, l'exercice est trop dur : relevez le corps, posez les pieds, ou réduisez l'amplitude.
 
 Les dips aux anneaux sont nettement plus exigeants que les dips sur barres parallèles : validez d'abord les [dips : technique, variantes et erreurs](/blog/dips-technique-variantes-erreurs/) sur support stable avant de passer aux anneaux.
+
+
+![Illustration du mouvement Dips aux anneaux — anneaux de gymnastique exercices débutant](/assets/media/ring-dip-peak.webp)
 
 ## Précautions pour les épaules
 

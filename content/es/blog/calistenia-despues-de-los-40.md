@@ -6,7 +6,7 @@ keyword: calistenia después de los 40
 tags: [principiantes, más de 40, salud, progresión]
 image: australian-row
 cover: blog/calisthenics-apres-40-ans.webp
-cover_alt: "Hombre con barba gris haciendo una dominada en una barra de un parque de street workout"
+cover_alt: "Hombre con barba gris haciendo una dominada en una barra de un parque de street workout — calistenia después de los 40"
 cover_credit: "Foto: Pexels"
 ref: post-calisthenics-over-40
 date: 2026-12-13
@@ -15,6 +15,8 @@ date: 2026-12-13
 Empezar con la **calistenia después de los 40** es totalmente realista, siempre que ajustes el ritmo: progresión más gradual, calentamiento cuidadoso y recuperación respetada. El peso corporal tiene una ventaja decisiva a esta edad: cada ejercicio existe en versión fácil y la dificultad se ajusta con precisión, sin una carga impuesta por una máquina.
 
 Aquí tienes por dónde empezar en concreto, semana tras semana, sin saltarte las etapas que protegen tus articulaciones.
+
+![Ilustración del movimiento Remo australiano — calistenia después de los 40](/assets/media/australian-row-peak.webp)
 
 ## Calistenia después de los 40: qué cambia y qué no
 
@@ -46,6 +48,9 @@ El [remo australiano](/es/ejercicios/#australian-row) es especialmente adecuado:
 - **Una o dos repeticiones en reserva** en la mayoría de las series. El fallo muscular no es necesario para progresar y sale caro en recuperación.
 
 Los días sin sesión, camina, moviliza tus articulaciones y trabaja el equilibrio con suavidad. La regularidad tranquila gana a las semanas heroicas seguidas de una parada.
+
+
+![Ilustración del movimiento Sentadilla con peso corporal — calistenia después de los 40](/assets/media/squat-peak.webp)
 
 ## Proteger las articulaciones que cuentan
 

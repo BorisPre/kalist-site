@@ -6,7 +6,7 @@ keyword: calisthenics trainingsplan anfänger
 tags: [trainingsplan, anfänger, körpergewicht, ganzkörper]
 image: australian-row
 cover: blog/programme-calisthenics-debutant.webp
-cover_alt: "Anfänger wird bei einer Kniebeuge in einem Calisthenics-Park im Freien angeleitet"
+cover_alt: "Anfänger wird bei einer Kniebeuge in einem Calisthenics-Park im Freien angeleitet — calisthenics trainingsplan anfänger"
 cover_credit: "Photo: Pexels"
 ref: post-beginner-program
 date: 2026-11-22
@@ -15,6 +15,8 @@ date: 2026-11-22
 Du möchtest mit Calisthenics anfangen, weißt aber nicht, wo du beginnen sollst? Dieser **Calisthenics Trainingsplan für Anfänger** besteht aus zwei Workouts, A und B, die du dreimal pro Woche abwechselst. Er trainiert deinen ganzen Körper, braucht sehr wenig Equipment und gibt dir klare Anhaltspunkte, um dich Woche für Woche zu steigern.
 
 Er folgt denselben Prinzipien wie die Anfänger-Programme in KALIST: wenige Übungen, saubere Technik und ein Ziel, das nur steigt, wenn du bereit bist.
+
+![Illustration der Übung Australisches Rudern — calisthenics trainingsplan anfänger](/assets/media/australian-row-peak.webp)
 
 ## So funktioniert der Plan
 
@@ -43,6 +45,9 @@ Armkreisen, Handgelenk-Rotationen, 10 langsame Kniebeugen, 10 leichte Liegestüt
 | Kniebeugen mit Körpergewicht | 3 × 12 bis 15 | 60 s |
 | Front Plank | 3 × 20 bis 30 s | 45 s |
 | Hollow Body | 2 × 15 bis 20 s | 45 s |
+
+
+![Illustration der Übung Liegestütz — calisthenics trainingsplan anfänger](/assets/media/pushup-peak.webp)
 
 ## Workout B
 

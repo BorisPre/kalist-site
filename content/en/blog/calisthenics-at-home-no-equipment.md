@@ -6,7 +6,7 @@ keyword: calisthenics at home no equipment
 tags: [home workout, no equipment, beginner, circuit]
 image: pushup
 cover: blog/calisthenics-maison-sans-materiel.webp
-cover_alt: "Woman doing incline push-ups on a sofa at home, no equipment"
+cover_alt: "Woman doing incline push-ups on a sofa at home, no equipment — calisthenics at home no equipment"
 cover_credit: "Photo: Pexels"
 ref: post-home
 date: 2026-11-21
@@ -15,6 +15,8 @@ date: 2026-11-21
 No gym, no bar, no problem: calisthenics works very well **at home with no equipment**. A bit of floor, a wall and some consistency are enough to train your whole body and progress towards harder exercises.
 
 Here are 12 bodyweight exercises grouped by area, followed by a 20-minute circuit that combines them. All of them are in the KALIST library with their animation and technique cues.
+
+![Push-up movement illustration — calisthenics at home no equipment](/assets/media/pushup-peak.webp)
 
 ## Upper body: pushing
 
@@ -49,6 +51,9 @@ Here are 12 bodyweight exercises grouped by area, followed by a 20-minute circui
 10. **Side plank**: hips high, body in line.
 11. **Hollow body**: the base position of every skill, lower back pressed into the floor.
 12. **Dead bug**: opposite arm and leg extend slowly, lower back stays down.
+
+
+![Bodyweight squat movement illustration — calisthenics at home no equipment](/assets/media/squat-peak.webp)
 
 ## The 20-minute circuit
 

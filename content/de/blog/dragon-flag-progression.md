@@ -6,7 +6,7 @@ keyword: dragon flag lernen
 tags: [dragon flag, rumpf, bauchmuskeln, progression]
 image: dragon-flag
 cover: blog/dragon-flag-progression.webp
-cover_alt: "Mann im Stütz auf parallelen Stangen, Beine gestreckt vor ihm angehoben, in einem Park"
+cover_alt: "Mann im Stütz auf parallelen Stangen, Beine gestreckt vor ihm angehoben, in einem Park — dragon flag lernen"
 cover_credit: "Foto: Pexels"
 ref: post-dragon-flag
 date: 2026-12-16
@@ -15,6 +15,8 @@ date: 2026-12-16
 Die **Dragon-Flag-Progression** lehrt dich, den Körper gestreckt und geneigt zu halten, gestützt auf den Schultern, und dich dann abzusenken und wieder hochzudrücken, ohne die Hüfte zu beugen. Es ist eine fortgeschrittene Rumpfübung: Sie verlangt einen Rumpf, der das Becken verriegeln kann, während das ganze Gewicht der Beine nach unten zieht.
 
 Wenn du schon einen sauberen [Hollow Body](/de/blog/hollow-body-hold-uebung/) und einige kontrollierte Beinheben schaffst, hast du die Voraussetzungen für den Start. Hier sind die Stufen, in Reihenfolge, und die Fehler, die den unteren Rücken ins Hohlkreuz bringen.
+
+![Illustration der Übung Dragon Flag — dragon flag lernen](/assets/media/dragon-flag-peak.webp)
 
 ## Dragon Flag: die Technik der Position
 
@@ -52,6 +54,9 @@ Steigere dich, wenn die aktuelle Variante zwei Einheiten hintereinander sauber i
 - **Kompression im Sitzen**: Beine gestreckt am Boden, hebe die Fersen, ohne den Rücken zu runden.
 
 Diese Vorbereitungen dienen auch den anderen Hebel-Fähigkeiten: Der [Back Lever](/de/blog/back-lever-progression/) und die [Front-Lever-Anleitung](/de/anleitungen/front-lever-progression/) beruhen auf derselben Rumpfverriegelung, in anderen Ausrichtungen.
+
+
+![Illustration der Übung Negativer Dragon Flag — dragon flag lernen](/assets/media/dragon-negative-peak.webp)
 
 ## So baust du sie in dein Training ein
 

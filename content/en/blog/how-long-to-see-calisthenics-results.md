@@ -6,13 +6,15 @@ keyword: how long to see calisthenics results
 tags: [progression, results, program, beginner]
 image: pushup
 cover: blog/combien-de-temps-resultats-calisthenics.webp
-cover_alt: "Shirtless athlete supporting himself on parallel bars at a street workout park"
+cover_alt: "Shirtless athlete supporting himself on parallel bars at a street workout park — how long to see calisthenics results"
 cover_credit: "Photo: Pexels"
 ref: post-results-time
 date: 2026-12-21
 ---
 
 "How long until I see something?" is the first question almost every calisthenics beginner asks, and the honest answer has two parts: strength results come fast, often within weeks; visible changes take longer and depend mostly on consistency. No serious program can promise you a date, but we can describe what happens, phase by phase, when training is regular.
+
+![Push-up movement illustration — how long to see calisthenics results](/assets/media/pushup-peak.webp)
 
 ## What changes in the first 4 weeks
 
@@ -36,6 +38,9 @@ After two to three consistent months, people around you often start noticing som
 
 ::: moves pushup, pullup, squat, plank
 :::
+
+
+![Pull-up movement illustration — how long to see calisthenics results](/assets/media/pullup-peak.webp)
 
 ## 4 signs you are actually progressing
 

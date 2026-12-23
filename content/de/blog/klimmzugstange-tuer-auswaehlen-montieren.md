@@ -6,7 +6,7 @@ keyword: klimmzugstange tür
 tags: [equipment, klimmzüge, zu hause, anfänger]
 image: pullup
 cover: blog/barre-traction-porte-choisir-installer.webp
-cover_alt: "Klimmzugstange in einem Türrahmen montiert, Ringe im Hintergrund aufgehängt"
+cover_alt: "Klimmzugstange in einem Türrahmen montiert, Ringe im Hintergrund aufgehängt — klimmzugstange tür"
 cover_credit: "Foto: Buidhe, CC BY-SA 4.0, via Wikimedia Commons"
 ref: post-barre-traction-porte
 date: 2026-12-16
@@ -15,6 +15,8 @@ date: 2026-12-16
 Eine gut gewählte **Klimmzugstange für die Tür** macht aus einem Türrahmen eine komplette Trainingsstation: Hängen, Klimmzüge, Beinheben und sogar aufgehängte Ringe. Schlecht gewählt oder schlecht montiert beschädigt sie den Rahmen, rutscht – oder landet im Schrank, weil sie den Durchgang blockiert.
 
 Diese Anleitung vergleicht die Bauarten, die wirklich wichtigen Kriterien und die Sicherheitsprüfungen vor deinem ersten Hängen. Es ist das Standard-Equipment, um die Anleitung zum [ersten Klimmzug](/de/anleitungen/erster-klimmzug/) zu Hause zu verfolgen.
+
+![Illustration der Übung Klimmzug — klimmzugstange tür](/assets/media/pullup-peak.webp)
 
 ## Die drei Arten von Tür-Klimmzugstangen
 
@@ -47,6 +49,9 @@ Wähle nicht nur nach dem Preis: Eine Stange, die sich biegt oder deren Polster 
 ::: note
 Hänge dich niemals an eine Stange, deren Befestigung dir zweifelhaft erscheint. Bei Knacken, Rutschen oder Verformung des Rahmens brich sofort ab und überdenke Montage oder Modellwahl.
 :::
+
+
+![Illustration der Übung Passives Hängen — klimmzugstange tür](/assets/media/dead-hang-peak.webp)
 
 ## Die ersten Übungen an deiner Stange
 
