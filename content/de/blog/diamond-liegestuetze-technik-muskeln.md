@@ -16,6 +16,8 @@ date: 2026-12-13
 
 Hier sind die komplette Technik, die wirklich geforderten Muskeln und die Varianten, um die Übung an dein aktuelles Level anzupassen.
 
+![Illustration der Übung Diamant-Liegestütz — diamond liegestütze](/assets/media/diamond-pushup-peak.webp)
+
 ## Diamond-Liegestütze: die Technik Schritt für Schritt
 
 1. **Platziere die Hände.** Am Boden berühren sich Daumen und Zeigefinger und zeichnen einen Diamanten, unter dem Brustbein statt unter dem Gesicht. Die Finger zeigen nach vorn, leicht nach außen, wenn das bequemer ist.
@@ -54,6 +56,9 @@ Mögliche Progression, vom Leichten zum Schweren:
 - **Langsames Tempo**: Absenken in drei Sekunden, kurze Pause unten, kontrolliertes Drücken.
 
 Steigere dich von einer Variante zur nächsten, wenn du das obere Ende deines Wiederholungsbereichs in allen Sätzen erreichst, zwei Einheiten hintereinander. Der [Calisthenics Trainingsplan für Anfänger](/de/blog/calisthenics-trainingsplan-anfaenger/) erklärt diese Bereichslogik, und der Artikel [Calisthenics zu Hause ohne Geräte](/de/blog/calisthenics-zuhause-ohne-geraete/) zeigt, wie du Liegestütze in eine komplette Einheit am Boden einbaust.
+
+
+![Illustration der Übung Liegestütz — diamond liegestütze](/assets/media/pushup-peak.webp)
 
 ## Häufige Fehler
 
