@@ -6,7 +6,7 @@ keyword: calistenia para mujeres
 tags: [principiantes, mujeres, programa, peso corporal]
 image: incline-pushup
 cover: blog/calisthenics-femmes-programme-debutant.webp
-cover_alt: "Mujer con mallas naranjas haciendo una flexión inclinada sobre una barra baja en un parque"
+cover_alt: "Mujer con mallas naranjas haciendo una flexión inclinada sobre una barra baja en un parque — calistenia para mujeres"
 cover_credit: "Foto: Pexels"
 ref: post-calisthenics-femmes
 date: 2026-12-16
