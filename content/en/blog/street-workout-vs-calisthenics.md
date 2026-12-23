@@ -14,6 +14,8 @@ date: 2026-11-20
 
 **Street workout** or **calisthenics**? Both terms come up constantly in bodyweight training, sometimes as synonyms, sometimes as two different things. Here’s what they share, what sets them apart, and how to choose your way in.
 
+![Strict muscle-up movement illustration — street workout vs calisthenics](/assets/media/muscle-up-peak.webp)
+
 ## Calisthenics: training with your body weight
 
 The word **calisthenics** comes from the Greek *kállos*, beauty, and *sthénos*, strength. It means training that uses your own body weight as resistance: push-ups, pull-ups, dips, squats and core work, then more advanced skills.
@@ -31,6 +33,9 @@ Street workout has its own disciplines:
 - **strength and endurance**: rep challenges and sometimes weighted work.
 
 Competitions exist in many countries, in both freestyle and strength.
+
+
+![Pull-up movement illustration — street workout vs calisthenics](/assets/media/pullup-peak.webp)
 
 ## So what’s the difference?
 
