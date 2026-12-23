@@ -16,6 +16,8 @@ date: 2026-11-22
 
 Sigue los mismos principios que los programas para principiantes de KALIST: pocos ejercicios, técnica limpia y un objetivo que solo sube cuando estás listo.
 
+![Ilustración del movimiento Remo australiano — programa de calistenia para principiantes](/assets/media/australian-row-peak.webp)
+
 ## Cómo funciona el programa
 
 - **Cuerpo completo en cada sesión.** Empuje, tirón, piernas y core: como principiante, entrenar cada zona dos o tres veces por semana da los mejores resultados.
@@ -43,6 +45,9 @@ Círculos de brazos, rotaciones de muñecas, 10 sentadillas lentas, 10 flexiones
 | Sentadillas con peso corporal | 3 × 12 a 15 | 60 s |
 | Plancha frontal | 3 × 20 a 30 s | 45 s |
 | Hollow body | 2 × 15 a 20 s | 45 s |
+
+
+![Ilustración del movimiento Flexión de brazos — programa de calistenia para principiantes](/assets/media/pushup-peak.webp)
 
 ## Entrenamiento B
 
