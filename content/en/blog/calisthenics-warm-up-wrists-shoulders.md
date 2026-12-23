@@ -6,7 +6,7 @@ keyword: calisthenics warm-up for wrists and shoulders
 tags: [warm-up, wrists, shoulders, mobility]
 image: wrist-prep
 cover: blog/echauffement-calisthenics-poignets-epaules.webp
-cover_alt: "Wrist warm-up: interlaced hands stretched toward the camera"
+cover_alt: "Wrist warm-up: interlaced hands stretched toward the camera — calisthenics warm-up for wrists and shoulders"
 cover_credit: "Photo: Pexels"
 ref: post-calisthenics-warmup
 date: 2026-12-13
