@@ -36,3 +36,13 @@ renseigner `cover`, `cover_alt` et `cover_credit` dans l'en-tête de l'article (
 | Tractions supination ou pronation (FR/EN/ES/DE) | `blog/tractions-supination-ou-pronation.webp` | https://www.pexels.com/photo/11327777/ | Licence Pexels |
 | Squat bulgare au poids du corps : technique (FR/EN/ES/DE) | `blog/squat-bulgare-poids-du-corps-technique.webp` | https://www.pexels.com/photo/38576467/ | Licence Pexels |
 | Planche : combien de temps tenir (FR/EN/ES/DE) | `blog/planche-combien-de-temps-tenir.webp` | https://www.pexels.com/photo/6303467/ | Licence Pexels |
+
+## Images dans le corps des articles de blog
+
+Chaque article de blog contient, en plus de sa photo de couverture, deux illustrations
+dans le corps du texte : ce sont les illustrations des mouvements de la bibliothèque
+KALIST (`assets/media/<mouvement>-peak.webp`, images fixes des animations de l'app),
+réutilisées quand le mouvement illustré est celui traité par l'article. Aucune photo
+externe n'est utilisée pour ces images : aucun crédit tiers n'est donc requis.
+Leur texte alternatif, dans la langue de l'article, se termine par le mot-clé principal
+de l'article (même convention que `cover_alt`).
