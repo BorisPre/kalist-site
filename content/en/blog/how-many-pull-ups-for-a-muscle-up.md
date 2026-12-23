@@ -16,6 +16,8 @@ Wondering **how many pull-ups for a muscle-up** you should be able to do before 
 
 This article helps you read that benchmark, test your level without throwing yourself at the bar, and work out what to train if the pull-ups are already there but the muscle-up still will not go.
 
+![Strict muscle-up movement illustration — how many pull-ups for a muscle-up](/assets/media/muscle-up-peak.webp)
+
 ## How many pull-ups for a muscle-up: the benchmark
 
 A muscle-up links three phases: a powerful pull-up, getting your chest over the bar, then a press similar to a dip. If your pull-up stops as soon as your chin clears the bar, the second phase becomes very hard. You need a margin of strength, not just one maximum rep.
@@ -53,6 +55,9 @@ The transition is a technical move: the hands rotate, the elbows travel behind y
 3. **Active hang test.** Hang while pulling your shoulder blades down, without bending the elbows. This position sets up the start of the pull and protects clean technique.
 
 If a test fails, it is not a verdict: it is information. Train the weak link for a few weeks, then retest under the same conditions.
+
+
+![Explosive pull-up movement illustration — how many pull-ups for a muscle-up](/assets/media/explosive-pullup-peak.webp)
 
 ## How to structure your sessions
 
