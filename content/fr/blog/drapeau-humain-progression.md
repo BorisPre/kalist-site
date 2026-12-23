@@ -6,7 +6,7 @@ keyword: drapeau humain progression
 tags: [drapeau humain, human flag, épaules, progression]
 image: human-flag
 cover: blog/drapeau-humain-progression.webp
-cover_alt: "Homme tenant un drapeau humain horizontal sur une échelle métallique dans un parc"
+cover_alt: "Homme tenant un drapeau humain horizontal sur une échelle métallique dans un parc — drapeau humain progression"
 cover_credit: "Photo : Daniel Kaiser, CC BY-SA 3.0, via Wikimedia Commons"
 ref: post-drapeau-humain
 date: 2026-12-16
