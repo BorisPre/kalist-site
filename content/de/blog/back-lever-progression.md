@@ -6,7 +6,7 @@ keyword: back lever lernen
 tags: [back lever, ziehen, schultern, progression]
 image: back-lever
 cover: blog/back-lever-progression.webp
-cover_alt: "Mann in Schwarz-Weiß hält einen horizontalen Back Lever an Ringen im Freien"
+cover_alt: "Mann in Schwarz-Weiß hält einen horizontalen Back Lever an Ringen im Freien — back lever lernen"
 cover_credit: "Foto: Ondra7575, CC BY-SA 4.0, via Wikimedia Commons"
 ref: post-back-lever
 date: 2026-12-16
