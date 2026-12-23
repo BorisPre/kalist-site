@@ -16,6 +16,8 @@ date: 2026-12-16
 
 Diese Anleitung erklärt die Montage, die richtige Höhe und zehn progressive Übungen für den Einstieg. Sie ergänzt die Anleitung zum [ersten Klimmzug](/de/anleitungen/erster-klimmzug/), die Basis für dein Zugtraining, und bereitet dich langfristig auf den [Muscle-Up](/de/anleitungen/muscle-up-progression/) vor.
 
+![Illustration der Übung Stütz an den Ringen — turnringe übungen anfänger](/assets/media/ring-support-peak.webp)
+
 ## Turnringe sicher aufhängen
 
 - **Aufhängung**: eine feste oder geprüfte Tür-Klimmzugstange, ein Gestell im Park oder ein geeigneter Balken. Die Aufhängung muss dein Gewicht in Bewegung tragen, nicht nur beim ruhigen Hängen. Unsere Anleitung zur [Klimmzugstange für die Tür](/de/blog/klimmzugstange-tuer-auswaehlen-montieren/) hilft dir, die Befestigung zu prüfen.
@@ -52,6 +54,9 @@ Das [Rudern an den Ringen](/de/uebungen/#ring-row) ist der ideale Einstieg: Die 
 An den Ringen ist Stabilität die erste Fähigkeit. Halte die Ringe nah am Körper, drehe die Handflächen im Stütz leicht nach vorn und spanne Gesäß und Bauch an wie beim [Hollow Body](/de/blog/hollow-body-hold-uebung/). Zittern die Ringe so stark, dass du die Position verlierst, ist die Übung zu schwer: Richte den Körper auf, setze die Füße auf oder verkleinere den Bewegungsumfang.
 
 Dips an den Ringen sind deutlich anspruchsvoller als Dips am Barren: Beherrsche zuerst die [Dips: Technik, Varianten und Fehler](/de/blog/dips-technik-varianten-fehler/) an einer stabilen Stütze, bevor du an die Ringe wechselst.
+
+
+![Illustration der Übung Ring-Dips — turnringe übungen anfänger](/assets/media/ring-dip-peak.webp)
 
 ## Vorsicht bei den Schultern
 
