@@ -6,7 +6,7 @@ keyword: human flag progression
 tags: [human flag, shoulders, progression, sideways skill]
 image: human-flag
 cover: blog/drapeau-humain-progression.webp
-cover_alt: "Man holding a horizontal human flag on a metal ladder in a park"
+cover_alt: "Man holding a horizontal human flag on a metal ladder in a park — human flag progression"
 cover_credit: "Photo: Daniel Kaiser, CC BY-SA 3.0, via Wikimedia Commons"
 ref: post-drapeau-humain
 date: 2026-12-16
