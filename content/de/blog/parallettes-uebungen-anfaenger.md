@@ -16,6 +16,8 @@ date: 2026-12-16
 
 Diese Anleitung erklärt, wofür Parallettes dienen, wie du ihre Höhe wählst und welche ersten Übungen du darauf trainierst. Es ist das Standard-Equipment der [L-Sit-Anleitung](/de/anleitungen/l-sit-progression/), der Mutterseite dieser Progression.
 
+![Illustration der Übung L-Sit — parallettes übungen](/assets/media/lsit-peak.webp)
+
 ## Warum Parallettes nutzen?
 
 - **Handgelenke in neutraler Position**: Der Griff an der Stange hält das Handgelenk in einer Linie, wo Liegestütze am Boden es im rechten Winkel beugen. Viele Trainierende finden den Stütz bequemer.
@@ -55,6 +57,9 @@ Auf mittleren oder hohen Parallettes, Füße am Boden oder auf einer Stütze, se
 
 ::: moves tuck-lsit, lsit, dip
 :::
+
+
+![Illustration der Übung Tuck L-Sit — parallettes übungen](/assets/media/tuck-lsit-peak.webp)
 
 ## Vorsicht bei Handgelenken und Schultern
 
