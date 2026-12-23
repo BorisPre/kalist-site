@@ -14,7 +14,8 @@ date: 2026-12-21
 
 **Supination oder Pronation**: An der Stange verändert das Umdrehen der Hände weit mehr als den Komfort. In Pronation (Handflächen nach vorn) lädt der klassische Klimmzug den Rücken stärker und verlangt mehr Schultermobilität. In Supination (Handflächen zu Ihnen) arbeitet der Bizeps mehr mit, und die Bewegung wirkt anfangs oft leichter. Hier steht, was sich wirklich ändert – und wie Sie nach Ihrem Niveau wählen.
 
-![Illustration der Übung Klimmzug — klimmzuege supination pronation](/assets/media/pullup-peak.webp)
+![Frau bei einem Chin-Up mit Untergriff an einer Stange im Freien — klimmzuege supination pronation](/assets/img/blog/body-chinup-vs-pullup.webp)
+*Foto : <a rel="nofollow" class="external free" href="https://www.flickr.com/photos/theo, CC BY 2.0 (Wikimedia Commons)*
 
 ## Die beiden Griffe, klar erklärt
 

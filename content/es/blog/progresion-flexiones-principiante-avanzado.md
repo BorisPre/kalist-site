@@ -16,7 +16,8 @@ Las **variantes de flexiones** forman una escalera: cada peldaño aumenta la car
 
 Aquí tienes las diez variantes que cubren casi todo el recorrido, desde la pared hasta la flexión pseudo-planche, con el nivel de cada una, lo que cambia y la prueba para subir de peldaño.
 
-![Ilustración del movimiento Flexión de brazos — progresión de flexiones](/assets/media/pushup-peak.webp)
+![Hombre en la posición baja de una flexión en un parque — progresión de flexiones](/assets/img/blog/body-pushup-progression.webp)
+*Foto : Pexels*
 
 ## La técnica común a todas las variantes
 

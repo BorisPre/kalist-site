@@ -1,8 +1,8 @@
 ---
 title: L-sit : la progression pour débutants, du gainage au V-sit
-seo_title: L-sit : progression débutant en 6 étapes
+seo_title: "L-sit : 6 étapes, de la planche au V-sit"
 short: L-sit
-description: Apprendre le L-sit : gainage, compression, L-sit groupé, une jambe, L-sit complet puis V-sit. Objectifs de maintien, matériel et erreurs à éviter.
+description: "Apprendre le L-sit en 6 étapes : gainage, compression, L-sit groupé, une jambe, L-sit complet puis V-sit, avec objectifs de maintien et erreurs à éviter."
 summary: Gainage, compression, tuck puis L-sit complet : la progression jusqu’au V-sit.
 keyword: L-sit progression
 tags: [L-sit, gainage, parallettes, figure statique]

@@ -1,7 +1,7 @@
 ---
 title: Australian pull-ups (inverted rows): the complete guide
-seo_title: Australian pull-ups: complete guide
-description: Australian pull-ups, or inverted rows: form, bar height, muscles worked and progressions to build your pulling strength before your first pull-up.
+seo_title: "Australian pull-ups: your path to a first pull-up"
+description: "Australian pull-ups (inverted rows) build the back and biceps for your first pull-up: bar height, step-by-step form, muscles and progressions."
 keyword: australian pull-ups
 tags: [pulling, back, beginner, low bar]
 image: australian-row
@@ -16,7 +16,8 @@ date: 2026-12-13
 
 This guide covers the equipment, technique, progressions and where the exercise fits in your week.
 
-![Australian row movement illustration — australian pull-ups](/assets/media/australian-row-peak.webp)
+![Suspension trainer row, a variation of the Australian pull-up, outdoors — australian pull-ups](/assets/img/blog/body-australian-pullups.webp)
+*Photo: PTPioneer, CC BY 2.0 (Wikimedia Commons)*
 
 ## Equipment for Australian pull-ups
 

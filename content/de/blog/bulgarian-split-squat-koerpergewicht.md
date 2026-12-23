@@ -14,7 +14,8 @@ date: 2026-12-21
 
 Die **bulgarische Kniebeuge** ist die ergiebigste einbeinige Beinübung mit Körpergewicht: ein Fuß am Boden, der andere hinten auf einer Erhöhung, und jedes Bein arbeitet fast allein. Sie gleicht Unterschiede zwischen rechts und links aus, lädt schwer ganz ohne Material und bereitet direkt auf den Pistol Squat vor. Vorausgesetzt, drei Dinge stimmen: Abstand, Höhe der Erhöhung und Stabilität des vorderen Fußes.
 
-![Illustration der Übung Bulgarian Split Squat — bulgarian split squat koerpergewicht](/assets/media/bulgarian-split-peak.webp)
+![Ausfallschritt mit leichten Hanteln, Variante des bulgarischen Split Squats — bulgarian split squat koerpergewicht](/assets/img/blog/body-bulgarian-split-squat.webp)
+*Foto : Pexels*
 
 ## Die Einstellung, Schritt für Schritt
 

@@ -16,7 +16,8 @@ Los **ejercicios con paralelas bajas para principiantes** abren un campo de entr
 
 Esta guía explica para qué sirven las paralelas bajas, cómo elegir su altura y los primeros ejercicios que practicar en ellas. Es el material de referencia de la [guía del L-sit](/es/guias/progresion-l-sit/), la página madre de esta progresión.
 
-![Ilustración del movimiento L-sit — ejercicios con paralelas bajas para principiantes](/assets/media/lsit-peak.webp)
+![Atleta en L-sit sobre paralelas en una competición — ejercicios con paralelas bajas para principiantes](/assets/img/blog/body-parallettes.webp)
+*Foto : Anthony Topper, CC BY 2.0 (Wikimedia Commons)*
 
 ## Por qué usar paralelas bajas
 

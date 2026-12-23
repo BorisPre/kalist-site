@@ -14,7 +14,8 @@ date: 2026-11-20
 
 ¿**Street workout** o **calistenia**? Ambos términos aparecen constantemente en el entrenamiento con peso corporal, a veces como sinónimos y a veces como dos cosas distintas. Esto es lo que comparten, lo que los diferencia y cómo elegir tu forma de empezar.
 
-![Ilustración del movimiento Muscle-up estricto — street workout o calistenia](/assets/media/muscle-up-peak.webp)
+![Atleta sin camiseta frente a las barras de un parque de street workout — street workout o calistenia](/assets/img/blog/body-street-workout.webp)
+*Foto : Pexels*
 
 ## Calistenia: entrenar con tu peso corporal
 

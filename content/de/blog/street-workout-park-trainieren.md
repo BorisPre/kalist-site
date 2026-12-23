@@ -14,7 +14,8 @@ date: 2026-12-21
 
 Ein **Street-Workout-Park** stellt Ihnen kostenlos und unter freiem Himmel fast alles bereit, was Körpergewichtstraining braucht: Klimmzugstangen in mehreren Höhen, Barren, Bänke, manchmal Ringe oder Sprossenwände. Man muss nur die Geräte lesen und seine Einheit organisieren können, statt Übungen zufällig aneinanderzureihen. Hier ist eine einfache Methode – vom ersten Besuch bis zu fortgeschrittenen Progressionen.
 
-![Illustration der Übung Klimmzug — street workout park trainieren](/assets/media/pullup-peak.webp)
+![Street-Workout-Park mit Klimmzugstangen und Barren — street workout park trainieren](/assets/img/blog/body-street-workout-park.webp)
+*Foto : <a href="//commons.wikimedia.org/wiki/User:Singlespeedfahrer" title="User:Single, CC0 (Wikimedia Commons)*
 
 ## Den Park lesen: wozu jedes Gerät dient
 

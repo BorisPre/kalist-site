@@ -16,7 +16,8 @@ Ein gutes **Calisthenics-Aufwärmen** bereitet die Gelenke vor, die die Einheit 
 
 Hier ist eine komplette Routine, anpassbar je nachdem, ob deine Einheit auf Drücken, Ziehen oder Gleichgewicht ausgerichtet ist.
 
-![Illustration der Übung Handgelenk-Vorbereitung — calisthenics aufwärmen](/assets/media/wrist-prep-peak.webp)
+![Zwei Athleten beim Aufwärmen im Freien vor dem Training — calisthenics aufwärmen](/assets/img/blog/body-calisthenics-warmup.webp)
+*Foto : Pexels*
 
 ## Warum Handgelenke und Schultern zuerst aufwärmen?
 

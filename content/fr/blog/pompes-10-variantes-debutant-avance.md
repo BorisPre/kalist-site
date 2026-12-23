@@ -16,7 +16,8 @@ Les **variantes de pompes** forment une échelle : chaque marche augmente la cha
 
 Voici les dix variantes qui couvrent l'essentiel du parcours, du mur au pseudo-planche, avec pour chacune le niveau visé, ce qu'elle change et le critère pour passer à la suivante.
 
-![Illustration du mouvement Pompe classique — variantes de pompes](/assets/media/pushup-peak.webp)
+![Homme en position basse de pompe dans un parc — variantes de pompes](/assets/img/blog/body-pushup-progression.webp)
+*Photo : Pexels*
 
 ## La technique commune à toutes les variantes
 

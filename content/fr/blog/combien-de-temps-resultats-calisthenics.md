@@ -14,7 +14,8 @@ date: 2026-12-21
 
 « Dans combien de temps vais-je voir quelque chose ? » C'est la première question de presque tous les débutants en calisthenics, et la réponse honnête tient en deux parties : les premiers résultats de force arrivent vite, souvent en quelques semaines ; les changements visibles prennent plus longtemps et dépendent surtout de votre régularité. Aucun programme sérieux ne peut vous promettre une date, mais on peut décrire ce qui se passe, phase par phase, quand l'entraînement est suivi.
 
-![Illustration du mouvement Pompe classique — combien de temps résultats calisthenics](/assets/media/pushup-peak.webp)
+![Homme suspendu à une barre de traction dans un parc au coucher du soleil — combien de temps résultats calisthenics](/assets/img/blog/body-results-time.webp)
+*Photo : Pexels*
 
 ## Ce qui change dans les 4 premières semaines
 

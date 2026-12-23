@@ -14,7 +14,8 @@ date: 2026-11-20
 
 **Street workout** ou **calisthenics** ? Les deux termes reviennent sans cesse quand on s’intéresse à l’entraînement au poids du corps, parfois comme synonymes, parfois comme deux pratiques distinctes. Voici ce qui les rapproche, ce qui les distingue, et comment choisir sa façon de commencer.
 
-![Illustration du mouvement Muscle-up strict — street workout calisthenics différence](/assets/media/muscle-up-peak.webp)
+![Athlète torse nu devant les barres d'un parc de street workout — street workout calisthenics différence](/assets/img/blog/body-street-workout.webp)
+*Photo : Pexels*
 
 ## La calisthenics : l’entraînement au poids du corps
 

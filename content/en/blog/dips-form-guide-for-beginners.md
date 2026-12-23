@@ -16,7 +16,8 @@ date: 2026-12-13
 
 Technique, variations and mistakes: here is the complete guide to progressing without hurting yourself.
 
-![Parallel bar dip movement illustration — dips form guide for beginners](/assets/media/dip-peak.webp)
+![Man doing dips on parallel bars in a park — dips form guide for beginners](/assets/img/blog/body-dips-guide.webp)
+*Photo: Pexels*
 
 ## Parallel bar dip technique
 

@@ -16,7 +16,8 @@ date: 2026-12-16
 
 Diese Anleitung erklärt, wofür Parallettes dienen, wie du ihre Höhe wählst und welche ersten Übungen du darauf trainierst. Es ist das Standard-Equipment der [L-Sit-Anleitung](/de/anleitungen/l-sit-progression/), der Mutterseite dieser Progression.
 
-![Illustration der Übung L-Sit — parallettes übungen](/assets/media/lsit-peak.webp)
+![Athletin im L-Sit auf Parallettes bei einem Wettkampf — parallettes übungen](/assets/img/blog/body-parallettes.webp)
+*Foto : Anthony Topper, CC BY 2.0 (Wikimedia Commons)*
 
 ## Warum Parallettes nutzen?
 

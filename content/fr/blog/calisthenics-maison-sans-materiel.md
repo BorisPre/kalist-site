@@ -1,7 +1,7 @@
 ---
 title: Calisthenics à la maison sans matériel : 12 exercices pour commencer
-seo_title: Calisthenics à la maison sans matériel : 12 exercices
-description: 12 exercices de calisthenics à faire à la maison sans matériel, du haut du corps aux jambes et au gainage, avec un circuit de 20 minutes pour débuter.
+seo_title: "Calisthenics maison sans matériel : 12 exercices"
+description: "Aucune salle, aucun matériel : 12 exercices de calisthenics à faire à la maison et un circuit débutant de 20 minutes, haut du corps, jambes et gainage."
 keyword: calisthenics maison sans matériel
 tags: [maison, sans matériel, débutant, circuit]
 image: pushup
@@ -16,7 +16,8 @@ Pas de salle, pas de barre, pas de problème : la calisthenics se pratique très
 
 Voici 12 exercices au poids du corps, classés par zone, puis un circuit de 20 minutes pour les combiner. Tous sont dans la bibliothèque de KALIST, avec leur animation et leurs repères techniques.
 
-![Illustration du mouvement Pompe classique — calisthenics maison sans matériel](/assets/media/pushup-peak.webp)
+![Homme en pompes sur un tapis dans son salon — calisthenics maison sans matériel](/assets/img/blog/body-home.webp)
+*Photo : Pexels*
 
 ## Haut du corps : la poussée
 

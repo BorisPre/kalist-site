@@ -14,7 +14,8 @@ date: 2026-12-21
 
 **Agarre supino o prono**: en la barra, girar las manos cambia mucho más que la comodidad. En pronación (palmas hacia delante), la dominada clásica carga más la espalda y exige más movilidad de hombro. En supinación (palmas hacia ti), el bíceps participa más y el movimiento suele parecer más fácil al principio. Esto es lo que cambia de verdad, y cómo elegir según tu nivel.
 
-![Ilustración del movimiento Dominada — dominadas supinas o pronas](/assets/media/pullup-peak.webp)
+![Mujer haciendo una dominada con agarre supino en una barra exterior — dominadas supinas o pronas](/assets/img/blog/body-chinup-vs-pullup.webp)
+*Foto : <a rel="nofollow" class="external free" href="https://www.flickr.com/photos/theo, CC BY 2.0 (Wikimedia Commons)*
 
 ## Los dos agarres, en claro
 

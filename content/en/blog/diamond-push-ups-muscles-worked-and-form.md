@@ -16,7 +16,8 @@ date: 2026-12-13
 
 Here is the full technique, the muscles actually involved, and the variations to match the exercise to your current level.
 
-![Diamond push-up movement illustration — diamond push-ups muscles worked](/assets/media/diamond-pushup-peak.webp)
+![Man doing a close-grip push-up on a mat, close to the diamond push-up — diamond push-ups muscles worked](/assets/img/blog/body-diamond-pushups.webp)
+*Photo: Pexels*
 
 ## Diamond push-up form, step by step
 

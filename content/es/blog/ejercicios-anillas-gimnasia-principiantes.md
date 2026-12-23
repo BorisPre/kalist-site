@@ -16,7 +16,8 @@ Los **ejercicios con anillas de gimnasia para principiantes** convierten una bar
 
 Esta guía cubre la instalación, el ajuste de la altura y diez ejercicios progresivos para empezar. Prolongan la [guía de la primera dominada](/es/guias/primera-dominada/), la página madre del trabajo de tirón, y preparan a la larga la [guía del muscle-up](/es/guias/progresion-muscle-up/).
 
-![Ilustración del movimiento Apoyo en anillas — ejercicios con anillas de gimnasia para principiantes](/assets/media/ring-support-peak.webp)
+![Atleta colgado de las anillas de gimnasia en un gimnasio — ejercicios con anillas de gimnasia para principiantes](/assets/img/blog/body-anneaux-gymnastique.webp)
+*Foto : <a href="//commons.wikimedia.org/wiki/User:Shixart1985" title="User:Shixart1985", CC BY 2.0 (Wikimedia Commons)*
 
 ## Instalar las anillas con seguridad
 

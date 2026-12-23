@@ -1,7 +1,7 @@
 ---
 title: Calisthenics zu Hause ohne Geräte: 12 Übungen zum Start
-seo_title: Calisthenics zu Hause ohne Geräte: 12 Übungen
-description: 12 Calisthenics-Übungen für zu Hause ohne Geräte – für Oberkörper, Beine und Rumpf – plus ein 20-minütiges Anfänger-Zirkeltraining.
+seo_title: "Calisthenics zu Hause ohne Geräte für Anfänger"
+description: "Kein Studio, keine Geräte: 12 Calisthenics-Übungen für zu Hause plus ein 20-Minuten-Zirkel für Anfänger, Oberkörper, Beine und Rumpf."
 keyword: calisthenics zu hause ohne geräte
 tags: [training zu hause, ohne geräte, anfänger, zirkeltraining]
 image: pushup
@@ -16,7 +16,8 @@ Kein Fitnessstudio, keine Stange, kein Problem: Calisthenics funktioniert sehr g
 
 Hier sind 12 Körpergewichtsübungen, nach Bereichen gruppiert, gefolgt von einem 20-minütigen Zirkeltraining, das sie kombiniert. Alle sind in der KALIST-Bibliothek mit Animation und Technikhinweisen enthalten.
 
-![Illustration der Übung Liegestütz — calisthenics zu hause ohne geräte](/assets/media/pushup-peak.webp)
+![Mann bei Liegestützen auf einer Matte in seinem Wohnzimmer — calisthenics zu hause ohne geräte](/assets/img/blog/body-home.webp)
+*Foto : Pexels*
 
 ## Oberkörper: Drücken
 

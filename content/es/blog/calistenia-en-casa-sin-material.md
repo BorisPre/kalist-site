@@ -1,7 +1,7 @@
 ---
 title: Calistenia en casa sin material: 12 ejercicios para empezar
-seo_title: Calistenia en casa sin material: 12 ejercicios
-description: 12 ejercicios de calistenia que puedes hacer en casa sin material, para tren superior, piernas y core, más un circuito de 20 minutos para principiantes.
+seo_title: "Calistenia en casa sin material para principiantes"
+description: "Sin gimnasio ni material: 12 ejercicios de calistenia en casa y un circuito de 20 minutos para principiantes, tren superior, piernas y core."
 keyword: calistenia en casa sin material
 tags: [entrenamiento en casa, sin material, principiantes, circuito]
 image: pushup
@@ -16,7 +16,8 @@ Sin gimnasio, sin barra, sin problema: la calistenia funciona muy bien **en casa
 
 Aquí tienes 12 ejercicios con peso corporal agrupados por zonas, seguidos de un circuito de 20 minutos que los combina. Todos están en la biblioteca de KALIST con su animación y consejos de técnica.
 
-![Ilustración del movimiento Flexión de brazos — calistenia en casa sin material](/assets/media/pushup-peak.webp)
+![Hombre haciendo flexiones en una esterilla en su salón — calistenia en casa sin material](/assets/img/blog/body-home.webp)
+*Foto : Pexels*
 
 ## Tren superior: empuje
 

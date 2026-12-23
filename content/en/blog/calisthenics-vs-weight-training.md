@@ -14,7 +14,8 @@ date: 2026-12-21
 
 **Calisthenics vs weight training**: both build the same muscles, with opposite tools. Weights add external load, adjustable kilo by kilo; calisthenics plays with the levers of your own body. The right choice is therefore not about superiority — it is about fit: your budget, your time constraints, and above all what you will still enjoy doing in six months.
 
-![Pull-up movement illustration — calisthenics vs weight training](/assets/media/pullup-peak.webp)
+![Hand holding a dumbbell in a gym — calisthenics vs weight training](/assets/img/blog/body-calisthenics-vs-weights.webp)
+*Photo: Nenad Stojkovic, CC BY 2.0 (Wikimedia Commons)*
 
 ## What both practices share
 

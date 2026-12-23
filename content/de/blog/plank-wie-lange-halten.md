@@ -14,7 +14,8 @@ date: 2026-12-21
 
 **Wie lange sollte man die Plank halten?** Kürzer, als Sie denken – aber besser. Eine nützliche Plank misst sich an der Qualität der Ausrichtung, nicht an der Uhr: Sobald das Becken absinkt oder der untere Rücken ins Hohlkreuz fällt, ist der Satz vorbei, selbst bei zwanzig Sekunden. Hier sind realistische Richtwerte nach Niveau, die Technik, die jede Sekunde lohnend macht, und der Weg über die Minute hinaus, ohne die Übung zum Langeweile-Test werden zu lassen.
 
-![Illustration der Übung Unterarmstütz — plank wie lange halten](/assets/media/plank-peak.webp)
+![Frau im Unterarmstütz im Freien — plank wie lange halten](/assets/img/blog/body-plank-hold.webp)
+*Foto : Tyler  Read, CC BY 2.0 (Wikimedia Commons)*
 
 ## Richtwerte nach Niveau
 

@@ -1716,7 +1716,7 @@
     "Abdominaux",
     "Fléchisseurs de hanche"
    ],
-   "description": "Bougez lentement en contrôlant la position du bas du dos.",
+   "description": "Le hollow body est la position de base du calisthenics : allongé sur le dos, bas du dos plaqué au sol, bras et jambes relevés, le corps forme un léger arc creux.",
    "steps": [
     "Réduisez le levier en pliant les genoux si nécessaire.",
     "Respirez sans forcer sur la nuque."
@@ -1744,7 +1744,7 @@
     "Core",
     "Hip flexors"
    ],
-   "description": "Move slowly and keep your lower back position controlled.",
+   "description": "The hollow body hold is the foundation position of calisthenics: lying on your back, lower back pressed down, arms and legs raised, your body forms a shallow dish shape.",
    "steps": [
     "Use a shorter lever by bending knees if needed.",
     "Breathe and avoid forcing your neck."
@@ -1785,7 +1785,7 @@
     "Core",
     "Flexores de cadera"
    ],
-   "description": "Muévete despacio y mantén controlada la posición de la zona lumbar.",
+   "description": "El hollow body es la posición base de la calistenia: boca arriba, con la zona lumbar pegada al suelo y brazos y piernas elevados, el cuerpo forma un arco hueco.",
    "steps": [
     "Usa una palanca más corta doblando las rodillas si lo necesitas.",
     "Respira y evita forzar el cuello."
@@ -1813,7 +1813,7 @@
     "Core",
     "Hüftbeuger"
    ],
-   "description": "Bewege dich langsam und halte die Position des unteren Rückens kontrolliert.",
+   "description": "Der Hollow Body Hold ist die Grundposition im Calisthenics: Auf dem Rücken, unterer Rücken am Boden, Arme und Beine angehoben, bildet der Körper eine flache Schale.",
    "steps": [
     "Nutze bei Bedarf einen kürzeren Hebel durch gebeugte Knie.",
     "Atme und zwinge den Nacken nicht."
@@ -1853,7 +1853,7 @@
     "Abdominaux",
     "Fléchisseurs de hanche"
    ],
-   "description": "Allongez-vous, genoux au-dessus des hanches. Tendez un bras et la jambe opposée en stabilisant le bas du dos.",
+   "description": "Le dead bug entraîne la stabilité du tronc : allongé sur le dos, vous tendez un bras et la jambe opposée en gardant le bas du dos plaqué au sol — une base pour le hollow body et le L-sit.",
    "steps": [
     "Bougez lentement en contrôlant la position du bas du dos.",
     "Réduisez le levier en pliant les genoux si nécessaire.",
@@ -1879,7 +1879,7 @@
     "Core",
     "Hip flexors"
    ],
-   "description": "Lie on your back, knees over hips. Extend the opposite arm and leg while keeping your lower back steady.",
+   "description": "The dead bug trains core stability: lying on your back, you extend the opposite arm and leg while your lower back stays pressed to the floor — a foundation exercise for the hollow body and L-sit.",
    "steps": [
     "Move slowly and keep your lower back position controlled.",
     "Use a shorter lever by bending knees if needed.",
@@ -1918,7 +1918,7 @@
     "Core",
     "Flexores de cadera"
    ],
-   "description": "Túmbate boca arriba, rodillas sobre las caderas. Extiende el brazo y la pierna contrarios manteniendo estable la zona lumbar.",
+   "description": "El dead bug entrena la estabilidad del tronco: boca arriba, extiendes el brazo y la pierna contrarios con la zona lumbar pegada al suelo; es la base del hollow body y del L-sit.",
    "steps": [
     "Muévete despacio y mantén controlada la posición de la zona lumbar.",
     "Usa una palanca más corta doblando las rodillas si lo necesitas.",
@@ -1944,7 +1944,7 @@
     "Core",
     "Hüftbeuger"
    ],
-   "description": "Lege dich auf den Rücken, Knie über der Hüfte. Strecke den gegenüberliegenden Arm und das Bein aus und halte dabei den unteren Rücken stabil.",
+   "description": "Der Dead Bug trainiert die Rumpfstabilität: Auf dem Rücken streckst du den gegenüberliegenden Arm und das Bein, während der untere Rücken am Boden bleibt – Basis für Hollow Body und L-Sit.",
    "steps": [
     "Bewege dich langsam und halte die Position des unteren Rückens kontrolliert.",
     "Nutze bei Bedarf einen kürzeren Hebel durch gebeugte Knie.",
@@ -7742,7 +7742,7 @@
     "Fléchisseurs de hanche",
     "Triceps"
    ],
-   "description": "Repoussez fermement les barres, coudes tendus.",
+   "description": "Le L-sit est un maintien statique aux barres parallèles : bras tendus, jambes horizontales devant vous en forme de L. Il renforce abdominaux, fléchisseurs de hanche et triceps.",
    "steps": [
     "Abaissez les épaules et levez les jambes depuis les hanches.",
     "Pliez un ou deux genoux pour faciliter le maintien."
@@ -7774,7 +7774,7 @@
     "Hip flexors",
     "Triceps"
    ],
-   "description": "Press firmly into the bars with elbows extended.",
+   "description": "The L-sit is a static hold on parallel bars: arms straight, legs held horizontal in front of you, forming an L. It builds core, hip flexor and triceps strength.",
    "steps": [
     "Depress your shoulders and lift from the hips.",
     "Bend one or both knees to make the hold easier."
@@ -7819,7 +7819,7 @@
     "Flexores de cadera",
     "Tríceps"
    ],
-   "description": "Empuja con firmeza las barras con los codos extendidos.",
+   "description": "El L-sit es una mantención estática en barras paralelas: brazos extendidos y piernas horizontales frente a ti, formando una L. Fortalece core, flexores de cadera y tríceps.",
    "steps": [
     "Baja los hombros y elévate desde las caderas.",
     "Dobla una o ambas rodillas para facilitar la mantención."
@@ -7851,7 +7851,7 @@
     "Hüftbeuger",
     "Trizeps"
    ],
-   "description": "Drücke mit gestreckten Ellbogen fest in die Barren.",
+   "description": "Der L-Sit ist eine statische Halteposition am Barren: Arme gestreckt, Beine waagerecht vor dem Körper – ein L. Er stärkt Rumpf, Hüftbeuger und Trizeps.",
    "steps": [
     "Senke die Schultern ab und hebe dich aus der Hüfte.",
     "Beuge ein oder beide Knie, um die Halteposition leichter zu machen."
@@ -13562,7 +13562,7 @@
     "Abdominaux",
     "Pectoraux"
    ],
-   "description": "Préparez les poignets, commencez pieds au sol et progressez graduellement.",
+   "description": "La planche complète est la figure de planche la plus exigeante : penché en avant sur bras tendus, le corps flotte à l'horizontale sans appui des pieds. Elle demande une force extrême des épaules, des pectoraux et des abdominaux.",
    "steps": [
     "Gardez les coudes tendus et repoussez le sol.",
     "Arrêtez la série si les épaules ou les coudes perdent leur position."
@@ -13593,7 +13593,7 @@
     "Core",
     "Chest"
    ],
-   "description": "Prepare wrists and start with feet supported. Progress gradually.",
+   "description": "The full planche is the most demanding planche hold: leaning forward on straight arms, your body floats horizontal with no foot support. It requires extreme shoulder, chest and core strength.",
    "steps": [
     "Keep elbows extended and push the floor away.",
     "Stop the set when shoulder position or elbow control changes."
@@ -13637,7 +13637,7 @@
     "Core",
     "Pecho"
    ],
-   "description": "Prepara las muñecas y empieza con los pies apoyados. Progresa gradualmente.",
+   "description": "La plancha completa es la figura más exigente de la plancha: inclinado hacia delante con los brazos extendidos, el cuerpo flota en horizontal sin apoyo de los pies. Exige una fuerza extrema de hombros, pecho y core.",
    "steps": [
     "Mantén los codos extendidos y empuja el suelo alejándote de él.",
     "Termina la serie cuando cambie la posición de los hombros o el control de los codos."
@@ -13668,7 +13668,7 @@
     "Core",
     "Brust"
    ],
-   "description": "Bereite die Handgelenke vor und beginne mit abgestützten Füßen. Steigere dich allmählich.",
+   "description": "Die volle Planche ist die anspruchsvollste Planche-Halteposition: Nach vorne gelehnt auf gestreckten Armen schwebt der Körper waagerecht ohne Fußstütze. Sie erfordert extreme Schulter-, Brust- und Rumpfkraft.",
    "steps": [
     "Halte die Ellbogen gestreckt und drücke den Boden weg.",
     "Beende den Satz, wenn sich die Schulterposition oder die Ellbogenkontrolle verändert."
@@ -14008,7 +14008,7 @@
     "Abdominaux",
     "Épaules"
    ],
-   "description": "Utilisez un support fiable et un levier que vous contrôlez.",
+   "description": "Le front lever est un maintien statique avancé à la barre : suspendu, vous montez le corps à l'horizontale, face vers le haut, en une seule ligne. Il renforce dos, abdominaux et épaules.",
    "steps": [
     "Gardez les épaules engagées et le tronc rigide pendant le maintien.",
     "Revenez à une variante groupée si l’alignement se dégrade."
@@ -14039,7 +14039,7 @@
     "Core",
     "Shoulders"
    ],
-   "description": "Use a stable, tested support and choose a lever you can control.",
+   "description": "The front lever is an advanced static hold on a bar: hanging, you raise your body until it is horizontal, face up, in one straight line. It builds back, core and shoulder strength.",
    "steps": [
     "Maintain shoulder tension and a rigid trunk throughout the hold.",
     "Return to a tucked variation when your alignment breaks down."
@@ -14083,7 +14083,7 @@
     "Core",
     "Hombros"
    ],
-   "description": "Usa un apoyo estable y probado y elige una palanca que puedas controlar.",
+   "description": "El front lever es una mantención estática avanzada en la barra: colgado, elevas el cuerpo hasta dejarlo horizontal, mirando hacia arriba, en una sola línea. Fortalece espalda, core y hombros.",
    "steps": [
     "Mantén la tensión en los hombros y el tronco rígido durante todo el mantenimiento.",
     "Vuelve a una variación agrupada cuando se rompa tu alineación."
@@ -14114,7 +14114,7 @@
     "Core",
     "Schultern"
    ],
-   "description": "Nutze eine stabile, geprüfte Stütze und wähle einen Hebel, den du kontrollieren kannst.",
+   "description": "Der Front Lever ist eine fortgeschrittene Halteposition an der Stange: Im Hang hebst du den Körper waagerecht, Blick nach oben, in einer geraden Linie. Er stärkt Rücken, Rumpf und Schultern.",
    "steps": [
     "Halte während der gesamten Halteposition die Spannung in den Schultern und den Rumpf steif.",
     "Kehre zu einer Tuck-Variante zurück, wenn deine Ausrichtung zusammenbricht."
@@ -15649,7 +15649,7 @@
     "Abdominaux",
     "Fléchisseurs de hanche"
    ],
-   "description": "Bougez lentement en contrôlant la position du bas du dos.",
+   "description": "Le dragon flag est un exercice de gainage avancé : allongé sur un banc, mains agrippées derrière la tête, vous montez le corps en une seule ligne puis redescendez lentement sans plier les hanches.",
    "steps": [
     "Réduisez le levier en pliant les genoux si nécessaire.",
     "Respirez sans forcer sur la nuque."
@@ -15674,7 +15674,7 @@
     "Core",
     "Hip flexors"
    ],
-   "description": "Move slowly and keep your lower back position controlled.",
+   "description": "The dragon flag is an advanced core exercise: lying on a bench, you grip behind your head and lift your whole body in one straight line, then lower it slowly without letting your hips bend.",
    "steps": [
     "Use a shorter lever by bending knees if needed.",
     "Breathe and avoid forcing your neck."
@@ -15712,7 +15712,7 @@
     "Core",
     "Flexores de cadera"
    ],
-   "description": "Muévete despacio y mantén controlada la posición de la zona lumbar.",
+   "description": "El dragon flag es un ejercicio avanzado de core: tumbado en un banco, agarrado detrás de la cabeza, elevas el cuerpo en una sola línea y bajas despacio sin flexionar la cadera.",
    "steps": [
     "Usa una palanca más corta flexionando las rodillas si lo necesitas.",
     "Respira y evita forzar el cuello."
@@ -15737,7 +15737,7 @@
     "Core",
     "Hüftbeuger"
    ],
-   "description": "Bewege dich langsam und halte die Position deines unteren Rückens kontrolliert.",
+   "description": "Der Dragon Flag ist eine fortgeschrittene Rumpfübung: Auf einer Bank liegend, Hände hinter dem Kopf, hebst du den Körper in einer geraden Linie und senkst ihn langsam, ohne die Hüfte zu beugen.",
    "steps": [
     "Nutze bei Bedarf einen kürzeren Hebel, indem du die Knie beugst.",
     "Atme und vermeide es, deinen Hals zu zwingen."

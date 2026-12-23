@@ -1,8 +1,8 @@
 ---
 title: Progresión del L-sit para principiantes: de la plancha al V-sit
-seo_title: Progresión del L-sit para principiantes en 6 pasos
+seo_title: "L-sit: progresión en 6 pasos, de plancha a V-sit"
 short: L-sit
-description: Aprende el L-sit: plancha, compresión, L-sit agrupado, a una pierna, completo y V-sit. Objetivos de mantenimiento, material y errores que evitar.
+description: "Aprende el L-sit en 6 pasos: plancha, compresión, L-sit agrupado, a una pierna, completo y V-sit, con objetivos de tiempo y errores que evitar."
 summary: Plancha, compresión, agrupado y después el L-sit completo: la progresión hasta el V-sit.
 keyword: progresión l sit
 tags: [L-sit, core, paralelas bajas, mantenimiento estático]

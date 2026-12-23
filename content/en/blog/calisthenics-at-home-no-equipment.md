@@ -1,7 +1,7 @@
 ---
 title: Calisthenics at home with no equipment: 12 exercises to start
-seo_title: Calisthenics at home, no equipment: 12 exercises
-description: 12 calisthenics exercises you can do at home with no equipment, for upper body, legs and core, plus a 20-minute beginner circuit.
+seo_title: "Calisthenics at home, no equipment, for beginners"
+description: "No gym, no kit: 12 calisthenics exercises to do at home with zero equipment, plus a 20-minute beginner circuit for upper body, legs and core."
 keyword: calisthenics at home no equipment
 tags: [home workout, no equipment, beginner, circuit]
 image: pushup
@@ -16,7 +16,8 @@ No gym, no bar, no problem: calisthenics works very well **at home with no equip
 
 Here are 12 bodyweight exercises grouped by area, followed by a 20-minute circuit that combines them. All of them are in the KALIST library with their animation and technique cues.
 
-![Push-up movement illustration — calisthenics at home no equipment](/assets/media/pushup-peak.webp)
+![Man doing push-ups on a mat in his living room — calisthenics at home no equipment](/assets/img/blog/body-home.webp)
+*Photo: Pexels*
 
 ## Upper body: pushing
 

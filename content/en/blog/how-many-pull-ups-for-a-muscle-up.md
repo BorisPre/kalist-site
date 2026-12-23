@@ -1,7 +1,7 @@
 ---
 title: How many pull-ups do you need for a muscle-up?
-seo_title: How many pull-ups for a muscle-up?
-description: How many pull-ups for a muscle-up? The useful benchmark, the dips you need, and three simple tests to tell whether you are ready for the transition.
+seo_title: "How many pull-ups for a muscle-up? 8 to 10 clean"
+description: "How many pull-ups for a muscle-up? Around 8 to 10 clean pull-ups is the benchmark — plus the dips and 3 simple tests that show if you're ready."
 keyword: how many pull-ups for a muscle-up
 tags: [muscle-up, pull-ups, bar, progression]
 image: muscle-up
@@ -16,7 +16,8 @@ Wondering **how many pull-ups for a muscle-up** you should be able to do before 
 
 This article helps you read that benchmark, test your level without throwing yourself at the bar, and work out what to train if the pull-ups are already there but the muscle-up still will not go.
 
-![Strict muscle-up movement illustration — how many pull-ups for a muscle-up](/assets/media/muscle-up-peak.webp)
+![Athlete at the top of the bar, the muscle-up finish position — how many pull-ups for a muscle-up](/assets/img/blog/body-pullups-for-muscle-up.webp)
+*Photo: Pexels*
 
 ## How many pull-ups for a muscle-up: the benchmark
 

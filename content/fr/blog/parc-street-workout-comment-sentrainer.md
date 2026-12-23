@@ -14,7 +14,8 @@ date: 2026-12-21
 
 Un **parc de street workout** met à disposition, gratuitement et en plein air, presque tout ce qu'il faut pour s'entraîner au poids du corps : barres de traction de plusieurs hauteurs, barres parallèles, bancs, parfois anneaux ou espaliers. Encore faut-il savoir lire ces agrès et organiser sa séance, au lieu d'enchaîner les exercices au hasard. Voici une méthode simple, de la première visite aux progressions avancées.
 
-![Illustration du mouvement Traction pronation — parc street workout entraînement](/assets/media/pullup-peak.webp)
+![Parc de street workout avec barres de traction et barres parallèles — parc street workout entraînement](/assets/img/blog/body-street-workout-park.webp)
+*Photo : <a href="//commons.wikimedia.org/wiki/User:Singlespeedfahrer" title="User:Single, CC0 (Wikimedia Commons)*
 
 ## Lire le parc : à quoi sert chaque agrès
 

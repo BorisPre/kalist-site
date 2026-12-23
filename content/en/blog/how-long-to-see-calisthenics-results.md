@@ -14,7 +14,8 @@ date: 2026-12-21
 
 "How long until I see something?" is the first question almost every calisthenics beginner asks, and the honest answer has two parts: strength results come fast, often within weeks; visible changes take longer and depend mostly on consistency. No serious program can promise you a date, but we can describe what happens, phase by phase, when training is regular.
 
-![Push-up movement illustration — how long to see calisthenics results](/assets/media/pushup-peak.webp)
+![Man hanging from a pull-up bar in a park at sunset — how long to see calisthenics results](/assets/img/blog/body-results-time.webp)
+*Photo: Pexels*
 
 ## What changes in the first 4 weeks
 

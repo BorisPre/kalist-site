@@ -1,7 +1,7 @@
 ---
 title: "Dragon flag : progression étape par étape"
-seo_title: "Dragon flag : progression pas à pas"
-description: "Dragon flag : technique, progressions groupées et négatives, erreurs fréquentes et prérequis de gainage pour apprendre la figure en sécurité."
+seo_title: "Dragon flag : de la version groupée à la complète"
+description: "Dragon flag : technique pas à pas, progressions groupées et négatives, prérequis de gainage et erreurs fréquentes pour apprendre la figure en sécurité."
 keyword: dragon flag progression
 tags: [dragon flag, gainage, abdominaux, progression]
 image: dragon-flag

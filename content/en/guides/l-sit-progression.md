@@ -1,8 +1,8 @@
 ---
 title: L-sit progression for beginners: from plank to V-sit
-seo_title: L-sit progression for beginners in 6 steps
+seo_title: "L-sit progression: 6 steps from plank to V-sit"
 short: L-sit
-description: Learn the L-sit: plank, compression, tuck L-sit, one-leg L-sit, full L-sit and V-sit. Hold targets, equipment and the mistakes to avoid.
+description: "L-sit progression for beginners: plank, compression, tuck, one-leg and full L-sit up to the V-sit, with hold targets and mistakes to avoid."
 summary: Plank, compression, tuck, then the full L-sit: the progression up to the V-sit.
 keyword: l sit progression
 tags: [L-sit, core, parallettes, static hold]

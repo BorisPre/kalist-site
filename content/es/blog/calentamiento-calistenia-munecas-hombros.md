@@ -16,7 +16,8 @@ Un buen **calentamiento de calistenia** prepara las articulaciones que la sesió
 
 Aquí tienes una rutina completa, adaptable según tu sesión sea de empuje, de tirón o de equilibrio.
 
-![Ilustración del movimiento Preparación de muñecas — calentamiento de calistenia](/assets/media/wrist-prep-peak.webp)
+![Dos atletas calentando al aire libre antes de entrenar — calentamiento de calistenia](/assets/img/blog/body-calisthenics-warmup.webp)
+*Foto : Pexels*
 
 ## Por qué calentar primero muñecas y hombros
 

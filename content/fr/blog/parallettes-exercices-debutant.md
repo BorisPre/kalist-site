@@ -16,7 +16,8 @@ Les **parallettes exercices débutant** ouvrent un champ d'entraînement que le 
 
 Ce guide explique à quoi servent les parallettes, comment choisir leur hauteur, et les premiers exercices à y pratiquer. C'est le matériel de référence du [guide L-sit](/guides/l-sit/), la page mère de cette progression.
 
-![Illustration du mouvement L-sit — parallettes exercices débutant](/assets/media/lsit-peak.webp)
+![Athlète en L-sit sur parallettes lors d'une compétition — parallettes exercices débutant](/assets/img/blog/body-parallettes.webp)
+*Photo : Anthony Topper, CC BY 2.0 (Wikimedia Commons)*
 
 ## Pourquoi utiliser des parallettes
 

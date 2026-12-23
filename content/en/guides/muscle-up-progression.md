@@ -1,8 +1,8 @@
 ---
 title: Muscle-up progression: prerequisites and the 6 steps to your first rep
-seo_title: Muscle-up progression: prerequisites and steps
+seo_title: "Muscle-up progression: 6 steps to your first rep"
 short: Muscle-up
-description: A step-by-step muscle-up progression on the bar: pull-up and dip prerequisites, explosive pull-ups, straight bar dips and the transition, in 6 steps.
+description: "Muscle-up progression in 6 steps: the pull-up and dip prerequisites, explosive pull-ups, straight bar dips and the transition technique."
 summary: Pull-ups, dips, explosive pulls, then the transition: six steps to your first muscle-up.
 keyword: muscle up progression
 tags: [muscle-up, bar, pulling, pushing]

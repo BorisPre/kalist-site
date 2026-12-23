@@ -1,8 +1,8 @@
 ---
 title: Handstand lernen: die Progression für das Balancieren auf den Händen
-seo_title: Handstand Progression für Anfänger
+seo_title: "Handstand lernen für Anfänger: sicher balancieren"
 short: Handstand
-description: Handstand Schritt für Schritt lernen: Handgelenke vorbereiten, Frog Stand, Pike Push-Ups, Handstand mit Rücken und Brust zur Wand, dann frei stehen. Mit sicherem Abrollen.
+description: "Handstand Schritt für Schritt lernen: Handgelenke vorbereiten, Frog Stand, Pike Push-Ups, Wand-Handstand und freies Stehen, mit sicherem Abrollen."
 summary: Vom Frog Stand zum freien Handstand – mit dem Ausstieg, den du kennen musst.
 keyword: handstand lernen für anfänger
 tags: [handstand, balance, ohne geräte]

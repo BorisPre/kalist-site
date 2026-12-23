@@ -16,6 +16,22 @@
   "cover": null
  },
  {
+  "key": "es",
+  "lang": "es",
+  "title": "App de calistenia: programas, figuras y entrenador con cámara",
+  "eyebrow": "",
+  "image": null,
+  "cover": null
+ },
+ {
+  "key": "de",
+  "lang": "de",
+  "title": "Calisthenics-App: Programme, Skills und Kamera-Coach",
+  "eyebrow": "",
+  "image": null,
+  "cover": null
+ },
+ {
   "key": "guides-premiere-traction",
   "lang": "fr",
   "title": "Réussir sa première traction : la progression complète",
@@ -70,6 +86,118 @@
   "eyebrow": "Guide de progression",
   "image": "pistol",
   "cover": null
+ },
+ {
+  "key": "blog-calisthenics-ou-musculation-que-choisir",
+  "lang": "fr",
+  "title": "Calisthenics ou musculation : que choisir ?",
+  "eyebrow": "Blog calisthenics",
+  "image": "pullup",
+  "cover": "blog/calisthenics-ou-musculation-que-choisir.webp"
+ },
+ {
+  "key": "blog-combien-de-temps-resultats-calisthenics",
+  "lang": "fr",
+  "title": "Combien de temps pour voir des résultats en calisthenics ?",
+  "eyebrow": "Blog calisthenics",
+  "image": "pushup",
+  "cover": "blog/combien-de-temps-resultats-calisthenics.webp"
+ },
+ {
+  "key": "blog-parc-street-workout-comment-sentrainer",
+  "lang": "fr",
+  "title": "Parcs de street workout : comment s'y entraîner",
+  "eyebrow": "Blog calisthenics",
+  "image": "pullup",
+  "cover": "blog/parc-street-workout-comment-sentrainer.webp"
+ },
+ {
+  "key": "blog-planche-combien-de-temps-tenir",
+  "lang": "fr",
+  "title": "Planche : combien de temps tenir, et comment progresser ?",
+  "eyebrow": "Blog calisthenics",
+  "image": "plank",
+  "cover": "blog/planche-combien-de-temps-tenir.webp"
+ },
+ {
+  "key": "blog-pompes-10-variantes-debutant-avance",
+  "lang": "fr",
+  "title": "Pompes : 10 variantes du débutant à l'avancé",
+  "eyebrow": "Blog calisthenics",
+  "image": "pushup",
+  "cover": "blog/pompes-10-variantes-debutant-avance.webp"
+ },
+ {
+  "key": "blog-squat-bulgare-poids-du-corps-technique",
+  "lang": "fr",
+  "title": "Squat bulgare au poids du corps : technique et progressions",
+  "eyebrow": "Blog calisthenics",
+  "image": "bulgarian-split",
+  "cover": "blog/squat-bulgare-poids-du-corps-technique.webp"
+ },
+ {
+  "key": "blog-tractions-supination-ou-pronation",
+  "lang": "fr",
+  "title": "Tractions supination ou pronation : quelles différences ?",
+  "eyebrow": "Blog calisthenics",
+  "image": "pullup",
+  "cover": "blog/tractions-supination-ou-pronation.webp"
+ },
+ {
+  "key": "blog-anneaux-gymnastique-exercices-debuter",
+  "lang": "fr",
+  "title": "Anneaux de gymnastique : 10 exercices pour débuter",
+  "eyebrow": "Blog calisthenics",
+  "image": "ring-support",
+  "cover": "blog/anneaux-gymnastique-exercices-debuter.webp"
+ },
+ {
+  "key": "blog-back-lever-progression",
+  "lang": "fr",
+  "title": "Back lever : progression et précautions",
+  "eyebrow": "Blog calisthenics",
+  "image": "back-lever",
+  "cover": "blog/back-lever-progression.webp"
+ },
+ {
+  "key": "blog-barre-traction-porte-choisir-installer",
+  "lang": "fr",
+  "title": "Barre de traction de porte : bien la choisir et l'installer",
+  "eyebrow": "Blog calisthenics",
+  "image": "pullup",
+  "cover": "blog/barre-traction-porte-choisir-installer.webp"
+ },
+ {
+  "key": "blog-calisthenics-femmes-programme-debutant",
+  "lang": "fr",
+  "title": "Calisthenics pour les femmes : programme débutant",
+  "eyebrow": "Blog calisthenics",
+  "image": "incline-pushup",
+  "cover": "blog/calisthenics-femmes-programme-debutant.webp"
+ },
+ {
+  "key": "blog-dragon-flag-progression",
+  "lang": "fr",
+  "title": "Dragon flag : progression étape par étape",
+  "eyebrow": "Blog calisthenics",
+  "image": "dragon-flag",
+  "cover": "blog/dragon-flag-progression.webp"
+ },
+ {
+  "key": "blog-drapeau-humain-progression",
+  "lang": "fr",
+  "title": "Drapeau humain : progression pas à pas",
+  "eyebrow": "Blog calisthenics",
+  "image": "human-flag",
+  "cover": "blog/drapeau-humain-progression.webp"
+ },
+ {
+  "key": "blog-parallettes-exercices-debutant",
+  "lang": "fr",
+  "title": "Parallettes : pourquoi et comment les utiliser",
+  "eyebrow": "Blog calisthenics",
+  "image": "lsit",
+  "cover": "blog/parallettes-exercices-debutant.webp"
  },
  {
   "key": "blog-calisthenics-apres-40-ans",
@@ -208,6 +336,174 @@
   "cover": null
  },
  {
+  "key": "en-blog-bodyweight-bulgarian-split-squat-form",
+  "lang": "en",
+  "title": "Bodyweight Bulgarian split squat: form and progressions",
+  "eyebrow": "Calisthenics blog",
+  "image": "bulgarian-split",
+  "cover": "blog/squat-bulgare-poids-du-corps-technique.webp"
+ },
+ {
+  "key": "en-blog-calisthenics-vs-weight-training",
+  "lang": "en",
+  "title": "Calisthenics vs weight training: which should you choose?",
+  "eyebrow": "Calisthenics blog",
+  "image": "pullup",
+  "cover": "blog/calisthenics-ou-musculation-que-choisir.webp"
+ },
+ {
+  "key": "en-blog-chin-ups-vs-pull-ups-differences",
+  "lang": "en",
+  "title": "Chin-ups vs pull-ups: what is the difference?",
+  "eyebrow": "Calisthenics blog",
+  "image": "pullup",
+  "cover": "blog/tractions-supination-ou-pronation.webp"
+ },
+ {
+  "key": "en-blog-how-long-should-you-hold-a-plank",
+  "lang": "en",
+  "title": "How long should you hold a plank?",
+  "eyebrow": "Calisthenics blog",
+  "image": "plank",
+  "cover": "blog/planche-combien-de-temps-tenir.webp"
+ },
+ {
+  "key": "en-blog-how-long-to-see-calisthenics-results",
+  "lang": "en",
+  "title": "How long does it take to see calisthenics results?",
+  "eyebrow": "Calisthenics blog",
+  "image": "pushup",
+  "cover": "blog/combien-de-temps-resultats-calisthenics.webp"
+ },
+ {
+  "key": "en-blog-how-to-train-at-a-street-workout-park",
+  "lang": "en",
+  "title": "How to train at a street workout park",
+  "eyebrow": "Calisthenics blog",
+  "image": "pullup",
+  "cover": "blog/parc-street-workout-comment-sentrainer.webp"
+ },
+ {
+  "key": "en-blog-push-up-progression-beginner-to-advanced",
+  "lang": "en",
+  "title": "Push-ups: 10 variations from beginner to advanced",
+  "eyebrow": "Calisthenics blog",
+  "image": "pushup",
+  "cover": "blog/pompes-10-variantes-debutant-avance.webp"
+ },
+ {
+  "key": "en-blog-back-lever-progression",
+  "lang": "en",
+  "title": "Back lever progression and precautions",
+  "eyebrow": "Calisthenics blog",
+  "image": "back-lever",
+  "cover": "blog/back-lever-progression.webp"
+ },
+ {
+  "key": "en-blog-calisthenics-for-women-beginners",
+  "lang": "en",
+  "title": "Calisthenics for women beginners: a starter program",
+  "eyebrow": "Calisthenics blog",
+  "image": "incline-pushup",
+  "cover": "blog/calisthenics-femmes-programme-debutant.webp"
+ },
+ {
+  "key": "en-blog-dragon-flag-progression",
+  "lang": "en",
+  "title": "Dragon flag progression, step by step",
+  "eyebrow": "Calisthenics blog",
+  "image": "dragon-flag",
+  "cover": "blog/dragon-flag-progression.webp"
+ },
+ {
+  "key": "en-blog-gymnastic-rings-exercises-for-beginners",
+  "lang": "en",
+  "title": "Gymnastic rings exercises for beginners: 10 to start with",
+  "eyebrow": "Calisthenics blog",
+  "image": "ring-support",
+  "cover": "blog/anneaux-gymnastique-exercices-debuter.webp"
+ },
+ {
+  "key": "en-blog-how-to-choose-a-doorway-pull-up-bar",
+  "lang": "en",
+  "title": "Doorway pull-up bar: how to choose and install one",
+  "eyebrow": "Calisthenics blog",
+  "image": "pullup",
+  "cover": "blog/barre-traction-porte-choisir-installer.webp"
+ },
+ {
+  "key": "en-blog-human-flag-progression",
+  "lang": "en",
+  "title": "Human flag progression, step by step",
+  "eyebrow": "Calisthenics blog",
+  "image": "human-flag",
+  "cover": "blog/drapeau-humain-progression.webp"
+ },
+ {
+  "key": "en-blog-parallettes-exercises-for-beginners",
+  "lang": "en",
+  "title": "Parallettes exercises for beginners: why and how to use them",
+  "eyebrow": "Calisthenics blog",
+  "image": "lsit",
+  "cover": "blog/parallettes-exercices-debutant.webp"
+ },
+ {
+  "key": "en-blog-australian-pull-ups-complete-guide",
+  "lang": "en",
+  "title": "Australian pull-ups (inverted rows): the complete guide",
+  "eyebrow": "Calisthenics blog",
+  "image": "australian-row",
+  "cover": "blog/tractions-australiennes-guide-complet.webp"
+ },
+ {
+  "key": "en-blog-calisthenics-over-40-how-to-start",
+  "lang": "en",
+  "title": "Calisthenics over 40: how to start",
+  "eyebrow": "Calisthenics blog",
+  "image": "australian-row",
+  "cover": "blog/calisthenics-apres-40-ans.webp"
+ },
+ {
+  "key": "en-blog-calisthenics-warm-up-wrists-shoulders",
+  "lang": "en",
+  "title": "Calisthenics warm-up for wrists and shoulders",
+  "eyebrow": "Calisthenics blog",
+  "image": "wrist-prep",
+  "cover": "blog/echauffement-calisthenics-poignets-epaules.webp"
+ },
+ {
+  "key": "en-blog-diamond-push-ups-muscles-worked-and-form",
+  "lang": "en",
+  "title": "Diamond push-ups: muscles worked and proper form",
+  "eyebrow": "Calisthenics blog",
+  "image": "diamond-pushup",
+  "cover": "blog/pompes-diamant-technique-muscles.webp"
+ },
+ {
+  "key": "en-blog-dips-form-guide-for-beginners",
+  "lang": "en",
+  "title": "Dips form guide for beginners: technique, variations, mistakes",
+  "eyebrow": "Calisthenics blog",
+  "image": "dip",
+  "cover": "blog/dips-technique-variantes-erreurs.webp"
+ },
+ {
+  "key": "en-blog-hollow-body-hold-progressions",
+  "lang": "en",
+  "title": "Hollow body hold: how to do it and progressions",
+  "eyebrow": "Calisthenics blog",
+  "image": "hollow",
+  "cover": "blog/hollow-body-gainage.webp"
+ },
+ {
+  "key": "en-blog-how-many-pull-ups-for-a-muscle-up",
+  "lang": "en",
+  "title": "How many pull-ups do you need for a muscle-up?",
+  "eyebrow": "Calisthenics blog",
+  "image": "muscle-up",
+  "cover": "blog/combien-de-tractions-pour-un-muscle-up.webp"
+ },
+ {
   "key": "en-blog-beginner-calisthenics-program",
   "lang": "en",
   "title": "Beginner calisthenics program: a 3-day plan to get started",
@@ -228,6 +524,502 @@
   "lang": "en",
   "title": "Street workout vs calisthenics: what’s the difference?",
   "eyebrow": "Calisthenics blog",
+  "image": "muscle-up",
+  "cover": "blog/street-workout-ou-calisthenics.webp"
+ },
+ {
+  "key": "es-guias-primera-dominada",
+  "lang": "es",
+  "title": "Cómo conseguir tu primera dominada: progresión en 5 pasos",
+  "eyebrow": "Guía de progresión",
+  "image": "pullup",
+  "cover": null
+ },
+ {
+  "key": "es-guias-progresion-muscle-up",
+  "lang": "es",
+  "title": "Progresión del muscle-up: requisitos previos y los 6 pasos para tu primera repetición",
+  "eyebrow": "Guía de progresión",
+  "image": "muscle-up",
+  "cover": null
+ },
+ {
+  "key": "es-guias-progresion-front-lever",
+  "lang": "es",
+  "title": "Progresión del front lever: del hollow body al front lever completo",
+  "eyebrow": "Guía de progresión",
+  "image": "front-lever",
+  "cover": null
+ },
+ {
+  "key": "es-guias-progresion-planche",
+  "lang": "es",
+  "title": "Progresión de la planche: de la tuck planche a la planche completa",
+  "eyebrow": "Guía de progresión",
+  "image": "full-planche",
+  "cover": null
+ },
+ {
+  "key": "es-guias-progresion-handstand",
+  "lang": "es",
+  "title": "Progresión del handstand: cómo aprender a equilibrarte sobre las manos",
+  "eyebrow": "Guía de progresión",
+  "image": "handstand",
+  "cover": null
+ },
+ {
+  "key": "es-guias-progresion-l-sit",
+  "lang": "es",
+  "title": "Progresión del L-sit para principiantes: de la plancha al V-sit",
+  "eyebrow": "Guía de progresión",
+  "image": "lsit",
+  "cover": null
+ },
+ {
+  "key": "es-guias-progresion-pistol-squat",
+  "lang": "es",
+  "title": "Progresión de la pistol squat: cómo dominar la sentadilla a una pierna",
+  "eyebrow": "Guía de progresión",
+  "image": "pistol",
+  "cover": null
+ },
+ {
+  "key": "es-blog-calistenia-o-musculacion-que-elegir",
+  "lang": "es",
+  "title": "Calistenia o musculación: ¿qué elegir?",
+  "eyebrow": "Blog de calistenia",
+  "image": "pullup",
+  "cover": "blog/calisthenics-ou-musculation-que-choisir.webp"
+ },
+ {
+  "key": "es-blog-cuanto-tiempo-resultados-calistenia",
+  "lang": "es",
+  "title": "¿Cuánto tiempo se tarda en ver resultados en calistenia?",
+  "eyebrow": "Blog de calistenia",
+  "image": "pushup",
+  "cover": "blog/combien-de-temps-resultats-calisthenics.webp"
+ },
+ {
+  "key": "es-blog-dominadas-supinas-o-pronas-diferencias",
+  "lang": "es",
+  "title": "Dominadas supinas o pronas: ¿qué diferencias hay?",
+  "eyebrow": "Blog de calistenia",
+  "image": "pullup",
+  "cover": "blog/tractions-supination-ou-pronation.webp"
+ },
+ {
+  "key": "es-blog-parque-street-workout-como-entrenar",
+  "lang": "es",
+  "title": "Parques de street workout: cómo entrenar en ellos",
+  "eyebrow": "Blog de calistenia",
+  "image": "pullup",
+  "cover": "blog/parc-street-workout-comment-sentrainer.webp"
+ },
+ {
+  "key": "es-blog-plancha-cuanto-tiempo-aguantar",
+  "lang": "es",
+  "title": "Plancha: ¿cuánto tiempo hay que aguantar?",
+  "eyebrow": "Blog de calistenia",
+  "image": "plank",
+  "cover": "blog/planche-combien-de-temps-tenir.webp"
+ },
+ {
+  "key": "es-blog-progresion-flexiones-principiante-avanzado",
+  "lang": "es",
+  "title": "Flexiones: 10 variantes de principiante a avanzado",
+  "eyebrow": "Blog de calistenia",
+  "image": "pushup",
+  "cover": "blog/pompes-10-variantes-debutant-avance.webp"
+ },
+ {
+  "key": "es-blog-sentadilla-bulgara-peso-corporal-tecnica",
+  "lang": "es",
+  "title": "Sentadilla búlgara con peso corporal: técnica y progresiones",
+  "eyebrow": "Blog de calistenia",
+  "image": "bulgarian-split",
+  "cover": "blog/squat-bulgare-poids-du-corps-technique.webp"
+ },
+ {
+  "key": "es-blog-barra-dominadas-puerta-elegir-instalar",
+  "lang": "es",
+  "title": "Barra de dominadas de puerta: elegirla e instalarla",
+  "eyebrow": "Blog de calistenia",
+  "image": "pullup",
+  "cover": "blog/barre-traction-porte-choisir-installer.webp"
+ },
+ {
+  "key": "es-blog-calistenia-para-mujeres-programa-principiantes",
+  "lang": "es",
+  "title": "Calistenia para mujeres: programa para principiantes",
+  "eyebrow": "Blog de calistenia",
+  "image": "incline-pushup",
+  "cover": "blog/calisthenics-femmes-programme-debutant.webp"
+ },
+ {
+  "key": "es-blog-ejercicios-anillas-gimnasia-principiantes",
+  "lang": "es",
+  "title": "Anillas de gimnasia: 10 ejercicios para principiantes",
+  "eyebrow": "Blog de calistenia",
+  "image": "ring-support",
+  "cover": "blog/anneaux-gymnastique-exercices-debuter.webp"
+ },
+ {
+  "key": "es-blog-ejercicios-paralelas-bajas-principiantes",
+  "lang": "es",
+  "title": "Paralelas bajas: para qué sirven y cómo usarlas",
+  "eyebrow": "Blog de calistenia",
+  "image": "lsit",
+  "cover": "blog/parallettes-exercices-debutant.webp"
+ },
+ {
+  "key": "es-blog-progresion-back-lever",
+  "lang": "es",
+  "title": "Back lever: progresión y precauciones",
+  "eyebrow": "Blog de calistenia",
+  "image": "back-lever",
+  "cover": "blog/back-lever-progression.webp"
+ },
+ {
+  "key": "es-blog-progresion-bandera-humana",
+  "lang": "es",
+  "title": "Bandera humana (human flag): progresión paso a paso",
+  "eyebrow": "Blog de calistenia",
+  "image": "human-flag",
+  "cover": "blog/drapeau-humain-progression.webp"
+ },
+ {
+  "key": "es-blog-progresion-dragon-flag",
+  "lang": "es",
+  "title": "Dragon flag: progresión paso a paso",
+  "eyebrow": "Blog de calistenia",
+  "image": "dragon-flag",
+  "cover": "blog/dragon-flag-progression.webp"
+ },
+ {
+  "key": "es-blog-calentamiento-calistenia-munecas-hombros",
+  "lang": "es",
+  "title": "Calentamiento de calistenia: muñecas y hombros",
+  "eyebrow": "Blog de calistenia",
+  "image": "wrist-prep",
+  "cover": "blog/echauffement-calisthenics-poignets-epaules.webp"
+ },
+ {
+  "key": "es-blog-calistenia-despues-de-los-40",
+  "lang": "es",
+  "title": "Calistenia después de los 40: por dónde empezar",
+  "eyebrow": "Blog de calistenia",
+  "image": "australian-row",
+  "cover": "blog/calisthenics-apres-40-ans.webp"
+ },
+ {
+  "key": "es-blog-cuantas-dominadas-para-muscle-up",
+  "lang": "es",
+  "title": "¿Cuántas dominadas necesitas para hacer un muscle-up?",
+  "eyebrow": "Blog de calistenia",
+  "image": "muscle-up",
+  "cover": "blog/combien-de-tractions-pour-un-muscle-up.webp"
+ },
+ {
+  "key": "es-blog-flexiones-diamante-tecnica-musculos",
+  "lang": "es",
+  "title": "Flexiones diamante: técnica y músculos que trabajan",
+  "eyebrow": "Blog de calistenia",
+  "image": "diamond-pushup",
+  "cover": "blog/pompes-diamant-technique-muscles.webp"
+ },
+ {
+  "key": "es-blog-fondos-en-paralelas-tecnica-variantes",
+  "lang": "es",
+  "title": "Fondos en paralelas (dips): técnica, variantes y errores",
+  "eyebrow": "Blog de calistenia",
+  "image": "dip",
+  "cover": "blog/dips-technique-variantes-erreurs.webp"
+ },
+ {
+  "key": "es-blog-hollow-body-posicion-hueca",
+  "lang": "es",
+  "title": "Hollow body: el ejercicio básico de core",
+  "eyebrow": "Blog de calistenia",
+  "image": "hollow",
+  "cover": "blog/hollow-body-gainage.webp"
+ },
+ {
+  "key": "es-blog-remo-australiano-guia-completa",
+  "lang": "es",
+  "title": "Remo australiano: la guía completa",
+  "eyebrow": "Blog de calistenia",
+  "image": "australian-row",
+  "cover": "blog/tractions-australiennes-guide-complet.webp"
+ },
+ {
+  "key": "es-blog-programa-calistenia-principiantes",
+  "lang": "es",
+  "title": "Programa de calistenia para principiantes: plan de 3 días para empezar",
+  "eyebrow": "Blog de calistenia",
+  "image": "australian-row",
+  "cover": "blog/programme-calisthenics-debutant.webp"
+ },
+ {
+  "key": "es-blog-calistenia-en-casa-sin-material",
+  "lang": "es",
+  "title": "Calistenia en casa sin material: 12 ejercicios para empezar",
+  "eyebrow": "Blog de calistenia",
+  "image": "pushup",
+  "cover": "blog/calisthenics-maison-sans-materiel.webp"
+ },
+ {
+  "key": "es-blog-street-workout-o-calistenia",
+  "lang": "es",
+  "title": "Street workout o calistenia: ¿cuál es la diferencia?",
+  "eyebrow": "Blog de calistenia",
+  "image": "muscle-up",
+  "cover": "blog/street-workout-ou-calisthenics.webp"
+ },
+ {
+  "key": "de-anleitungen-erster-klimmzug",
+  "lang": "de",
+  "title": "Erster Klimmzug lernen: die Progression in 5 Schritten",
+  "eyebrow": "Progressions-Anleitung",
+  "image": "pullup",
+  "cover": null
+ },
+ {
+  "key": "de-anleitungen-muscle-up-progression",
+  "lang": "de",
+  "title": "Muscle-Up lernen: Voraussetzungen und die 6 Schritte zur ersten Wiederholung",
+  "eyebrow": "Progressions-Anleitung",
+  "image": "muscle-up",
+  "cover": null
+ },
+ {
+  "key": "de-anleitungen-front-lever-progression",
+  "lang": "de",
+  "title": "Front Lever lernen: vom Hollow Body zum Full Front Lever",
+  "eyebrow": "Progressions-Anleitung",
+  "image": "front-lever",
+  "cover": null
+ },
+ {
+  "key": "de-anleitungen-planche-progression",
+  "lang": "de",
+  "title": "Planche lernen: von der Tuck Planche zur Full Planche",
+  "eyebrow": "Progressions-Anleitung",
+  "image": "full-planche",
+  "cover": null
+ },
+ {
+  "key": "de-anleitungen-handstand-progression",
+  "lang": "de",
+  "title": "Handstand lernen: die Progression für das Balancieren auf den Händen",
+  "eyebrow": "Progressions-Anleitung",
+  "image": "handstand",
+  "cover": null
+ },
+ {
+  "key": "de-anleitungen-l-sit-progression",
+  "lang": "de",
+  "title": "L-Sit lernen für Anfänger: vom Plank zum V-Sit",
+  "eyebrow": "Progressions-Anleitung",
+  "image": "lsit",
+  "cover": null
+ },
+ {
+  "key": "de-anleitungen-pistol-squat-progression",
+  "lang": "de",
+  "title": "Pistol Squat lernen: die einbeinige Kniebeuge meistern",
+  "eyebrow": "Progressions-Anleitung",
+  "image": "pistol",
+  "cover": null
+ },
+ {
+  "key": "de-blog-bulgarian-split-squat-koerpergewicht",
+  "lang": "de",
+  "title": "Bulgarische Kniebeuge mit Körpergewicht: Technik und Progressionen",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "bulgarian-split",
+  "cover": "blog/squat-bulgare-poids-du-corps-technique.webp"
+ },
+ {
+  "key": "de-blog-calisthenics-ergebnisse-wie-lange",
+  "lang": "de",
+  "title": "Wie lange dauert es, bis man Calisthenics-Ergebnisse sieht?",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "pushup",
+  "cover": "blog/combien-de-temps-resultats-calisthenics.webp"
+ },
+ {
+  "key": "de-blog-calisthenics-oder-krafttraining",
+  "lang": "de",
+  "title": "Calisthenics oder Krafttraining: was sollten Sie wählen?",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "pullup",
+  "cover": "blog/calisthenics-ou-musculation-que-choisir.webp"
+ },
+ {
+  "key": "de-blog-klimmzuege-supination-oder-pronation",
+  "lang": "de",
+  "title": "Klimmzüge in Supination oder Pronation: die Unterschiede",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "pullup",
+  "cover": "blog/tractions-supination-ou-pronation.webp"
+ },
+ {
+  "key": "de-blog-liegestuetz-progression-anfaenger-fortgeschrittene",
+  "lang": "de",
+  "title": "Liegestütze: 10 Varianten vom Anfänger zum Fortgeschrittenen",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "pushup",
+  "cover": "blog/pompes-10-variantes-debutant-avance.webp"
+ },
+ {
+  "key": "de-blog-plank-wie-lange-halten",
+  "lang": "de",
+  "title": "Plank: wie lange sollte man sie halten?",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "plank",
+  "cover": "blog/planche-combien-de-temps-tenir.webp"
+ },
+ {
+  "key": "de-blog-street-workout-park-trainieren",
+  "lang": "de",
+  "title": "Street-Workout-Parks: so trainieren Sie dort",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "pullup",
+  "cover": "blog/parc-street-workout-comment-sentrainer.webp"
+ },
+ {
+  "key": "de-blog-back-lever-progression",
+  "lang": "de",
+  "title": "Back Lever lernen: Progression und Vorsicht",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "back-lever",
+  "cover": "blog/back-lever-progression.webp"
+ },
+ {
+  "key": "de-blog-calisthenics-fuer-frauen-anfaenger",
+  "lang": "de",
+  "title": "Calisthenics für Frauen: Trainingsplan für Anfängerinnen",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "incline-pushup",
+  "cover": "blog/calisthenics-femmes-programme-debutant.webp"
+ },
+ {
+  "key": "de-blog-dragon-flag-progression",
+  "lang": "de",
+  "title": "Dragon Flag lernen: Progression Schritt für Schritt",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "dragon-flag",
+  "cover": "blog/dragon-flag-progression.webp"
+ },
+ {
+  "key": "de-blog-human-flag-lernen-progression",
+  "lang": "de",
+  "title": "Human Flag lernen: Progression Schritt für Schritt",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "human-flag",
+  "cover": "blog/drapeau-humain-progression.webp"
+ },
+ {
+  "key": "de-blog-klimmzugstange-tuer-auswaehlen-montieren",
+  "lang": "de",
+  "title": "Klimmzugstange für die Tür: richtig auswählen und montieren",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "pullup",
+  "cover": "blog/barre-traction-porte-choisir-installer.webp"
+ },
+ {
+  "key": "de-blog-parallettes-uebungen-anfaenger",
+  "lang": "de",
+  "title": "Parallettes: Übungen für Anfänger und richtige Höhe",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "lsit",
+  "cover": "blog/parallettes-exercices-debutant.webp"
+ },
+ {
+  "key": "de-blog-turnringe-uebungen-anfaenger",
+  "lang": "de",
+  "title": "Turnringe: 10 Übungen für Anfänger",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "ring-support",
+  "cover": "blog/anneaux-gymnastique-exercices-debuter.webp"
+ },
+ {
+  "key": "de-blog-australian-rows-umgekehrtes-rudern",
+  "lang": "de",
+  "title": "Australian Rows: umgekehrtes Rudern, die komplette Anleitung",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "australian-row",
+  "cover": "blog/tractions-australiennes-guide-complet.webp"
+ },
+ {
+  "key": "de-blog-calisthenics-ab-40",
+  "lang": "de",
+  "title": "Calisthenics ab 40: Wo du anfängst",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "australian-row",
+  "cover": "blog/calisthenics-apres-40-ans.webp"
+ },
+ {
+  "key": "de-blog-calisthenics-aufwaermen-handgelenke-schultern",
+  "lang": "de",
+  "title": "Calisthenics-Aufwärmen: Handgelenke und Schultern",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "wrist-prep",
+  "cover": "blog/echauffement-calisthenics-poignets-epaules.webp"
+ },
+ {
+  "key": "de-blog-diamond-liegestuetze-technik-muskeln",
+  "lang": "de",
+  "title": "Diamond-Liegestütze: Technik und trainierte Muskeln",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "diamond-pushup",
+  "cover": "blog/pompes-diamant-technique-muscles.webp"
+ },
+ {
+  "key": "de-blog-dips-technik-varianten-fehler",
+  "lang": "de",
+  "title": "Dips richtig ausführen: Technik, Varianten und Fehler",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "dip",
+  "cover": "blog/dips-technique-variantes-erreurs.webp"
+ },
+ {
+  "key": "de-blog-hollow-body-hold-uebung",
+  "lang": "de",
+  "title": "Hollow Body Hold: die Rumpf-Grundübung",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "hollow",
+  "cover": "blog/hollow-body-gainage.webp"
+ },
+ {
+  "key": "de-blog-wie-viele-klimmzuege-fuer-muscle-up",
+  "lang": "de",
+  "title": "Wie viele Klimmzüge für einen Muscle-Up?",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "muscle-up",
+  "cover": "blog/combien-de-tractions-pour-un-muscle-up.webp"
+ },
+ {
+  "key": "de-blog-calisthenics-trainingsplan-anfaenger",
+  "lang": "de",
+  "title": "Calisthenics Trainingsplan für Anfänger: ein 3-Tage-Plan zum Einstieg",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "australian-row",
+  "cover": "blog/programme-calisthenics-debutant.webp"
+ },
+ {
+  "key": "de-blog-calisthenics-zuhause-ohne-geraete",
+  "lang": "de",
+  "title": "Calisthenics zu Hause ohne Geräte: 12 Übungen zum Start",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "pushup",
+  "cover": "blog/calisthenics-maison-sans-materiel.webp"
+ },
+ {
+  "key": "de-blog-street-workout-oder-calisthenics",
+  "lang": "de",
+  "title": "Street Workout oder Calisthenics: Was ist der Unterschied?",
+  "eyebrow": "Calisthenics-Blog",
   "image": "muscle-up",
   "cover": "blog/street-workout-ou-calisthenics.webp"
  },
@@ -264,6 +1056,38 @@
   "cover": null
  },
  {
+  "key": "es-guias",
+  "lang": "es",
+  "title": "Guías de progresión de calistenia",
+  "eyebrow": "",
+  "image": null,
+  "cover": null
+ },
+ {
+  "key": "es-blog",
+  "lang": "es",
+  "title": "Blog de calistenia y street workout",
+  "eyebrow": "",
+  "image": null,
+  "cover": null
+ },
+ {
+  "key": "de-anleitungen",
+  "lang": "de",
+  "title": "Calisthenics-Progressions-Anleitungen",
+  "eyebrow": "",
+  "image": null,
+  "cover": null
+ },
+ {
+  "key": "de-blog",
+  "lang": "de",
+  "title": "Calisthenics-Blog: Tipps und Trainingspläne",
+  "eyebrow": "",
+  "image": null,
+  "cover": null
+ },
+ {
   "key": "exercices",
   "lang": "fr",
   "title": "Exercices de calisthenics : 130 mouvements animés",
@@ -276,6 +1100,22 @@
   "lang": "en",
   "title": "Calisthenics exercises: 130 animated movements",
   "eyebrow": "Library",
+  "image": null,
+  "cover": null
+ },
+ {
+  "key": "es-ejercicios",
+  "lang": "es",
+  "title": "Ejercicios de calistenia: 130 movimientos animados",
+  "eyebrow": "Biblioteca",
+  "image": null,
+  "cover": null
+ },
+ {
+  "key": "de-uebungen",
+  "lang": "de",
+  "title": "Calisthenics-Übungen: 130 animierte Bewegungen",
+  "eyebrow": "Bibliothek",
   "image": null,
   "cover": null
  },

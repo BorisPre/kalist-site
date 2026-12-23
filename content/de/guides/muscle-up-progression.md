@@ -1,8 +1,8 @@
 ---
 title: Muscle-Up lernen: Voraussetzungen und die 6 Schritte zur ersten Wiederholung
-seo_title: Muscle-Up Progression: Voraussetzungen und Schritte
+seo_title: "Muscle-Up: in 6 Schritten zur ersten Wiederholung"
 short: Muscle-Up
-description: Muscle-Up Progression Schritt für Schritt an der Stange: Voraussetzungen bei Klimmzügen und Dips, explosive Klimmzüge, Straight Bar Dips und die Transition – in 6 Schritten.
+description: "Muscle-Up Progression in 6 Schritten: Voraussetzungen bei Klimmzügen und Dips, explosive Klimmzüge, Straight Bar Dips und die Transition."
 summary: Klimmzüge, Dips, explosive Züge, dann die Transition: sechs Schritte zu deinem ersten Muscle-Up.
 keyword: muscle up progression
 tags: [muscle-up, stange, zugtraining, drucktraining]

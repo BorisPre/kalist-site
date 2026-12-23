@@ -16,7 +16,8 @@ A good **calisthenics warm-up** prepares the joints your session is about to loa
 
 Here is a complete routine, adaptable depending on whether your session is about pushing, pulling or balance.
 
-![Wrist preparation movement illustration — calisthenics warm-up for wrists and shoulders](/assets/media/wrist-prep-peak.webp)
+![Two athletes warming up outdoors before training — calisthenics warm-up for wrists and shoulders](/assets/img/blog/body-calisthenics-warmup.webp)
+*Photo: Pexels*
 
 ## Why warm up wrists and shoulders first
 

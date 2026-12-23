@@ -16,7 +16,8 @@ Les **anneaux de gymnastique exercices débutant** transforment une barre de tra
 
 Ce guide couvre l'installation, le réglage de la hauteur et dix exercices progressifs pour débuter. Ils prolongent le [guide première traction](/guides/premiere-traction/), la page mère du travail de tirage, et préparent à terme le [guide muscle-up](/guides/muscle-up/).
 
-![Illustration du mouvement Support aux anneaux — anneaux de gymnastique exercices débutant](/assets/media/ring-support-peak.webp)
+![Athlète en suspension aux anneaux de gymnastique dans une salle d'entraînement — anneaux de gymnastique exercices débutant](/assets/img/blog/body-anneaux-gymnastique.webp)
+*Photo : <a href="//commons.wikimedia.org/wiki/User:Shixart1985" title="User:Shixart1985", CC BY 2.0 (Wikimedia Commons)*
 
 ## Installer les anneaux en sécurité
 

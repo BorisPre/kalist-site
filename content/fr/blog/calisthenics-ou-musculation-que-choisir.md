@@ -14,7 +14,8 @@ date: 2026-12-21
 
 **Calisthenics ou musculation** : les deux renforcent les mêmes muscles, avec des outils opposés. La musculation ajoute de la charge externe, réglable au kilo près ; la calisthenics joue sur les leviers de votre propre corps. Le bon choix n'est donc pas une question de supériorité, mais d'adéquation : à votre budget, à vos contraintes de temps, et surtout à ce que vous aurez encore envie de faire dans six mois.
 
-![Illustration du mouvement Traction pronation — calisthenics ou musculation](/assets/media/pullup-peak.webp)
+![Main tenant un haltère en salle de musculation — calisthenics ou musculation](/assets/img/blog/body-calisthenics-vs-weights.webp)
+*Photo : Nenad Stojkovic, CC BY 2.0 (Wikimedia Commons)*
 
 ## Ce que les deux pratiques ont en commun
 

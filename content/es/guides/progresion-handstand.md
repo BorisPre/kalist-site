@@ -1,8 +1,8 @@
 ---
 title: Progresión del handstand: cómo aprender a equilibrarte sobre las manos
-seo_title: Progresión del handstand para principiantes
+seo_title: "Handstand: aprende el equilibrio paso a paso"
 short: Handstand
-description: Aprende el handstand paso a paso: muñecas, rana, flexiones pike, handstand de espaldas y de frente a la pared, y libre. Salida segura incluida.
+description: "Handstand paso a paso: preparación de muñecas, rana, flexiones pike, equilibrio contra la pared y libre, con la salida segura incluida."
 summary: De la rana al handstand libre, con la salida segura que necesitas conocer.
 keyword: progresión handstand para principiantes
 tags: [handstand, equilibrio, sin material]
