@@ -16,6 +16,8 @@ Un buen **calentamiento de calistenia** prepara las articulaciones que la sesió
 
 Aquí tienes una rutina completa, adaptable según tu sesión sea de empuje, de tirón o de equilibrio.
 
+![Ilustración del movimiento Preparación de muñecas — calentamiento de calistenia](/assets/media/wrist-prep-peak.webp)
+
 ## Por qué calentar primero muñecas y hombros
 
 En calistenia, el peso corporal pasa por articulaciones rara vez preparadas por la vida diaria. Las muñecas soportan el apoyo de las flexiones y del handstand; los hombros trabajan en recorridos amplios, tanto colgado como empujando. Un calentamiento progresivo aumenta la temperatura local, lubrica las articulaciones y despierta la coordinación antes de los esfuerzos máximos.
@@ -57,6 +59,9 @@ La preparación de muñecas está detallada aquí: [preparación de muñecas](/e
 | Ejercicios (planche, front lever) | Calentamiento completo + versiones fáciles del ejercicio | Repetir el gesto antes de la intensidad |
 
 Para el handstand en particular, el calentamiento de muñecas no es opcional: la [guía del handstand](/es/guias/progresion-handstand/) empieza por esta preparación. La misma lógica vale para la [planche](/es/guias/progresion-planche/) y el [front lever](/es/guias/progresion-front-lever/), donde los hombros soportan palancas importantes.
+
+
+![Ilustración del movimiento Flexión escapular — calentamiento de calistenia](/assets/media/scap-pushup-peak.webp)
 
 ## El orden que funciona
 
