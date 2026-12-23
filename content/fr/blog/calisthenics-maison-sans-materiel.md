@@ -16,6 +16,8 @@ Pas de salle, pas de barre, pas de problème : la calisthenics se pratique très
 
 Voici 12 exercices au poids du corps, classés par zone, puis un circuit de 20 minutes pour les combiner. Tous sont dans la bibliothèque de KALIST, avec leur animation et leurs repères techniques.
 
+![Illustration du mouvement Pompe classique — calisthenics maison sans matériel](/assets/media/pushup-peak.webp)
+
 ## Haut du corps : la poussée
 
 ::: moves knee-pushup, pushup, pike-pushup
@@ -49,6 +51,9 @@ Voici 12 exercices au poids du corps, classés par zone, puis un circuit de 20 m
 10. **Gainage latéral** : hanches hautes, corps aligné.
 11. **Hollow body** : la position de base de toutes les figures, bas du dos plaqué au sol.
 12. **Dead bug** : bras et jambe opposés qui s’étendent lentement, bas du dos au sol.
+
+
+![Illustration du mouvement Squat au poids du corps — calisthenics maison sans matériel](/assets/media/squat-peak.webp)
 
 ## Le circuit de 20 minutes
 
