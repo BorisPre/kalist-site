@@ -16,6 +16,8 @@ La **calisthenics pour les femmes** débutantes ne demande ni salle ni matériel
 
 Ce guide vous donne un programme débutant simple, les repères pour votre première traction et vos premières pompes propres, et la façon de progresser semaine après semaine. Il prolonge le [programme calisthenics débutant](/blog/programme-calisthenics-debutant/), qui reste la page de référence pour structurer vos séances.
 
+![Illustration du mouvement Pompe inclinée — calisthenics pour les femmes](/assets/media/incline-pushup-peak.webp)
+
 ## Par où commencer en calisthenics quand on débute
 
 Commencez par tester quatre mouvements de base, sans chercher la performance :
@@ -53,6 +55,9 @@ La première traction est souvent l'objectif qui motive, et aussi celui qui dema
 4. **Tractions assistées** : élastique ou pied sur un support, en réduisant l'aide progressivement.
 
 Une barre de traction de porte rend cette progression beaucoup plus simple à la maison : notre guide [barre de traction de porte : bien la choisir et l'installer](/blog/barre-traction-porte-choisir-installer/) vous aide à éviter les erreurs d'achat et de pose.
+
+
+![Illustration du mouvement Tirage australien — calisthenics pour les femmes](/assets/media/australian-row-peak.webp)
 
 ## Pompes, squats et gainage : les repères techniques
 
