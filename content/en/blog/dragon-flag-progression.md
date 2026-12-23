@@ -16,6 +16,8 @@ The **dragon flag progression** teaches you to hold your body straight and incli
 
 If you can already hold a clean [hollow body](/en/blog/hollow-body-hold-progressions/) and do a few controlled leg raises, you have the prerequisites to start. Here are the steps, in order, and the mistakes that make the lower back arch.
 
+![Dragon flag movement illustration — dragon flag progression](/assets/media/dragon-flag-peak.webp)
+
 ## Dragon flag: technique of the position
 
 Lying on a bench or on the floor, grip a stable support behind your head — the edge of the bench, a low bar or a heavy piece of furniture that will not move. The principle:
@@ -52,6 +54,9 @@ Progress when the current version is clean two sessions in a row. A descent that
 - **Seated compression**: legs straight on the floor, lift your heels without rounding your back.
 
 These preparations also serve the other lever skills: the [back lever](/en/blog/back-lever-progression/) and the [front lever progression guide](/en/guides/front-lever-progression/) rest on the same trunk lock, in different orientations.
+
+
+![Dragon flag negative movement illustration — dragon flag progression](/assets/media/dragon-negative-peak.webp)
 
 ## How to fit it into your sessions
 
