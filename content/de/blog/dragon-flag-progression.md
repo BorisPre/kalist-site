@@ -6,7 +6,7 @@ keyword: dragon flag lernen
 tags: [dragon flag, rumpf, bauchmuskeln, progression]
 image: dragon-flag
 cover: blog/dragon-flag-progression.webp
-cover_alt: "Mann im Stütz auf parallelen Stangen, Beine gestreckt vor ihm angehoben, in einem Park"
+cover_alt: "Mann im Stütz auf parallelen Stangen, Beine gestreckt vor ihm angehoben, in einem Park — dragon flag lernen"
 cover_credit: "Foto: Pexels"
 ref: post-dragon-flag
 date: 2026-12-16
