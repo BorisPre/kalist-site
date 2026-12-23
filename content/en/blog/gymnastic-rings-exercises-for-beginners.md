@@ -16,6 +16,8 @@ date: 2026-12-16
 
 This guide covers set-up, height adjustment and ten progressive exercises to start with. They extend the [first pull-up guide](/en/guides/first-pull-up/), the parent page of pulling work, and eventually prepare the [muscle-up progression guide](/en/guides/muscle-up-progression/).
 
+![Ring support hold movement illustration — gymnastic rings exercises for beginners](/assets/media/ring-support-peak.webp)
+
 ## Setting up rings safely
 
 - **Support**: a fixed or verified doorway pull-up bar, a park frame, a suitable beam. The support must bear your weight in movement, not just in a static hang. Our [doorway pull-up bar guide](/en/blog/how-to-choose-a-doorway-pull-up-bar/) helps you check the fixing.
@@ -52,6 +54,9 @@ The [ring row](/en/exercises/#ring-row) is the ideal entry point: body incline s
 On rings, the first skill is stability. Keep the rings close to your body, turn your palms slightly forward in support, and squeeze your glutes and abs as in a [hollow body](/en/blog/hollow-body-hold-progressions/). If the rings shake to the point of losing the position, the exercise is too hard: raise your body, put your feet down, or reduce the range.
 
 Ring dips are markedly more demanding than parallel bar dips: first validate the [dips form guide for beginners](/en/blog/dips-form-guide-for-beginners/) on a stable support before moving to rings.
+
+
+![Ring dip movement illustration — gymnastic rings exercises for beginners](/assets/media/ring-dip-peak.webp)
 
 ## Shoulder precautions
 
