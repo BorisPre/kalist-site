@@ -6,7 +6,7 @@ keyword: calisthenics aufwärmen
 tags: [aufwärmen, handgelenke, schultern, beweglichkeit]
 image: wrist-prep
 cover: blog/echauffement-calisthenics-poignets-epaules.webp
-cover_alt: "Handgelenke aufwärmen: verschränkte Hände in Richtung Kamera gestreckt"
+cover_alt: "Handgelenke aufwärmen: verschränkte Hände in Richtung Kamera gestreckt — calisthenics aufwärmen"
 cover_credit: "Foto: Pexels"
 ref: post-calisthenics-warmup
 date: 2026-12-13
