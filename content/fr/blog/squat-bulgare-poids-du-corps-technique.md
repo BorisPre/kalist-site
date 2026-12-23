@@ -14,6 +14,8 @@ date: 2026-12-21
 
 Le **squat bulgare** est l'exercice de jambes unilatéral le plus rentable au poids du corps : un pied au sol, l'autre posé derrière sur un support, et chaque jambe travaille presque seule. Il corrige les déséquilibres entre côté droit et côté gauche, charge fort sans aucun matériel, et prépare directement le pistol squat. À condition de régler trois choses : la distance, la hauteur du support et la stabilité du pied avant.
 
+![Illustration du mouvement Squat bulgare — squat bulgare poids du corps](/assets/media/bulgarian-split-peak.webp)
+
 ## Le placement, pas à pas
 
 1. **Le support** : un banc, une marche ou un muret à hauteur de genou environ (40 à 50 cm). Plus le support est haut, plus l'exercice devient exigeant en mobilité — commencez bas.
@@ -33,6 +35,9 @@ Deux réglages déplacent le travail :
 - **Pas court, buste droit** : le genou avance davantage, les quadriceps dominent.
 
 Les deux versions sont correctes. Choisissez selon ce que vous voulez travailler, et gardez le même réglage pendant tout un cycle pour mesurer vos progrès, comme dans le [programme calisthenics débutant](/blog/programme-calisthenics-debutant/).
+
+
+![Illustration du mouvement Squat en fente — squat bulgare poids du corps](/assets/media/split-squat-peak.webp)
 
 ## Les erreurs qui gâchent l'exercice
 
