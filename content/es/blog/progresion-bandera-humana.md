@@ -16,6 +16,8 @@ La **progresión de la bandera humana** —*human flag*— enseña a mantener el
 
 Si aguantas un apoyo sólido, algunos fondos y una plancha lateral limpia, puedes empezar por las sujeciones de apoyo. Aquí están la técnica, el orden de las progresiones y las precauciones que respetar.
 
+![Ilustración del movimiento Bandera humana — progresión bandera humana](/assets/media/human-flag-peak.webp)
+
 ## Bandera humana: la técnica de la posición
 
 En una barra vertical o un poste estable, coloca las manos separadas: la mano de abajo con un agarre que empuja y la mano de arriba con un agarre que tira. El principio:
@@ -58,6 +60,9 @@ Para si aparece un dolor agudo en el hombro, el codo o la muñeca. Las sujecione
 :::
 
 Para situar este trabajo dentro de una práctica regular, [las recomendaciones de actividad física de la OMS](https://www.who.int/news-room/fact-sheets/detail/physical-activity) y el [Ministerio francés de Deportes](https://www.sports.gouv.fr/) dan referencias generales, y la [Federación Francesa de Gimnasia](https://www.ffgym.fr/) presenta los clubes donde practicar las disciplinas gimnásticas con supervisión.
+
+
+![Ilustración del movimiento Bandera humana en tuck — progresión bandera humana](/assets/media/flag-tuck-peak.webp)
 
 ## Cómo integrarlo en tus sesiones
 
