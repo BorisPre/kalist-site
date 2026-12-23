@@ -14,6 +14,8 @@ date: 2026-12-21
 
 « Dans combien de temps vais-je voir quelque chose ? » C'est la première question de presque tous les débutants en calisthenics, et la réponse honnête tient en deux parties : les premiers résultats de force arrivent vite, souvent en quelques semaines ; les changements visibles prennent plus longtemps et dépendent surtout de votre régularité. Aucun programme sérieux ne peut vous promettre une date, mais on peut décrire ce qui se passe, phase par phase, quand l'entraînement est suivi.
 
+![Illustration du mouvement Pompe classique — combien de temps résultats calisthenics](/assets/media/pushup-peak.webp)
+
 ## Ce qui change dans les 4 premières semaines
 
 Le premier mois, le progrès est surtout nerveux : votre corps apprend les mouvements. Une pompe qui tremblait devient stable, la première [traction](/exercices/#pullup) débloque parfois d'un coup, vous tenez la [planche](/exercices/#plank) deux fois plus longtemps. Ce n'est pas encore du muscle nouveau, c'est de la coordination — et c'est un vrai résultat, celui qui rend la suite possible.
@@ -36,6 +38,9 @@ Après deux à trois mois réguliers, l'entourage commence souvent à remarquer 
 
 ::: moves pushup, pullup, squat, plank
 :::
+
+
+![Illustration du mouvement Traction pronation — combien de temps résultats calisthenics](/assets/media/pullup-peak.webp)
 
 ## Les 4 signes qui montrent que vous progressez
 
