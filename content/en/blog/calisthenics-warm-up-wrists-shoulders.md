@@ -16,6 +16,8 @@ A good **calisthenics warm-up** prepares the joints your session is about to loa
 
 Here is a complete routine, adaptable depending on whether your session is about pushing, pulling or balance.
 
+![Wrist preparation movement illustration — calisthenics warm-up for wrists and shoulders](/assets/media/wrist-prep-peak.webp)
+
 ## Why warm up wrists and shoulders first
 
 In calisthenics, your bodyweight passes through joints that everyday life rarely prepares. The wrists bear the load of push-ups and handstands; the shoulders work through wide ranges, hanging as well as pressing. A progressive warm-up raises local temperature, lubricates the joints and wakes up coordination before maximal efforts.
@@ -57,6 +59,9 @@ Wrist preparation is detailed here: [wrist prep](/en/exercises/#wrist-prep). Wor
 | Skills (planche, front lever) | Full warm-up + easy versions of the skill | Rehearse the move before intensity |
 
 For the handstand in particular, the wrist warm-up is not optional: the [handstand progression guide](/en/guides/handstand-progression/) starts with this preparation. The same logic applies to the [planche](/en/guides/planche-progression/) and the [front lever](/en/guides/front-lever-progression/), where the shoulders absorb large levers.
+
+
+![Scapular push-up movement illustration — calisthenics warm-up for wrists and shoulders](/assets/media/scap-pushup-peak.webp)
 
 ## The order that works
 
