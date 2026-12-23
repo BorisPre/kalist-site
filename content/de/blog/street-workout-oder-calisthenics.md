@@ -6,7 +6,7 @@ keyword: street workout oder calisthenics
 tags: [street workout, calisthenics, definition, anfänger]
 image: muscle-up
 cover: blog/street-workout-ou-calisthenics.webp
-cover_alt: "Sportler hält eine Human Flag an einer Street-Workout-Anlage"
+cover_alt: "Sportler hält eine Human Flag an einer Street-Workout-Anlage — street workout oder calisthenics"
 cover_credit: "Photo: Pexels"
 ref: post-street-workout
 date: 2026-11-20
