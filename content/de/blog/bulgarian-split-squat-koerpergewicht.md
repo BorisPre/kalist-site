@@ -6,7 +6,7 @@ keyword: bulgarian split squat koerpergewicht
 tags: [beine, kniebeuge, technik, einbeinig]
 image: bulgarian-split
 cover: blog/squat-bulgare-poids-du-corps-technique.webp
-cover_alt: "Bulgarische Kniebeuge mit Körpergewicht, hinterer Fuß auf einer Bank erhöht"
+cover_alt: "Bulgarische Kniebeuge mit Körpergewicht, hinterer Fuß auf einer Bank erhöht — bulgarian split squat koerpergewicht"
 cover_credit: "Foto: Pexels"
 ref: post-bulgarian-split-squat
 date: 2026-12-21
