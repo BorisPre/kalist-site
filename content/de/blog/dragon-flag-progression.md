@@ -16,6 +16,8 @@ Die **Dragon-Flag-Progression** lehrt dich, den Körper gestreckt und geneigt zu
 
 Wenn du schon einen sauberen [Hollow Body](/de/blog/hollow-body-hold-uebung/) und einige kontrollierte Beinheben schaffst, hast du die Voraussetzungen für den Start. Hier sind die Stufen, in Reihenfolge, und die Fehler, die den unteren Rücken ins Hohlkreuz bringen.
 
+![Illustration der Übung Dragon Flag — dragon flag lernen](/assets/media/dragon-flag-peak.webp)
+
 ## Dragon Flag: die Technik der Position
 
 Auf einer Bank oder am Boden liegend greifst du eine stabile Stütze hinter deinem Kopf – die Bankkante, eine niedrige Stange oder ein schweres Möbel, das sich nicht bewegt. Das Prinzip:
@@ -52,6 +54,9 @@ Steigere dich, wenn die aktuelle Variante zwei Einheiten hintereinander sauber i
 - **Kompression im Sitzen**: Beine gestreckt am Boden, hebe die Fersen, ohne den Rücken zu runden.
 
 Diese Vorbereitungen dienen auch den anderen Hebel-Fähigkeiten: Der [Back Lever](/de/blog/back-lever-progression/) und die [Front-Lever-Anleitung](/de/anleitungen/front-lever-progression/) beruhen auf derselben Rumpfverriegelung, in anderen Ausrichtungen.
+
+
+![Illustration der Übung Negativer Dragon Flag — dragon flag lernen](/assets/media/dragon-negative-peak.webp)
 
 ## So baust du sie in dein Training ein
 
