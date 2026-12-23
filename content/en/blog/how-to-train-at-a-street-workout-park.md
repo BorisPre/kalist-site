@@ -14,6 +14,8 @@ date: 2026-12-21
 
 A **street workout park** gives you, free and outdoors, almost everything bodyweight training needs: pull-up bars at several heights, parallel bars, benches, sometimes rings or wall bars. The catch is knowing how to read the equipment and organise your session instead of chaining random exercises. Here is a simple method, from your first visit to advanced progressions.
 
+![Pull-up movement illustration — how to train at a street workout park](/assets/media/pullup-peak.webp)
+
 ## Reading the park: what each piece of equipment is for
 
 - **High bar**: pull-ups, hangs, leg raises. The centrepiece of pulling work.
@@ -36,6 +38,9 @@ A balanced park session always follows the same logic: warm-up, pull, push, legs
 
 ::: moves pullup, dip, australian-row, squat
 :::
+
+
+![Parallel bar dip movement illustration — how to train at a street workout park](/assets/media/dip-peak.webp)
 
 ## Progressing at the park, week after week
 
