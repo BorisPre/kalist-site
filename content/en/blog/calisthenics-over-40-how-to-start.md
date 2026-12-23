@@ -6,7 +6,7 @@ keyword: calisthenics over 40
 tags: [beginner, over 40, health, progression]
 image: australian-row
 cover: blog/calisthenics-apres-40-ans.webp
-cover_alt: "Grey-bearded man doing a pull-up on a street workout park bar"
+cover_alt: "Grey-bearded man doing a pull-up on a street workout park bar — calisthenics over 40"
 cover_credit: "Photo: Pexels"
 ref: post-calisthenics-over-40
 date: 2026-12-13
