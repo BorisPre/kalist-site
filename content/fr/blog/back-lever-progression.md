@@ -16,6 +16,8 @@ La **back lever progression** apprend à tenir le corps horizontal, face vers le
 
 Si vous tenez une suspension propre et quelques tractions strictes, vous pouvez commencer par les étapes groupées. Voici la technique, l'ordre des progressions et les signaux qui doivent vous faire ralentir.
 
+![Illustration du mouvement Back lever — back lever progression](/assets/media/back-lever-peak.webp)
+
 ## Back lever : la technique de la position
 
 Suspendu à la barre, prise en pronation ou en supination selon votre confort d'épaule, le principe est le suivant :
@@ -58,6 +60,9 @@ Arrêtez en cas de douleur vive à l'épaule ou au coude. Une tension musculaire
 :::
 
 Pour situer ce travail dans une pratique globale, [les recommandations d'activité physique de l'OMS](https://www.who.int/news-room/fact-sheets/detail/physical-activity) rappellent l'intérêt du renforcement musculaire régulier, et la [Fédération française de gymnastique](https://www.ffgym.fr/) présente les disciplines et les clubs où pratiquer encadré. La [Haute Autorité de santé](https://www.has-sante.fr/jcms/c_2872647/fr/promotion-de-l-activite-physique-et-sportive) donne aussi des repères pour reprendre ou intensifier une activité en sécurité.
+
+
+![Illustration du mouvement Back lever groupé — back lever progression](/assets/media/tuck-back-peak.webp)
 
 ## Comment l'intégrer à vos séances
 
