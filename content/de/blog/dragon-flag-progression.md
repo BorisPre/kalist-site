@@ -1,7 +1,7 @@
 ---
 title: "Dragon Flag lernen: Progression Schritt für Schritt"
-seo_title: "Dragon Flag lernen: Progression"
-description: "Dragon Flag lernen: Technik, Tuck- und negative Progressionen, häufige Fehler und Rumpf-Voraussetzungen für die Fähigkeit."
+seo_title: "Dragon Flag lernen: vom Tuck zur vollen Figur"
+description: "Dragon Flag lernen: Technik, Tuck- und Negativ-Progressionen, Rumpf-Voraussetzungen und häufige Fehler, um die Übung sicher zu lernen."
 keyword: dragon flag lernen
 tags: [dragon flag, rumpf, bauchmuskeln, progression]
 image: dragon-flag

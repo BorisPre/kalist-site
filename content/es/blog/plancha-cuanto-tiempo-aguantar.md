@@ -14,7 +14,8 @@ date: 2026-12-21
 
 **¿Cuánto tiempo hay que aguantar la plancha?** Menos del que crees —pero mejor—. Una plancha útil se mide por la calidad de la alineación, no por el cronómetro: en cuanto la cadera se hunde o la zona lumbar se arquea, la serie ha terminado, aunque vayas por los veinte segundos. Aquí tienes las referencias realistas por nivel, la técnica que hace rentable cada segundo y cómo progresar más allá del minuto sin convertir el ejercicio en un test de aburrimiento.
 
-![Ilustración del movimiento Plancha sobre antebrazos — plancha cuánto tiempo aguantar](/assets/media/plank-peak.webp)
+![Mujer en plancha sobre los antebrazos al aire libre — plancha cuánto tiempo aguantar](/assets/img/blog/body-plank-hold.webp)
+*Foto : Tyler  Read, CC BY 2.0 (Wikimedia Commons)*
 
 ## Referencias por nivel
 

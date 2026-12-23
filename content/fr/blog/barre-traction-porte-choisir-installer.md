@@ -16,7 +16,8 @@ Une **barre de traction de porte** bien choisie transforme un encadrement de por
 
 Ce guide compare les types de barres, les critères qui comptent vraiment, et les vérifications de sécurité avant votre première suspension. C'est le matériel de référence pour suivre le [guide première traction](/guides/premiere-traction/) à la maison.
 
-![Illustration du mouvement Traction pronation — barre de traction de porte](/assets/media/pullup-peak.webp)
+![Anneaux suspendus à une barre de traction de porte dans un salon — barre de traction de porte](/assets/img/blog/body-barre-traction-porte.webp)
+*Photo : Buidhe</a, CC BY-SA 4.0 (Wikimedia Commons)*
 
 ## Les trois types de barres de traction de porte
 

@@ -16,7 +16,8 @@ Want to start calisthenics but not sure where to begin? This **beginner calisthe
 
 It follows the same principles as the beginner programs in KALIST: few exercises, clean technique, and a target that only goes up when you’re ready.
 
-![Australian row movement illustration — beginner calisthenics program](/assets/media/australian-row-peak.webp)
+![A man and a woman doing push-ups in a park, beginner program — beginner calisthenics program](/assets/img/blog/body-beginner-program.webp)
+*Photo: Pexels*
 
 ## How the program works
 

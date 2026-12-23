@@ -16,7 +16,8 @@ date: 2026-12-13
 
 Technik, Varianten und Fehler: Hier ist die komplette Anleitung, um dich zu steigern, ohne dir wehzutun.
 
-![Illustration der Übung Dips am Parallelbarren — dips ausführung](/assets/media/dip-peak.webp)
+![Mann bei Dips am Barren in einem Park — dips ausführung](/assets/img/blog/body-dips-guide.webp)
+*Foto : Pexels*
 
 ## Die Technik der Dips am Barren
 

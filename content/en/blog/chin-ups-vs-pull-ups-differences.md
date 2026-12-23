@@ -14,7 +14,8 @@ date: 2026-12-21
 
 **Chin-up or pull-up**: at the bar, turning your hands around changes far more than comfort. With an overhand grip (palms facing away), the pull-up loads the back more and demands more shoulder mobility. With an underhand grip (palms facing you), the chin-up recruits the biceps more and often feels easier at first. Here is what really changes, and how to choose for your level.
 
-![Pull-up movement illustration — chin-ups vs pull-ups](/assets/media/pullup-peak.webp)
+![Woman doing a chin-up with an underhand grip on an outdoor bar — chin-ups vs pull-ups](/assets/img/blog/body-chinup-vs-pullup.webp)
+*Photo: <a rel="nofollow" class="external free" href="https://www.flickr.com/photos/theo, CC BY 2.0 (Wikimedia Commons)*
 
 ## The two grips, plainly
 

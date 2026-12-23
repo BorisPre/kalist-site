@@ -16,7 +16,8 @@ date: 2026-12-16
 
 This guide gives you a simple beginner program, benchmarks for your first pull-up and your first clean push-ups, and how to progress week after week. It extends the [beginner calisthenics program](/en/blog/beginner-calisthenics-program/), which remains the reference page for structuring your sessions.
 
-![Incline push-up movement illustration — calisthenics for women beginners](/assets/media/incline-pushup-peak.webp)
+![Woman doing a pull-up on a bar in a gym — calisthenics for women beginners](/assets/img/blog/body-calisthenics-femmes.webp)
+*Photo: Pexels*
 
 ## Where to start in calisthenics as a beginner
 

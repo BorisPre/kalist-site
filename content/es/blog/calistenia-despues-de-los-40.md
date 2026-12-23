@@ -16,7 +16,8 @@ Empezar con la **calistenia después de los 40** es totalmente realista, siempre
 
 Aquí tienes por dónde empezar en concreto, semana tras semana, sin saltarte las etapas que protegen tus articulaciones.
 
-![Ilustración del movimiento Remo australiano — calistenia después de los 40](/assets/media/australian-row-peak.webp)
+![Hombre de más de 60 años entrenando al aire libre — calistenia después de los 40](/assets/img/blog/body-calisthenics-over-40.webp)
+*Foto : Pexels*
 
 ## Calistenia después de los 40: qué cambia y qué no
 

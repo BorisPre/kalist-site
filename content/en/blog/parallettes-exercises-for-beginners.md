@@ -16,7 +16,8 @@ date: 2026-12-16
 
 This guide explains what parallettes are for, how to choose their height, and the first exercises to practise on them. They are the reference equipment of the [L-sit progression guide](/en/guides/l-sit-progression/), the parent page of this progression.
 
-![L-sit movement illustration — parallettes exercises for beginners](/assets/media/lsit-peak.webp)
+![Athlete holding an L-sit on parallettes at a competition — parallettes exercises for beginners](/assets/img/blog/body-parallettes.webp)
+*Photo: Anthony Topper, CC BY 2.0 (Wikimedia Commons)*
 
 ## Why use parallettes
 

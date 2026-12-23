@@ -16,7 +16,8 @@ date: 2026-11-22
 
 Sigue los mismos principios que los programas para principiantes de KALIST: pocos ejercicios, técnica limpia y un objetivo que solo sube cuando estás listo.
 
-![Ilustración del movimiento Remo australiano — programa de calistenia para principiantes](/assets/media/australian-row-peak.webp)
+![Un hombre y una mujer haciendo flexiones en un parque, programa para principiantes — programa de calistenia para principiantes](/assets/img/blog/body-beginner-program.webp)
+*Foto : Pexels*
 
 ## Cómo funciona el programa
 

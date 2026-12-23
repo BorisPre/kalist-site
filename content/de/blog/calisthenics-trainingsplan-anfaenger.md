@@ -16,7 +16,8 @@ Du möchtest mit Calisthenics anfangen, weißt aber nicht, wo du beginnen sollst
 
 Er folgt denselben Prinzipien wie die Anfänger-Programme in KALIST: wenige Übungen, saubere Technik und ein Ziel, das nur steigt, wenn du bereit bist.
 
-![Illustration der Übung Australisches Rudern — calisthenics trainingsplan anfänger](/assets/media/australian-row-peak.webp)
+![Ein Mann und eine Frau machen Liegestütze im Park, Anfängerprogramm — calisthenics trainingsplan anfänger](/assets/img/blog/body-beginner-program.webp)
+*Foto : Pexels*
 
 ## So funktioniert der Plan
 

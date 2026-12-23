@@ -16,7 +16,8 @@ date: 2026-12-16
 
 Diese Anleitung gibt dir einen einfachen Trainingsplan für Anfängerinnen, Anhaltspunkte für deinen ersten Klimmzug und deine ersten sauberen Liegestütze und zeigt dir, wie du dich Woche für Woche steigerst. Sie ergänzt den [Calisthenics Trainingsplan für Anfänger](/de/blog/calisthenics-trainingsplan-anfaenger/), der die Referenz bleibt, um deine Einheiten zu strukturieren.
 
-![Illustration der Übung Erhöhter Liegestütz — calisthenics für frauen](/assets/media/incline-pushup-peak.webp)
+![Frau bei einem Klimmzug in einem Fitnessstudio — calisthenics für frauen](/assets/img/blog/body-calisthenics-femmes.webp)
+*Foto : Pexels*
 
 ## Wo du als Anfängerin im Calisthenics beginnst
 

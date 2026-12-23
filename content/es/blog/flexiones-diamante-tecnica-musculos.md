@@ -16,7 +16,8 @@ Las **flexiones diamante** juntan las manos bajo el pecho, con los pulgares y lo
 
 Aquí tienes la técnica completa, los músculos realmente implicados y las variantes para adaptar el ejercicio a tu nivel actual.
 
-![Ilustración del movimiento Flexión diamante — flexiones diamante](/assets/media/diamond-pushup-peak.webp)
+![Hombre haciendo una flexión con agarre cerrado en una esterilla, cerca de la flexión diamante — flexiones diamante](/assets/img/blog/body-diamond-pushups.webp)
+*Foto : Pexels*
 
 ## Flexiones diamante: la técnica paso a paso
 

@@ -14,7 +14,8 @@ date: 2026-12-21
 
 **Calistenia o musculación**: ambas fortalecen los mismos músculos, con herramientas opuestas. La musculación añade carga externa, ajustable kilo a kilo; la calistenia juega con las palancas de tu propio cuerpo. La elección correcta no es, por tanto, una cuestión de superioridad, sino de encaje: con tu presupuesto, con tu tiempo y, sobre todo, con lo que seguirás teniendo ganas de hacer dentro de seis meses.
 
-![Ilustración del movimiento Dominada — calistenia o musculación](/assets/media/pullup-peak.webp)
+![Mano sujetando una mancuerna en un gimnasio — calistenia o musculación](/assets/img/blog/body-calisthenics-vs-weights.webp)
+*Foto : Nenad Stojkovic, CC BY 2.0 (Wikimedia Commons)*
 
 ## Lo que ambas prácticas comparten
 

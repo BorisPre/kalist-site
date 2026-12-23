@@ -16,7 +16,8 @@ Starting **calisthenics over 40** is entirely realistic, provided you adjust the
 
 Here is where to start in concrete terms, week after week, without skipping the steps that protect your joints.
 
-![Australian row movement illustration — calisthenics over 40](/assets/media/australian-row-peak.webp)
+![Man over 60 training outdoors — calisthenics over 40](/assets/img/blog/body-calisthenics-over-40.webp)
+*Photo: Pexels*
 
 ## Calisthenics over 40: what changes, what does not
 

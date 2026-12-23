@@ -16,7 +16,8 @@ Vous voulez vous lancer en calisthenics mais vous ne savez pas par où commencer
 
 Il reprend les principes des programmes débutants de KALIST : peu d’exercices, une technique propre, et une cible qui augmente seulement quand vous êtes prêt.
 
-![Illustration du mouvement Tirage australien — programme calisthenics débutant](/assets/media/australian-row-peak.webp)
+![Un homme et une femme font des pompes dans un parc, programme débutant — programme calisthenics débutant](/assets/img/blog/body-beginner-program.webp)
+*Photo : Pexels*
 
 ## Les principes du programme
 

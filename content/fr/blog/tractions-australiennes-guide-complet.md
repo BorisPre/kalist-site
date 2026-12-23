@@ -1,7 +1,7 @@
 ---
 title: Tractions australiennes : le guide complet
-seo_title: Tractions australiennes : guide complet
-description: Tractions australiennes : technique, hauteur de barre, muscles travaillés et progressions pour construire votre tirage avant la première traction.
+seo_title: "Tractions australiennes : vers votre 1re traction"
+description: "Tractions australiennes : technique pas à pas, bonne hauteur de barre et progressions pour construire le dos et les biceps avant votre première traction."
 keyword: tractions australiennes
 tags: [tirage, dos, débutant, barre basse]
 image: australian-row
@@ -16,7 +16,8 @@ Les **tractions australiennes**, aussi appelées tirage australien ou *inverted 
 
 Ce guide couvre le matériel, la technique, les progressions et la place de l'exercice dans votre semaine.
 
-![Illustration du mouvement Tirage australien — tractions australiennes](/assets/media/australian-row-peak.webp)
+![Tirage en suspension (TRX), variante des tractions australiennes, en extérieur — tractions australiennes](/assets/img/blog/body-australian-pullups.webp)
+*Photo : PTPioneer, CC BY 2.0 (Wikimedia Commons)*
 
 ## Le matériel pour les tractions australiennes
 

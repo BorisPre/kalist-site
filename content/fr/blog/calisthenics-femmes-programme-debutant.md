@@ -16,7 +16,8 @@ La **calisthenics pour les femmes** débutantes ne demande ni salle ni matériel
 
 Ce guide vous donne un programme débutant simple, les repères pour votre première traction et vos premières pompes propres, et la façon de progresser semaine après semaine. Il prolonge le [programme calisthenics débutant](/blog/programme-calisthenics-debutant/), qui reste la page de référence pour structurer vos séances.
 
-![Illustration du mouvement Pompe inclinée — calisthenics pour les femmes](/assets/media/incline-pushup-peak.webp)
+![Femme en traction à la barre dans une salle de sport — calisthenics pour les femmes](/assets/img/blog/body-calisthenics-femmes.webp)
+*Photo : Pexels*
 
 ## Par où commencer en calisthenics quand on débute
 

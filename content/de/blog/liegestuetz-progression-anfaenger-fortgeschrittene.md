@@ -16,7 +16,8 @@ date: 2026-12-21
 
 Hier sind die zehn Varianten, die fast den ganzen Weg abdecken, von der Wand bis zum Pseudo-Planche-Liegestütz, mit Zielstufe, Unterschied und dem Kriterium für die nächste Stufe.
 
-![Illustration der Übung Liegestütz — liegestütze progression](/assets/media/pushup-peak.webp)
+![Mann in der unteren Position eines Liegestützes in einem Park — liegestütze progression](/assets/img/blog/body-pushup-progression.webp)
+*Foto : Pexels*
 
 ## Die Technik, die alle Varianten teilen
 

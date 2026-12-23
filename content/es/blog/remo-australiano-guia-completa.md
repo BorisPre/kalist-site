@@ -1,7 +1,7 @@
 ---
 title: "Remo australiano: la guía completa"
-seo_title: "Remo australiano: guía completa"
-description: "Remo australiano: técnica, altura de la barra, músculos que trabajan y progresiones para construir tu tirón antes de la primera dominada."
+seo_title: "Remo australiano: camino a tu primera dominada"
+description: "Remo australiano: técnica paso a paso, altura de la barra, músculos que trabajan y progresiones para ganar fuerza antes de tu primera dominada."
 keyword: remo australiano
 tags: [tirón, espalda, principiantes, barra baja]
 image: australian-row
@@ -16,7 +16,8 @@ El **remo australiano**, también llamado dominada australiana o *inverted row*,
 
 Esta guía cubre el material, la técnica, las progresiones y el lugar del ejercicio en tu semana.
 
-![Ilustración del movimiento Remo australiano — remo australiano](/assets/media/australian-row-peak.webp)
+![Remo en suspensión (TRX), variante del remo australiano, al aire libre — remo australiano](/assets/img/blog/body-australian-pullups.webp)
+*Foto : PTPioneer, CC BY 2.0 (Wikimedia Commons)*
 
 ## El material para el remo australiano
 

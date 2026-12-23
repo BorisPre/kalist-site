@@ -16,7 +16,8 @@ Los **fondos en paralelas** —también llamados *dips*— son uno de los grande
 
 Técnica, variantes y errores: aquí tienes la guía completa para progresar sin hacerte daño.
 
-![Ilustración del movimiento Fondos en barras paralelas — fondos en paralelas](/assets/media/dip-peak.webp)
+![Hombre haciendo fondos en barras paralelas en un parque — fondos en paralelas](/assets/img/blog/body-dips-guide.webp)
+*Foto : Pexels*
 
 ## La técnica de los fondos en barras paralelas
 

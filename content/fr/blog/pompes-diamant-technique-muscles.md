@@ -16,7 +16,8 @@ Les **pompes diamant** rapprochent les mains sous la poitrine, pouces et index f
 
 Voici la technique complète, les muscles réellement sollicités, et les variantes pour adapter l'exercice à votre niveau du moment.
 
-![Illustration du mouvement Pompe diamant — pompes diamant](/assets/media/diamond-pushup-peak.webp)
+![Homme en pompe prise serrée sur un tapis, proche des pompes diamant — pompes diamant](/assets/img/blog/body-diamond-pushups.webp)
+*Photo : Pexels*
 
 ## Pompes diamant : la technique pas à pas
 

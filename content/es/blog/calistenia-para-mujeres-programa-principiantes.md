@@ -16,7 +16,8 @@ La **calistenia para mujeres** principiantes no pide ni gimnasio ni material com
 
 Esta guía te da un programa inicial sencillo, las referencias para tu primera dominada y tus primeras flexiones limpias, y la forma de progresar semana tras semana. Prolonga el [programa de calistenia para principiantes](/es/blog/programa-calistenia-principiantes/), que sigue siendo la página de referencia para estructurar tus sesiones.
 
-![Ilustración del movimiento Flexión inclinada — calistenia para mujeres](/assets/media/incline-pushup-peak.webp)
+![Mujer haciendo una dominada en una sala de deporte — calistenia para mujeres](/assets/img/blog/body-calisthenics-femmes.webp)
+*Foto : Pexels*
 
 ## Por dónde empezar en calistenia cuando eres principiante
 

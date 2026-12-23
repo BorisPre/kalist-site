@@ -1,8 +1,8 @@
 ---
 title: Apprendre le muscle-up : prérequis et progression étape par étape
-seo_title: Muscle-up : progression et prérequis
+seo_title: "Muscle-up : les 6 étapes vers votre première rep"
 short: Muscle-up
-description: Apprendre le muscle-up à la barre : les prérequis en tractions et dips, la traction explosive, les dips à la barre droite et la transition, en 6 étapes.
+description: "Apprendre le muscle-up en 6 étapes : prérequis en tractions et dips, traction explosive, dips à la barre droite et technique de la transition."
 summary: Tractions, dips, traction explosive puis transition : six étapes vers le premier muscle-up.
 keyword: apprendre le muscle up
 tags: [muscle-up, barre, tirage, poussée]

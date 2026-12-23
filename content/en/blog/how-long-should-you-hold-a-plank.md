@@ -14,7 +14,8 @@ date: 2026-12-21
 
 **How long should you hold a plank?** Less long than you think — but better. A useful plank is measured by alignment quality, not by the clock: the moment your hips sag or your lower back arches, the set is over, even at twenty seconds. Here are realistic benchmarks by level, the form that makes every second count, and how to progress beyond one minute without turning the exercise into a boredom test.
 
-![Forearm plank movement illustration — how long should you hold a plank](/assets/media/plank-peak.webp)
+![Woman holding a forearm plank outdoors — how long should you hold a plank](/assets/img/blog/body-plank-hold.webp)
+*Photo: Tyler  Read, CC BY 2.0 (Wikimedia Commons)*
 
 ## Benchmarks by level
 

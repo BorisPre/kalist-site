@@ -14,7 +14,8 @@ date: 2026-12-21
 
 «¿En cuánto tiempo voy a ver algo?» Es la primera pregunta de casi todos los principiantes en calistenia, y la respuesta honesta tiene dos partes: los primeros resultados de fuerza llegan rápido, a menudo en pocas semanas; los cambios visibles tardan más y dependen sobre todo de tu constancia. Ningún programa serio puede prometerte una fecha, pero sí podemos describir qué ocurre, fase a fase, cuando el entrenamiento es regular.
 
-![Ilustración del movimiento Flexión de brazos — cuánto tiempo resultados calistenia](/assets/media/pushup-peak.webp)
+![Hombre colgado de una barra de dominadas en un parque al atardecer — cuánto tiempo resultados calistenia](/assets/img/blog/body-results-time.webp)
+*Foto : Pexels*
 
 ## Qué cambia en las primeras 4 semanas
 

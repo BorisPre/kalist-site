@@ -14,7 +14,8 @@ date: 2026-12-21
 
 The **Bulgarian split squat** is the most rewarding single-leg exercise in bodyweight training: one foot on the floor, the other resting behind you on a support, and each leg works almost alone. It fixes left-right imbalances, loads the legs hard with zero equipment, and leads straight toward the pistol squat. Provided you set three things right: distance, support height and front-foot stability.
 
-![Bulgarian split squat movement illustration — bodyweight Bulgarian split squat](/assets/media/bulgarian-split-peak.webp)
+![Lunge with light dumbbells, a Bulgarian split squat variation — bodyweight Bulgarian split squat](/assets/img/blog/body-bulgarian-split-squat.webp)
+*Photo: Pexels*
 
 ## Set-up, step by step
 

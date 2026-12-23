@@ -14,7 +14,8 @@ date: 2026-12-21
 
 A **street workout park** gives you, free and outdoors, almost everything bodyweight training needs: pull-up bars at several heights, parallel bars, benches, sometimes rings or wall bars. The catch is knowing how to read the equipment and organise your session instead of chaining random exercises. Here is a simple method, from your first visit to advanced progressions.
 
-![Pull-up movement illustration — how to train at a street workout park](/assets/media/pullup-peak.webp)
+![Street workout park with pull-up bars and parallel bars — how to train at a street workout park](/assets/img/blog/body-street-workout-park.webp)
+*Photo: <a href="//commons.wikimedia.org/wiki/User:Singlespeedfahrer" title="User:Single, CC0 (Wikimedia Commons)*
 
 ## Reading the park: what each piece of equipment is for
 

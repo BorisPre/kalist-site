@@ -14,7 +14,8 @@ date: 2026-12-21
 
 **Supination ou pronation** : à la barre, retourner les mains change bien plus que le confort. En pronation (paumes vers l'avant), la traction — le *pull-up* — charge davantage le dos et demande plus de mobilité d'épaule. En supination (paumes vers vous), le *chin-up* recrute davantage les biceps et paraît souvent plus facile au début. Voici ce qui change vraiment, et comment choisir selon votre niveau.
 
-![Illustration du mouvement Traction pronation — tractions supination pronation](/assets/media/pullup-peak.webp)
+![Femme en chin-up, prise supination, sur une barre extérieure — tractions supination pronation](/assets/img/blog/body-chinup-vs-pullup.webp)
+*Photo : <a rel="nofollow" class="external free" href="https://www.flickr.com/photos/theo, CC BY 2.0 (Wikimedia Commons)*
 
 ## Les deux prises, en clair
 

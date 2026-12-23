@@ -14,7 +14,8 @@ date: 2026-12-21
 
 **Calisthenics oder Krafttraining**: Beide stärken dieselben Muskeln, mit entgegengesetzten Werkzeugen. Krafttraining fügt externe Last hinzu, kilo­genau einstellbar; Calisthenics spielt mit den Hebeln des eigenen Körpers. Die richtige Wahl ist daher keine Frage der Überlegenheit, sondern der Passung: zu Ihrem Budget, zu Ihrer Zeit und vor allem zu dem, was Sie in sechs Monaten noch gern tun werden.
 
-![Illustration der Übung Klimmzug — calisthenics oder krafttraining](/assets/media/pullup-peak.webp)
+![Hand mit einer Kurzhantel im Fitnessstudio — calisthenics oder krafttraining](/assets/img/blog/body-calisthenics-vs-weights.webp)
+*Foto : Nenad Stojkovic, CC BY 2.0 (Wikimedia Commons)*
 
 ## Was beide Praktiken gemeinsam haben
 

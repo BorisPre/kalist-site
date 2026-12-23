@@ -1,7 +1,7 @@
 ---
 title: "Australian Rows: umgekehrtes Rudern, die komplette Anleitung"
-seo_title: "Australian Rows: komplette Anleitung"
-description: "Australian Rows: Technik, Stangenhöhe, trainierte Muskeln und Progressionen, um dein Ziehen vor dem ersten Klimmzug aufzubauen."
+seo_title: "Australian Rows: dein Weg zum ersten Klimmzug"
+description: "Australian Rows (umgekehrtes Rudern): Technik Schritt für Schritt, richtige Stangenhöhe, Muskeln und Progressionen vor deinem ersten Klimmzug."
 keyword: australian rows
 tags: [ziehen, rücken, anfänger, niedrige stange]
 image: australian-row
@@ -16,7 +16,8 @@ date: 2026-12-13
 
 Diese Anleitung behandelt Equipment, Technik, Progressionen und den Platz der Übung in deiner Woche.
 
-![Illustration der Übung Australisches Rudern — australian rows](/assets/media/australian-row-peak.webp)
+![Rudern am Schlingentrainer, eine Variante der Australian Rows, im Freien — australian rows](/assets/img/blog/body-australian-pullups.webp)
+*Foto : PTPioneer, CC BY 2.0 (Wikimedia Commons)*
 
 ## Das Equipment für Australian Rows
 

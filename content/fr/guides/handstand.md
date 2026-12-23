@@ -1,8 +1,8 @@
 ---
 title: Apprendre le handstand : la progression vers l’équilibre sur les mains
-seo_title: Apprendre le handstand : progression débutant
+seo_title: "Handstand : apprendre l'équilibre pas à pas"
 short: Handstand
-description: Apprendre le handstand pas à pas : poignets, frog stand, pompes pike, équilibre au mur dos puis face au mur, et équilibre libre. Sortie de sécurité incluse.
+description: "Apprendre le handstand pas à pas : préparation des poignets, frog stand, pompes pike, équilibre au mur puis libre, avec la sortie de sécurité."
 summary: Du frog stand à l’équilibre libre, avec la sortie de sécurité à connaître.
 keyword: apprendre le handstand
 tags: [handstand, équilibre, poirier, sans matériel]

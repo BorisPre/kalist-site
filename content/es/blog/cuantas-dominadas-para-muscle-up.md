@@ -1,7 +1,7 @@
 ---
 title: "¿Cuántas dominadas necesitas para hacer un muscle-up?"
-seo_title: "¿Cuántas dominadas para un muscle-up?"
-description: "¿Cuántas dominadas necesitas para un muscle-up? La referencia útil, los fondos que debes dominar y las pruebas para saber si estás listo."
+seo_title: "¿Cuántas dominadas para un muscle-up? 8 a 10"
+description: "¿Cuántas dominadas necesitas para un muscle-up? La referencia: 8 a 10 dominadas limpias, más los fondos y 3 pruebas para saber si estás listo."
 keyword: cuántas dominadas para hacer un muscle-up
 tags: [muscle-up, dominadas, barra, progresión]
 image: muscle-up
@@ -16,7 +16,8 @@ date: 2026-12-13
 
 Este artículo te ayuda a interpretar esa referencia, a probar tu nivel sin lanzarte a la barra y a saber qué trabajar si las dominadas ya están ahí pero el muscle-up sigue sin salir.
 
-![Ilustración del movimiento Muscle-up estricto — cuántas dominadas para hacer un muscle-up](/assets/media/muscle-up-peak.webp)
+![Atleta sobre la barra, posición final del muscle-up — cuántas dominadas para hacer un muscle-up](/assets/img/blog/body-pullups-for-muscle-up.webp)
+*Foto : Pexels*
 
 ## Cuántas dominadas para un muscle-up: la referencia
 

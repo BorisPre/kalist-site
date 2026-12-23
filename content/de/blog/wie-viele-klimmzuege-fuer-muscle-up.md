@@ -1,7 +1,7 @@
 ---
 title: "Wie viele Klimmzüge für einen Muscle-Up?"
-seo_title: "Wie viele Klimmzüge für Muscle-Up?"
-description: "Wie viele Klimmzüge für einen Muscle-Up? Der nützliche Anhaltspunkt, die Dips, die du beherrschen musst, und Tests für die Transition."
+seo_title: "Wie viele Klimmzüge für den Muscle-Up? 8 bis 10"
+description: "Wie viele Klimmzüge brauchst du für einen Muscle-Up? Richtwert: 8 bis 10 saubere Klimmzüge, plus Dips und 3 einfache Tests für die Transition."
 keyword: wie viele klimmzüge für muscle up
 tags: [muscle-up, klimmzüge, stange, progression]
 image: muscle-up
@@ -16,7 +16,8 @@ Du fragst dich, **wie viele Klimmzüge für einen Muscle-Up** du schaffen musst,
 
 Dieser Artikel hilft dir, diesen Anhaltspunkt zu deuten, dein Level zu testen, ohne dich an die Stange zu werfen, und zu wissen, woran du arbeiten solltest, wenn die Klimmzüge schon da sind, der Muscle-Up aber immer noch nicht klappt.
 
-![Illustration der Übung Strikter Muscle-up — wie viele klimmzüge für muscle up](/assets/media/muscle-up-peak.webp)
+![Athlet oben an der Stange, Endposition des Muscle-Ups — wie viele klimmzüge für muscle up](/assets/img/blog/body-pullups-for-muscle-up.webp)
+*Foto : Pexels*
 
 ## Wie viele Klimmzüge für einen Muscle-Up: der Anhaltspunkt
 

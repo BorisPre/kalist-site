@@ -16,7 +16,8 @@ Les **dips** sont l'un des grands exercices de poussée au poids du corps : susp
 
 Technique, variantes et erreurs : voici le guide complet pour progresser sans vous faire mal.
 
-![Illustration du mouvement Dips aux barres — dips](/assets/media/dip-peak.webp)
+![Homme en dips aux barres parallèles dans un parc — dips](/assets/img/blog/body-dips-guide.webp)
+*Photo : Pexels*
 
 ## La technique des dips aux barres parallèles
 

@@ -1,8 +1,8 @@
 ---
 title: L-Sit lernen für Anfänger: vom Plank zum V-Sit
-seo_title: L-Sit Progression für Anfänger in 6 Schritten
+seo_title: "L-Sit: in 6 Schritten vom Plank zum V-Sit"
 short: L-Sit
-description: Lerne den L-Sit: Plank, Compression, Tuck L-Sit, One-Leg L-Sit, Full L-Sit und V-Sit. Mit Haltezielen, Equipment und den Fehlern, die du vermeiden solltest.
+description: "L-Sit lernen in 6 Schritten: Plank, Compression, Tuck, One-Leg und Full L-Sit bis zum V-Sit, mit Haltezielen und Fehlern, die du vermeiden solltest."
 summary: Plank, Compression, Tuck, dann der volle L-Sit: die Progression bis zum V-Sit.
 keyword: l-sit progression
 tags: [l-sit, rumpf, parallettes, statisch halten]

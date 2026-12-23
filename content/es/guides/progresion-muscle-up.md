@@ -1,8 +1,8 @@
 ---
 title: Progresión del muscle-up: requisitos previos y los 6 pasos para tu primera repetición
-seo_title: Progresión del muscle-up: requisitos y pasos
+seo_title: "Muscle-up: progresión en 6 pasos hasta tu 1ª rep"
 short: Muscle-up
-description: Progresión paso a paso del muscle-up en barra: requisitos de dominadas y fondos, dominadas explosivas, fondos en barra recta y la transición, en 6 pasos.
+description: "Progresión del muscle-up en 6 pasos: requisitos de dominadas y fondos, dominadas explosivas, fondos en barra recta y la técnica de transición."
 summary: Dominadas, fondos, tirones explosivos y después la transición: seis pasos hasta tu primer muscle-up.
 keyword: progresión muscle up
 tags: [muscle-up, barra, tirón, empuje]

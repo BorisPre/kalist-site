@@ -1,7 +1,7 @@
 ---
 title: "Dragon flag: progresión paso a paso"
-seo_title: "Dragon flag: progresión paso a paso"
-description: "Dragon flag: técnica, progresiones agrupadas y negativas, errores frecuentes y requisitos de core para aprender el ejercicio con seguridad."
+seo_title: "Dragon flag: de agrupado a completo, paso a paso"
+description: "Dragon flag: técnica, progresiones agrupadas y negativas, requisitos de core y errores frecuentes para aprender el ejercicio con seguridad."
 keyword: progresión dragon flag
 tags: [dragon flag, core, abdominales, progresión]
 image: dragon-flag

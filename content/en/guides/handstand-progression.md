@@ -1,8 +1,8 @@
 ---
 title: Handstand progression: how to learn to balance on your hands
-seo_title: Handstand progression for beginners
+seo_title: "Handstand progression: learn to balance safely"
 short: Handstand
-description: Learn the handstand step by step: wrist prep, frog stand, pike push-ups, back-to-wall and chest-to-wall handstands, then freestanding. Safe bail-out included.
+description: "Handstand progression for beginners: wrist prep, frog stand, pike push-ups, wall handstands and the freestanding hold — plus the safe bail-out."
 summary: From the frog stand to a freestanding handstand, with the bail-out you need to know.
 keyword: handstand progression for beginners
 tags: [handstand, balance, no equipment]

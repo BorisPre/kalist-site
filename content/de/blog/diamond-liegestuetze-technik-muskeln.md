@@ -16,7 +16,8 @@ date: 2026-12-13
 
 Hier sind die komplette Technik, die wirklich geforderten Muskeln und die Varianten, um die Übung an dein aktuelles Level anzupassen.
 
-![Illustration der Übung Diamant-Liegestütz — diamond liegestütze](/assets/media/diamond-pushup-peak.webp)
+![Mann bei einem engen Liegestütz auf einer Matte, nah am Diamant-Liegestütz — diamond liegestütze](/assets/img/blog/body-diamond-pushups.webp)
+*Foto : Pexels*
 
 ## Diamond-Liegestütze: die Technik Schritt für Schritt
 

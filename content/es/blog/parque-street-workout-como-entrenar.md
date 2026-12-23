@@ -14,7 +14,8 @@ date: 2026-12-21
 
 Un **parque de street workout** pone a tu disposición, gratis y al aire libre, casi todo lo necesario para entrenar con peso corporal: barras de dominadas de varias alturas, barras paralelas, bancos y, a veces, anillas o espalderas. Solo falta saber leer esas estructuras y organizar la sesión, en lugar de encadenar ejercicios al azar. Aquí tienes un método sencillo, desde la primera visita hasta las progresiones avanzadas.
 
-![Ilustración del movimiento Dominada — parque street workout entrenamiento](/assets/media/pullup-peak.webp)
+![Parque de street workout con barras de dominadas y barras paralelas — parque street workout entrenamiento](/assets/img/blog/body-street-workout-park.webp)
+*Foto : <a href="//commons.wikimedia.org/wiki/User:Singlespeedfahrer" title="User:Single, CC0 (Wikimedia Commons)*
 
 ## Leer el parque: para qué sirve cada estructura
 

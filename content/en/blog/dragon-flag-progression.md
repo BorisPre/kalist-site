@@ -1,7 +1,7 @@
 ---
 title: "Dragon flag progression, step by step"
-seo_title: "Dragon flag progression step by step"
-description: "Dragon flag progression: technique, tucked and negative progressions, common mistakes and the core prerequisites to learn the skill safely."
+seo_title: "Dragon flag: progression from tuck to full hold"
+description: "Learn the dragon flag safely: technique, tuck and negative progressions, the core strength you need first, and the mistakes that stall progress."
 keyword: dragon flag progression
 tags: [dragon flag, core, abs, progression]
 image: dragon-flag

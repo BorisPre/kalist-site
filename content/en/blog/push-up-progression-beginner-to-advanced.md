@@ -16,7 +16,8 @@ A **push-up progression** is a ladder: each rung adds load or instability, with 
 
 Here are the ten variations that cover most of the journey, from the wall to the pseudo-planche push-up, with the level each one targets, what it changes, and the test for moving up.
 
-![Push-up movement illustration — push-up progression](/assets/media/pushup-peak.webp)
+![Man in the bottom position of a push-up in a park — push-up progression](/assets/img/blog/body-pushup-progression.webp)
+*Photo: Pexels*
 
 ## The form cues every variation shares
 

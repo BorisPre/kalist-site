@@ -14,7 +14,8 @@ date: 2026-12-21
 
 La **sentadilla búlgara** es el ejercicio unilateral de piernas más rentable con peso corporal: un pie en el suelo, el otro apoyado detrás sobre un banco, y cada pierna trabaja casi sola. Corrige los desequilibrios entre el lado derecho y el izquierdo, carga fuerte sin ningún material y prepara directamente la pistol squat. Siempre que ajustes tres cosas: la distancia, la altura del apoyo y la estabilidad del pie delantero.
 
-![Ilustración del movimiento Sentadilla dividida búlgara — sentadilla búlgara peso corporal](/assets/media/bulgarian-split-peak.webp)
+![Zancada con mancuernas ligeras, variante de la sentadilla búlgara — sentadilla búlgara peso corporal](/assets/img/blog/body-bulgarian-split-squat.webp)
+*Foto : Pexels*
 
 ## La colocación, paso a paso
 

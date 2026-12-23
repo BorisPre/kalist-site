@@ -16,7 +16,8 @@ Mit **Calisthenics ab 40** anzufangen ist absolut realistisch, wenn du den Rhyth
 
 Hier erfährst du konkret, wo du anfängst, Woche für Woche, ohne die Stufen zu überspringen, die deine Gelenke schützen.
 
-![Illustration der Übung Australisches Rudern — calisthenics ab 40](/assets/media/australian-row-peak.webp)
+![Mann über 60 beim Training im Freien — calisthenics ab 40](/assets/img/blog/body-calisthenics-over-40.webp)
+*Foto : Pexels*
 
 ## Calisthenics ab 40: Was sich ändert, was gleich bleibt
 

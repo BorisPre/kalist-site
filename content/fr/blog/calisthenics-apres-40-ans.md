@@ -16,7 +16,8 @@ Commencer la **calisthenics après 40 ans** est tout à fait réaliste, à condi
 
 Voici par où commencer concrètement, semaine après semaine, sans brûler les étapes qui protègent vos articulations.
 
-![Illustration du mouvement Tirage australien — calisthenics après 40 ans](/assets/media/australian-row-peak.webp)
+![Homme de plus de 60 ans qui s'entraîne en extérieur — calisthenics après 40 ans](/assets/img/blog/body-calisthenics-over-40.webp)
+*Photo : Pexels*
 
 ## Calisthenics après 40 ans : ce qui change, ce qui ne change pas
 

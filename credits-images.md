@@ -46,3 +46,26 @@ réutilisées quand le mouvement illustré est celui traité par l'article. Aucu
 externe n'est utilisée pour ces images : aucun crédit tiers n'est donc requis.
 Leur texte alternatif, dans la langue de l'article, se termine par le mot-clé principal
 de l'article (même convention que `cover_alt`).
+
+## Photos de corps d’article (décembre 2026)
+
+- `assets/img/blog/body-anneaux-gymnastique.webp` : File:A person performs a challenging gymnastic rings exercise in a training facility.jpg — <a href="//commons.wikimedia.org/wiki/User:Shixart1985" title="User:Shixart1985", CC BY 2.0 — https://commons.wikimedia.org/wiki/File:A_person_performs_a_challenging_gymnastic_rings_exercise_in_a_training_facility.jpg
+- `assets/img/blog/body-australian-pullups.webp` : File:TRX Outdoor workout.jpg — PTPioneer, CC BY 2.0 — https://commons.wikimedia.org/wiki/File:TRX_Outdoor_workout.jpg
+- `assets/img/blog/body-barre-traction-porte.webp` : File:Gymnastics rings hung from a doorway pull-up bar 01.jpg — Buidhe</a, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Gymnastics_rings_hung_from_a_doorway_pull-up_bar_01.jpg
+- `assets/img/blog/body-beginner-program.webp` : Pexels, par Gustavo Fring — Licence Pexels — https://www.pexels.com/photo/woman-and-man-doing-push-ups-4971797/
+- `assets/img/blog/body-bulgarian-split-squat.webp` : Pexels, par Anna Shvets — Licence Pexels — https://www.pexels.com/photo/a-woman-in-black-tank-top-working-out-in-the-room-4587359/
+- `assets/img/blog/body-calisthenics-femmes.webp` : Pexels, par Jonathan Borba — Licence Pexels — https://www.pexels.com/photo/faceless-slim-sportswoman-performing-pull-ups-in-modern-gym-4842736/
+- `assets/img/blog/body-calisthenics-over-40.webp` : Pexels, par Anna Shvets — Licence Pexels — https://www.pexels.com/photo/serious-aged-man-doing-lunges-on-stadium-5067743/
+- `assets/img/blog/body-calisthenics-vs-weights.webp` : File:Close-up Hand holding dumbbell in gym.jpg — Nenad Stojkovic, CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Close-up_Hand_holding_dumbbell_in_gym.jpg
+- `assets/img/blog/body-calisthenics-warmup.webp` : Pexels, par Ketut Subiyanto — Licence Pexels — https://www.pexels.com/photo/young-athletes-exercising-outdoors-4853040/
+- `assets/img/blog/body-chinup-vs-pullup.webp` : File:Chin-ups.jpg — <a rel="nofollow" class="external free" href="https://www.flickr.com/photos/theo, CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Chin-ups.jpg
+- `assets/img/blog/body-diamond-pushups.webp` : Pexels, par Octavio Ventura — Licence Pexels — https://www.pexels.com/photo/shirtless-man-doing-push-ups-11873331/
+- `assets/img/blog/body-dips-guide.webp` : Pexels, par Ketut Subiyanto — Licence Pexels — https://www.pexels.com/photo/a-man-hanging-on-a-metal-bar-4803710/
+- `assets/img/blog/body-home.webp` : Pexels, par Antoni Shkraba — Licence Pexels — https://www.pexels.com/photo/a-man-exercising-at-home-6598979/
+- `assets/img/blog/body-parallettes.webp` : File:Annie Thorisdottir does an l-sit.jpg — Anthony Topper, CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Annie_Thorisdottir_does_an_l-sit.jpg
+- `assets/img/blog/body-plank-hold.webp` : File:Girl exercising doing a plank.jpg — Tyler  Read, CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Girl_exercising_doing_a_plank.jpg
+- `assets/img/blog/body-pullups-for-muscle-up.webp` : Pexels, par Ketut Subiyanto — Licence Pexels — https://www.pexels.com/photo/a-man-lifting-himself-over-the-pull-up-bar-4803685/
+- `assets/img/blog/body-pushup-progression.webp` : Pexels, par Ketut Subiyanto — Licence Pexels — https://www.pexels.com/photo/an-athletic-man-doing-push-ups-in-the-park-4803737/
+- `assets/img/blog/body-results-time.webp` : Pexels, par Yaroslav Shuraev — Licence Pexels — https://www.pexels.com/photo/man-in-black-tank-top-doing-push-ups-8691696/
+- `assets/img/blog/body-street-workout.webp` : Pexels, par Nikola Vu — Licence Pexels — https://www.pexels.com/photo/strong-shirtless-man-training-outdoors-10021280/
+- `assets/img/blog/body-street-workout-park.webp` : File:Calisthenics Poststadion Berlin 4v5.jpg — <a href="//commons.wikimedia.org/wiki/User:Singlespeedfahrer" title="User:Single, CC0 — https://commons.wikimedia.org/wiki/File:Calisthenics_Poststadion_Berlin_4v5.jpg

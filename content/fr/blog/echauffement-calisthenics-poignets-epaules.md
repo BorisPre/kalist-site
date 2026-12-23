@@ -16,7 +16,8 @@ Un bon **échauffement calisthenics** prépare les articulations que la séance 
 
 Voici une routine complète, adaptable selon que votre séance est orientée poussée, tirage ou équilibre.
 
-![Illustration du mouvement Préparation des poignets — échauffement calisthenics](/assets/media/wrist-prep-peak.webp)
+![Deux athlètes qui s'échauffent en extérieur avant l'entraînement — échauffement calisthenics](/assets/img/blog/body-calisthenics-warmup.webp)
+*Photo : Pexels*
 
 ## Pourquoi échauffer poignets et épaules en priorité
 

@@ -1,7 +1,7 @@
 ---
 title: Combien de tractions pour faire un muscle-up ?
-seo_title: Combien de tractions pour un muscle-up ?
-description: Combien de tractions pour faire un muscle-up ? Le repère utile, les dips à maîtriser et les tests pour savoir si vous êtes prêt pour la transition.
+seo_title: "Combien de tractions pour un muscle-up ? 8 à 10"
+description: "Combien de tractions pour un muscle-up ? Le repère : 8 à 10 tractions propres, plus les dips et 3 tests simples pour savoir si vous êtes prêt."
 keyword: combien de tractions pour faire un muscle-up
 tags: [muscle-up, tractions, barre, progression]
 image: muscle-up
@@ -16,7 +16,8 @@ Vous vous demandez **combien de tractions pour faire un muscle-up** il faut réu
 
 Cet article vous aide à interpréter ce repère, à tester votre niveau sans vous jeter sur la barre, et à savoir quoi travailler si les tractions sont déjà là mais que le muscle-up ne passe toujours pas.
 
-![Illustration du mouvement Muscle-up strict — combien de tractions pour faire un muscle-up](/assets/media/muscle-up-peak.webp)
+![Athlète en haut de la barre, position finale du muscle-up — combien de tractions pour faire un muscle-up](/assets/img/blog/body-pullups-for-muscle-up.webp)
+*Photo : Pexels*
 
 ## Combien de tractions pour faire un muscle-up : le repère
 

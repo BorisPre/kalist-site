@@ -16,7 +16,8 @@ Una **barra de dominadas de puerta** bien elegida convierte el marco de una puer
 
 Esta guía compara los tipos de barras, los criterios que realmente cuentan y las comprobaciones de seguridad antes de tu primer cuelgue. Es el material de referencia para seguir la [guía de la primera dominada](/es/guias/primera-dominada/) en casa.
 
-![Ilustración del movimiento Dominada — barra de dominadas de puerta](/assets/media/pullup-peak.webp)
+![Anillas colgadas de una barra de dominadas de puerta en un salón — barra de dominadas de puerta](/assets/img/blog/body-barre-traction-porte.webp)
+*Foto : Buidhe</a, CC BY-SA 4.0 (Wikimedia Commons)*
 
 ## Los tres tipos de barras de dominadas de puerta
 
