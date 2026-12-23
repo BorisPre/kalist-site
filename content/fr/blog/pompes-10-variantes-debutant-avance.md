@@ -6,7 +6,7 @@ keyword: variantes de pompes
 tags: [pompes, poussée, progression, technique]
 image: pushup
 cover: blog/pompes-10-variantes-debutant-avance.webp
-cover_alt: "Pompe classique au sol, corps aligné des talons à la tête"
+cover_alt: "Pompe classique au sol, corps aligné des talons à la tête — variantes de pompes"
 cover_credit: "Photo : Pexels"
 ref: post-pushup-progression
 date: 2026-12-21
