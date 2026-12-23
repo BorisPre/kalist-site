@@ -6,7 +6,7 @@ keyword: dominadas supinas o pronas
 tags: [dominadas, agarre, técnica]
 image: pullup
 cover: blog/tractions-supination-ou-pronation.webp
-cover_alt: "Dominada con agarre prono vista desde atrás, manos separadas en la barra"
+cover_alt: "Dominada con agarre prono vista desde atrás, manos separadas en la barra — dominadas supinas o pronas"
 cover_credit: "Foto: Pexels"
 ref: post-chinup-vs-pullup
 date: 2026-12-21
