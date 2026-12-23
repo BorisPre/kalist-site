@@ -6,7 +6,7 @@ keyword: fondos en paralelas
 tags: [fondos, empuje, tríceps, pectorales]
 image: dip
 cover: blog/dips-technique-variantes-erreurs.webp
-cover_alt: "Hombre haciendo fondos en barras paralelas en un parque"
+cover_alt: "Hombre haciendo fondos en barras paralelas en un parque — fondos en paralelas"
 cover_credit: "Foto: Pexels"
 ref: post-dips-guide
 date: 2026-12-13
