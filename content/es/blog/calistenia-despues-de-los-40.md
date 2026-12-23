@@ -6,7 +6,7 @@ keyword: calistenia después de los 40
 tags: [principiantes, más de 40, salud, progresión]
 image: australian-row
 cover: blog/calisthenics-apres-40-ans.webp
-cover_alt: "Hombre con barba gris haciendo una dominada en una barra de un parque de street workout"
+cover_alt: "Hombre con barba gris haciendo una dominada en una barra de un parque de street workout — calistenia después de los 40"
 cover_credit: "Foto: Pexels"
 ref: post-calisthenics-over-40
 date: 2026-12-13
