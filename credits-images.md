@@ -69,3 +69,20 @@ de l'article (même convention que `cover_alt`).
 - `assets/img/blog/body-results-time.webp` : Pexels, par Yaroslav Shuraev — Licence Pexels — https://www.pexels.com/photo/man-in-black-tank-top-doing-push-ups-8691696/
 - `assets/img/blog/body-street-workout.webp` : Pexels, par Nikola Vu — Licence Pexels — https://www.pexels.com/photo/strong-shirtless-man-training-outdoors-10021280/
 - `assets/img/blog/body-street-workout-park.webp` : File:Calisthenics Poststadion Berlin 4v5.jpg — <a href="//commons.wikimedia.org/wiki/User:Singlespeedfahrer" title="User:Single, CC0 — https://commons.wikimedia.org/wiki/File:Calisthenics_Poststadion_Berlin_4v5.jpg
+| Combien de tractions peut faire un homme moyen ? (FR/EN/ES/DE) | `blog/combien-de-tractions-homme-moyen.webp` | https://www.pexels.com/photo/man-in-white-tank-top-doing-pull-ups-8692269/ (Yaroslav Shuraev) | Licence Pexels |
+| Combien de pompes par jour (FR/EN/ES/DE) | `blog/combien-de-pompes-par-jour.webp` | https://www.pexels.com/photo/man-in-blue-shorts-doing-push-ups-4720281 (Ketut Subiyanto) | Licence Pexels |
+| Tractions négatives : progression (FR/EN/ES/DE) | `blog/tractions-negatives-progression.webp` | https://www.pexels.com/photo/man-doing-a-dead-hang-exercise-4803663/ (Ketut Subiyanto) | Licence Pexels |
+| Transition muscle-up barre basse (FR/EN/ES/DE) | `blog/transition-muscle-up-barre-basse.webp` | https://www.pexels.com/photo/a-man-lifting-himself-over-the-pull-up-bar-4803685/ (Ketut Subiyanto) | Licence Pexels |
+| Dips entre deux chaises (FR/EN/ES/DE) | `blog/dips-entre-deux-chaises.webp` | https://www.pexels.com/photo/a-man-exercising-4803892/ (Ketut Subiyanto) | Licence Pexels |
+| Étirements après calisthenics (FR/EN/ES/DE) | `blog/etirements-apres-calisthenics.webp` | https://www.pexels.com/photo/a-man-stretching-his-leg-4803709/ (Ketut Subiyanto) | Licence Pexels |
+| Prise de masse calisthenics (FR/EN/ES/DE) | `blog/prise-de-masse-calisthenics.webp` | https://www.pexels.com/photo/man-in-black-jeans-doing-pull-ups-241456/ (Kate Trysh) | Licence Pexels |
+
+## Photos de corps d'article (lot priorités 22-28, décembre 2026)
+
+- `assets/img/blog/body-average-pullups.webp` : Pexels, par RDNE Stock project — Licence Pexels — https://www.pexels.com/photo/man-in-gray-tank-top-doing-pull-ups-on-black-pull-up-bar-5837209/
+- `assets/img/blog/body-pushups-a-day.webp` : Pexels, par Mikhail Nilov — Licence Pexels — https://www.pexels.com/photo/man-doing-push-ups-7680649/
+- `assets/img/blog/body-negative-pullups.webp` : Pexels, par Ketut Subiyanto — Licence Pexels — https://www.pexels.com/photo/a-man-exercising-on-a-metal-bar-4803684/
+- `assets/img/blog/body-muscle-up-transition.webp` : Pexels, par Andrea Piacquadio — Licence Pexels — https://www.pexels.com/photo/strong-male-athlete-pulling-up-on-bar-in-gym-3838290/
+- `assets/img/blog/body-chair-dips.webp` : Pexels, par Ketut Subiyanto — Licence Pexels — https://www.pexels.com/photo/a-man-doing-a-tricep-dip-4803874/
+- `assets/img/blog/body-stretching-after.webp` : Pexels, par Ketut Subiyanto — Licence Pexels — https://www.pexels.com/photo/athlete-stretching-on-floor-4804327/
+- `assets/img/blog/body-build-muscle.webp` : Pexels, par OCTAVIO VENTURA — Licence Pexels — https://www.pexels.com/photo/tattooed-man-doing-push-ups-on-fitness-mat-11873317/
