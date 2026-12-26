@@ -1,0 +1,25 @@
+# Contrôle chaque pull request avant la fusion. GitHub Pages publie docs/ dès l'arrivée sur main : une image vide ou un
+# lien cassé doit donc être arrêté ici. Pas de filtre « paths » : un contrôle obligatoire qui ne démarre pas bloque la PR.
+name: Contrôle des PR
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: controle-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  controle:
+    name: Contrôle du site
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Site tel qu'il serait publié à la fusion
+        run: npm run check
+      - name: Site reconstruit avec les nouveaux contenus
+        run: npm run build && npm run check
