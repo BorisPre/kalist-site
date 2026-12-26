@@ -9,7 +9,7 @@ Publié par GitHub Pages depuis le dossier `docs/` de la branche `main` : https:
 | Commande | Rôle |
 |---|---|
 | `npm run build` | Génère tout le site dans `docs/` |
-| `npm run check` | Vérifie les pages : h1, titres, descriptions, hreflang, liens, ancres, images |
+| `npm run check` | Vérifie les pages : h1, titres, descriptions, hreflang, liens, ancres, images, et qu’aucun fichier n’est vide |
 | `npm run serve` | Aperçu local sur http://localhost:4300/kalist-site/ |
 | `npm run og` | Refait les images de partage (Chrome), puis relancer `build` |
 | `npm run sync` | Recopie depuis l’app (`../KALIST`) : données des mouvements, animations, logo, police, pages légales |

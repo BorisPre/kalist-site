@@ -1,5 +1,5 @@
 // npm run check — verifies the built site: one h1 per page, title and description lengths, canonical and hreflang
-// pairs, image alt texts, and every internal link, image, video and #anchor. Exit code 1 on errors.
+// pairs, image alt texts, every internal link, image, video and #anchor, and that no file is empty. Exit code 1 on errors.
 import {readFile,readdir,stat} from 'node:fs/promises';
 import {resolve,dirname,join,relative} from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -47,6 +47,11 @@ for(const [path,{html,ids}] of pages){
     if(anchor){const page=pages.get(target.endsWith('/')||target.endsWith('.html')?target:target+'/');if(page&&!page.ids.has(anchor))errors.push(`${at} ancre absente ${href}`);}
   }
 }
+// An empty image or video still answers 200 online, so its link looks fine: the size is the only sign. The sources in
+// assets/ are read too, because the next build would copy them. Dot files such as .nojekyll are empty on purpose.
+const SITE=resolve(ROOT,'..');
+async function emptyFiles(dir){const out=[];for(const e of await readdir(dir,{withFileTypes:true})){if(e.name.startsWith('.'))continue;const p=join(dir,e.name);if(e.isDirectory())out.push(...await emptyFiles(p));else if((await stat(p)).size===0)out.push(relative(SITE,p));}return out;}
+for(const dir of [ROOT,join(SITE,'assets')])for(const file of await emptyFiles(dir))errors.push(`fichier vide (0 octet) : ${file}`);
 for(const w of warnings)console.log('⚠ '+w);
 for(const e of errors)console.log('✘ '+e);
 console.log(`${pages.size} pages vérifiées : ${errors.length} erreur(s), ${warnings.length} avertissement(s)`);
