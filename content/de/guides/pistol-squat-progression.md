@@ -2,7 +2,7 @@
 title: Pistol Squat lernen: die einbeinige Kniebeuge meistern
 seo_title: Pistol Squat Progression in 6 Schritten
 short: Pistol Squat
-description: Meistere den Pistol Squat (einbeinige Kniebeuge): Kniebeuge mit Körpergewicht, Reverse Lunge, Split Squat, Cossack Squat, unterstützter Pistol und Full Pistol. Mit Mobilität und Tipps.
+description: Pistol Squat Progression: Kniebeuge, Reverse Lunge, Split Squat, Cossack Squat, unterstützter und voller Pistol Squat. Mit Mobilität und Tipps.
 summary: Von der Kniebeuge zum vollen Pistol – mit Sprunggelenk-Mobilität auf dem Weg.
 keyword: pistol squat progression
 tags: [pistol squat, beine, ohne geräte, einbeinig]

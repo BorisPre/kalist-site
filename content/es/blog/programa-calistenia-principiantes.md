@@ -1,7 +1,7 @@
 ---
 title: Programa de calistenia para principiantes: plan de 3 días para empezar
-seo_title: Programa de calistenia para principiantes: plan de 3 días
-description: Un programa de calistenia para principiantes con dos entrenamientos, A y B, alternados tres veces por semana: ejercicios, series, repeticiones, descansos y progresión.
+seo_title: Programa de calistenia para principiantes: 3 días
+description: Programa de calistenia para principiantes: dos entrenamientos, A y B, tres veces por semana. Ejercicios, series, repeticiones, descansos y progresión.
 keyword: programa de calistenia para principiantes
 tags: [programa, principiantes, peso corporal, cuerpo completo]
 image: australian-row

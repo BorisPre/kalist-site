@@ -14,6 +14,7 @@ Publié par GitHub Pages depuis le dossier `docs/` de la branche `main` : https:
 | `npm run og` | Refait les images de partage (Chrome), puis relancer `build` |
 | `npm run sync` | Recopie depuis l’app (`../KALIST`) : données des mouvements, animations, logo, police, pages légales |
 | `npm run posters` | Refait l’image clé de chaque animation (Chrome), après `sync` |
+| `npm run images` | Crée la grande image et l’image de partage de chaque mouvement (Chrome, avec l’app à côté) |
 
 Aucune dépendance npm. `scripts/images.py` (Pillow) a préparé une fois la photo, les captures et les icônes.
 

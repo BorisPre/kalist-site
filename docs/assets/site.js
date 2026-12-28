@@ -39,6 +39,17 @@
       apply();
     }));
   }
+  // YouTube: nothing is loaded from YouTube before this press; without JavaScript the link opens the video there.
+  document.addEventListener('click',e=>{
+    const link=e.target.closest('[data-yt]');if(!link||e.metaKey||e.ctrlKey||e.shiftKey)return;
+    e.preventDefault();
+    const box=document.createElement('div'),frame=document.createElement('iframe');
+    box.className='yt-play';
+    frame.src=`https://www.youtube-nocookie.com/embed/${link.dataset.yt}?autoplay=1&rel=0&playsinline=1`;
+    frame.title=link.querySelector('img').alt;frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;
+    frame.referrerPolicy='strict-origin-when-cross-origin';
+    box.append(frame);link.replaceWith(box);frame.focus();
+  });
   const top=document.querySelector('.top');
   const shade=()=>top&&top.classList.toggle('scrolled',scrollY>8);
   addEventListener('scroll',shade,{passive:true});shade();

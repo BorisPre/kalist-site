@@ -9,13 +9,15 @@ import {openChrome} from './chrome.mjs';
 import {escapeHtml as esc} from './markdown.mjs';
 
 const ROOT=resolve(dirname(fileURLToPath(import.meta.url)),'..');
-const manifest=JSON.parse(await readFile(join(ROOT,'data/og-manifest.json'),'utf8'));
+// `npm run og -- es de` redoes only those pictures (keys of data/og-manifest.json).
+const only=process.argv.slice(2);
+const manifest=JSON.parse(await readFile(join(ROOT,'data/og-manifest.json'),'utf8')).filter(e=>!only.length||only.includes(e.key));
 const TYPES={'.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml','.ttf':'font/ttf'};
 const logo=await readFile(join(ROOT,'assets/img/icon.svg'),'utf8');
 const page=entry=>{
-  const home=entry.key==='home'||entry.key==='en';
-  const visual=entry.cover?'':entry.image?`<div class="plate"><img src="/assets/media/${entry.image}-peak.webp"></div>`:home?'':`<div class="phone"><img src="/assets/img/app-${entry.lang}-mouvement.webp"></div>`;
-  const tag=entry.lang==='fr'?'Application de calisthenics':'Calisthenics app';
+  const home=['home','en','es','de'].includes(entry.key);
+  const visual=entry.cover?'':entry.image?`<div class="plate"><img src="/assets/media/${entry.image}-peak.webp"></div>`:home?'':`<div class="phone"><img src="/assets/img/app-${entry.lang==='fr'?'fr':'en'}-mouvement.webp"></div>`;
+  const tag={fr:'Application de calisthenics',en:'Calisthenics app',es:'App de calistenia',de:'Calisthenics-App'}[entry.lang];
   const store={fr:'Disponible sur Google Play · iOS bientôt',en:'Available on Google Play · iOS coming soon',es:'Disponible en Google Play · iOS muy pronto',de:'Verfügbar bei Google Play · iOS bald'}[entry.lang]||'Google Play';
   return `<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{font-family:Barlow;src:url('/assets/fonts/barlow.ttf');font-weight:600 900}
@@ -47,7 +49,8 @@ await mkdir(join(ROOT,'assets/og'),{recursive:true});
 try{
   for(let i=0;i<manifest.length;i++){
     await chrome.load(`http://127.0.0.1:${server.address().port}/og?i=${i}`);
-    await chrome.evaluate(`Promise.all([document.fonts.ready,...[...document.images].map(i=>i.decode().catch(()=>0))])`);
+    const broken=await chrome.evaluate(`Promise.all([document.fonts.ready,...[...document.images].map(i=>i.decode().catch(()=>0))]).then(()=>[...document.images].filter(i=>!i.naturalWidth).map(i=>i.getAttribute('src')).join(', '))`);
+    if(broken)throw Error(`${manifest[i].key} : image absente ${broken}`);
     await writeFile(join(ROOT,'assets/og',manifest[i].key+'.jpg'),await chrome.screenshot('jpeg',84));
   }
   console.log(`${manifest.length} images de partage écrites dans assets/og/`);

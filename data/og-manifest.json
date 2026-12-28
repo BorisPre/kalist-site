@@ -18,7 +18,7 @@
  {
   "key": "es",
   "lang": "es",
-  "title": "App de calistenia: programas, figuras y entrenador con cámara",
+  "title": "App de calistenia con entrenador por cámara",
   "eyebrow": "",
   "image": null,
   "cover": null
@@ -26,7 +26,7 @@
  {
   "key": "de",
   "lang": "de",
-  "title": "Calisthenics-App: Programme, Skills und Kamera-Coach",
+  "title": "Calisthenics-App: Skills, Pläne und Kamera-Coach",
   "eyebrow": "",
   "image": null,
   "cover": null
@@ -86,6 +86,62 @@
   "eyebrow": "Guide de progression",
   "image": "pistol",
   "cover": null
+ },
+ {
+  "key": "blog-combien-de-pompes-par-jour",
+  "lang": "fr",
+  "title": "Combien de pompes par jour pour progresser ?",
+  "eyebrow": "Blog calisthenics",
+  "image": "pushup",
+  "cover": "blog/combien-de-pompes-par-jour.webp"
+ },
+ {
+  "key": "blog-combien-de-tractions-homme-moyen",
+  "lang": "fr",
+  "title": "Combien de tractions peut faire un homme moyen ?",
+  "eyebrow": "Blog calisthenics",
+  "image": "pullup",
+  "cover": "blog/combien-de-tractions-homme-moyen.webp"
+ },
+ {
+  "key": "blog-dips-entre-deux-chaises",
+  "lang": "fr",
+  "title": "Dips entre deux chaises : le guide complet pour la maison",
+  "eyebrow": "Blog calisthenics",
+  "image": "assisted-dip",
+  "cover": "blog/dips-entre-deux-chaises.webp"
+ },
+ {
+  "key": "blog-etirements-apres-calisthenics",
+  "lang": "fr",
+  "title": "Étirements après le calisthenics : la routine de 10 minutes",
+  "eyebrow": "Blog calisthenics",
+  "image": "pike-stretch",
+  "cover": "blog/etirements-apres-calisthenics.webp"
+ },
+ {
+  "key": "blog-prise-de-masse-calisthenics",
+  "lang": "fr",
+  "title": "Prise de masse en calisthenics : construire du muscle au poids du corps",
+  "eyebrow": "Blog calisthenics",
+  "image": "dip",
+  "cover": "blog/prise-de-masse-calisthenics.webp"
+ },
+ {
+  "key": "blog-tractions-negatives-progression",
+  "lang": "fr",
+  "title": "Tractions négatives : la progression vers votre première traction",
+  "eyebrow": "Blog calisthenics",
+  "image": "negative-pullup",
+  "cover": "blog/tractions-negatives-progression.webp"
+ },
+ {
+  "key": "blog-transition-muscle-up-barre-basse",
+  "lang": "fr",
+  "title": "Transition du muscle-up à la barre basse : le chaînon manquant",
+  "eyebrow": "Blog calisthenics",
+  "image": "low-bar-transition",
+  "cover": "blog/transition-muscle-up-barre-basse.webp"
  },
  {
   "key": "blog-calisthenics-ou-musculation-que-choisir",
@@ -336,6 +392,62 @@
   "cover": null
  },
  {
+  "key": "en-blog-build-muscle-with-calisthenics",
+  "lang": "en",
+  "title": "Build muscle with calisthenics: a bodyweight mass guide",
+  "eyebrow": "Calisthenics blog",
+  "image": "dip",
+  "cover": "blog/prise-de-masse-calisthenics.webp"
+ },
+ {
+  "key": "en-blog-chair-dips-at-home",
+  "lang": "en",
+  "title": "Chair dips at home: the complete guide",
+  "eyebrow": "Calisthenics blog",
+  "image": "assisted-dip",
+  "cover": "blog/dips-entre-deux-chaises.webp"
+ },
+ {
+  "key": "en-blog-how-many-pull-ups-can-the-average-man-do",
+  "lang": "en",
+  "title": "How many pull-ups can the average man do?",
+  "eyebrow": "Calisthenics blog",
+  "image": "pullup",
+  "cover": "blog/combien-de-tractions-homme-moyen.webp"
+ },
+ {
+  "key": "en-blog-how-many-push-ups-a-day",
+  "lang": "en",
+  "title": "How many push-ups a day to actually progress?",
+  "eyebrow": "Calisthenics blog",
+  "image": "pushup",
+  "cover": "blog/combien-de-pompes-par-jour.webp"
+ },
+ {
+  "key": "en-blog-low-bar-muscle-up-transition",
+  "lang": "en",
+  "title": "Low-bar muscle-up transition: the missing link",
+  "eyebrow": "Calisthenics blog",
+  "image": "low-bar-transition",
+  "cover": "blog/transition-muscle-up-barre-basse.webp"
+ },
+ {
+  "key": "en-blog-negative-pull-ups-progression",
+  "lang": "en",
+  "title": "Negative pull-ups: the progression to your first pull-up",
+  "eyebrow": "Calisthenics blog",
+  "image": "negative-pullup",
+  "cover": "blog/tractions-negatives-progression.webp"
+ },
+ {
+  "key": "en-blog-stretching-after-calisthenics",
+  "lang": "en",
+  "title": "Stretching after calisthenics: the 10-minute routine",
+  "eyebrow": "Calisthenics blog",
+  "image": "pike-stretch",
+  "cover": "blog/etirements-apres-calisthenics.webp"
+ },
+ {
   "key": "en-blog-bodyweight-bulgarian-split-squat-form",
   "lang": "en",
   "title": "Bodyweight Bulgarian split squat: form and progressions",
@@ -584,6 +696,62 @@
   "cover": null
  },
  {
+  "key": "es-blog-cuantas-dominadas-puede-hacer-un-hombre-promedio",
+  "lang": "es",
+  "title": "¿Cuántas dominadas puede hacer un hombre promedio?",
+  "eyebrow": "Blog de calistenia",
+  "image": "pullup",
+  "cover": "blog/combien-de-tractions-homme-moyen.webp"
+ },
+ {
+  "key": "es-blog-cuantas-flexiones-al-dia",
+  "lang": "es",
+  "title": "¿Cuántas flexiones al día para progresar?",
+  "eyebrow": "Blog de calistenia",
+  "image": "pushup",
+  "cover": "blog/combien-de-pompes-par-jour.webp"
+ },
+ {
+  "key": "es-blog-dominadas-negativas-progresion",
+  "lang": "es",
+  "title": "Dominadas negativas: la progresión hacia tu primera dominada",
+  "eyebrow": "Blog de calistenia",
+  "image": "negative-pullup",
+  "cover": "blog/tractions-negatives-progression.webp"
+ },
+ {
+  "key": "es-blog-estiramientos-despues-de-calistenia",
+  "lang": "es",
+  "title": "Estiramientos después de calistenia: la rutina de 10 minutos",
+  "eyebrow": "Blog de calistenia",
+  "image": "pike-stretch",
+  "cover": "blog/etirements-apres-calisthenics.webp"
+ },
+ {
+  "key": "es-blog-fondos-entre-dos-sillas",
+  "lang": "es",
+  "title": "Fondos entre dos sillas: la guía completa para casa",
+  "eyebrow": "Blog de calistenia",
+  "image": "assisted-dip",
+  "cover": "blog/dips-entre-deux-chaises.webp"
+ },
+ {
+  "key": "es-blog-ganar-masa-muscular-con-calistenia",
+  "lang": "es",
+  "title": "Ganar masa muscular con calistenia: músculo con peso corporal",
+  "eyebrow": "Blog de calistenia",
+  "image": "dip",
+  "cover": "blog/prise-de-masse-calisthenics.webp"
+ },
+ {
+  "key": "es-blog-transicion-muscle-up-barra-baja",
+  "lang": "es",
+  "title": "Transición del muscle-up en barra baja: el eslabón perdido",
+  "eyebrow": "Blog de calistenia",
+  "image": "low-bar-transition",
+  "cover": "blog/transition-muscle-up-barre-basse.webp"
+ },
+ {
   "key": "es-blog-calistenia-o-musculacion-que-elegir",
   "lang": "es",
   "title": "Calistenia o musculación: ¿qué elegir?",
@@ -830,6 +998,62 @@
   "eyebrow": "Progressions-Anleitung",
   "image": "pistol",
   "cover": null
+ },
+ {
+  "key": "de-blog-dehnen-nach-calisthenics",
+  "lang": "de",
+  "title": "Dehnen nach Calisthenics: die 10-Minuten-Routine",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "pike-stretch",
+  "cover": "blog/etirements-apres-calisthenics.webp"
+ },
+ {
+  "key": "de-blog-dips-zwischen-zwei-stuehlen",
+  "lang": "de",
+  "title": "Dips zwischen zwei Stühlen: die komplette Anleitung für zu Hause",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "assisted-dip",
+  "cover": "blog/dips-entre-deux-chaises.webp"
+ },
+ {
+  "key": "de-blog-muscle-up-uebergang-niedrige-stange",
+  "lang": "de",
+  "title": "Muscle-up-Transition an der niedrigen Stange: das fehlende Glied",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "low-bar-transition",
+  "cover": "blog/transition-muscle-up-barre-basse.webp"
+ },
+ {
+  "key": "de-blog-muskelaufbau-mit-calisthenics",
+  "lang": "de",
+  "title": "Muskelaufbau mit Calisthenics: Masse am eigenen Körpergewicht",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "dip",
+  "cover": "blog/prise-de-masse-calisthenics.webp"
+ },
+ {
+  "key": "de-blog-negative-klimmzuege-progression",
+  "lang": "de",
+  "title": "Negative Klimmzüge: die Progression zu Ihrem ersten Klimmzug",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "negative-pullup",
+  "cover": "blog/tractions-negatives-progression.webp"
+ },
+ {
+  "key": "de-blog-wie-viele-klimmzuege-schafft-ein-durchschnittlicher-mann",
+  "lang": "de",
+  "title": "Wie viele Klimmzüge schafft ein durchschnittlicher Mann?",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "pullup",
+  "cover": "blog/combien-de-tractions-homme-moyen.webp"
+ },
+ {
+  "key": "de-blog-wie-viele-liegestuetze-am-tag",
+  "lang": "de",
+  "title": "Wie viele Liegestütze am Tag für Fortschritte?",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "pushup",
+  "cover": "blog/combien-de-pompes-par-jour.webp"
  },
  {
   "key": "de-blog-bulgarian-split-squat-koerpergewicht",

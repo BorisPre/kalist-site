@@ -20,9 +20,10 @@ export const slugify=text=>text.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerC
   .replace(/&[a-z]+;/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 export const escapeHtml=text=>String(text).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 
-// options: {lang, url: path => public URL, container: (name, args, innerHtml, innerSource) => html}
+// options: {lang, url: path => public URL, container: (name, args, innerHtml, innerSource) => html,
+// figure: (src, alt) => html for a picture alone on its line}
 export function markdown(source,options={}){
-  const {lang='fr',url=p=>p,container=(n,a,inner)=>`<div class="${n}">${inner}</div>`}=options;
+  const {lang='fr',url=p=>p,container=(n,a,inner)=>`<div class="${n}">${inner}</div>`,figure}=options;
   const headings=[];const used=new Set();
   const unique=base=>{let id=base||'section',n=2;while(used.has(id))id=`${base}-${n++}`;used.add(id);return id;};
   const typo=text=>lang==='fr'?text.replace(/ ([:;?!»])/g,' $1').replace(/« /g,'« '):text;
@@ -90,7 +91,8 @@ export function markdown(source,options={}){
       const para=[];
       while(i<lines.length&&lines[i].trim()&&!(para.length&&isBlockStart(lines[i]))){para.push(lines[i].trim());i++;}
       const text=para.join(' ');
-      html.push(/^!\[[^\]]*\]\([^)]+\)$/.test(text)?`<figure>${inline(text)}</figure>`:`<p>${inline(text)}</p>`);
+      const alone=text.match(/^!\[([^\]]*)\]\(([^)\s]+)\)$/);
+      html.push(alone?(figure?figure(alone[2],typo(escapeHtml(alone[1]))):`<figure>${inline(text)}</figure>`):`<p>${inline(text)}</p>`);
     }
     return html.join('\n');
   }

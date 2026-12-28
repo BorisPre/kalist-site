@@ -2,7 +2,7 @@
 title: Planche lernen: von der Tuck Planche zur Full Planche
 seo_title: Planche Progression im Calisthenics in 7 Schritten
 short: Planche
-description: Lerne die Planche im Calisthenics: Handgelenke vorbereiten, Planche Lean, Tuck Planche, Advanced Tuck, Straddle und Full Planche. Mit Trainingstipps und typischen Fehlern.
+description: Planche Progression im Calisthenics: Handgelenke, Planche Lean, Tuck, Advanced Tuck, Straddle und Full Planche. Mit Trainingstipps und typischen Fehlern.
 summary: Handgelenke, Planche Lean, Tuck, Straddle: sieben Schritte in Richtung Full Planche.
 keyword: planche progression
 tags: [planche, statisch halten, drucktraining, parallettes]

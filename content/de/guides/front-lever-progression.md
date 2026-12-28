@@ -2,7 +2,7 @@
 title: Front Lever lernen: vom Hollow Body zum Full Front Lever
 seo_title: Front Lever Progression für Anfänger
 short: Front Lever
-description: Front Lever Progression in 6 Schritten: Hollow Body, Klimmzüge, Tuck Front Lever, Advanced Tuck, One-Leg und Full Front Lever. Mit Haltezeiten und Trainingstipps.
+description: Front Lever Progression in 6 Schritten: Hollow Body, Klimmzüge, Tuck, Advanced Tuck, One-Leg und Full Front Lever. Mit Haltezeiten und Trainingstipps.
 summary: Vom Hollow Body zum Full Front Lever – mit den Haltezeiten, auf die du hinarbeiten solltest.
 keyword: front lever progression
 tags: [front lever, statisch halten, stange, zugtraining]

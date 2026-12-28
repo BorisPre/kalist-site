@@ -30,7 +30,19 @@ for(const [path,{html,ids}] of pages){
     if(!/<link rel="canonical"/.test(html))errors.push(`${at} pas de canonical`);
   }
   for(const m of html.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/g))if(/<(button|a)\b/.test(m[1]))errors.push(`${at} élément interactif dans un lien : ${m[0].slice(0,80)}`);
-  for(const m of html.matchAll(/<img\b[^>]*>/g))if(!/\salt="/.test(m[0]))errors.push(`${at} image sans alt : ${m[0].slice(0,80)}`);
+  for(const m of html.matchAll(/<img\b[^>]*>/g))if(!/\salt="[^"]+"/.test(m[0]))errors.push(`${at} image sans texte alternatif : ${m[0].slice(0,80)}`);
+  // Structured data must parse, and every page except the home pages and 404 has its breadcrumb, seen and structured.
+  const ld=html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1];
+  let graph=[];try{graph=JSON.parse(ld)['@graph'];}catch{errors.push(`${at} données structurées illisibles`);}
+  if(!noindex&&!/^\/(\w\w\/)?$/.test(path)){
+    if(!/<ol class="crumbs">/.test(html))errors.push(`${at} pas de fil d’Ariane`);
+    const trail=graph.find(x=>x['@type']==='BreadcrumbList')?.itemListElement;
+    if(!trail)errors.push(`${at} pas de fil d’Ariane structuré`);
+    else for(const x of trail)if(!pages.has(x.item.replace(config.siteUrl,'')))errors.push(`${at} fil d’Ariane vers une page absente ${x.item}`);
+  }
+  // Pictures and clips named in the head and in the structured data must exist on the site.
+  const named=[...(html.match(/<head>[\s\S]*<\/head>/)?.[0]??'').matchAll(/https?:\/\/[^"\\]+\.(?:jpg|png|webp|mp4)/g)].map(m=>m[0]);
+  for(const u of new Set(named))if(u.startsWith(config.siteUrl+'/')&&!await exists(u.slice(config.siteUrl.length)))errors.push(`${at} média absent ${u}`);
   // hreflang pairs must point back at each other
   for(const m of html.matchAll(/<link rel="alternate" hreflang="(fr|en|es|de)" href="([^"]+)"/g)){
     const target=m[2].replace(config.siteUrl,'');
@@ -52,6 +64,12 @@ for(const [path,{html,ids}] of pages){
 const SITE=resolve(ROOT,'..');
 async function emptyFiles(dir){const out=[];for(const e of await readdir(dir,{withFileTypes:true})){if(e.name.startsWith('.'))continue;const p=join(dir,e.name);if(e.isDirectory())out.push(...await emptyFiles(p));else if((await stat(p)).size===0)out.push(relative(SITE,p));}return out;}
 for(const dir of [ROOT,join(SITE,'assets')])for(const file of await emptyFiles(dir))errors.push(`fichier vide (0 octet) : ${file}`);
+// The sitemap lists every indexable page once, and only files that exist.
+const sitemap=await readFile(join(ROOT,'sitemap.xml'),'utf8');
+const locs=[...sitemap.matchAll(/<url><loc>([^<]+)</g)].map(m=>m[1].slice(config.siteUrl.length));
+if(new Set(locs).size!==locs.length)errors.push('sitemap.xml : une page y figure deux fois');
+for(const [path,{html}] of pages)if(!/name="robots" content="noindex"/.test(html)&&!locs.includes(path))errors.push(`sitemap.xml : page oubliée ${path}`);
+for(const u of new Set([...sitemap.matchAll(/<(?:image:loc|video:thumbnail_loc|video:content_loc)>([^<]+)</g)].map(m=>m[1])))if(!await exists(u.slice(config.siteUrl.length)))errors.push(`sitemap.xml : média absent ${u}`);
 for(const w of warnings)console.log('⚠ '+w);
 for(const e of errors)console.log('✘ '+e);
 console.log(`${pages.size} pages vérifiées : ${errors.length} erreur(s), ${warnings.length} avertissement(s)`);

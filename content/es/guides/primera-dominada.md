@@ -2,7 +2,7 @@
 title: Cómo conseguir tu primera dominada: progresión en 5 pasos
 seo_title: Progresión para tu primera dominada en 5 pasos
 short: Primera dominada
-description: Consigue tu primera dominada en 5 pasos: cuelgue pasivo, cuelgue activo, remo australiano, negativas y dominada estricta. Objetivos, frecuencia y errores frecuentes.
+description: Progresión para tu primera dominada en 5 pasos: cuelgue pasivo y activo, remo australiano, negativas y dominada estricta. Objetivos y errores frecuentes.
 summary: Del cuelgue pasivo a la dominada estricta en cinco pasos animados.
 keyword: progresión primera dominada
 tags: [dominadas, principiantes, tirón, barra de dominadas]

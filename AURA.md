@@ -43,6 +43,7 @@ date: 2026-12-01
 - `cover_credit` : mention affichée en petit sous la photo (ex. « Photo : Pexels »). Obligatoire si la licence l’exige (CC BY, CC BY-SA…).
 - **Licences des photos** : uniquement des images libres pour un usage commercial (Pexels, CC0, CC BY, CC BY-SA…). Chaque photo ajoutée doit être inscrite dans `credits-images.md` à la racine du dépôt (source, lien, licence) ; le build le copie dans `docs/credits-images.md`. Les personnes photographiées ne sont ni des clients KALIST ni des ambassadeurs : ne jamais les présenter comme tels.
 - **Images dans le corps des articles de blog** : deux illustrations par article, choisies parmi les illustrations des mouvements de la bibliothèque (`assets/media/<mouvement>-peak.webp`) — le mouvement principal de l'article (champ `image`) après l'introduction, et un mouvement secondaire cohérent au milieu du texte. Syntaxe : une ligne `![texte alternatif](/assets/media/<mouvement>-peak.webp)` seule dans son paragraphe. Le texte alternatif décrit le mouvement dans la langue de l'article et se termine par le mot-clé principal (champ `keyword`) après un tiret cadratin, comme `cover_alt`. Pas de photo externe dans le corps sans inscription dans `credits-images.md`.
+  Le build en fait un lien vers la fiche du mouvement et affiche la version nette (`<mouvement>-large.webp`) ; écrivez toujours `-peak.webp`. Un texte alternatif vide bloque le contrôle.
 - `ref` : le même identifiant dans toutes les versions (fr/en/es/de). C’est ce qui relie les traductions pour Google (hreflang).
 - `updated` (facultatif) : date de mise à jour, à ajouter quand vous révisez un article.
 
@@ -87,6 +88,21 @@ git add -A && git commit -m "Article : abdos calisthenics" && git push
 ```
 
 `npm run check` doit afficher 0 erreur. GitHub Pages publie en une à deux minutes.
+
+### Vidéos YouTube
+
+Une vidéo de la chaîne KALIST s’ajoute dans `data/videos.json`, avec sa miniature dans `assets/img/videos/<id>.jpg` (1280 × 720, ou 720 × 1280 pour un Short) :
+
+```json
+{ "id": "identifiant à 11 caractères", "date": "2026-12-28", "seconds": 42, "vertical": true, "home": true, "exercises": ["pullup"],
+  "title": { "fr": "…", "en": "…", "es": "…", "de": "…" }, "text": { "fr": "…", "en": "…", "es": "…", "de": "…" } }
+```
+
+- `date` et `seconds` : la vraie date de mise en ligne et la vraie durée. `home` : visible sur l’accueil (4 au maximum). `exercises` : fiches où elle apparaît.
+- Dans un article : `::: video <id>` puis `:::`.
+- Le lecteur ne se charge qu’après un appui du visiteur : rien n’est demandé à YouTube avant. Données structurées et plan du site sont écrits par le build.
+
+Les comptes officiels (YouTube, Instagram, TikTok…) se remplissent dans `site.config.mjs` › `social` : ils apparaissent en bas de chaque page et dans les données structurées (`sameAs`).
 
 ## 3. Règles éditoriales
 

@@ -1,7 +1,7 @@
 ---
 title: Calisthenics Trainingsplan für Anfänger: ein 3-Tage-Plan zum Einstieg
 seo_title: Calisthenics Trainingsplan Anfänger: 3-Tage-Plan
-description: Ein Calisthenics Trainingsplan für Anfänger mit zwei Workouts, A und B, dreimal pro Woche im Wechsel: Übungen, Sätze, Wiederholungen, Pausen und wie du dich steigerst.
+description: Calisthenics Trainingsplan für Anfänger: zwei Workouts, A und B, dreimal pro Woche im Wechsel. Mit Übungen, Sätzen, Wiederholungen und Pausen.
 keyword: calisthenics trainingsplan anfänger
 tags: [trainingsplan, anfänger, körpergewicht, ganzkörper]
 image: australian-row

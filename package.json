@@ -10,6 +10,7 @@
   "scripts": {
     "sync": "node scripts/sync-from-app.mjs",
     "posters": "node scripts/posters.mjs",
+    "images": "node scripts/exercise-images.mjs",
     "build": "node scripts/build.mjs",
     "og": "node scripts/og.mjs",
     "serve": "node scripts/serve.mjs",

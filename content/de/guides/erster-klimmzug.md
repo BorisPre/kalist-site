@@ -2,7 +2,7 @@
 title: Erster Klimmzug lernen: die Progression in 5 Schritten
 seo_title: Ersten Klimmzug lernen: Progression in 5 Schritten
 short: Erster Klimmzug
-description: Lerne deinen ersten Klimmzug in 5 Schritten – Dead Hang, Active Hang, Australian Rows, negative Klimmzüge und der strikte Klimmzug. Mit Zielen, Trainingshäufigkeit und typischen Fehlern.
+description: Ersten Klimmzug lernen in 5 Schritten: Dead Hang, Active Hang, Australian Rows, negative und strikte Klimmzüge. Mit Zielen und typischen Fehlern.
 summary: Vom Dead Hang zum strikten Klimmzug in fünf animierten Schritten.
 keyword: ersten klimmzug lernen
 tags: [klimmzug, anfänger, zugtraining, klimmzugstange]

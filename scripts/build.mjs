@@ -7,6 +7,7 @@ import {resolve,dirname,join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import config from '../site.config.mjs';
 import {STRINGS} from '../src/strings.mjs';
+import {SEO,PLATFORMS} from '../src/seo.mjs';
 import {markdown,frontMatter,escapeHtml as esc} from './markdown.mjs';
 
 const ROOT=resolve(dirname(fileURLToPath(import.meta.url)),'..');
@@ -16,11 +17,35 @@ const LANG_NAMES={fr:'Français',en:'English',es:'Español',de:'Deutsch'};
 const movements=JSON.parse(await readFile(join(ROOT,'data/movements.json'),'utf8'));
 const byId=Object.fromEntries(movements.map(m=>[m.id,m]));
 const paths=JSON.parse(await readFile(join(ROOT,'data/paths.json'),'utf8'));
+// YouTube videos shown on the site (AURA.md, « Vidéos YouTube »); thumbnails are ours, in assets/img/videos/<id>.jpg.
+const videos=JSON.parse(await readFile(join(ROOT,'data/videos.json'),'utf8'));
+const videoById=Object.fromEntries(videos.map(v=>[v.id,v]));
+for(const v of videos){
+  if(!/^[\w-]{11}$/.test(v.id)||!/^\d{4}-\d\d-\d\d$/.test(v.date??'')||!(v.seconds>0))throw Error(`data/videos.json : id, date ou seconds invalide pour « ${v.id} »`);
+  for(const l of LANGS)if(!v.title?.[l]||!v.text?.[l])throw Error(`data/videos.json : titre ou texte ${l} absent pour ${v.id}`);
+  for(const id of v.exercises??[])if(!byId[id])throw Error(`data/videos.json : mouvement inconnu « ${id} » pour ${v.id}`);
+  if(!existsSync(join(ROOT,'assets/img/videos',v.id+'.jpg')))throw Error(`Miniature absente : assets/img/videos/${v.id}.jpg`);
+}
 const url=p=>config.basePath+p;
 const abs=p=>config.siteUrl+p;
 const today=new Date().toISOString().slice(0,10);
 const hash=async file=>createHash('sha1').update(await readFile(join(ROOT,file))).digest('hex').slice(0,8);
 const V={css:await hash('src/site.css'),js:await hash('src/site.js')};
+// Real size of a WebP file, so every <img> reserves its place (no layout shift) and srcset widths are exact.
+const sizes=new Map();
+async function webpSize(file){
+  if(sizes.has(file))return sizes.get(file);
+  const b=await readFile(join(ROOT,file)),kind=b.toString('latin1',12,16);
+  const size=kind==='VP8X'?[b.readUIntLE(24,3)+1,b.readUIntLE(27,3)+1]:kind==='VP8L'?[(b.readUInt32LE(21)&0x3fff)+1,((b.readUInt32LE(21)>>14)&0x3fff)+1]:[b.readUInt16LE(26)&0x3fff,b.readUInt16LE(28)&0x3fff];
+  sizes.set(file,size);return size;
+}
+// Length of an MP4, from its movie header.
+async function mp4Seconds(file){const b=await readFile(join(ROOT,file)),i=b.indexOf('mvhd')+4,v1=b[i]===1;return v1?Number(b.readBigUInt64BE(i+24))/b.readUInt32BE(i+20):b.readUInt32BE(i+16)/b.readUInt32BE(i+12);}
+for(const m of movements){
+  [m.media.largeWidth,m.media.largeHeight]=await webpSize(`assets/media/${m.id}-large.webp`);
+  m.media.seconds=await mp4Seconds(`assets/media/${m.media.video}`);
+}
+for(const file of await readdir(join(ROOT,'assets/img/blog')))if(file.endsWith('.webp'))await webpSize(`assets/img/blog/${file}`);
 const home=lang=>lang==='fr'?'/':`/${lang}/`;
 const homeAlternates=Object.fromEntries(LANGS.map(l=>[l,home(l)]));
 
@@ -65,12 +90,36 @@ function moveCard(id,lang,label=''){
   const m=byId[id];if(!m)throw Error(`Mouvement inconnu : ${id}`);
   return `<a class="guide-card" href="${url(exPath(m,lang))}">${plate(id,lang,{auto:true,button:false})}<h3>${esc(m[lang].name)}</h3><div class="meta">${label?`<span class="chip lime">${esc(label)}</span>`:''}${levelChip(m,lang)}<span class="chip">${targetText(m,lang)}</span></div></a>`;
 }
-function plate(id,lang,{auto=false,eager=false,button=true}={}){
+function plate(id,lang,{auto=false,eager=false,button=true,large=false}={}){
   const m=byId[id];if(!m)throw Error(`Mouvement inconnu : ${id}`);
   const name=m[lang].name;
-  const alt={fr:`Illustration anatomique du mouvement ${name}`,en:`Anatomical illustration of the ${name}`,es:`Ilustración anatómica del movimiento ${name}`,de:`Anatomische Illustration der Bewegung ${name}`}[lang];
-  return `<div class="plate"${auto?' data-auto':''}><img src="${url(`/assets/media/${m.media.peak}`)}" alt="${esc(alt)}" width="${m.media.width}" height="${m.media.height}" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async"><video muted loop playsinline preload="none" data-src="${url(`/assets/media/${m.media.video}`)}" aria-hidden="true"></video>${button?`<button class="play" type="button" aria-label="${esc(S(lang).library.play)}${colon(lang)}${esc(name)}">${ICON.play}</button>`:''}</div>`;
+  const alt=SEO[lang][large?'hero':'card'](m[lang]);
+  const src=large?`src="${url(`/assets/media/${m.id}-large.webp`)}" srcset="${url(`/assets/media/${m.media.peak}`)} ${m.media.width}w, ${url(`/assets/media/${m.id}-large.webp`)} ${m.media.largeWidth}w" sizes="(max-width:860px) 280px, 340px"`:`src="${url(`/assets/media/${m.media.peak}`)}"`;
+  return `<div class="plate"${auto?' data-auto':''}><img ${src} alt="${esc(alt)}" width="${large?m.media.largeWidth:m.media.width}" height="${large?m.media.largeHeight:m.media.height}" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async"><video muted loop playsinline preload="none" data-src="${url(`/assets/media/${m.media.video}`)}" aria-hidden="true"></video>${button?`<button class="play" type="button" aria-label="${esc(S(lang).library.play)}${colon(lang)}${esc(name)}">${ICON.play}</button>`:''}</div>`;
 }
+
+// Pictures inside articles: a movement drawing links to its exercise page; photos keep their real size.
+const mdFigure=lang=>(src,alt)=>{
+  const m=byId[src.match(/^\/assets\/media\/([\w-]+)-peak\.webp$/)?.[1]];
+  if(m){
+    const href=url(exPath(m,lang));
+    return `<figure class="move-figure"><a href="${href}"><img src="${url(`/assets/media/${m.id}-large.webp`)}" srcset="${url(src)} ${m.media.width}w, ${url(`/assets/media/${m.id}-large.webp`)} ${m.media.largeWidth}w" sizes="(max-width:780px) 100vw, 740px" alt="${alt}" width="${m.media.largeWidth}" height="${m.media.largeHeight}" loading="lazy" decoding="async"></a><figcaption><a href="${href}">${esc(SEO[lang].caption(m[lang].name))} →</a></figcaption></figure>`;
+  }
+  const size=sizes.get(src.slice(1));
+  return `<figure><img src="${url(src)}" alt="${alt}"${size?` width="${size[0]}" height="${size[1]}"`:''} loading="lazy" decoding="async"></figure>`;
+};
+// A YouTube video: our own thumbnail and a normal link; the player (youtube-nocookie) loads only when the visitor presses play.
+const isoDuration=s=>`PT${s>=60?Math.floor(s/60)+'M':''}${Math.round(s%60)}S`;
+const watchUrl=v=>`https://www.youtube.com/${v.vertical?`shorts/${v.id}`:`watch?v=${v.id}`}`;
+function videoCard(v,lang,tag='h3'){
+  const s=SEO[lang].videos;
+  return `<figure class="yt${v.vertical?' vertical':''}"><a class="yt-play" href="${watchUrl(v)}" data-yt="${v.id}" rel="noopener" target="_blank" aria-label="${esc(s.play)}${colon(lang)}${esc(v.title[lang])}"><img src="${url(`/assets/img/videos/${v.id}.jpg`)}" alt="${esc(v.title[lang])}" width="${v.vertical?720:1280}" height="${v.vertical?1280:720}" loading="lazy" decoding="async"><span class="play">${ICON.play}</span></a><figcaption><${tag}>${esc(v.title[lang])}</${tag}><p>${esc(v.text[lang])}</p><small>${esc(s.note)} <a href="${watchUrl(v)}" rel="noopener" target="_blank">${esc(s.watch)}</a></small></figcaption></figure>`;
+}
+const youtubeLd=(v,lang)=>({'@type':'VideoObject',name:v.title[lang],description:v.text[lang],thumbnailUrl:[abs(`/assets/img/videos/${v.id}.jpg`)],uploadDate:`${v.date}T12:00:00+01:00`,duration:isoDuration(v.seconds),embedUrl:`https://www.youtube.com/embed/${v.id}`,url:watchUrl(v),publisher:{'@id':abs('/#org')}});
+// The exercise animation, as search engines read it. The clips went online with the exercise pages on 2026-12-06.
+const CLIPS_ONLINE='2026-12-06';
+const clipLd=(m,lang)=>({'@type':'VideoObject',name:SEO[lang].clip(m[lang].name),description:SEO[lang].clipText(m[lang]),thumbnailUrl:[abs(`/assets/og/exercices/${m.id}.jpg`),abs(`/assets/media/${m.id}-large.webp`)],uploadDate:`${CLIPS_ONLINE}T12:00:00+01:00`,duration:isoDuration(m.media.seconds),contentUrl:abs(`/assets/media/${m.media.video}`),inLanguage:lang,publisher:{'@id':abs('/#org')}});
+const imageLd=(path,width,height,caption)=>({'@type':'ImageObject',contentUrl:abs(path),url:abs(path),width,height,caption});
 
 // Photo cover (front matter: cover: blog/<slug>.webp, cover_alt, optional cover_credit).
 // Falls back to the movement plate when absent; plates stay in the article body.
@@ -91,7 +140,8 @@ function headerCta(lang){
   return link?`<a class="btn primary small" href="${esc(link)}" rel="noopener">${{fr:'Télécharger',en:'Download',es:'Descargar',de:'Laden'}[lang]}</a>`:`<a class="btn primary small" href="mailto:${config.email}?subject=${encodeURIComponent(s.notifySubject)}">${{fr:'Être prévenu',en:'Get notified',es:'Avísame',de:'Benachrichtigen'}[lang]}</a>`;
 }
 const phone=(lang,shot,{tilt=false,eager=false,alt=''}={})=>`<div class="phone${tilt?' tilt':''}"><img src="${url(`/assets/img/app-${['fr','en'].includes(lang)?lang:'en'}-${shot}.webp`)}" alt="${esc(alt)}" width="600" height="1067" ${eager?'':'loading="lazy" '}decoding="async"></div>`;
-const crumbs=(lang,items)=>`<ol class="crumbs">${items.map(([label,path],i)=>`<li>${i<items.length-1?`<a href="${url(path)}">${esc(label)}</a>`:`<span aria-current="page">${esc(label)}</span>`}</li>`).join('')}</ol>`;
+// Breadcrumbs: visible trail and its structured twin (crumbsLd).
+const crumbs=(lang,items)=>`<nav aria-label="${SEO[lang].trail}"><ol class="crumbs">${items.map(([label,path],i)=>`<li>${i<items.length-1?`<a href="${url(path)}">${esc(label)}</a>`:`<span aria-current="page">${esc(label)}</span>`}</li>`).join('')}</ol></nav>`;
 const crumbsLd=items=>({'@type':'BreadcrumbList',itemListElement:items.map(([name,path],i)=>({'@type':'ListItem',position:i+1,name,item:abs(path)}))});
 const readMinutes=words=>Math.max(1,Math.round(words/200));
 
@@ -104,7 +154,10 @@ function faqOf(body){
 const faqLd=list=>list.length?{'@type':'FAQPage',mainEntity:list.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}:null;
 
 // ---------- Layout ----------
-const ORG={'@type':'Organization','@id':abs('/#org'),name:'KALIST',url:abs('/'),logo:abs('/assets/img/icon-512.png'),email:config.email};
+const ORG={'@type':'Organization','@id':abs('/#org'),name:'KALIST',url:abs('/'),logo:abs('/assets/img/icon-512.png'),email:config.email,
+  sameAs:[config.stores.googlePlay.split('&')[0],config.stores.appStore,...Object.keys(PLATFORMS).map(k=>config.social?.[k])].filter(Boolean)};
+// Every place where KALIST lives: stores first, then the accounts filled in site.config.mjs › social.
+const platforms=lang=>`<nav class="platforms" aria-label="${esc(SEO[lang].follow)}"><ul><li><a href="${esc(config.stores.googlePlay)}" rel="noopener">Google Play</a></li>${config.stores.appStore?`<li><a href="${esc(config.stores.appStore)}" rel="noopener">App Store</a></li>`:''}${Object.entries(PLATFORMS).filter(([k])=>config.social?.[k]).map(([k,name])=>`<li><a href="${esc(config.social[k])}" rel="me noopener">${name}</a></li>`).join('')}</ul></nav>`;
 const ogKey=path=>path.replace(/\.html$/,'').replace(/^\/|\/$/g,'').replace(/\//g,'-')||'home';
 const ogImage=(path,lang)=>{const key=ogKey(path);return existsSync(join(ROOT,'assets/og',key+'.jpg'))?`/assets/og/${key}.jpg`:`/assets/og/${lang==='fr'?'home':'en'}.jpg`;};
 const pages=[];
@@ -125,7 +178,8 @@ function layout(page){
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(page.title)}</title>
 <meta name="description" content="${esc(page.description)}">
-${page.noindex?'<meta name="robots" content="noindex">':`<link rel="canonical" href="${abs(page.path)}">`}
+${page.noindex?'<meta name="robots" content="noindex">':`<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="canonical" href="${abs(page.path)}">`}
 ${page.noindex?'':Object.entries(alternates).map(([l,p])=>`<link rel="alternate" hreflang="${l}" href="${abs(p)}">`).join('\n')}
 ${!page.noindex&&alternates.fr?`<link rel="alternate" hreflang="x-default" href="${abs(alternates.fr)}">`:''}
 <meta property="og:type" content="${page.ogType??'website'}">
@@ -164,7 +218,7 @@ ${page.html}
 </main>
 <footer class="site"><div class="wrap">
 <div class="foot">
-<div><a class="brand" href="${url(home(lang))}">${LOGO}<span>KALIST</span></a><p>${esc(s.tagline)}</p><p><a href="mailto:${config.email}">${config.email}</a></p></div>
+<div><a class="brand" href="${url(home(lang))}">${LOGO}<span>KALIST</span></a><p>${esc(s.tagline)}</p><p><a href="mailto:${config.email}">${config.email}</a></p>${platforms(lang)}</div>
 <div><h2>${s.nav.guides}</h2><ul>${content[lang].guides.map(g=>`<li><a href="${url(g.path)}">${esc(g.short||g.title)}</a></li>`).join('')}</ul></div>
 <div><h2>${s.footer.site}</h2><ul><li><a href="${url(home(lang))}">${s.home}</a></li><li><a href="${url(s.paths.exercises)}">${s.nav.exercises}</a></li><li><a href="${url(s.paths.blog)}">${s.nav.blog}</a></li><li><a href="${url(home(lang))}#app">${s.nav.app}</a></li>${LANGS.filter(l=>l!==lang).map(l=>`<li><a href="${url(alternates[l]??home(l))}" hreflang="${l}" lang="${l}">${LANG_NAMES[l]}</a></li>`).join('')}</ul></div>
 <div><h2>${s.footer.legal}</h2><ul>${legalLinks.map(([k,p])=>`<li><a href="${url(p)}">${s.footer[k]}</a></li>`).join('')}</ul></div>
@@ -189,7 +243,11 @@ function containers(lang,item){
       return `<section class="step" id="${m.id}"><div>${plate(m.id,lang,{auto:true})}</div><div><span class="step-num">${s.guide.step} ${step}</span><h3>${esc(m[lang].name)}</h3><ul class="chips"><li>${levelChip(m,lang)}</li><li><span class="chip">${esc(m[lang].equipment)}</span></li><li><span class="chip lime">${s.guide.target}${colon(lang)}${targetText(m,lang)}</span></li></ul>${inner}<p class="muscles">${s.guide.muscles}${colon(lang)}${esc(m[lang].muscles.join(', '))}</p><a class="more" href="${url(exPath(m,lang))}">${s.exercise.see}${colon(lang)}${esc(m[lang].name)} →</a></div></section>`;
     }
     if(name==='note')return `<div class="note">${inner}</div>`;
-    if(name==='cta')return `<div class="in-app"><div><h3>${esc(args||s.guide.inApp)}</h3>${inner||`<p>${s.guide.inAppLead}</p>`}${storeCta(lang)}</div>${phone(lang,'mouvement',{alt:''})}</div>`;
+    if(name==='cta')return `<div class="in-app"><div><h3>${esc(args||s.guide.inApp)}</h3>${inner||`<p>${s.guide.inAppLead}</p>`}${storeCta(lang)}</div>${phone(lang,'mouvement',{alt:SEO[lang].appShot})}</div>`;
+    if(name==='video'){
+      const v=videoById[args];if(!v)throw Error(`${item.path} : vidéo inconnue « ${args} » (data/videos.json)`);
+      (item.videos??=new Set()).add(v);return videoCard(v,lang);
+    }
     if(name==='moves'){
       const ids=args.split(',').map(x=>x.trim()).filter(Boolean);
       for(const id of ids)if(!byId[id])throw Error(`${item.path} : mouvement inconnu « ${id} »`);
@@ -234,6 +292,10 @@ for(const lang of LANGS){
 <div class="block-head"><div><span class="eyebrow">${s.libraryBlock.eyebrow}</span><h2>${s.libraryBlock.title}</h2><p class="lead">${s.libraryBlock.lead}</p></div><a class="btn ghost" href="${url(s.paths.exercises)}">${s.libraryBlock.cta}${ICON.arrow}</a></div>
 <div class="grid three">${showcase.map(id=>`<a class="guide-card" href="${url(exPath(byId[id],lang))}">${plate(id,lang,{auto:true,button:false})}<h3>${esc(byId[id][lang].name)}</h3><div class="meta">${levelChip(byId[id],lang)}<span class="chip">${esc(byId[id][lang].category)}</span></div></a>`).join('')}</div>
 </div></section>
+${videos.some(v=>v.home)?`<section class="block" id="videos"><div class="wrap">
+<div class="block-head"><div><span class="eyebrow">${SEO[lang].videos.eyebrow}</span><h2>${SEO[lang].videos.title}</h2></div>${config.social?.youtube?`<a class="btn ghost" href="${esc(config.social.youtube)}" rel="me noopener">YouTube${ICON.arrow}</a>`:''}</div>
+<div class="yt-grid">${videos.filter(v=>v.home).slice(0,4).map(v=>videoCard(v,lang)).join('')}</div>
+</div></section>`:''}
 <section class="block"><div class="wrap privacy"><div class="shield">${ICON.shield}</div><div><span class="eyebrow">${s.privacy.eyebrow}</span><h2>${s.privacy.title}</h2><p class="lead" style="margin-top:14px">${s.privacy.lead}</p></div></div></section>
 ${c.blog.length?`<section class="block band"><div class="wrap">
 <div class="block-head"><div><span class="eyebrow">${s.blogBlock.eyebrow}</span><h2>${s.blogBlock.title}</h2></div><a class="btn ghost" href="${url(s.paths.blog)}">${s.blogBlock.all}${ICON.arrow}</a></div>
@@ -245,10 +307,12 @@ ${c.blog.length?`<section class="block band"><div class="wrap">
 </div></section>
 ${finalCta(lang)}`;
   add({lang,path:home(lang),alternates:homeAlternates,section:'home',
-    title:{fr:'KALIST — Application de calisthenics et street workout',en:'KALIST — Calisthenics app: programs, skills and camera coach',es:'KALIST — App de calistenia: programas, figuras y entrenador con cámara',de:'KALIST — Calisthenics-App: Programme, Skills und Kamera-Coach'}[lang],
-    description:{fr:`Application de calisthenics : programmes au poids du corps, ${movements.length} mouvements animés, parcours de figures et coach caméra sur votre téléphone.`,en:`Calisthenics app: bodyweight programs, ${movements.length} animated movements, skill paths from first pull-up to front lever, and an on-device camera coach.`,es:`App de calistenia: programas con el peso corporal, ${movements.length} movimientos animados, rutas de figuras de la primera dominada al front lever y entrenador con cámara en el dispositivo.`,de:`Calisthenics-App: Trainingspläne mit dem eigenen Körpergewicht, ${movements.length} animierte Bewegungen, Skill-Pfade vom ersten Klimmzug zum Front Lever und Kamera-Coach auf dem Gerät.`}[lang],
+    title:{fr:'KALIST — Application de calisthenics et street workout',en:'KALIST — Calisthenics app: programs, skills and camera coach',es:'KALIST — App de calistenia con entrenador por cámara',de:'KALIST — Calisthenics-App: Skills, Pläne und Kamera-Coach'}[lang],
+    description:{fr:`Application de calisthenics : programmes au poids du corps, ${movements.length} mouvements animés, parcours de figures et coach caméra sur votre téléphone.`,en:`Calisthenics app: bodyweight programs, ${movements.length} animated movements, skill paths from first pull-up to front lever, and an on-device camera coach.`,es:`App de calistenia: programas con el peso corporal, ${movements.length} movimientos animados, rutas de la primera dominada al front lever y entrenador con cámara.`,de:`Calisthenics-App: Trainingspläne mit dem Körpergewicht, ${movements.length} animierte Bewegungen, Skill-Pfade vom ersten Klimmzug zum Front Lever und Kamera-Coach.`}[lang],
     preload:`<link rel="preload" as="image" href="${url('/assets/img/hero-1600.webp')}" imagesrcset="${url('/assets/img/hero-960.webp')} 960w, ${url('/assets/img/hero-1600.webp')} 1600w" imagesizes="100vw" fetchpriority="high">`,
-    ld:[{'@type':'MobileApplication','@id':abs('/#app'),name:'KALIST',operatingSystem:'Android',downloadUrl:config.stores.googlePlay,installUrl:config.stores.googlePlay,applicationCategory:'HealthApplication',inLanguage:['fr','en','es','de','zh'],description:s.tagline,publisher:{'@id':abs('/#org')},image:abs('/assets/img/icon-512.png')},faqLd(s.faq)],
+    ld:[{'@type':'MobileApplication','@id':abs('/#app'),name:'KALIST',operatingSystem:'Android',downloadUrl:config.stores.googlePlay,installUrl:config.stores.googlePlay,applicationCategory:'HealthApplication',inLanguage:['fr','en','es','de','zh'],description:s.tagline,publisher:{'@id':abs('/#org')},image:abs('/assets/img/icon-512.png'),
+      offers:{'@type':'Offer',price:0,priceCurrency:'EUR'},screenshot:s.shots.items.map(([shot,cap])=>imageLd(`/assets/img/app-${lang==='fr'?'fr':'en'}-${shot}.webp`,600,1067,cap))},faqLd(s.faq),...videos.filter(v=>v.home).slice(0,4).map(v=>youtubeLd(v,lang))],
+    videos:videos.filter(v=>v.home).slice(0,4),
     html});
 }
 
@@ -268,7 +332,7 @@ for(const lang of LANGS){
   const s=S(lang);
   for(const kind of ['guides','blog']){
     for(const item of content[lang][kind]){
-      const md=markdown(item.body,{lang,url:mdUrl,container:containers(lang,item)});
+      const md=markdown(item.body,{lang,url:mdUrl,container:containers(lang,item),figure:mdFigure(lang)});
       item.md=md;
       const alternates=Object.fromEntries(twins(item).map(x=>[x.lang,x.path]));
       const section=kind==='guides'?'guides':'blog';
@@ -294,7 +358,7 @@ ${crumbs(lang,trail)}
 <h1>${esc(item.title)}</h1>
 <p class="lead">${esc(item.description)}</p>
 <div class="meta-row">${p?`<span class="chip lime">${p.steps.length} ${s.guide.steps}</span>`:''}<span class="chip">${minutes} ${s.guide.read}</span><span class="chip"><span>${s.guide.updated} <time datetime="${item.updated||item.date}">${s.date(item.updated||item.date)}</time></span></span></div>
-</div>${item.cover?cover(item,{eager:true,credit:true}):plate(hero,lang,{auto:true,eager:true})}</div>
+</div>${item.cover?cover(item,{eager:true,credit:true}):plate(hero,lang,{auto:true,eager:true,large:true})}</div>
 </div></header>
 <div class="wrap article">
 <article class="prose">${md.html}${prevNext}</article>
@@ -308,10 +372,10 @@ ${crumbs(lang,trail)}
         title:`${item.seo_title||item.title} | KALIST`,ogTitle:item.title,description:item.description,
         imageAlt:item.cover_alt??(item.keyword?`${item.title} — ${item.keyword}`:item.title),
         ld:[{'@type':kind==='guides'?'Article':'BlogPosting',headline:item.title,description:item.description,inLanguage:lang,
-          datePublished:item.date,dateModified:item.updated||item.date,mainEntityOfPage:abs(item.path),image:abs(ogImage(item.path,lang)),
+          datePublished:item.date,dateModified:item.updated||item.date,mainEntityOfPage:abs(item.path),image:[item.cover?imageLd(`/assets/img/${item.cover}`,...sizes.get(`assets/img/${item.cover}`),item.cover_alt):imageLd(`/assets/media/${hero}-large.webp`,byId[hero].media.largeWidth,byId[hero].media.largeHeight,SEO[lang].hero(byId[hero][lang])),abs(ogImage(item.path,lang))],
           author:{'@type':'Organization',name:'KALIST',url:abs('/')},publisher:{'@id':abs('/#org')},keywords:[item.keyword,...(item.tags||[])].filter(Boolean).join(', ')},
-          crumbsLd(trail),faqLd(faqOf(item.body))],
-        html,item});
+          crumbsLd(trail),faqLd(faqOf(item.body)),...[...(item.videos??[])].map(v=>youtubeLd(v,lang))],
+        videos:[...(item.videos??[])],html,item});
     }
   }
 }
@@ -329,7 +393,7 @@ for(const lang of LANGS){
 <section class="block"><div class="wrap"><div class="grid four">${content[lang].guides.map(g=>guideCard(g,lang)).join('')}</div></div></section>${finalCta(lang)}`});
   add({lang,path:bp,alternates:Object.fromEntries(LANGS.map(l=>[l,STRINGS[l].paths.blog])),section:'blog',
     title:{fr:'Blog calisthenics et street workout | KALIST',en:'Calisthenics blog: advice and programs | KALIST',es:'Blog de calistenia y street workout | KALIST',de:'Calisthenics-Blog: Tipps und Trainingspläne | KALIST'}[lang],
-    description:{fr:'Conseils de calisthenics pour débuter, s’entraîner à la maison sans matériel et progresser au poids du corps.',en:'Calisthenics advice to get started, train at home without equipment and progress with bodyweight training.',es:'Consejos de calistenia para empezar, entrenar en casa sin material y progresar con el peso corporal.',de:'Calisthenics-Tipps für den Start, Training zu Hause ohne Geräte und Fortschritt mit dem eigenen Körpergewicht.'}[lang],
+    description:{fr:'Conseils de calisthenics et de street workout : débuter, s’entraîner à la maison sans matériel, réussir ses tractions et progresser au poids du corps.',en:'Calisthenics and street workout advice: get started, train at home without equipment, master pull-ups and progress with bodyweight training.',es:'Consejos de calistenia y street workout: empezar, entrenar en casa sin material, lograr tus dominadas y progresar con el peso corporal.',de:'Tipps zu Calisthenics und Street Workout: Einstieg, Training zu Hause ohne Geräte, Klimmzüge lernen und mit dem Körpergewicht besser werden.'}[lang],
     ld:[crumbsLd(bTrail),{'@type':'Blog',name:s.blog.eyebrow,inLanguage:lang,url:abs(bp),publisher:{'@id':abs('/#org')}}],
     html:`<header class="page-head"><div class="wrap">${crumbs(lang,bTrail)}<span class="eyebrow">${s.blogBlock.eyebrow}</span><h1>${s.blog.eyebrow}</h1><p class="lead">${esc({fr:'Débuter, s’entraîner à la maison, choisir ses exercices : des conseils concrets pour progresser au poids du corps.',en:'Getting started, training at home, choosing your exercises: practical advice to progress with bodyweight training.',es:'Empezar, entrenar en casa, elegir tus ejercicios: consejos prácticos para progresar con el peso corporal.',de:'Starten, zu Hause trainieren, Übungen wählen: praktische Tipps für Fortschritt mit dem eigenen Körpergewicht.'}[lang])}</p></div></header>
 <section class="block"><div class="wrap"><div class="grid">${content[lang].blog.map(p=>postCard(p,lang)).join('')}</div></div></section>${finalCta(lang)}`});
@@ -346,7 +410,7 @@ for(const lang of LANGS){
     movements.filter(m=>m.level===level).map(m=>{const g=guideFor(m.id);return `<article class="move" id="${m.id}" data-cat="${m.category}" data-level="${m.level}">${plate(m.id,lang)}<h3><a href="${url(exPath(m,lang))}">${esc(m[lang].name)}</a></h3><div class="meta">${levelChip(m,lang)}<span class="chip">${esc(m[lang].category)}</span><span class="chip">${esc(m[lang].equipment)}</span></div><p>${esc(m[lang].cue)}</p><p class="muscles">${L.target}${colon(lang)}${targetText(m,lang)} · ${s.guide.muscles}${colon(lang)}${esc(m[lang].muscles.join(', '))}</p><a class="more" href="${url(exPath(m,lang))}">${s.exercise.see} →</a>${g?`<a class="more" href="${url(g.path)}">${L.partOf}${colon(lang)}${esc(g.short||g.title)} →</a>`:''}</article>`;}).join('')).join('');
   add({lang,path,alternates:Object.fromEntries(LANGS.map(l=>[l,STRINGS[l].paths.exercises])),section:'exercises',
     title:{fr:`Exercices de calisthenics : ${movements.length} mouvements animés | KALIST`,en:`Calisthenics exercises: ${movements.length} animated movements | KALIST`,es:`Ejercicios de calistenia: ${movements.length} movimientos animados | KALIST`,de:`Calisthenics-Übungen: ${movements.length} animierte Bewegungen | KALIST`}[lang],
-    description:{fr:'Liste des exercices de calisthenics du débutant à l’avancé : pompes, tractions, dips, gainage, jambes, anneaux et figures, avec animation et muscles travaillés.',en:'Calisthenics exercise list from beginner to advanced: push-ups, pull-ups, dips, core, legs, rings and skills, each with an animation and the muscles worked.',es:'Lista de ejercicios de calistenia de principiante a avanzado: flexiones, dominadas, fondos, core, piernas, anillas y figuras, con animación y músculos trabajados.',de:'Calisthenics-Übungsliste von Anfänger bis Fortgeschritten: Liegestütze, Klimmzüge, Dips, Core, Beine, Ringe und Skills, jeweils mit Animation und beanspruchten Muskeln.'}[lang],
+    description:{fr:'Liste des exercices de calisthenics du débutant à l’avancé : pompes, tractions, dips, gainage, jambes, anneaux et figures, avec animation et muscles travaillés.',en:'Calisthenics exercise list from beginner to advanced: push-ups, pull-ups, dips, core, legs, rings and skills, each with an animation and the muscles worked.',es:'Ejercicios de calistenia de principiante a avanzado: flexiones, dominadas, fondos, core, piernas, anillas y figuras, con animación y músculos trabajados.',de:'Calisthenics-Übungen für Anfänger bis Fortgeschrittene: Liegestütze, Klimmzüge, Dips, Core, Beine, Ringe und Skills, mit Animation und Muskeln.'}[lang],
     ld:[crumbsLd(trail),{'@type':'CollectionPage',name:s.libraryBlock.title,inLanguage:lang,url:abs(path)}],
     html:`<header class="page-head"><div class="wrap">${crumbs(lang,trail)}<span class="eyebrow">${s.libraryBlock.eyebrow}</span><h1>${esc({fr:`Exercices de calisthenics : ${movements.length} mouvements animés`,en:`Calisthenics exercises: ${movements.length} animated movements`,es:`Ejercicios de calistenia: ${movements.length} movimientos animados`,de:`Calisthenics-Übungen: ${movements.length} animierte Bewegungen`}[lang])}</h1><p class="lead">${esc(s.libraryBlock.lead)}</p></div></header>
 <section class="block" style="padding-top:40px"><div class="wrap">
@@ -360,6 +424,16 @@ for(const lang of LANGS){
 // ---------- One page per exercise ----------
 // Text comes from the app (`npm run sync`): technique, mistakes, safety and the camera coach's checks.
 const fit=(list,max)=>list.find(t=>t.length<=max)??list.at(-1);
+// Blog articles about a movement: the article's own movement first, then articles that link to it, then those that show it.
+function articlesAbout(m,lang){
+  const score=a=>{let n=0;
+    if(a.image===m.id||a.hero===m.id)n+=4;
+    if(new RegExp(`/#${m.id}\\)`).test(a.body))n+=2;
+    if([...a.body.matchAll(/^::: (?:moves|step) (.+)$/gm)].some(x=>x[1].split(',').map(i=>i.trim()).includes(m.id)))n+=1;
+    if(a.body.includes(`/assets/media/${m.id}-peak.webp`))n+=1;
+    return n;};
+  return content[lang].blog.map(a=>[score(a),a]).filter(([n])=>n).sort((a,b)=>b[0]-a[0]).slice(0,3).map(([,a])=>a);
+}
 const EX_SEO={"dragon-flag": {"en": ["Dragon flag: technique, muscles & progressions | KALIST", "Dragon flag: the advanced core exercise made famous by Bruce Lee. Technique, muscles worked (abs, hip flexors), mistakes and progression to the full hold."], "fr": ["Dragon flag : technique, muscles et progression | KALIST", "Dragon flag : le gainage avancé rendu célèbre par Bruce Lee. Technique, muscles travaillés (abdominaux, fléchisseurs de hanche), erreurs et progression."], "es": ["Dragon flag: técnica, músculos y progresión | KALIST", "Dragon flag: el ejercicio avanzado de core popularizado por Bruce Lee. Técnica, músculos que trabajan (core, flexores de cadera), errores y progresión."], "de": ["Dragon Flag: Technik, Muskeln & Progression | KALIST", "Dragon Flag: die fortgeschrittene Rumpfübung, bekannt durch Bruce Lee. Technik, trainierte Muskeln (Rumpf, Hüftbeuger), Fehler und Progression."]}, "dead-bug": {"en": ["Dead bug exercise: technique, benefits & mistakes | KALIST", "Dead bug: the beginner core exercise that teaches lower-back control. Step-by-step technique, muscles worked, benefits and the mistakes to avoid."], "fr": ["Dead bug : technique, bienfaits et erreurs | KALIST", "Dead bug : l'exercice de gainage débutant qui apprend à contrôler le bas du dos. Technique pas à pas, muscles travaillés, bienfaits et erreurs à éviter."], "es": ["Dead bug: técnica, beneficios y errores | KALIST", "Dead bug: el ejercicio de core para principiantes que enseña a controlar la zona lumbar. Técnica paso a paso, músculos, beneficios y errores que evitar."], "de": ["Dead Bug: Technik, Vorteile & Fehler | KALIST", "Dead Bug: die Rumpfübung für Anfänger, die Kontrolle über den unteren Rücken lehrt. Technik Schritt für Schritt, Muskeln, Vorteile und Fehler."]}, "hollow": {"en": ["Hollow body hold: technique, benefits & progressions | KALIST", "Hollow body hold: the foundation position of calisthenics. Technique, muscles worked, hold targets and progressions toward the L-sit and front lever."], "fr": ["Hollow body : technique, bienfaits et progressions | KALIST", "Hollow body : la position de base du calisthenics. Technique, muscles travaillés, objectifs de maintien et progressions vers le L-sit et le front lever."], "es": ["Hollow body: técnica, beneficios y progresiones | KALIST", "Hollow body: la posición base de la calistenia. Técnica, músculos que trabajan, objetivos de mantenimiento y progresiones hacia el L-sit y el front lever."], "de": ["Hollow Body Hold: Technik, Vorteile & Progressionen | KALIST", "Hollow Body Hold: die Grundposition im Calisthenics. Technik, trainierte Muskeln, Halteziele und Progressionen zum L-Sit und Front Lever."]}, "low-bar-transition": {"en": ["Muscle-up transition: low-bar drill & technique | KALIST", "Muscle-up transition: learn the hardest part of the muscle-up with low-bar drills. Prerequisites (pull-ups, dips), technique and mistakes to avoid."], "fr": ["Transition du muscle-up : exercice à la barre basse | KALIST", "Transition du muscle-up : apprenez la partie la plus dure du muscle-up avec les exercices à barre basse. Prérequis (tractions, dips), technique et erreurs."], "es": ["Transición del muscle-up: ejercicios en barra baja | KALIST", "Transición del muscle-up: aprende la parte más difícil del muscle-up con ejercicios en barra baja. Requisitos (dominadas, fondos), técnica y errores."], "de": ["Muscle-Up-Übergang: Übung an der niedrigen Stange | KALIST", "Muscle-up-Übergang: Lerne den schwersten Teil des Muscle-Ups mit Übungen an der niedrigen Stange. Voraussetzungen (Klimmzüge, Dips), Technik und Fehler."]}, "lsit": {"en": ["L-sit: how to hold it, muscles & progressions | KALIST", "L-sit: the static hold on parallel bars that builds core and hip flexors. Technique, muscles worked, common mistakes and links to the full progression."], "fr": ["L-sit : technique, muscles et progressions | KALIST", "L-sit : le maintien statique aux barres parallèles qui renforce abdominaux et fléchisseurs de hanche. Technique, muscles, erreurs et progression complète."], "es": ["L-sit: técnica, músculos y progresiones | KALIST", "L-sit: la mantención estática en barras paralelas que fortalece core y flexores de cadera. Técnica, músculos que trabajan, errores y progresión completa."], "de": ["L-Sit: Technik, Muskeln & Progressionen | KALIST", "L-Sit: die statische Halteposition am Barren für Rumpf und Hüftbeuger. Technik, trainierte Muskeln, häufige Fehler und die komplette Progression."]}, "front-lever": {"en": ["Front lever: technique, muscles & how to learn it | KALIST", "Front lever: the advanced bar hold, body horizontal in one line. Technique, muscles worked (back, core, shoulders), mistakes and progression steps."], "fr": ["Front lever : technique, muscles et apprentissage | KALIST", "Front lever : le maintien avancé à la barre, corps horizontal en une ligne. Technique, muscles travaillés (dos, abdominaux, épaules), erreurs et étapes."], "es": ["Front lever: técnica, músculos y cómo aprenderlo | KALIST", "Front lever: la mantención avanzada en barra, con el cuerpo horizontal en una línea. Técnica, músculos (espalda, core, hombros), errores y progresión."], "de": ["Front Lever: Technik, Muskeln & lernen | KALIST", "Front Lever: fortgeschrittene Halteposition an der Stange, Körper waagerecht in einer Linie. Technik, Muskeln (Rücken, Rumpf, Schultern) und Progression."]}, "full-planche": {"en": ["Full planche: what it is, muscles & prerequisites | KALIST", "Full planche: the hardest planche hold, body floating horizontal on straight arms. Muscles worked, prerequisites and the progression path to get there."], "fr": ["Planche complète : définition, muscles et prérequis | KALIST", "Planche complète : la figure de planche la plus dure, corps horizontal sur bras tendus. Muscles travaillés, prérequis et chemin de progression pour y arriver."], "es": ["Plancha completa: qué es, músculos y requisitos | KALIST", "Plancha completa: la figura de plancha más difícil, con el cuerpo horizontal sobre los brazos extendidos. Músculos, requisitos y progresión para lograrla."], "de": ["Volle Planche: Definition, Muskeln & Voraussetzungen | KALIST", "Volle Planche: die schwerste Planche-Halteposition, Körper waagerecht auf gestreckten Armen. Trainierte Muskeln, Voraussetzungen und der Weg dorthin."]}};
 const EX_LINKS={"dragon-flag": {"fr": ["/blog/dragon-flag-progression/", "Lire l'article complet : la progression du dragon flag pas à pas"], "en": ["/en/blog/dragon-flag-progression/", "Read the full article: the dragon flag progression step by step"], "es": ["/es/blog/progresion-dragon-flag/", "Lee el artículo completo: la progresión del dragon flag paso a paso"], "de": ["/de/blog/dragon-flag-progression/", "Zum vollständigen Artikel: die Dragon-Flag-Progression Schritt für Schritt"]}, "dead-bug": {"fr": ["/blog/hollow-body-gainage/", "À lire ensuite : les progressions du hollow body"], "en": ["/en/blog/hollow-body-hold-progressions/", "Read next: hollow body hold progressions"], "es": ["/es/blog/hollow-body-posicion-hueca/", "Leer a continuación: progresiones del hollow body"], "de": ["/de/blog/hollow-body-hold-uebung/", "Weiterlesen: Hollow-Body-Progressionen"]}, "hollow": {"fr": ["/blog/hollow-body-gainage/", "Lire l'article complet : les progressions du hollow body"], "en": ["/en/blog/hollow-body-hold-progressions/", "Read the full article: hollow body hold progressions"], "es": ["/es/blog/hollow-body-posicion-hueca/", "Lee el artículo completo: progresiones del hollow body"], "de": ["/de/blog/hollow-body-hold-uebung/", "Zum vollständigen Artikel: Hollow-Body-Progressionen"]}};
 
@@ -376,13 +450,17 @@ for(const lang of LANGS){
     const related=movements.filter(x=>x.category===m.category&&!near.has(x.id))
       .sort((a,b)=>Math.abs(a.level-m.level)-Math.abs(b.level-m.level)||Math.abs(movements.indexOf(a)-at)-Math.abs(movements.indexOf(b)-at)).slice(0,3);
     const coach=t.coach.rows.length>0;
+    const about=articlesAbout(m,lang),clips=videos.filter(v=>v.exercises?.includes(m.id));
     const sections=[
       ['steps',E.steps,`<ol>${steps.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`],
       ['muscles',E.muscles,`<p>${esc(E.musclesLead)}</p><ul>${t.muscles.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`],
       ['mistakes',E.mistakes,`<ul>${t.mistakes.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="note"><p><strong>${E.safety}</strong> ${esc(t.safety)}</p></div>`],
       coach?['coach',E.coach,`<p>${esc(E.coachLead)}</p><p>${esc(t.coach.intro)}</p><ul class="coach-rows">${t.coach.rows.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`]:null,
-      inPaths.length?['progression',E.progression,inPaths.map(x=>`<p>${E.inPath(x.guide?`<a href="${url(x.guide.path)}">${esc(x.p[lang])}</a>`:esc(x.p[lang]),x.i+1,x.p.steps.length)}</p>${x.prev||x.next?`<div class="grid three moves-inline">${x.prev?moveCard(x.prev,lang,E.before):''}${x.next?moveCard(x.next,lang,E.after):''}</div>`:''}`).join('')]:null
+      inPaths.length?['progression',E.progression,inPaths.map(x=>`<p>${E.inPath(x.guide?`<a href="${url(x.guide.path)}">${esc(x.p[lang])}</a>`:esc(x.p[lang]),x.i+1,x.p.steps.length)}</p>${x.prev||x.next?`<div class="grid three moves-inline">${x.prev?moveCard(x.prev,lang,E.before):''}${x.next?moveCard(x.next,lang,E.after):''}</div>`:''}`).join('')]:null,
+      clips.length?['videos',SEO[lang].videos.title,`<div class="yt-grid">${clips.map(v=>videoCard(v,lang)).join('')}</div>`]:null,
+      about.length?['articles',SEO[lang].articles,`<ul>${about.map(a=>`<li><a href="${url(a.path)}">${esc(lang==='fr'?a.title.replace(/ ([:;?!»])/g,'\u00a0$1'):a.title)}</a></li>`).join('')}</ul>`]:null
     ].filter(Boolean);
+    const anchor=id=>E.ids[id]??id;
     const html=`
 <header class="page-head"><div class="wrap">
 ${crumbs(lang,trail)}
@@ -391,22 +469,24 @@ ${crumbs(lang,trail)}
 <h1>${esc(name)}</h1>
 <p class="lead">${esc(t.description)}</p>
 <div class="meta-row">${levelChip(m,lang)}<span class="chip">${esc(t.equipment)}</span><span class="chip lime">${s.guide.target}${colon(lang)}${target}</span></div>
-</div>${plate(m.id,lang,{auto:true,eager:true})}</div>
+</div>${plate(m.id,lang,{auto:true,eager:true,large:true})}</div>
 </div></header>
 <div class="wrap article">
 <article class="prose">
-${sections.map(([id,title,body])=>`<h2 id="${E.ids[id]}">${esc(title)}</h2>\n${body}`).join('\n')}${(EX_LINKS[m.id]&&EX_LINKS[m.id][lang])?`\n<p><a class="more" href="${url(EX_LINKS[m.id][lang][0])}">${esc(EX_LINKS[m.id][lang][1])} →</a></p>`:''}
-<div class="in-app"><div><h3>${E.inApp}</h3><p>${coach?E.inAppCoach:E.inAppLead}</p>${storeCta(lang)}</div>${phone(lang,'mouvement',{alt:''})}</div>
+${sections.map(([id,title,body])=>`<h2 id="${anchor(id)}">${esc(title)}</h2>\n${body}`).join('\n')}${(EX_LINKS[m.id]&&EX_LINKS[m.id][lang])?`\n<p><a class="more" href="${url(EX_LINKS[m.id][lang][0])}">${esc(EX_LINKS[m.id][lang][1])} →</a></p>`:''}
+<div class="in-app"><div><h3>${E.inApp}</h3><p>${coach?E.inAppCoach:E.inAppLead}</p>${storeCta(lang)}</div>${phone(lang,'mouvement',{alt:SEO[lang].appShot})}</div>
 </article>
-<aside><nav class="toc" aria-label="${s.guide.toc}"><strong>${s.guide.toc}</strong>${sections.map(([id,title])=>`<a href="#${E.ids[id]}">${esc(title)}</a>`).join('')}</nav></aside>
+<aside><nav class="toc" aria-label="${s.guide.toc}"><strong>${s.guide.toc}</strong>${sections.map(([id,title])=>`<a href="#${anchor(id)}">${esc(title)}</a>`).join('')}</nav></aside>
 </div>
 ${related.length?`<section class="block band"><div class="wrap">
 <div class="block-head"><div><h2>${E.similar}</h2></div><a class="btn ghost" href="${url(lib)}">${s.libraryBlock.cta}${ICON.arrow}</a></div>
 <div class="grid three">${related.map(x=>moveCard(x.id,lang)).join('')}</div>
 </div></section>`:''}`;
     add({lang,path,alternates:Object.fromEntries(LANGS.map(l=>[l,exPath(m,l)])),section:'exercises',exercise:m,
-      title:(EX_SEO[m.id]&&EX_SEO[m.id][lang])?EX_SEO[m.id][lang][0]:fit(E.titles(name),65),ogTitle:name,description:(EX_SEO[m.id]&&EX_SEO[m.id][lang])?EX_SEO[m.id][lang][1]:fit(E.descriptions({name,muscles,target,level:t.level.toLowerCase()}),160),
-      image:ogImage(lib,lang),ld:[crumbsLd(trail)],html});
+      title:(EX_SEO[m.id]&&EX_SEO[m.id][lang])?EX_SEO[m.id][lang][0]:fit(E.titles(name),60),ogTitle:name,description:(EX_SEO[m.id]&&EX_SEO[m.id][lang])?EX_SEO[m.id][lang][1]:fit(E.descriptions({name,muscles,target,level:t.level.toLowerCase()}),160),
+      image:`/assets/og/exercices/${m.id}.jpg`,imageAlt:SEO[lang].hero(t),videos:clips,
+      ld:[{'@type':'WebPage','@id':abs(path)+'#page',url:abs(path),name,description:t.description,inLanguage:lang,isPartOf:{'@id':abs('/#website')},
+        primaryImageOfPage:imageLd(`/assets/media/${m.id}-large.webp`,m.media.largeWidth,m.media.largeHeight,SEO[lang].hero(t)),video:clipLd(m,lang)},crumbsLd(trail),...clips.map(v=>youtubeLd(v,lang))],html});
   }
 }
 
@@ -416,8 +496,9 @@ for(const file of ['privacy','terms','support']){
   const title=raw.match(/<title>([^<]+)<\/title>/)[1];
   const articles=[...raw.matchAll(/<article[\s\S]*?<\/article>/g)].map((m,i)=>(i?m[0].replace(/<(\/?)h1>/g,'<$1h2 class="h1">').replace(/<h2 class="h1">/,'<h2 class="h1">'):m[0]).replace(/href="\.\/(\w+)\.html/g,(_,f)=>`href="${url('/legal/'+f+'.html')}`)).join('\n');
   const desc={privacy:'Politique de confidentialité de KALIST : données conservées sur l’appareil, caméra analysée localement, abonnements via RevenueCat.',terms:'Conditions d’utilisation et mentions légales de KALIST, application de calisthenics éditée par Boris Prempain — EI.',support:'Assistance KALIST : une question, un problème ou une idée ? Écrivez-nous à kalist.support@gmail.com, nous vous répondons.'}[file];
-  add({lang:'fr',path:`/legal/${file}.html`,alternates:{fr:`/legal/${file}.html`},title,description:desc,
-    html:`<div class="wrap legal"><p class="langs"><a href="#fr">Français</a> · <a href="#en">English</a></p>${articles}</div>${finalCta('fr')}`});
+  const trail=[[S('fr').home,'/'],[title.split(/ [|—·/] /).find(x=>x!=='KALIST')??title,`/legal/${file}.html`]];
+  add({lang:'fr',ld:[crumbsLd(trail)],path:`/legal/${file}.html`,alternates:{fr:`/legal/${file}.html`},title,description:desc,
+    html:`<div class="wrap legal">${crumbs('fr',trail)}<p class="langs"><a href="#fr">Français</a> · <a href="#en">English</a></p>${articles}</div>${finalCta('fr')}`});
 }
 
 // ---------- 404 ----------
@@ -425,6 +506,11 @@ add({lang:'fr',path:'/404.html',noindex:true,title:'Page introuvable | KALIST',d
   html:`<section class="block"><div class="wrap" style="text-align:center"><h1>404</h1><p class="lead" style="margin:18px auto">${S('fr').notFound.lead}<br>${S('en').notFound.lead}</p><div class="store" style="justify-content:center"><a class="btn primary" href="${url('/')}">${S('fr').notFound.back}</a><a class="btn ghost" href="${url('/en/')}">${S('en').notFound.back}</a><a class="btn ghost" href="${url('/es/')}">${S('es').notFound.back}</a><a class="btn ghost" href="${url('/de/')}">${S('de').notFound.back}</a></div></div></section>`});
 
 // ---------- Write ----------
+// Dates in the sitemap: a page keeps its date until its title, description or content really changes.
+const signature=html=>[html.match(/<title>[^<]*/)?.[0],html.match(/<meta name="description"[^>]*>/)?.[0],html.match(/<main[\s\S]*<\/main>/)?.[0]].join('\n');
+const pageFile=page=>page.path.endsWith('/')?join(OUT,page.path,'index.html'):join(OUT,page.path);
+const oldDates=existsSync(join(OUT,'sitemap.xml'))?Object.fromEntries([...(await readFile(join(OUT,'sitemap.xml'),'utf8')).matchAll(/<loc>([^<]+)<\/loc><lastmod>([\d-]+)</g)].map(m=>[m[1],m[2]])):{};
+for(const page of pages){const old=oldDates[abs(page.path)];if(old&&existsSync(pageFile(page))&&signature(await readFile(pageFile(page),'utf8'))===signature(layout(page)))page.unchangedSince=old;}
 await rm(OUT,{recursive:true,force:true});
 await mkdir(join(OUT,'assets'),{recursive:true});
 for(const dir of ['img','media','fonts','og'])if(existsSync(join(ROOT,'assets',dir)))await cp(join(ROOT,'assets',dir),join(OUT,'assets',dir),{recursive:true});
@@ -440,7 +526,7 @@ const host=new URL(config.siteUrl).hostname;
 if(!host.endsWith('.github.io'))await writeFile(join(OUT,'CNAME'),host+'\n');
 const pageHashes={};
 for(const page of pages){
-  const file=page.path.endsWith('/')?join(OUT,page.path,'index.html'):join(OUT,page.path);
+  const file=pageFile(page);
   await mkdir(dirname(file),{recursive:true});
   const html=layout(page);
   await writeFile(file,html);
@@ -450,10 +536,16 @@ for(const page of pages){
 await writeFile(join(OUT,'page-hashes.json'),JSON.stringify(pageHashes,null,0));
 if(config.indexNowKey)await writeFile(join(OUT,`${config.indexNowKey}.txt`),config.indexNowKey);
 const indexed=pages.filter(p=>!p.noindex);
-const lastmod=p=>p.item?.updated||p.item?.date||today;
+const lastmod=p=>p.item?.updated||p.item?.date||p.unchangedSince||today;
+// Pictures of a page, for Google Images: everything shown in its content except the app screenshot repeated in the call to action.
+const pageImages=p=>[...new Set([...(p.exercise?[p.image]:[]),...[...p.html.matchAll(/<img\b[^>]*\ssrc="([^"]+)"/g)].map(m=>m[1].slice(config.basePath.length)).filter(src=>p.section==='home'||!/\/app-\w+-mouvement\./.test(src))])];
+const xmlImages=p=>pageImages(p).map(src=>`<image:image><image:loc>${abs(src)}</image:loc></image:image>`).join('');
+const xmlVideo=({thumb,title,text,where,seconds,date})=>`<video:video><video:thumbnail_loc>${thumb}</video:thumbnail_loc><video:title>${esc(title)}</video:title><video:description>${esc(text)}</video:description>${where}<video:duration>${Math.max(1,Math.round(seconds))}</video:duration><video:publication_date>${date}</video:publication_date></video:video>`;
+const xmlVideos=p=>(p.exercise?xmlVideo({thumb:abs(p.image),title:SEO[p.lang].clip(p.exercise[p.lang].name),text:SEO[p.lang].clipText(p.exercise[p.lang]),where:`<video:content_loc>${abs(`/assets/media/${p.exercise.media.video}`)}</video:content_loc>`,seconds:p.exercise.media.seconds,date:CLIPS_ONLINE}):'')
+  +(p.videos??[]).map(v=>xmlVideo({thumb:abs(`/assets/img/videos/${v.id}.jpg`),title:v.title[p.lang],text:v.text[p.lang],where:`<video:player_loc>https://www.youtube.com/embed/${v.id}</video:player_loc>`,seconds:v.seconds,date:v.date})).join('');
 await writeFile(join(OUT,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${indexed.map(p=>`<url><loc>${abs(p.path)}</loc><lastmod>${lastmod(p)}</lastmod>${Object.keys(p.alternates??{}).length>1?Object.entries(p.alternates).map(([l,a])=>`<xhtml:link rel="alternate" hreflang="${l}" href="${abs(a)}"/>`).join('')+`<xhtml:link rel="alternate" hreflang="x-default" href="${abs(p.alternates.fr)}"/>`:''}</url>`).join('\n')}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+${indexed.map(p=>`<url><loc>${abs(p.path)}</loc><lastmod>${lastmod(p)}</lastmod>${Object.keys(p.alternates??{}).length>1?Object.entries(p.alternates).map(([l,a])=>`<xhtml:link rel="alternate" hreflang="${l}" href="${abs(a)}"/>`).join('')+`<xhtml:link rel="alternate" hreflang="x-default" href="${abs(p.alternates.fr)}"/>`:''}${xmlImages(p)}${xmlVideos(p)}</url>`).join('\n')}
 </urlset>
 `);
 await writeFile(join(OUT,'robots.txt'),`User-agent: *\nAllow: /\n\nSitemap: ${abs('/sitemap.xml')}\n`);
@@ -478,7 +570,7 @@ await writeFile(join(OUT,'llms.txt'),`# KALIST
 
 > ${S('en').tagline} ${S('fr').tagline} ${S('es').tagline} ${S('de').tagline}
 
-KALIST is a calisthenics app available on Google Play for Android (${config.stores.googlePlay}); the iOS version is coming soon and is not yet on the App Store. Languages: French, English, Spanish, German, Simplified Chinese. Camera analysis runs on the device; no account, ads or tracking. Publisher: ${config.publisher}, contact ${config.email}. Structured content: ${abs('/content.json')}
+KALIST is a calisthenics app available on Google Play for Android (${config.stores.googlePlay}); the iOS version is coming soon and is not yet on the App Store. Languages: French, English, Spanish, German, Simplified Chinese. Camera analysis runs on the device; no account, ads or tracking. Publisher: ${config.publisher}, contact ${config.email}.${ORG.sameAs.length>1?` Official accounts: ${ORG.sameAs.slice(1).join(', ')}.`:''} Structured content: ${abs('/content.json')}
 
 ## Guides (FR)
 ${pages.filter(p=>p.item?.kind==='guides'&&p.lang==='fr').map(line).join('\n')}
