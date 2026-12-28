@@ -10,6 +10,7 @@ cover_alt: "Standard push-up on the floor, body in one line from heels to head â
 cover_credit: "Photo: Pexels"
 ref: post-pushup-progression
 date: 2026-12-21
+updated: 2026-12-28
 ---
 
 A **push-up progression** is a ladder: each rung adds load or instability, with no equipment at all. The trick is knowing which rung you are actually on. If your standard push-ups fall apart after five reps, archer push-ups are not the next step; if you can do twenty clean reps, staying with knee push-ups no longer builds much.
@@ -31,6 +32,9 @@ Whichever rung you are on, four points stay the same:
 The [standard push-up](/en/exercises/#pushup) is your benchmark: it is the one you compare from session to session. If your line breaks, the variation is too hard, however determined you feel.
 
 ::: moves wall-pushup, incline-pushup, knee-pushup, pushup, wide-pushup, diamond-pushup, decline-pushup, pike-pushup, archer-pushup, pseudo-pushup
+:::
+
+::: video bMcUHGgGu5o
 :::
 
 ## The 10 variations, easiest to hardest

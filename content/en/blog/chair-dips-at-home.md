@@ -10,6 +10,7 @@ cover_alt: "Man doing dips on an outdoor ledge, legs extended in front of him �
 cover_credit: "Photo: Pexels"
 ref: post-chair-dips
 date: 2026-12-25
+updated: 2026-12-28
 ---
 
 **Chair dips are the best way to train triceps and chest at home, with zero equipment to buy.** Two stable supports and your bodyweight give you the equivalent of a gym exercise — provided you respect two things: a safe setup, and technique that loads your arms rather than your shoulders. Here is the complete guide, from setup to progressions toward the bars.
@@ -35,6 +36,9 @@ This variation fits perfectly into [calisthenics at home with no equipment](/en/
 :::
 
 ![Foot-assisted dip movement illustration — chair dips at home](/assets/media/assisted-dip-peak.webp)
+
+::: video 9DGz3gJcnTw
+:::
 
 ## Difficulty settings: from day one to heavy sets
 

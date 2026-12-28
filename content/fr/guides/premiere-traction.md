@@ -10,6 +10,7 @@ skill: pull
 order: 1
 ref: guide-pull
 date: 2026-11-22
+updated: 2026-12-28
 ---
 
 La **première traction** est souvent le premier vrai objectif en calisthenics. C’est aussi celui qui fait le plus douter : on s’accroche à la barre, on tire… et rien ne se passe. Bonne nouvelle : la traction se construit, comme n’importe quelle compétence. Il faut renforcer la prise, apprendre à engager les épaules, puis habituer le dos et les bras à contrôler le poids du corps.
@@ -46,6 +47,9 @@ Montez en position haute avec le support (menton au-dessus de la barre), puis de
 
 ::: step pullup
 La traction stricte : partez bras tendus en suspension active, tirez les coudes vers les côtes jusqu’à passer le menton au-dessus de la barre, sans élan ni coup de jambes, puis redescendez sous contrôle. Une première répétition propre vaut mieux que trois tractions « arrachées ». Ensuite, construisez le volume : 3 × 2, puis 3 × 4, jusqu’à l’objectif de 3 × 6.
+:::
+
+::: video JT-46SCE8YY
 :::
 
 ## Comment s’entraîner

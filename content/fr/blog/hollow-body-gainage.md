@@ -10,6 +10,7 @@ cover_alt: "Gainage sur les avant-bras, corps aligné, regard vers l'objectif �
 cover_credit: "Photo : Pexels"
 ref: post-hollow-body
 date: 2026-12-13
+updated: 2026-12-28
 ---
 
 Le **hollow body** est la position de gainage fondamentale de la calisthenics : allongé sur le dos, bas du dos plaqué au sol, bras et jambes tendus légèrement décollés, corps en forme de « banane » creuse. Simple en apparence, il apprend à verrouiller le tronc — la compétence qui se retrouve ensuite dans le handstand, les tractions propres et le L-sit.
@@ -29,6 +30,9 @@ Voici la technique, les progressions pour tous les niveaux, et les erreurs qui t
 Si le bas du dos se décolle, l'exercice est trop difficile dans cette version : raccourcissez le levier (voir progressions ci-dessous). Retrouvez la position dans la bibliothèque : [hollow body](/exercices/#hollow).
 
 ::: moves hollow, dead-bug, plank
+:::
+
+::: video kRu9qdRYUm4
 :::
 
 ## Pourquoi cette position compte autant

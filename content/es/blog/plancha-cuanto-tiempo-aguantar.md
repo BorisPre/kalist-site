@@ -10,6 +10,7 @@ cover_alt: "Plancha sobre los antebrazos, cuerpo alineado, sobre una esterilla a
 cover_credit: "Foto: Pexels"
 ref: post-plank-hold
 date: 2026-12-21
+updated: 2026-12-28
 ---
 
 **¿Cuánto tiempo hay que aguantar la plancha?** Menos del que crees —pero mejor—. Una plancha útil se mide por la calidad de la alineación, no por el cronómetro: en cuanto la cadera se hunde o la zona lumbar se arquea, la serie ha terminado, aunque vayas por los veinte segundos. Aquí tienes las referencias realistas por nivel, la técnica que hace rentable cada segundo y cómo progresar más allá del minuto sin convertir el ejercicio en un test de aburrimiento.
@@ -39,6 +40,9 @@ La plancha es la puerta de entrada al trabajo de core; el [hollow body](/es/blog
 
 
 ![Ilustración del movimiento Hollow body — plancha cuánto tiempo aguantar](/assets/media/hollow-peak.webp)
+
+::: video AqS4eJu5RU0
+:::
 
 ## Progresar: endurecer en lugar de alargar
 

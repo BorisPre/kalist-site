@@ -21,7 +21,7 @@ const paths=JSON.parse(await readFile(join(ROOT,'data/paths.json'),'utf8'));
 const videos=JSON.parse(await readFile(join(ROOT,'data/videos.json'),'utf8'));
 const videoById=Object.fromEntries(videos.map(v=>[v.id,v]));
 for(const v of videos){
-  if(!/^[\w-]{11}$/.test(v.id)||!/^\d{4}-\d\d-\d\d$/.test(v.date??'')||!(v.seconds>0))throw Error(`data/videos.json : id, date ou seconds invalide pour « ${v.id} »`);
+  if(!/^[\w-]{11}$/.test(v.id)||!/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d[+-]\d\d:\d\d$/.test(v.date??'')||!(v.seconds>0))throw Error(`data/videos.json : id, date ou seconds invalide pour « ${v.id} »`);
   for(const l of LANGS)if(!v.title?.[l]||!v.text?.[l])throw Error(`data/videos.json : titre ou texte ${l} absent pour ${v.id}`);
   for(const id of v.exercises??[])if(!byId[id])throw Error(`data/videos.json : mouvement inconnu « ${id} » pour ${v.id}`);
   if(!existsSync(join(ROOT,'assets/img/videos',v.id+'.jpg')))throw Error(`Miniature absente : assets/img/videos/${v.id}.jpg`);
@@ -113,9 +113,9 @@ const isoDuration=s=>`PT${s>=60?Math.floor(s/60)+'M':''}${Math.round(s%60)}S`;
 const watchUrl=v=>`https://www.youtube.com/${v.vertical?`shorts/${v.id}`:`watch?v=${v.id}`}`;
 function videoCard(v,lang,tag='h3'){
   const s=SEO[lang].videos;
-  return `<figure class="yt${v.vertical?' vertical':''}"><a class="yt-play" href="${watchUrl(v)}" data-yt="${v.id}" rel="noopener" target="_blank" aria-label="${esc(s.play)}${colon(lang)}${esc(v.title[lang])}"><img src="${url(`/assets/img/videos/${v.id}.jpg`)}" alt="${esc(v.title[lang])}" width="${v.vertical?720:1280}" height="${v.vertical?1280:720}" loading="lazy" decoding="async"><span class="play">${ICON.play}</span></a><figcaption><${tag}>${esc(v.title[lang])}</${tag}><p>${esc(v.text[lang])}</p><small>${esc(s.note)} <a href="${watchUrl(v)}" rel="noopener" target="_blank">${esc(s.watch)}</a></small></figcaption></figure>`;
+  return `<figure class="yt${v.vertical?' vertical':''}"><a class="yt-play" href="${watchUrl(v)}" data-yt="${v.id}" rel="noopener" target="_blank" aria-label="${esc(s.play)}${colon(lang)}${esc(v.title[lang])}"><img src="${url(`/assets/img/videos/${v.id}.jpg`)}" alt="${esc(v.title[lang])}" width="${v.vertical?720:1280}" height="${v.vertical?1280:720}" loading="lazy" decoding="async"><span class="play">${ICON.play}</span></a><figcaption><${tag}>${esc(v.title[lang])}</${tag}><p>${esc(v.text[lang])}</p><small>${v.lang==='fr'&&s.inFrench?esc(s.inFrench)+' ':''}${esc(s.note)} <a href="${watchUrl(v)}" rel="noopener" target="_blank">${esc(s.watch)}</a></small></figcaption></figure>`;
 }
-const youtubeLd=(v,lang)=>({'@type':'VideoObject',name:v.title[lang],description:v.text[lang],thumbnailUrl:[abs(`/assets/img/videos/${v.id}.jpg`)],uploadDate:`${v.date}T12:00:00+01:00`,duration:isoDuration(v.seconds),embedUrl:`https://www.youtube.com/embed/${v.id}`,url:watchUrl(v),publisher:{'@id':abs('/#org')}});
+const youtubeLd=(v,lang)=>({'@type':'VideoObject',name:v.title[lang],description:v.text[lang],thumbnailUrl:[abs(`/assets/img/videos/${v.id}.jpg`)],uploadDate:v.date,duration:isoDuration(v.seconds),inLanguage:v.lang,embedUrl:`https://www.youtube.com/embed/${v.id}`,url:watchUrl(v),publisher:{'@id':abs('/#org')}});
 // The exercise animation, as search engines read it. The clips went online with the exercise pages on 2026-12-06.
 const CLIPS_ONLINE='2026-12-06';
 const clipLd=(m,lang)=>({'@type':'VideoObject',name:SEO[lang].clip(m[lang].name),description:SEO[lang].clipText(m[lang]),thumbnailUrl:[abs(`/assets/og/exercices/${m.id}.jpg`),abs(`/assets/media/${m.id}-large.webp`)],uploadDate:`${CLIPS_ONLINE}T12:00:00+01:00`,duration:isoDuration(m.media.seconds),contentUrl:abs(`/assets/media/${m.media.video}`),inLanguage:lang,publisher:{'@id':abs('/#org')}});
@@ -457,7 +457,7 @@ for(const lang of LANGS){
       ['mistakes',E.mistakes,`<ul>${t.mistakes.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="note"><p><strong>${E.safety}</strong> ${esc(t.safety)}</p></div>`],
       coach?['coach',E.coach,`<p>${esc(E.coachLead)}</p><p>${esc(t.coach.intro)}</p><ul class="coach-rows">${t.coach.rows.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`]:null,
       inPaths.length?['progression',E.progression,inPaths.map(x=>`<p>${E.inPath(x.guide?`<a href="${url(x.guide.path)}">${esc(x.p[lang])}</a>`:esc(x.p[lang]),x.i+1,x.p.steps.length)}</p>${x.prev||x.next?`<div class="grid three moves-inline">${x.prev?moveCard(x.prev,lang,E.before):''}${x.next?moveCard(x.next,lang,E.after):''}</div>`:''}`).join('')]:null,
-      clips.length?['videos',SEO[lang].videos.title,`<div class="yt-grid">${clips.map(v=>videoCard(v,lang)).join('')}</div>`]:null,
+      clips.length?['videos',SEO[lang].videos.of(name),`<div class="yt-grid">${clips.map(v=>videoCard(v,lang)).join('')}</div>`]:null,
       about.length?['articles',SEO[lang].articles,`<ul>${about.map(a=>`<li><a href="${url(a.path)}">${esc(lang==='fr'?a.title.replace(/ ([:;?!»])/g,'\u00a0$1'):a.title)}</a></li>`).join('')}</ul>`]:null
     ].filter(Boolean);
     const anchor=id=>E.ids[id]??id;

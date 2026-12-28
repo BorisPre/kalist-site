@@ -10,6 +10,7 @@ cover_alt: "Hombre haciendo fondos en un murete exterior, piernas extendidas del
 cover_credit: "Foto: Pexels"
 ref: post-chair-dips
 date: 2026-12-25
+updated: 2026-12-28
 ---
 
 **Los fondos entre dos sillas son la mejor manera de trabajar tríceps y pectorales en casa, sin comprar ningún material.** Dos apoyos estables, tu peso corporal, y tienes el equivalente a un ejercicio de gimnasio. Con dos condiciones: una instalación segura y una técnica que cargue los brazos en lugar de los hombros. Aquí tienes la guía completa, de la instalación a las progresiones hacia las barras.
@@ -35,6 +36,9 @@ Esta variante encaja perfectamente en un entrenamiento de [calistenia en casa si
 :::
 
 ![Ilustración del movimiento Fondos con ayuda de los pies — fondos entre dos sillas](/assets/media/assisted-dip-peak.webp)
+
+::: video 9DGz3gJcnTw
+:::
 
 ## Ajustes de dificultad: del primer día a las series pesadas
 

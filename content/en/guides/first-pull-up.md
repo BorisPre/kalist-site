@@ -10,6 +10,7 @@ skill: pull
 order: 1
 ref: guide-pull
 date: 2026-11-22
+updated: 2026-12-28
 ---
 
 Your **first pull-up** is often the first real goal in calisthenics, and the one that causes the most frustration: you grab the bar, you pull… and nothing happens. The good news is that a pull-up is a skill you can build. You strengthen your grip, learn to engage your shoulders, then teach your back and arms to control your body weight.
@@ -46,6 +47,9 @@ Use your platform to get your chin over the bar, then lower yourself as slowly a
 
 ::: step pullup
 The strict pull-up: start from an active hang with straight arms, drive your elbows towards your ribs until your chin clears the bar, without swinging or kicking, then lower under control. One clean rep beats three messy ones. Then build volume: 3 × 2, then 3 × 4, up to the goal of 3 × 6.
+:::
+
+::: video JT-46SCE8YY
 :::
 
 ## How to train

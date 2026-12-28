@@ -10,6 +10,7 @@ cover_alt: "Homme en dips sur un muret extérieur, jambes tendues devant lui —
 cover_credit: "Photo : Pexels"
 ref: post-chair-dips
 date: 2026-12-25
+updated: 2026-12-28
 ---
 
 **Les dips entre deux chaises sont le meilleur moyen de travailler les triceps et les pectoraux à la maison, sans aucun matériel acheté.** Deux supports stables, votre poids de corps, et vous avez l'équivalent d'un exercice de salle. À condition de respecter deux choses : la sécurité de l'installation, et une technique qui charge les bras plutôt que les épaules. Voici le guide complet, de l'installation aux progressions vers les barres.
@@ -35,6 +36,9 @@ Cette variante s'intègre parfaitement à un entraînement [calisthenics à la m
 :::
 
 ![Illustration du mouvement Dips assistés des pieds — dips entre deux chaises](/assets/media/assisted-dip-peak.webp)
+
+::: video 9DGz3gJcnTw
+:::
 
 ## Réglages de difficulté : du premier jour aux séries lourdes
 

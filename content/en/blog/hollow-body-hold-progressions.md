@@ -10,6 +10,7 @@ cover_alt: "Forearm plank, body aligned, looking toward the camera — hollow bo
 cover_credit: "Photo: Pexels"
 ref: post-hollow-body
 date: 2026-12-13
+updated: 2026-12-28
 ---
 
 The **hollow body hold** is the fundamental core position of calisthenics: lying on your back, lower back pressed into the floor, arms and legs straight and lifted slightly, body shaped like a hollow "banana". Simple in appearance, it teaches you to lock down your trunk — the skill that later shows up in the handstand, clean pull-ups and the L-sit.
@@ -29,6 +30,9 @@ Here is the technique, progressions for every level, and the mistakes that turn 
 If your lower back lifts off, the exercise is too hard in this version: shorten the lever (see the progressions below). Find the position in the library: [hollow body](/en/exercises/#hollow).
 
 ::: moves hollow, dead-bug, plank
+:::
+
+::: video kRu9qdRYUm4
 :::
 
 ## Why this position matters so much

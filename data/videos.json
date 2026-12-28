@@ -1,1 +1,366 @@
-[]
+[
+ {
+  "id": "jBKDbLQhO0M",
+  "date": "2026-12-12T04:57:24-08:00",
+  "seconds": 17,
+  "vertical": true,
+  "lang": "fr",
+  "home": true,
+  "exercises": [],
+  "title": {
+   "fr": "Le coach caméra compte vos squats",
+   "en": "The camera coach counts your squats",
+   "es": "El entrenador con cámara cuenta tus sentadillas",
+   "de": "Der Kamera-Coach zählt deine Kniebeugen"
+  },
+  "text": {
+   "fr": "Posez le téléphone : le coach caméra de KALIST suit vos articulations et compte chaque squat complet, directement sur l’appareil.",
+   "en": "Put your phone down: the KALIST camera coach tracks your joints and counts every full squat, right on the device.",
+   "es": "Apoya el teléfono: el entrenador con cámara de KALIST sigue tus articulaciones y cuenta cada sentadilla completa en el propio dispositivo.",
+   "de": "Stell das Handy ab: Der Kamera-Coach von KALIST verfolgt deine Gelenke und zählt jede vollständige Kniebeuge direkt auf dem Gerät."
+  }
+ },
+ {
+  "id": "JT-46SCE8YY",
+  "date": "2026-12-22T11:33:07-08:00",
+  "seconds": 30,
+  "vertical": true,
+  "lang": "fr",
+  "home": true,
+  "exercises": [
+   "active-hang"
+  ],
+  "title": {
+   "fr": "Suspension active à la barre : comment faire",
+   "en": "Active hang on the bar: how to do it",
+   "es": "Cuelgue activo en la barra: cómo hacerlo",
+   "de": "Active Hang an der Stange: so geht’s"
+  },
+  "text": {
+   "fr": "La base de la première traction en trois repères : prise ferme, omoplates basses, corps immobile dix secondes.",
+   "en": "The base of your first pull-up in three cues: firm grip, shoulder blades down, body still for ten seconds.",
+   "es": "La base de la primera dominada en tres claves: agarre firme, escápulas abajo y cuerpo quieto diez segundos.",
+   "de": "Die Basis für den ersten Klimmzug in drei Punkten: fester Griff, Schulterblätter tief, Körper zehn Sekunden ruhig."
+  }
+ },
+ {
+  "id": "kRu9qdRYUm4",
+  "date": "2026-12-23T11:56:00-08:00",
+  "seconds": 55,
+  "vertical": true,
+  "lang": "fr",
+  "home": true,
+  "exercises": [
+   "hollow"
+  ],
+  "title": {
+   "fr": "Hollow body : comment tenir la posture creuse",
+   "en": "Hollow body hold: how to do it",
+   "es": "Hollow body: cómo mantener la posición hueca",
+   "de": "Hollow Body Hold: so geht’s"
+  },
+  "text": {
+   "fr": "Dos plaqué au sol, bras tendus derrière les oreilles, jambes basses sans décoller le dos : la posture de base du calisthenics.",
+   "en": "Lower back flat on the floor, arms straight behind the ears, legs low without losing contact: the base position of calisthenics.",
+   "es": "Espalda pegada al suelo, brazos estirados detrás de las orejas y piernas bajas sin despegar la espalda: la posición base de la calistenia.",
+   "de": "Unterer Rücken am Boden, Arme gestreckt hinter den Ohren, Beine tief, ohne den Rücken zu lösen: die Grundposition im Calisthenics."
+  }
+ },
+ {
+  "id": "5GXXnY2AvW4",
+  "date": "2026-12-18T06:36:20-08:00",
+  "seconds": 22,
+  "vertical": true,
+  "lang": "fr",
+  "home": true,
+  "exercises": [
+   "front-lever"
+  ],
+  "title": {
+   "fr": "Front lever : technique et progressions",
+   "en": "Front lever: technique and progressions",
+   "es": "Front lever: técnica y progresiones",
+   "de": "Front Lever: Technik und Progressionen"
+  },
+  "text": {
+   "fr": "La fiche du front lever dans KALIST : l’animation du mouvement, les muscles travaillés et les étapes pour y arriver.",
+   "en": "The front lever page in KALIST: the animated movement, the muscles worked and the steps that lead to it.",
+   "es": "La ficha del front lever en KALIST: el movimiento animado, los músculos trabajados y los pasos para conseguirlo.",
+   "de": "Die Front-Lever-Seite in KALIST: die animierte Bewegung, die beanspruchten Muskeln und die Schritte dorthin."
+  }
+ },
+ {
+  "id": "yE6lfMzO3y8",
+  "date": "2026-12-17T04:32:01-08:00",
+  "seconds": 21,
+  "vertical": true,
+  "lang": "fr",
+  "home": false,
+  "exercises": [
+   "pullup"
+  ],
+  "title": {
+   "fr": "Traction pronation : technique et progressions",
+   "en": "Pull-up: technique and progressions",
+   "es": "Dominada: técnica y progresiones",
+   "de": "Klimmzug: Technik und Progressionen"
+  },
+  "text": {
+   "fr": "La fiche de la traction dans KALIST : l’animation du mouvement, les muscles travaillés et les progressions.",
+   "en": "The pull-up page in KALIST: the animated movement, the muscles worked and the progressions.",
+   "es": "La ficha de la dominada en KALIST: el movimiento animado, los músculos trabajados y las progresiones.",
+   "de": "Die Klimmzug-Seite in KALIST: die animierte Bewegung, die beanspruchten Muskeln und die Progressionen."
+  }
+ },
+ {
+  "id": "sd92uiKcyxw",
+  "date": "2026-12-28T05:22:39-08:00",
+  "seconds": 55,
+  "vertical": true,
+  "lang": "fr",
+  "home": false,
+  "exercises": [
+   "australian-row"
+  ],
+  "title": {
+   "fr": "Traction australienne : comment faire",
+   "en": "Australian pull-up: how to do it",
+   "es": "Remo australiano: cómo hacerlo",
+   "de": "Australian Row: so geht’s"
+  },
+  "text": {
+   "fr": "Corps en une ligne, poitrine vers la barre, descente lente bras tendus : le tirage débutant qui prépare la première traction.",
+   "en": "Body in one line, chest to the bar, slow descent to straight arms: the beginner pull that prepares your first pull-up.",
+   "es": "Cuerpo en una línea, pecho hacia la barra y bajada lenta con los brazos estirados: el tirón de principiante que prepara la primera dominada.",
+   "de": "Körper in einer Linie, Brust zur Stange, langsam bis in die gestreckten Arme: die Zugübung für Anfänger auf dem Weg zum ersten Klimmzug."
+  }
+ },
+ {
+  "id": "Hfma8IALOHM",
+  "date": "2026-12-21T09:43:05-08:00",
+  "seconds": 15,
+  "vertical": true,
+  "lang": "fr",
+  "home": false,
+  "exercises": [
+   "scapular-pullup"
+  ],
+  "title": {
+   "fr": "Traction scapulaire : les 3 repères",
+   "en": "Scapular pull-up: 3 cues",
+   "es": "Dominada escapular: 3 claves",
+   "de": "Scapular Pull-up: 3 Punkte"
+  },
+  "text": {
+   "fr": "Bras tendus, épaules loin des oreilles, petit mouvement et grand contrôle : activez les omoplates avant de tirer.",
+   "en": "Straight arms, shoulders away from the ears, small movement and full control: set the shoulder blades before you pull.",
+   "es": "Brazos estirados, hombros lejos de las orejas, movimiento corto y mucho control: activa las escápulas antes de tirar.",
+   "de": "Arme gestreckt, Schultern weg von den Ohren, kleine Bewegung mit voller Kontrolle: erst die Schulterblätter, dann ziehen."
+  }
+ },
+ {
+  "id": "bMcUHGgGu5o",
+  "date": "2026-12-21T23:44:38-08:00",
+  "seconds": 30,
+  "vertical": true,
+  "lang": "fr",
+  "home": false,
+  "exercises": [
+   "pushup"
+  ],
+  "title": {
+   "fr": "Pompe classique : les 3 repères",
+   "en": "Push-up: 3 cues for a full rep",
+   "es": "Flexión completa: 3 claves",
+   "de": "Liegestütz: 3 Punkte für die volle Wiederholung"
+  },
+  "text": {
+   "fr": "Corps en planche de la tête aux talons, coudes à 45 degrés, poitrine près du sol : une pompe complète et propre.",
+   "en": "Body in a plank from head to heels, elbows at 45 degrees, chest close to the floor: one full, clean push-up.",
+   "es": "Cuerpo en plancha de la cabeza a los talones, codos a 45 grados y pecho cerca del suelo: una flexión completa y limpia.",
+   "de": "Körper in einer Linie von Kopf bis Ferse, Ellbogen in 45 Grad, Brust nah am Boden: ein sauberer, vollständiger Liegestütz."
+  }
+ },
+ {
+  "id": "vo89XiQNiTs",
+  "date": "2026-12-19T00:32:50-08:00",
+  "seconds": 15,
+  "vertical": true,
+  "lang": "fr",
+  "home": false,
+  "exercises": [
+   "knee-pushup"
+  ],
+  "title": {
+   "fr": "Pompe sur les genoux : la version propre",
+   "en": "Knee push-up with clean form",
+   "es": "Flexión de rodillas con buena técnica",
+   "de": "Knie-Liegestütz mit sauberer Technik"
+  },
+  "text": {
+   "fr": "La poitrine va vers le sol, pas le ventre : la variante sur les genoux pour construire vos premières pompes.",
+   "en": "Chest to the floor, not the belly: the knee variation that builds your first full push-ups.",
+   "es": "El pecho va al suelo, no la barriga: la variante de rodillas para construir tus primeras flexiones.",
+   "de": "Die Brust geht zum Boden, nicht der Bauch: die Variante auf den Knien für deine ersten vollen Liegestütze."
+  }
+ },
+ {
+  "id": "yQ44UOe9jf0",
+  "date": "2026-12-20T01:07:28-08:00",
+  "seconds": 15,
+  "vertical": true,
+  "lang": "fr",
+  "home": false,
+  "exercises": [
+   "squat"
+  ],
+  "title": {
+   "fr": "Squat au poids du corps : les 3 repères",
+   "en": "Bodyweight squat: 3 cues",
+   "es": "Sentadilla con peso corporal: 3 claves",
+   "de": "Kniebeuge mit Körpergewicht: 3 Punkte"
+  },
+  "text": {
+   "fr": "Pieds ancrés, hanches en arrière, genoux dans l’axe des pieds : trois repères pour un squat propre.",
+   "en": "Feet planted, hips back, knees in line with the feet: three cues for a clean squat.",
+   "es": "Pies firmes, caderas atrás y rodillas alineadas con los pies: tres claves para una sentadilla limpia.",
+   "de": "Füße fest am Boden, Hüfte nach hinten, Knie in Richtung der Füße: drei Punkte für eine saubere Kniebeuge."
+  }
+ },
+ {
+  "id": "AqS4eJu5RU0",
+  "date": "2026-12-20T09:46:18-08:00",
+  "seconds": 15,
+  "vertical": true,
+  "lang": "fr",
+  "home": false,
+  "exercises": [
+   "plank"
+  ],
+  "title": {
+   "fr": "Gainage avant : la planche sans dos creusé",
+   "en": "Forearm plank without an arched back",
+   "es": "Plancha sin arquear la espalda",
+   "de": "Plank ohne Hohlkreuz"
+  },
+  "text": {
+   "fr": "Bassin basculé, fessiers serrés, nuque neutre et regard au sol : trois corrections pour une planche solide.",
+   "en": "Pelvis tucked, glutes tight, neutral neck and eyes on the floor: three fixes for a solid plank.",
+   "es": "Pelvis en retroversión, glúteos apretados, cuello neutro y mirada al suelo: tres correcciones para una plancha sólida.",
+   "de": "Becken gekippt, Gesäß angespannt, Nacken neutral und Blick zum Boden: drei Korrekturen für eine stabile Plank."
+  }
+ },
+ {
+  "id": "HEx9dMlwrJw",
+  "date": "2026-12-20T23:45:58-08:00",
+  "seconds": 15,
+  "vertical": true,
+  "lang": "fr",
+  "home": false,
+  "exercises": [
+   "lunge"
+  ],
+  "title": {
+   "fr": "Fentes : garder le buste droit",
+   "en": "Lunges: keep your torso upright",
+   "es": "Zancadas: mantén el torso recto",
+   "de": "Ausfallschritte: Oberkörper aufrecht halten"
+  },
+  "text": {
+   "fr": "Des fentes propres au poids du corps : le buste reste droit pendant toute la descente.",
+   "en": "Clean bodyweight lunges: the torso stays upright all the way down.",
+   "es": "Zancadas limpias con el peso corporal: el torso se mantiene recto durante toda la bajada.",
+   "de": "Saubere Ausfallschritte mit dem Körpergewicht: Der Oberkörper bleibt beim Absenken aufrecht."
+  }
+ },
+ {
+  "id": "uv20WguGlGs",
+  "date": "2026-12-27T10:12:25-08:00",
+  "seconds": 52,
+  "vertical": true,
+  "lang": "fr",
+  "home": false,
+  "exercises": [
+   "glute-bridge"
+  ],
+  "title": {
+   "fr": "Pont fessier : comment faire sans cambrer",
+   "en": "Glute bridge without arching your back",
+   "es": "Puente de glúteos sin arquear la espalda",
+   "de": "Glute Bridge ohne Hohlkreuz"
+  },
+  "text": {
+   "fr": "Talons près des fesses, poussée dans les talons, deux secondes en haut : l’exercice fessiers sans matériel.",
+   "en": "Heels close to the glutes, push through the heels, hold two seconds at the top: a glute exercise without equipment.",
+   "es": "Talones cerca de los glúteos, empuja con los talones y aguanta dos segundos arriba: ejercicio de glúteos sin material.",
+   "de": "Fersen nah am Gesäß, über die Fersen drücken, oben zwei Sekunden halten: eine Gesäßübung ohne Geräte."
+  }
+ },
+ {
+  "id": "r9FkVM9FrNI",
+  "date": "2026-12-28T05:21:00-08:00",
+  "seconds": 52,
+  "vertical": true,
+  "lang": "fr",
+  "home": false,
+  "exercises": [
+   "dead-bug"
+  ],
+  "title": {
+   "fr": "Dead bug : comment faire sans cambrer",
+   "en": "Dead bug without arching your back",
+   "es": "Dead bug sin arquear la espalda",
+   "de": "Dead Bug ohne Hohlkreuz"
+  },
+  "text": {
+   "fr": "Dos plaqué au sol, bras et jambe opposés tendus sur l’expiration, retour lent : le gainage profond du débutant.",
+   "en": "Lower back flat, extend the opposite arm and leg as you breathe out, return slowly: deep core work for beginners.",
+   "es": "Espalda pegada al suelo, estira brazo y pierna opuestos al soltar el aire y vuelve despacio: core profundo para principiantes.",
+   "de": "Rücken am Boden, beim Ausatmen Arm und Gegenbein strecken, langsam zurück: tiefes Rumpftraining für Anfänger."
+  }
+ },
+ {
+  "id": "6kDA3-NcK3g",
+  "date": "2026-12-23T10:10:34-08:00",
+  "seconds": 8,
+  "vertical": true,
+  "lang": "fr",
+  "home": false,
+  "exercises": [
+   "knee-raise"
+  ],
+  "title": {
+   "fr": "Relevé de genoux suspendu : la technique propre",
+   "en": "Hanging knee raise with clean form",
+   "es": "Elevación de rodillas colgado con buena técnica",
+   "de": "Hängendes Knieheben mit sauberer Technik"
+  },
+  "text": {
+   "fr": "Suspension active, genoux qui montent sans élan, descente lente : le coach caméra compte chaque répétition.",
+   "en": "Active hang, knees up without swinging, slow descent: the camera coach counts every rep.",
+   "es": "Cuelgue activo, rodillas arriba sin impulso y bajada lenta: el entrenador con cámara cuenta cada repetición.",
+   "de": "Active Hang, Knie ohne Schwung anheben, langsam absenken: Der Kamera-Coach zählt jede Wiederholung."
+  }
+ },
+ {
+  "id": "9DGz3gJcnTw",
+  "date": "2026-12-23T05:58:33-08:00",
+  "seconds": 59,
+  "vertical": true,
+  "lang": "fr",
+  "home": false,
+  "exercises": [],
+  "title": {
+   "fr": "Dips sur banc : comment faire",
+   "en": "Bench dips: how to do them",
+   "es": "Fondos en banco: cómo hacerlos",
+   "de": "Bank-Dips: so geht’s"
+  },
+  "text": {
+   "fr": "Mains près du banc, coudes vers l’arrière, descente contrôlée en deux secondes : les mêmes repères servent entre deux chaises.",
+   "en": "Hands close to the bench, elbows pointing back, two-second controlled descent: the same cues apply to chair dips.",
+   "es": "Manos cerca del banco, codos hacia atrás y bajada controlada en dos segundos: las mismas claves sirven entre dos sillas.",
+   "de": "Hände nah an der Bank, Ellbogen nach hinten, in zwei Sekunden kontrolliert absenken: Das gilt auch zwischen zwei Stühlen."
+  }
+ }
+]

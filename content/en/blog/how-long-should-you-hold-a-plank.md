@@ -10,6 +10,7 @@ cover_alt: "Forearm plank with a straight body line on a blue mat — how long s
 cover_credit: "Photo: Pexels"
 ref: post-plank-hold
 date: 2026-12-21
+updated: 2026-12-28
 ---
 
 **How long should you hold a plank?** Less long than you think — but better. A useful plank is measured by alignment quality, not by the clock: the moment your hips sag or your lower back arches, the set is over, even at twenty seconds. Here are realistic benchmarks by level, the form that makes every second count, and how to progress beyond one minute without turning the exercise into a boredom test.
@@ -39,6 +40,9 @@ The plank is the doorway to core training; the [hollow body](/en/blog/hollow-bod
 
 
 ![Hollow body hold movement illustration — how long should you hold a plank](/assets/media/hollow-peak.webp)
+
+::: video AqS4eJu5RU0
+:::
 
 ## Progressing: make it harder rather than longer
 

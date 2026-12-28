@@ -10,6 +10,7 @@ cover_alt: "Mann bei Dips auf einer Außenmauer, Beine vor ihm gestreckt — dip
 cover_credit: "Foto: Pexels"
 ref: post-chair-dips
 date: 2026-12-25
+updated: 2026-12-28
 ---
 
 **Dips zwischen zwei Stühlen sind der beste Weg, Trizeps und Brust zu Hause zu trainieren — ganz ohne gekaufte Geräte.** Zwei stabile Stützen und Ihr Körpergewicht ergeben das Äquivalent einer Studioübung. Unter zwei Bedingungen: ein sicherer Aufbau und eine Technik, die die Arme statt der Schultern belastet. Hier ist die komplette Anleitung, vom Aufbau bis zu den Progressionen an den Barren.
@@ -35,6 +36,9 @@ Diese Variante passt perfekt in ein [Calisthenics-Training zu Hause ohne Geräte
 :::
 
 ![Illustration der Bewegung Dips mit Fußunterstützung — dips zwischen zwei stühlen](/assets/media/assisted-dip-peak.webp)
+
+::: video 9DGz3gJcnTw
+:::
 
 ## Schwierigkeit einstellen: vom ersten Tag zu schweren Sätzen
 

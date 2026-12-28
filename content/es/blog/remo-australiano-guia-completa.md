@@ -10,6 +10,7 @@ cover_alt: "Remo australiano bajo una barra baja en un parque"
 cover_credit: "Foto: Pexels"
 ref: post-australian-pullups
 date: 2026-12-13
+updated: 2026-12-28
 ---
 
 El **remo australiano**, también llamado dominada australiana o *inverted row*, se hace bajo una barra baja, con el cuerpo inclinado y los pies en el suelo. Es el ejercicio de tirón más accesible de la calistenia: la dificultad se ajusta cambiando la inclinación del cuerpo, sin banda elástica ni máquina. Construye la espalda, los brazos y el core, y prepara directamente para la primera dominada.
@@ -41,6 +42,9 @@ Comprueba siempre la estabilidad antes de la primera serie: tira progresivamente
 El ejercicio está descrito con su animación en la biblioteca: [remo australiano](/es/ejercicios/#australian-row). Si el agarre en pronación molesta en tus muñecas, las anillas permiten un agarre neutro a menudo más cómodo: consulta también el [remo en anillas](/es/ejercicios/#ring-row).
 
 ::: moves australian-row, ring-row, scapular-pullup
+:::
+
+::: video sd92uiKcyxw
 :::
 
 ## ¿Qué músculos trabajan?

@@ -10,6 +10,7 @@ skill: front
 order: 3
 ref: guide-front
 date: 2026-11-22
+updated: 2026-12-28
 ---
 
 The **front lever** is one of the most impressive calisthenics skills: hanging from the bar, body straight and horizontal, facing up. It is a pure strength skill that needs a powerful back, a strong core and shoulders that stay engaged with straight arms.
@@ -48,6 +49,9 @@ One leg straight, the other tucked. Switch sides each set. It’s an excellent b
 
 ::: step front-lever
 Body fully straight and horizontal from shoulders to feet. A clean hold of a few seconds is already a great achievement. Go back to an easier variation as soon as your hips drop or your arms bend.
+:::
+
+::: video 5GXXnY2AvW4
 :::
 
 ## How to train

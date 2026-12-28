@@ -10,6 +10,7 @@ cover_alt: "Pompe classique au sol, corps aligné des talons à la tête — var
 cover_credit: "Photo : Pexels"
 ref: post-pushup-progression
 date: 2026-12-21
+updated: 2026-12-28
 ---
 
 Les **variantes de pompes** forment une échelle : chaque marche augmente la charge ou l'instabilité, sans matériel. Encore faut-il savoir où vous en êtes. Si vos pompes classiques s'effondrent au bout de cinq répétitions, la variante archer n'est pas la suite logique ; si vous enchaînez vingt pompes propres, rester aux pompes sur les genoux ne construit plus grand-chose.
@@ -31,6 +32,9 @@ Quelle que soit la marche, quatre points ne changent pas :
 La [pompe classique](/exercices/#pushup) reste la référence : c'est elle que vous comparez d'une séance à l'autre. Si l'alignement se dégrade, la variante est trop dure, quelle que soit votre volonté.
 
 ::: moves wall-pushup, incline-pushup, knee-pushup, pushup, wide-pushup, diamond-pushup, decline-pushup, pike-pushup, archer-pushup, pseudo-pushup
+:::
+
+::: video bMcUHGgGu5o
 :::
 
 ## Les 10 variantes, de la plus facile à la plus dure

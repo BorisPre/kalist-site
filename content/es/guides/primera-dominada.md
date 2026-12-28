@@ -10,6 +10,7 @@ skill: pull
 order: 1
 ref: guide-pull
 date: 2026-11-22
+updated: 2026-12-28
 ---
 
 Tu **primera dominada** suele ser el primer gran objetivo en calistenia, y también el que más frustración genera: agarras la barra, tiras… y no pasa nada. La buena noticia es que la dominada es una habilidad que se construye. Fortaleces el agarre, aprendes a activar los hombros y después enseñas a tu espalda y a tus brazos a controlar tu peso corporal.
@@ -46,6 +47,9 @@ Usa tu plataforma para pasar la barbilla por encima de la barra y baja lo más d
 
 ::: step pullup
 La dominada estricta: parte de un cuelgue activo con los brazos estirados, lleva los codos hacia las costillas hasta que la barbilla supere la barra, sin balancearte ni dar patadas, y baja con control. Una repetición limpia vale más que tres desordenadas. Después acumula volumen: 3 × 2, luego 3 × 4, hasta el objetivo de 3 × 6.
+:::
+
+::: video JT-46SCE8YY
 :::
 
 ## Cómo entrenar

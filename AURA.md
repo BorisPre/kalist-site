@@ -94,11 +94,11 @@ git add -A && git commit -m "Article : abdos calisthenics" && git push
 Une vidéo de la chaîne KALIST s’ajoute dans `data/videos.json`, avec sa miniature dans `assets/img/videos/<id>.jpg` (1280 × 720, ou 720 × 1280 pour un Short) :
 
 ```json
-{ "id": "identifiant à 11 caractères", "date": "2026-12-28", "seconds": 42, "vertical": true, "home": true, "exercises": ["pullup"],
+{ "id": "identifiant à 11 caractères", "date": "2026-12-28T18:00:00+01:00", "seconds": 42, "vertical": true, "lang": "fr", "home": true, "exercises": ["pullup"],
   "title": { "fr": "…", "en": "…", "es": "…", "de": "…" }, "text": { "fr": "…", "en": "…", "es": "…", "de": "…" } }
 ```
 
-- `date` et `seconds` : la vraie date de mise en ligne et la vraie durée. `home` : visible sur l’accueil (4 au maximum). `exercises` : fiches où elle apparaît.
+- `date` et `seconds` : la vraie date de mise en ligne (avec l’heure) et la vraie durée. `lang` : langue de la vidéo, signalée sur les pages dans une autre langue. `home` : visible sur l’accueil (4 au maximum). `exercises` : fiches où elle apparaît.
 - Dans un article : `::: video <id>` puis `:::`.
 - Le lecteur ne se charge qu’après un appui du visiteur : rien n’est demandé à YouTube avant. Données structurées et plan du site sont écrits par le build.
 

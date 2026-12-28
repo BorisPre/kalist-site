@@ -10,6 +10,7 @@ cover_alt: "Plancha sobre los antebrazos, cuerpo alineado, mirada hacia la cáma
 cover_credit: "Foto: Pexels"
 ref: post-hollow-body
 date: 2026-12-13
+updated: 2026-12-28
 ---
 
 El **hollow body** es la posición de core fundamental de la calistenia: tumbado boca arriba, con la zona lumbar pegada al suelo, brazos y piernas extendidos ligeramente despegados y el cuerpo en forma de «plátano» hueco. Sencillo en apariencia, enseña a bloquear el tronco: la competencia que después se encuentra en el handstand, las dominadas limpias y el L-sit.
@@ -29,6 +30,9 @@ Aquí tienes la técnica, las progresiones para todos los niveles y los errores 
 Si la zona lumbar se despega, el ejercicio es demasiado difícil en esta versión: acorta la palanca (consulta las progresiones más abajo). Encuentra la posición en la biblioteca: [hollow body](/es/ejercicios/#hollow).
 
 ::: moves hollow, dead-bug, plank
+:::
+
+::: video kRu9qdRYUm4
 :::
 
 ## Por qué esta posición cuenta tanto

@@ -10,6 +10,7 @@ cover_alt: "Australian Row unter einer niedrigen Stange in einem Park — austra
 cover_credit: "Foto: Pexels"
 ref: post-australian-pullups
 date: 2026-12-13
+updated: 2026-12-28
 ---
 
 **Australian Rows**, auch umgekehrtes Rudern oder *Inverted Rows* genannt, machst du unter einer niedrigen Stange, Körper geneigt, Füße am Boden. Es ist die zugänglichste Zugübung im Calisthenics: Die Schwierigkeit stellst du über die Neigung deines Körpers ein, ohne Band und ohne Maschine. Sie baut Rücken, Arme und Rumpfspannung auf und bereitet dich direkt auf den ersten Klimmzug vor.
@@ -41,6 +42,9 @@ Prüfe immer die Stabilität vor dem ersten Satz: Ziehe schrittweise, ohne Ruck,
 Die Übung ist mit ihrer Animation in der Bibliothek beschrieben: [Australian Rows](/de/uebungen/#australian-row). Stört der Obergriff deine Handgelenke, erlauben Ringe einen neutralen Griff, der oft bequemer ist: Siehe auch das [Rudern an den Ringen](/de/uebungen/#ring-row).
 
 ::: moves australian-row, ring-row, scapular-pullup
+:::
+
+::: video sd92uiKcyxw
 :::
 
 ## Welche Muskeln arbeiten?

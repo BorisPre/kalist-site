@@ -10,6 +10,7 @@ cover_alt: "Flexión clásica en el suelo, cuerpo alineado de los talones a la c
 cover_credit: "Foto: Pexels"
 ref: post-pushup-progression
 date: 2026-12-21
+updated: 2026-12-28
 ---
 
 Las **variantes de flexiones** forman una escalera: cada peldaño aumenta la carga o la inestabilidad, sin ningún material. Lo importante es saber en qué peldaño estás. Si tus flexiones clásicas se deshacen a las cinco repeticiones, la flexión arquero no es el paso siguiente; si encadenas veinte flexiones limpias, quedarte en las flexiones con rodillas ya aporta poco.
@@ -31,6 +32,9 @@ Estés en el peldaño que estés, cuatro puntos no cambian:
 La [flexión clásica](/es/ejercicios/#pushup) es la referencia: es la que comparas de una sesión a otra. Si la alineación se rompe, la variante es demasiado dura, por mucha voluntad que pongas.
 
 ::: moves wall-pushup, incline-pushup, knee-pushup, pushup, wide-pushup, diamond-pushup, decline-pushup, pike-pushup, archer-pushup, pseudo-pushup
+:::
+
+::: video bMcUHGgGu5o
 :::
 
 ## Las 10 variantes, de la más fácil a la más difícil

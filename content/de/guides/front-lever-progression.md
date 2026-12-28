@@ -10,6 +10,7 @@ skill: front
 order: 3
 ref: guide-front
 date: 2026-11-22
+updated: 2026-12-28
 ---
 
 Der **Front Lever** ist eine der beeindruckendsten Fähigkeiten im Calisthenics: an der Stange hängend, Körper gestreckt und waagerecht, Blick nach oben. Es ist eine reine Kraftfähigkeit, die einen starken Rücken, einen kräftigen Rumpf und Schultern braucht, die bei gestreckten Armen aktiv bleiben.
@@ -48,6 +49,9 @@ Ein Bein gestreckt, das andere angezogen. Wechsle die Seite bei jedem Satz. Eine
 
 ::: step front-lever
 Körper vollständig gestreckt und waagerecht, von den Schultern bis zu den Füßen. Ein sauberer Halt von wenigen Sekunden ist schon eine große Leistung. Gehe zu einer leichteren Variante zurück, sobald die Hüfte absinkt oder die Arme sich beugen.
+:::
+
+::: video 5GXXnY2AvW4
 :::
 
 ## So trainierst du

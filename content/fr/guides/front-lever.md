@@ -10,6 +10,7 @@ skill: front
 order: 3
 ref: guide-front
 date: 2026-11-22
+updated: 2026-12-28
 ---
 
 Le **front lever** est l’une des figures les plus impressionnantes de la calisthenics : suspendu à la barre, le corps tendu à l’horizontale, face vers le haut. C’est une figure de force pure, qui demande un dos puissant, un gainage solide et des épaules capables de rester engagées bras tendus.
@@ -48,6 +49,9 @@ Une jambe tendue, l’autre groupée. Alternez les côtés à chaque série. C�
 
 ::: step front-lever
 Corps entièrement tendu à l’horizontale, des épaules aux pieds. Un maintien propre de quelques secondes est déjà une belle réussite. Revenez à une variante plus facile dès que les hanches tombent ou que les bras se plient.
+:::
+
+::: video 5GXXnY2AvW4
 :::
 
 ## Comment s’entraîner

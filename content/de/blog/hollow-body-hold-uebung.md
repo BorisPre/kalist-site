@@ -10,6 +10,7 @@ cover_alt: "Plank auf den Unterarmen, Körper in einer Linie, Blick in die Kamer
 cover_credit: "Foto: Pexels"
 ref: post-hollow-body
 date: 2026-12-13
+updated: 2026-12-28
 ---
 
 Der **Hollow Body Hold** ist die grundlegende Rumpfposition im Calisthenics: auf dem Rücken liegend, unterer Rücken an den Boden gedrückt, Arme und Beine gestreckt leicht angehoben, Körper in Form einer hohlen „Banane“. Einfach in der Erscheinung, lehrt er dich, den Rumpf zu verriegeln – die Fähigkeit, die du danach im Handstand, bei sauberen Klimmzügen und im L-Sit wiederfindest.
@@ -29,6 +30,9 @@ Hier sind die Technik, die Progressionen für jedes Level und die Fehler, die di
 Löst sich der untere Rücken, ist die Übung in dieser Version zu schwer: Verkürze den Hebel (siehe Progressionen unten). Du findest die Position in der Bibliothek: [Hollow Body](/de/uebungen/#hollow).
 
 ::: moves hollow, dead-bug, plank
+:::
+
+::: video kRu9qdRYUm4
 :::
 
 ## Warum diese Position so zählt

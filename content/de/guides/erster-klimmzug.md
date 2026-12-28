@@ -10,6 +10,7 @@ skill: pull
 order: 1
 ref: guide-pull
 date: 2026-11-22
+updated: 2026-12-28
 ---
 
 Der **erste Klimmzug** ist oft das erste große Ziel im Calisthenics – und das frustrierendste: Du greifst die Stange, ziehst … und nichts passiert. Die gute Nachricht: Ein Klimmzug ist eine Fähigkeit, die man Schritt für Schritt aufbauen kann. Du stärkst deinen Griff, lernst, die Schultern aktiv einzusetzen, und bringst dann Rücken und Armen bei, dein Körpergewicht zu kontrollieren.
@@ -46,6 +47,9 @@ Nutze deine Erhöhung, um das Kinn über die Stange zu bringen, und senke dich d
 
 ::: step pullup
 Der strikte Klimmzug: Starte aus dem Active Hang mit gestreckten Armen, ziehe die Ellenbogen zu den Rippen, bis das Kinn über der Stange ist – ohne Schwung und ohne zu treten –, und senke dich kontrolliert ab. Eine saubere Wiederholung ist mehr wert als drei unsaubere. Baue dann Volumen auf: 3 × 2, dann 3 × 4, bis zum Ziel von 3 × 6.
+:::
+
+::: video JT-46SCE8YY
 :::
 
 ## So trainierst du

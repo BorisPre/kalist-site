@@ -10,6 +10,7 @@ skill: front
 order: 3
 ref: guide-front
 date: 2026-11-22
+updated: 2026-12-28
 ---
 
 El **front lever** es una de las habilidades más impresionantes de la calistenia: colgado de la barra, con el cuerpo recto y horizontal, mirando hacia arriba. Es una habilidad de fuerza pura que necesita una espalda potente, un core fuerte y unos hombros que se mantengan activados con los brazos estirados.
@@ -48,6 +49,9 @@ Una pierna estirada y la otra agrupada. Cambia de lado en cada serie. Es un exce
 
 ::: step front-lever
 Cuerpo totalmente recto y horizontal, de los hombros a los pies. Un mantenimiento limpio de unos segundos ya es un gran logro. Vuelve a una variante más fácil en cuanto tus caderas bajen o tus brazos se doblen.
+:::
+
+::: video 5GXXnY2AvW4
 :::
 
 ## Cómo entrenar

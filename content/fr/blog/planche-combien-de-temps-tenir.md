@@ -10,6 +10,7 @@ cover_alt: "Planche sur les avant-bras, corps aligné, sur un tapis bleu — pla
 cover_credit: "Photo : Pexels"
 ref: post-plank-hold
 date: 2026-12-21
+updated: 2026-12-28
 ---
 
 **Combien de temps tenir la planche ?** Moins longtemps que vous le pensez — mais mieux. Une planche utile se mesure à la qualité de l'alignement, pas au chronomètre : dès que le bassin s'affaisse ou que les lombaires creusent, la série est terminée, même à vingt secondes. Voici les repères réalistes par niveau, la technique qui rend chaque seconde rentable, et comment progresser au-delà de la minute sans transformer l'exercice en test d'ennui.
@@ -39,6 +40,9 @@ La planche est la porte d'entrée du gainage ; le [hollow body](/blog/hollow-bod
 
 
 ![Illustration du mouvement Hollow body — planche combien de temps tenir](/assets/media/hollow-peak.webp)
+
+::: video AqS4eJu5RU0
+:::
 
 ## Progresser : durcir plutôt qu'allonger
 

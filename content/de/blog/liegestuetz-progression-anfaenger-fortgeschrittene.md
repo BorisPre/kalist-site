@@ -10,6 +10,7 @@ cover_alt: "Klassischer Liegestütz am Boden, Körper in einer Linie von den Fer
 cover_credit: "Foto: Pexels"
 ref: post-pushup-progression
 date: 2026-12-21
+updated: 2026-12-28
 ---
 
 **Liegestütze** lassen sich wie eine Leiter aufbauen: Jede Stufe erhöht die Last oder die Instabilität, ganz ohne Geräte. Entscheidend ist, ehrlich zu wissen, auf welcher Stufe du stehst. Bricht dein klassischer Liegestütz nach fünf Wiederholungen zusammen, ist der Archer-Liegestütz nicht der nächste Schritt; schaffst du zwanzig saubere Wiederholungen, bringt dich der Liegestütz auf den Knien kaum weiter.
@@ -31,6 +32,9 @@ Auf welcher Stufe du auch trainierst, vier Punkte bleiben gleich:
 Der [klassische Liegestütz](/de/uebungen/#pushup) bleibt dein Maßstab: Mit ihm vergleichst du dich von Einheit zu Einheit. Bricht die Linie ein, ist die Variante zu schwer, egal wie groß der Wille ist.
 
 ::: moves wall-pushup, incline-pushup, knee-pushup, pushup, wide-pushup, diamond-pushup, decline-pushup, pike-pushup, archer-pushup, pseudo-pushup
+:::
+
+::: video bMcUHGgGu5o
 :::
 
 ## Die 10 Varianten, von leicht nach schwer
