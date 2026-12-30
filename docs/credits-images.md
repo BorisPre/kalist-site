@@ -49,16 +49,16 @@ de l'article (même convention que `cover_alt`).
 
 ## Photos de corps d’article (décembre 2026)
 
-- `assets/img/blog/body-anneaux-gymnastique.webp` : File:A person performs a challenging gymnastic rings exercise in a training facility.jpg — <a href="//commons.wikimedia.org/wiki/User:Shixart1985" title="User:Shixart1985", CC BY 2.0 — https://commons.wikimedia.org/wiki/File:A_person_performs_a_challenging_gymnastic_rings_exercise_in_a_training_facility.jpg
+- `assets/img/blog/body-anneaux-gymnastique.webp` : File:A person performs a challenging gymnastic rings exercise in a training facility.jpg — Shixart1985, CC BY 2.0 — https://commons.wikimedia.org/wiki/File:A_person_performs_a_challenging_gymnastic_rings_exercise_in_a_training_facility.jpg
 - `assets/img/blog/body-australian-pullups.webp` : File:TRX Outdoor workout.jpg — PTPioneer, CC BY 2.0 — https://commons.wikimedia.org/wiki/File:TRX_Outdoor_workout.jpg
-- `assets/img/blog/body-barre-traction-porte.webp` : File:Gymnastics rings hung from a doorway pull-up bar 01.jpg — Buidhe</a, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Gymnastics_rings_hung_from_a_doorway_pull-up_bar_01.jpg
+- `assets/img/blog/body-barre-traction-porte.webp` : File:Gymnastics rings hung from a doorway pull-up bar 01.jpg — Buidhe, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Gymnastics_rings_hung_from_a_doorway_pull-up_bar_01.jpg
 - `assets/img/blog/body-beginner-program.webp` : Pexels, par Gustavo Fring — Licence Pexels — https://www.pexels.com/photo/woman-and-man-doing-push-ups-4971797/
 - `assets/img/blog/body-bulgarian-split-squat.webp` : Pexels, par Anna Shvets — Licence Pexels — https://www.pexels.com/photo/a-woman-in-black-tank-top-working-out-in-the-room-4587359/
 - `assets/img/blog/body-calisthenics-femmes.webp` : Pexels, par Jonathan Borba — Licence Pexels — https://www.pexels.com/photo/faceless-slim-sportswoman-performing-pull-ups-in-modern-gym-4842736/
 - `assets/img/blog/body-calisthenics-over-40.webp` : Pexels, par Anna Shvets — Licence Pexels — https://www.pexels.com/photo/serious-aged-man-doing-lunges-on-stadium-5067743/
 - `assets/img/blog/body-calisthenics-vs-weights.webp` : File:Close-up Hand holding dumbbell in gym.jpg — Nenad Stojkovic, CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Close-up_Hand_holding_dumbbell_in_gym.jpg
 - `assets/img/blog/body-calisthenics-warmup.webp` : Pexels, par Ketut Subiyanto — Licence Pexels — https://www.pexels.com/photo/young-athletes-exercising-outdoors-4853040/
-- `assets/img/blog/body-chinup-vs-pullup.webp` : File:Chin-ups.jpg — <a rel="nofollow" class="external free" href="https://www.flickr.com/photos/theo, CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Chin-ups.jpg
+- `assets/img/blog/body-chinup-vs-pullup.webp` : File:Chin-ups.jpg — theogeo (Flickr), CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Chin-ups.jpg
 - `assets/img/blog/body-diamond-pushups.webp` : Pexels, par Octavio Ventura — Licence Pexels — https://www.pexels.com/photo/shirtless-man-doing-push-ups-11873331/
 - `assets/img/blog/body-dips-guide.webp` : Pexels, par Ketut Subiyanto — Licence Pexels — https://www.pexels.com/photo/a-man-hanging-on-a-metal-bar-4803710/
 - `assets/img/blog/body-home.webp` : Pexels, par Antoni Shkraba — Licence Pexels — https://www.pexels.com/photo/a-man-exercising-at-home-6598979/
@@ -68,7 +68,7 @@ de l'article (même convention que `cover_alt`).
 - `assets/img/blog/body-pushup-progression.webp` : Pexels, par Ketut Subiyanto — Licence Pexels — https://www.pexels.com/photo/an-athletic-man-doing-push-ups-in-the-park-4803737/
 - `assets/img/blog/body-results-time.webp` : Pexels, par Yaroslav Shuraev — Licence Pexels — https://www.pexels.com/photo/man-in-black-tank-top-doing-push-ups-8691696/
 - `assets/img/blog/body-street-workout.webp` : Pexels, par Nikola Vu — Licence Pexels — https://www.pexels.com/photo/strong-shirtless-man-training-outdoors-10021280/
-- `assets/img/blog/body-street-workout-park.webp` : File:Calisthenics Poststadion Berlin 4v5.jpg — <a href="//commons.wikimedia.org/wiki/User:Singlespeedfahrer" title="User:Single, CC0 — https://commons.wikimedia.org/wiki/File:Calisthenics_Poststadion_Berlin_4v5.jpg
+- `assets/img/blog/body-street-workout-park.webp` : File:Calisthenics Poststadion Berlin 4v5.jpg — Singlespeedfahrer, CC0 — https://commons.wikimedia.org/wiki/File:Calisthenics_Poststadion_Berlin_4v5.jpg
 | Combien de tractions peut faire un homme moyen ? (FR/EN/ES/DE) | `blog/combien-de-tractions-homme-moyen.webp` | https://www.pexels.com/photo/man-in-white-tank-top-doing-pull-ups-8692269/ (Yaroslav Shuraev) | Licence Pexels |
 | Combien de pompes par jour (FR/EN/ES/DE) | `blog/combien-de-pompes-par-jour.webp` | https://www.pexels.com/photo/man-in-blue-shorts-doing-push-ups-4720281 (Ketut Subiyanto) | Licence Pexels |
 | Tractions négatives : progression (FR/EN/ES/DE) | `blog/tractions-negatives-progression.webp` | https://www.pexels.com/photo/man-doing-a-dead-hang-exercise-4803663/ (Ketut Subiyanto) | Licence Pexels |
@@ -86,3 +86,25 @@ de l'article (même convention que `cover_alt`).
 - `assets/img/blog/body-chair-dips.webp` : Pexels, par Ketut Subiyanto — Licence Pexels — https://www.pexels.com/photo/a-man-doing-a-tricep-dip-4803874/
 - `assets/img/blog/body-stretching-after.webp` : Pexels, par Ketut Subiyanto — Licence Pexels — https://www.pexels.com/photo/athlete-stretching-on-floor-4804327/
 - `assets/img/blog/body-build-muscle.webp` : Pexels, par OCTAVIO VENTURA — Licence Pexels — https://www.pexels.com/photo/tattooed-man-doing-push-ups-on-fitness-mat-11873317/
+
+## Photos de couverture (lot priorités 29-35, décembre 2026)
+
+| Article | Fichier | Source (Pexels) | Licence |
+|---|---|---|---|
+| Courbatures après calisthenics (FR/EN/ES/DE) | `blog/courbatures-apres-calisthenics.webp` | https://www.pexels.com/photo/man-in-red-shirt-and-black-shorts-feeling-pain-in-his-legs-8638045/ (Kampus Production) | Licence Pexels |
+| Pistol squat : technique et progression (FR/EN/ES/DE) | `blog/pistol-squat-technique-progression.webp` | https://www.pexels.com/photo/close-up-of-man-doing-a-squat-8033009/ (MART PRODUCTION) | Licence Pexels |
+| L-sit : technique et erreurs (FR/EN/ES/DE) | `blog/l-sit-technique-erreurs.webp` | https://www.pexels.com/photo/a-man-doing-a-leg-raise-on-a-dip-bar-4803716/ (Ketut Subiyanto) | Licence Pexels |
+| Handstand : équilibre et technique (FR/EN/ES/DE) | `blog/handstand-equilibre-technique.webp` | https://www.pexels.com/photo/a-man-doing-a-handstand-under-a-clear-blue-sky-6220988/ (Caio) | Licence Pexels |
+| Tractions lestées : le guide (FR/EN/ES/DE) | `blog/tractions-lestees-guide.webp` | https://www.pexels.com/photo/man-doing-pull-ups-1865131/ (Murilo Botelho) | Licence Pexels |
+| Mobilité des hanches pour la calisthenics (FR/EN/ES/DE) | `blog/mobilite-hanches-calisthenics.webp` | https://www.pexels.com/photo/a-person-doing-a-crescent-lunge-yoga-position-8436688/ (Yan Krukau) | Licence Pexels |
+| Combien de séances de calisthenics par semaine ? (FR/EN/ES/DE) | `blog/combien-de-seances-calisthenics-par-semaine.webp` | https://www.pexels.com/photo/a-man-doing-fitness-drills-6150631/ (AirFit) | Licence Pexels |
+
+## Photos de corps d'article (lot priorités 29-35, décembre 2026)
+
+- `assets/img/blog/body-soreness.webp` : Pexels, par Ketut Subiyanto — Licence Pexels — https://www.pexels.com/photo/shallow-focus-photo-of-man-stretching-his-legs-4720284/
+- `assets/img/blog/body-pistol-squat.webp` : Pexels, par Reynaldo Yodia — Licence Pexels — https://www.pexels.com/photo/man-in-red-strainers-makes-squat-18066200/
+- `assets/img/blog/body-lsit.webp` : Pexels, par Ketut Subiyanto — Licence Pexels — https://www.pexels.com/photo/a-man-exercising-on-parallel-bars-4803701/
+- `assets/img/blog/body-handstand.webp` : Pexels, par Yogendra Singh — Licence Pexels — https://www.pexels.com/photo/person-hand-standing-3307490/
+- `assets/img/blog/body-weighted-pullups.webp` : Pexels, par Ron Lach — Licence Pexels — https://www.pexels.com/photo/9644816/
+- `assets/img/blog/body-hip-mobility.webp` : Pexels, par KoolShooters — Licence Pexels — https://www.pexels.com/photo/a-man-stretching-8520041/
+- `assets/img/blog/body-training-frequency.webp` : Pexels, par Ivan S — Licence Pexels — https://www.pexels.com/photo/man-doing-squats-4164456/
