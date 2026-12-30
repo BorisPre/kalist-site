@@ -23,7 +23,7 @@ export const escapeHtml=text=>String(text).replace(/&/g,'&amp;').replace(/</g,'&
 // options: {lang, url: path => public URL, container: (name, args, innerHtml, innerSource) => html,
 // figure: (src, alt) => html for a picture alone on its line}
 export function markdown(source,options={}){
-  const {lang='fr',url=p=>p,container=(n,a,inner)=>`<div class="${n}">${inner}</div>`,figure}=options;
+  const {lang='fr',url=p=>p,container=(n,a,inner)=>`<div class="${n}">${inner}</div>`,figure,imageSize=()=>''}=options;
   const headings=[];const used=new Set();
   const unique=base=>{let id=base||'section',n=2;while(used.has(id))id=`${base}-${n++}`;used.add(id);return id;};
   const typo=text=>lang==='fr'?text.replace(/ ([:;?!»])/g,' $1').replace(/« /g,'« '):text;
@@ -31,7 +31,7 @@ export function markdown(source,options={}){
   function inline(text){
     const codes=[];
     let s=escapeHtml(text).replace(/`([^`]+)`/g,(_,c)=>{codes.push(c);return `\u0000${codes.length-1}\u0000`;});
-    s=s.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g,(_,alt,src)=>`<img src="${link(src)}" alt="${alt}" loading="lazy" decoding="async">`);
+    s=s.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g,(_,alt,src)=>`<img src="${link(src)}" alt="${alt}"${imageSize(src)} loading="lazy" decoding="async">`);
     s=s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,(_,label,href)=>{
       const out=/^https?:/.test(href);
       return `<a href="${link(href)}"${out?' rel="noopener" target="_blank"':''}>${label}</a>`;

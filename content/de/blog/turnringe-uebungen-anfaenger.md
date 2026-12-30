@@ -17,7 +17,7 @@ date: 2026-12-16
 Diese Anleitung erklärt die Montage, die richtige Höhe und zehn progressive Übungen für den Einstieg. Sie ergänzt die Anleitung zum [ersten Klimmzug](/de/anleitungen/erster-klimmzug/), die Basis für dein Zugtraining, und bereitet dich langfristig auf den [Muscle-Up](/de/anleitungen/muscle-up-progression/) vor.
 
 ![Athlet an den Turnringen in einer Trainingshalle — turnringe übungen anfänger](/assets/img/blog/body-anneaux-gymnastique.webp)
-*Foto : <a href="//commons.wikimedia.org/wiki/User:Shixart1985" title="User:Shixart1985", CC BY 2.0 (Wikimedia Commons)*
+*Foto : Shixart1985, CC BY 2.0 (Wikimedia Commons)*
 
 ## Turnringe sicher aufhängen
 

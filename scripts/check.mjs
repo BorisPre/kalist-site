@@ -5,7 +5,7 @@ import {resolve,dirname,join,relative} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import config from '../site.config.mjs';
 
-const ROOT=resolve(dirname(fileURLToPath(import.meta.url)),'..',config.out);
+const ROOT=resolve(dirname(fileURLToPath(import.meta.url)),'..',process.env.SITE_OUT??config.out);
 const errors=[],warnings=[];
 async function files(dir){const out=[];for(const e of await readdir(dir,{withFileTypes:true})){const p=join(dir,e.name);if(e.isDirectory())out.push(...await files(p));else if(p.endsWith('.html')&&!/^google[0-9a-f]+\.html$/.test(e.name))out.push(p);}return out;}
 const pages=new Map();
@@ -31,6 +31,13 @@ for(const [path,{html,ids}] of pages){
   }
   for(const m of html.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/g))if(/<(button|a)\b/.test(m[1]))errors.push(`${at} élément interactif dans un lien : ${m[0].slice(0,80)}`);
   for(const m of html.matchAll(/<img\b[^>]*>/g))if(!/\salt="[^"]+"/.test(m[0]))errors.push(`${at} image sans texte alternatif : ${m[0].slice(0,80)}`);
+  if(!noindex){
+    const unsized=[...html.matchAll(/<img\b[^>]*>/g)].filter(m=>!/\swidth=/.test(m[0])||!/\sheight=/.test(m[0]));
+    if(unsized.length)warnings.push(`${at} ${unsized.length} image(s) sans dimensions (la page bouge au chargement)`);
+    const levels=[...html.matchAll(/<h([1-6])[\s>]/g)].map(m=>Number(m[1])),jump=levels.findIndex((l,i)=>i&&l-levels[i-1]>1);
+    if(jump>0)warnings.push(`${at} titre h${levels[jump]} juste après un h${levels[jump-1]}`);
+  }
+  if(/&lt;\/?(a|span|bdi|div|p|img|br)\b/.test(html.replace(/<(code|pre|script)\b[\s\S]*?<\/\1>/g,'')))warnings.push(`${at} du code HTML s’affiche dans le texte`);
   // Structured data must parse, and every page except the home pages and 404 has its breadcrumb, seen and structured.
   const ld=html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1];
   let graph=[];try{graph=JSON.parse(ld)['@graph'];}catch{errors.push(`${at} données structurées illisibles`);}

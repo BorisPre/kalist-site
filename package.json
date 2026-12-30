@@ -15,6 +15,10 @@
     "og": "node scripts/og.mjs",
     "serve": "node scripts/serve.mjs",
     "check": "node scripts/check.mjs",
+    "sync:collection": "node scripts/sync-collection.mjs",
+    "preview:build": "SITE_OUT=preview SITE_COLLECTION=all node scripts/build.mjs",
+    "preview:check": "SITE_OUT=preview node scripts/check.mjs",
+    "preview": "SITE_OUT=preview PORT=4301 node scripts/serve.mjs",
     "indexnow": "node scripts/indexnow.mjs"
   }
 }

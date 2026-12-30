@@ -17,7 +17,7 @@ date: 2026-12-16
 This guide covers set-up, height adjustment and ten progressive exercises to start with. They extend the [first pull-up guide](/en/guides/first-pull-up/), the parent page of pulling work, and eventually prepare the [muscle-up progression guide](/en/guides/muscle-up-progression/).
 
 ![Athlete hanging from gymnastic rings in a training gym — gymnastic rings exercises for beginners](/assets/img/blog/body-anneaux-gymnastique.webp)
-*Photo: <a href="//commons.wikimedia.org/wiki/User:Shixart1985" title="User:Shixart1985", CC BY 2.0 (Wikimedia Commons)*
+*Photo: Shixart1985, CC BY 2.0 (Wikimedia Commons)*
 
 ## Setting up rings safely
 

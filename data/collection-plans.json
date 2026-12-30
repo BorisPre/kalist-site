@@ -1,0 +1,278 @@
+{
+ "foundation": {
+  "fr": "Les fondations",
+  "en": "Foundation",
+  "es": "Fundamentos",
+  "de": "Grundlagen"
+ },
+ "first-pull": {
+  "fr": "Ma première traction",
+  "en": "First pull-up",
+  "es": "Mi primera dominada",
+  "de": "Mein erster Klimmzug"
+ },
+ "first-lsit": {
+  "fr": "Les bases du L-sit",
+  "en": "L-sit foundations",
+  "es": "Bases del L-sit",
+  "de": "L-Sit-Grundlagen"
+ },
+ "strength": {
+  "fr": "Force au poids du corps",
+  "en": "Bodyweight strength",
+  "es": "Fuerza corporal",
+  "de": "Körpergewichtskraft"
+ },
+ "handstand": {
+  "fr": "Objectif handstand",
+  "en": "The handstand project",
+  "es": "Proyecto pino",
+  "de": "Handstand-Projekt"
+ },
+ "rings-control": {
+  "fr": "Maîtrise des anneaux",
+  "en": "Ring control",
+  "es": "Control en anillas",
+  "de": "Kontrolle an den Ringen"
+ },
+ "pro-control": {
+  "fr": "Force et contrôle",
+  "en": "Advanced control",
+  "es": "Fuerza y control",
+  "de": "Kraft und Kontrolle"
+ },
+ "muscle": {
+  "fr": "Au-dessus de la barre",
+  "en": "Above the bar",
+  "es": "Sobre la barra",
+  "de": "Über die Stange"
+ },
+ "front": {
+  "fr": "Défiez la gravité",
+  "en": "Defy gravity",
+  "es": "Desafía la gravedad",
+  "de": "Schwerkraft überwinden"
+ },
+ "planche": {
+  "fr": "La quête de la planche",
+  "en": "The planche pursuit",
+  "es": "En busca de la planche",
+  "de": "Der Weg zur Planche"
+ },
+ "home-start": {
+  "fr": "Débuter à la maison",
+  "en": "Start at home",
+  "es": "Empezar en casa",
+  "de": "Zu Hause beginnen"
+ },
+ "first-pushups": {
+  "fr": "Mes premières pompes",
+  "en": "First push-ups",
+  "es": "Mis primeras flexiones",
+  "de": "Die ersten Liegestütze"
+ },
+ "legs-foundations": {
+  "fr": "Jambes et équilibre",
+  "en": "Legs & balance basics",
+  "es": "Piernas y equilibrio",
+  "de": "Beine und Gleichgewicht"
+ },
+ "core-foundations": {
+  "fr": "Gainage et posture",
+  "en": "Core & posture basics",
+  "es": "Core y postura",
+  "de": "Rumpf und Haltung"
+ },
+ "short-foundations": {
+  "fr": "Séances courtes",
+  "en": "Short starter sessions",
+  "es": "Sesiones cortas",
+  "de": "Kurze Einsteigereinheiten"
+ },
+ "push-control": {
+  "fr": "Poussée stricte",
+  "en": "Strict pushing",
+  "es": "Empuje estricto",
+  "de": "Saubere Druckkraft"
+ },
+ "pull-control": {
+  "fr": "Tractions strictes",
+  "en": "Strict pull-ups",
+  "es": "Dominadas estrictas",
+  "de": "Saubere Klimmzüge"
+ },
+ "legs-unilateral": {
+  "fr": "Jambes unilatérales",
+  "en": "Single-leg strength",
+  "es": "Fuerza unilateral de piernas",
+  "de": "Einbeinige Kraft"
+ },
+ "lsit-progress": {
+  "fr": "Construire son L-sit",
+  "en": "Build your L-sit",
+  "es": "Construir tu L-sit",
+  "de": "Deinen L-Sit aufbauen"
+ },
+ "mobility-strength": {
+  "fr": "Mobilité et force",
+  "en": "Mobility & strength",
+  "es": "Movilidad y fuerza",
+  "de": "Mobilität und Kraft"
+ },
+ "advanced-push": {
+  "fr": "Poussée avancée",
+  "en": "Advanced pushing",
+  "es": "Empuje avanzado",
+  "de": "Fortgeschrittene Druckkraft"
+ },
+ "advanced-pull": {
+  "fr": "Tirage avancé",
+  "en": "Advanced pulling",
+  "es": "Tracción avanzada",
+  "de": "Fortgeschrittene Zugkraft"
+ },
+ "pistol-strength": {
+  "fr": "Objectif pistol squat",
+  "en": "Pistol squat goal",
+  "es": "Objetivo pistol squat",
+  "de": "Ziel Pistol Squat"
+ },
+ "rings-strength": {
+  "fr": "Force aux anneaux",
+  "en": "Ring strength",
+  "es": "Fuerza en anillas",
+  "de": "Kraft an den Ringen"
+ },
+ "dumbbell-start": {
+  "fr": "Haltères à la maison",
+  "en": "Dumbbells at home",
+  "es": "Mancuernas en casa",
+  "de": "Kurzhanteln zu Hause"
+ },
+ "kettlebell-start": {
+  "fr": "Les bases du kettlebell",
+  "en": "Kettlebell basics",
+  "es": "Bases de la kettlebell",
+  "de": "Kettlebell-Grundlagen"
+ },
+ "band-start": {
+  "fr": "Élastiques partout",
+  "en": "Resistance bands",
+  "es": "Bandas elásticas",
+  "de": "Widerstandsbänder"
+ },
+ "suspension-start": {
+  "fr": "Sangles : les bases",
+  "en": "Suspension basics",
+  "es": "Suspensión: bases",
+  "de": "Schlingentraining Basis"
+ },
+ "gym-start": {
+  "fr": "Premiers pas en salle",
+  "en": "First steps at the gym",
+  "es": "Primeros pasos en el gimnasio",
+  "de": "Erste Schritte im Studio"
+ },
+ "mobility-reset": {
+  "fr": "Retrouver sa mobilité",
+  "en": "Move better",
+  "es": "Recupera movilidad",
+  "de": "Beweglicher werden"
+ },
+ "glutes-start": {
+  "fr": "Fessiers et hanches",
+  "en": "Glutes & hips",
+  "es": "Glúteos y caderas",
+  "de": "Gesäß und Hüfte"
+ },
+ "low-impact": {
+  "fr": "Cardio doux",
+  "en": "Low-impact cardio",
+  "es": "Cardio suave",
+  "de": "Gelenkschonendes Cardio"
+ },
+ "dumbbell-split": {
+  "fr": "Haltères : poussée, tirage, jambes",
+  "en": "Dumbbell push, pull, legs",
+  "es": "Mancuernas: empuje, tracción, piernas",
+  "de": "Kurzhanteln: Drücken, Ziehen, Beine"
+ },
+ "gym-split": {
+  "fr": "Salle : poussée, tirage, jambes",
+  "en": "Gym push, pull, legs",
+  "es": "Gimnasio: empuje, tracción, piernas",
+  "de": "Studio: Drücken, Ziehen, Beine"
+ },
+ "barbell-basics": {
+  "fr": "Force à la barre",
+  "en": "Barbell strength",
+  "es": "Fuerza con barra",
+  "de": "Kraft mit der Langhantel"
+ },
+ "kettlebell-power": {
+  "fr": "Puissance au kettlebell",
+  "en": "Kettlebell power",
+  "es": "Potencia con kettlebell",
+  "de": "Kettlebell-Power"
+ },
+ "suspension-strength": {
+  "fr": "Force aux sangles",
+  "en": "Suspension strength",
+  "es": "Fuerza en suspensión",
+  "de": "Kraft im Schlingentrainer"
+ },
+ "hiit-home": {
+  "fr": "HIIT sans matériel",
+  "en": "HIIT without equipment",
+  "es": "HIIT sin material",
+  "de": "HIIT ohne Geräte"
+ },
+ "upper-lower": {
+  "fr": "Haut, bas, corps entier",
+  "en": "Upper, lower, full body",
+  "es": "Superior, inferior, completo",
+  "de": "Oberkörper, Unterkörper, Ganzkörper"
+ },
+ "core-loaded": {
+  "fr": "Gainage lesté",
+  "en": "Loaded core",
+  "es": "Core con carga",
+  "de": "Rumpf mit Zusatzlast"
+ },
+ "barbell-heavy": {
+  "fr": "Squat, couché, soulevé lourds",
+  "en": "Heavy squat, bench, deadlift",
+  "es": "Sentadilla, banca y peso muerto",
+  "de": "Schwere Beugen, Bankdrücken, Heben"
+ },
+ "olympic-intro": {
+  "fr": "Haltérophilie",
+  "en": "Olympic lifting",
+  "es": "Halterofilia",
+  "de": "Gewichtheben"
+ },
+ "athletic-power": {
+  "fr": "Sauts et puissance",
+  "en": "Jumps & power",
+  "es": "Saltos y potencia",
+  "de": "Sprünge und Power"
+ },
+ "gym-volume": {
+  "fr": "Volume musculaire",
+  "en": "Muscle volume",
+  "es": "Volumen muscular",
+  "de": "Muskelvolumen"
+ },
+ "suspension-expert": {
+  "fr": "Sangles avancées",
+  "en": "Advanced suspension",
+  "es": "Suspensión avanzada",
+  "de": "Schlingentraining für Könner"
+ },
+ "kettlebell-expert": {
+  "fr": "Complexes au kettlebell",
+  "en": "Kettlebell complexes",
+  "es": "Complejos con kettlebell",
+  "de": "Kettlebell-Komplexe"
+ }
+}

@@ -17,7 +17,7 @@ Eine gut gewählte **Klimmzugstange für die Tür** macht aus einem Türrahmen e
 Diese Anleitung vergleicht die Bauarten, die wirklich wichtigen Kriterien und die Sicherheitsprüfungen vor deinem ersten Hängen. Es ist das Standard-Equipment, um die Anleitung zum [ersten Klimmzug](/de/anleitungen/erster-klimmzug/) zu Hause zu verfolgen.
 
 ![Ringe an einer Tür-Klimmzugstange im Wohnzimmer — klimmzugstange tür](/assets/img/blog/body-barre-traction-porte.webp)
-*Foto : Buidhe</a, CC BY-SA 4.0 (Wikimedia Commons)*
+*Foto : Buidhe, CC BY-SA 4.0 (Wikimedia Commons)*
 
 ## Die drei Arten von Tür-Klimmzugstangen
 

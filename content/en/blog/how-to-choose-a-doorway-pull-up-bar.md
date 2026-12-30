@@ -17,7 +17,7 @@ A well-chosen **doorway pull-up bar** turns a door frame into a complete trainin
 This guide compares the types of bars, the criteria that really matter, and the safety checks before your first hang. It is the reference piece of equipment for following the [first pull-up guide](/en/guides/first-pull-up/) at home.
 
 ![Rings hanging from a doorway pull-up bar in a living room — doorway pull-up bar](/assets/img/blog/body-barre-traction-porte.webp)
-*Photo: Buidhe</a, CC BY-SA 4.0 (Wikimedia Commons)*
+*Photo: Buidhe, CC BY-SA 4.0 (Wikimedia Commons)*
 
 ## The three types of doorway pull-up bars
 

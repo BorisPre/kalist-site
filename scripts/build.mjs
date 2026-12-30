@@ -5,13 +5,14 @@ import {existsSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {resolve,dirname,join} from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {collectionPages,readCollectionData} from '../src/collection-pages.mjs';
 import config from '../site.config.mjs';
 import {STRINGS} from '../src/strings.mjs';
 import {SEO,PLATFORMS} from '../src/seo.mjs';
 import {markdown,frontMatter,escapeHtml as esc} from './markdown.mjs';
 
 const ROOT=resolve(dirname(fileURLToPath(import.meta.url)),'..');
-const OUT=join(ROOT,config.out);
+const OUT=join(ROOT,process.env.SITE_OUT??config.out); // SITE_OUT=preview builds a trial beside the published folder
 const LANGS=['fr','en','es','de'];
 const LANG_NAMES={fr:'Français',en:'English',es:'Español',de:'Deutsch'};
 const movements=JSON.parse(await readFile(join(ROOT,'data/movements.json'),'utf8'));
@@ -39,6 +40,7 @@ async function webpSize(file){
   const size=kind==='VP8X'?[b.readUIntLE(24,3)+1,b.readUIntLE(27,3)+1]:kind==='VP8L'?[(b.readUInt32LE(21)&0x3fff)+1,((b.readUInt32LE(21)>>14)&0x3fff)+1]:[b.readUInt16LE(26)&0x3fff,b.readUInt16LE(28)&0x3fff];
   sizes.set(file,size);return size;
 }
+for(const f of await readdir(join(ROOT,'assets/img/blog')))if(f.endsWith('.webp'))await webpSize('assets/img/blog/'+f); // pictures inside the articles
 // Length of an MP4, from its movie header.
 async function mp4Seconds(file){const b=await readFile(join(ROOT,file)),i=b.indexOf('mvhd')+4,v1=b[i]===1;return v1?Number(b.readBigUInt64BE(i+24))/b.readUInt32BE(i+20):b.readUInt32BE(i+16)/b.readUInt32BE(i+12);}
 for(const m of movements){
@@ -99,14 +101,14 @@ function plate(id,lang,{auto=false,eager=false,button=true,large=false}={}){
 }
 
 // Pictures inside articles: a movement drawing links to its exercise page; photos keep their real size.
+const mdImageSize=src=>{const size=sizes.get(src.slice(1));return size?` width="${size[0]}" height="${size[1]}"`:'';};
 const mdFigure=lang=>(src,alt)=>{
   const m=byId[src.match(/^\/assets\/media\/([\w-]+)-peak\.webp$/)?.[1]];
   if(m){
     const href=url(exPath(m,lang));
     return `<figure class="move-figure"><a href="${href}"><img src="${url(`/assets/media/${m.id}-large.webp`)}" srcset="${url(src)} ${m.media.width}w, ${url(`/assets/media/${m.id}-large.webp`)} ${m.media.largeWidth}w" sizes="(max-width:780px) 100vw, 740px" alt="${alt}" width="${m.media.largeWidth}" height="${m.media.largeHeight}" loading="lazy" decoding="async"></a><figcaption><a href="${href}">${esc(SEO[lang].caption(m[lang].name))} →</a></figcaption></figure>`;
   }
-  const size=sizes.get(src.slice(1));
-  return `<figure><img src="${url(src)}" alt="${alt}"${size?` width="${size[0]}" height="${size[1]}"`:''} loading="lazy" decoding="async"></figure>`;
+  return `<figure><img src="${url(src)}" alt="${alt}"${mdImageSize(src)} loading="lazy" decoding="async"></figure>`;
 };
 // A YouTube video: our own thumbnail and a normal link; the player (youtube-nocookie) loads only when the visitor presses play.
 const isoDuration=s=>`PT${s>=60?Math.floor(s/60)+'M':''}${Math.round(s%60)}S`;
@@ -316,11 +318,11 @@ ${finalCta(lang)}`;
     html});
 }
 
-function guideCard(g,lang){
+function guideCard(g,lang,tag='h3'){
   const s=S(lang),p=paths.find(x=>x.id===g.skill);
   const steps=p?p.steps.length:0,last=g.hero||p?.steps.at(-1);
   const levels=p?[...new Set(p.steps.map(id=>byId[id].level))]:[];
-  return `<a class="guide-card" href="${url(g.path)}">${plate(last,lang,{button:false})}<div class="meta"><span class="chip lime">${steps} ${s.guide.steps}</span>${levels.length?`<span class="chip">${esc(byId[p.steps[0]][lang].level)} → ${esc(byId[p.steps.at(-1)][lang].level)}</span>`:''}</div><h3>${esc(g.short||g.title)}</h3><p>${esc(g.summary||g.description)}</p></a>`;
+  return `<a class="guide-card" href="${url(g.path)}">${plate(last,lang,{button:false})}<div class="meta"><span class="chip lime">${steps} ${s.guide.steps}</span>${levels.length?`<span class="chip">${esc(byId[p.steps[0]][lang].level)} → ${esc(byId[p.steps.at(-1)][lang].level)}</span>`:''}</div><${tag}>${esc(g.short||g.title)}</${tag}><p>${esc(g.summary||g.description)}</p></a>`;
 }
 function postCard(p,lang,tag='h2'){
   const s=S(lang);
@@ -332,7 +334,7 @@ for(const lang of LANGS){
   const s=S(lang);
   for(const kind of ['guides','blog']){
     for(const item of content[lang][kind]){
-      const md=markdown(item.body,{lang,url:mdUrl,container:containers(lang,item),figure:mdFigure(lang)});
+      const md=markdown(item.body,{lang,url:mdUrl,container:containers(lang,item),figure:mdFigure(lang),imageSize:mdImageSize});
       item.md=md;
       const alternates=Object.fromEntries(twins(item).map(x=>[x.lang,x.path]));
       const section=kind==='guides'?'guides':'blog';
@@ -390,7 +392,7 @@ for(const lang of LANGS){
     description:{fr:'Sept progressions complètes et animées : première traction, muscle-up, front lever, planche, handstand, L-sit et pistol squat.',en:'Seven complete, animated progressions: first pull-up, muscle-up, front lever, planche, handstand, L-sit and pistol squat.',es:'Siete progresiones completas y animadas: primera dominada, muscle-up, front lever, planche, handstand, L-sit y pistol squat.',de:'Sieben vollständige, animierte Progressionen: erster Klimmzug, Muscle-up, Front Lever, Planche, Handstand, L-Sit und Pistol Squat.'}[lang],
     ld:[crumbsLd(gTrail),{'@type':'CollectionPage',name:s.guidesBlock.title,inLanguage:lang,url:abs(gp)}],
     html:`<header class="page-head"><div class="wrap">${crumbs(lang,gTrail)}<span class="eyebrow">${s.guidesBlock.eyebrow}</span><h1>${{fr:'Guides de progression calisthenics',en:'Calisthenics progression guides',es:'Guías de progresión de calistenia',de:'Calisthenics-Progressions-Anleitungen'}[lang]}</h1><p class="lead">${s.guidesBlock.lead}</p></div></header>
-<section class="block"><div class="wrap"><div class="grid four">${content[lang].guides.map(g=>guideCard(g,lang)).join('')}</div></div></section>${finalCta(lang)}`});
+<section class="block"><div class="wrap"><div class="grid four">${content[lang].guides.map(g=>guideCard(g,lang,'h2')).join('')}</div></div></section>${finalCta(lang)}`});
   add({lang,path:bp,alternates:Object.fromEntries(LANGS.map(l=>[l,STRINGS[l].paths.blog])),section:'blog',
     title:{fr:'Blog calisthenics et street workout | KALIST',en:'Calisthenics blog: advice and programs | KALIST',es:'Blog de calistenia y street workout | KALIST',de:'Calisthenics-Blog: Tipps und Trainingspläne | KALIST'}[lang],
     description:{fr:'Conseils de calisthenics et de street workout : débuter, s’entraîner à la maison sans matériel, réussir ses tractions et progresser au poids du corps.',en:'Calisthenics and street workout advice: get started, train at home without equipment, master pull-ups and progress with bodyweight training.',es:'Consejos de calistenia y street workout: empezar, entrenar en casa sin material, lograr tus dominadas y progresar con el peso corporal.',de:'Tipps zu Calisthenics und Street Workout: Einstieg, Training zu Hause ohne Geräte, Klimmzüge lernen und mit dem Körpergewicht besser werden.'}[lang],
@@ -490,6 +492,11 @@ ${related.length?`<section class="block band"><div class="wrap">
   }
 }
 
+// ---------- Collection: weights, machines, straps, cardio ----------
+// How many of its movements have their pages: 0, a number (the most searched first) or 'all'.
+const collection=collectionPages({data:await readCollectionData(ROOT,process.env.SITE_COLLECTION??config.collectionPages),langs:LANGS,S,SEO,esc,url,abs,home,crumbs,crumbsLd,imageLd,storeCta,phone,finalCta,colon,add,ICON});
+for(const page of pages)if(LANGS.some(l=>page.path===S(l).paths.exercises))page.html+=collection.entry(page.lang);
+
 // ---------- Legal pages (same text as in the app) ----------
 for(const file of ['privacy','terms','support']){
   const raw=await readFile(join(ROOT,'content/legal',file+'.html'),'utf8');
@@ -511,9 +518,11 @@ const signature=html=>[html.match(/<title>[^<]*/)?.[0],html.match(/<meta name="d
 const pageFile=page=>page.path.endsWith('/')?join(OUT,page.path,'index.html'):join(OUT,page.path);
 const oldDates=existsSync(join(OUT,'sitemap.xml'))?Object.fromEntries([...(await readFile(join(OUT,'sitemap.xml'),'utf8')).matchAll(/<loc>([^<]+)<\/loc><lastmod>([\d-]+)</g)].map(m=>[m[1],m[2]])):{};
 for(const page of pages){const old=oldDates[abs(page.path)];if(old&&existsSync(pageFile(page))&&signature(await readFile(pageFile(page),'utf8'))===signature(layout(page)))page.unchangedSince=old;}
+// The pictures of the collection go online with their page only.
+const shown=new Set(pages.filter(p=>p.collection).map(p=>p.collection.id)),collectionShown=from=>{if(!/[\\/]assets[\\/](media|og)[\\/]collection/.test(from))return true;if(/collection$/.test(from))return shown.size>0;const name=from.split(/[\\/]/).at(-1).replace(/\.\w+$/,'');return shown.has(/[\\/]og[\\/]/.test(from)?name:name.replace(/-(start|peak|card)$/,''));};
 await rm(OUT,{recursive:true,force:true});
 await mkdir(join(OUT,'assets'),{recursive:true});
-for(const dir of ['img','media','fonts','og'])if(existsSync(join(ROOT,'assets',dir)))await cp(join(ROOT,'assets',dir),join(OUT,'assets',dir),{recursive:true});
+for(const dir of ['img','media','fonts','og'])if(existsSync(join(ROOT,'assets',dir)))await cp(join(ROOT,'assets',dir),join(OUT,'assets',dir),{recursive:true,filter:from=>collectionShown(from)});
 await cp(join(ROOT,'src/site.css'),join(OUT,'assets/site.css'));
 await cp(join(ROOT,'src/site.js'),join(OUT,'assets/site.js'));
 await writeFile(join(OUT,'.nojekyll'),'');
@@ -564,7 +573,7 @@ ${items.map(p=>`<item><title>${esc(p.item.title)}</title><link>${abs(p.path)}</l
 }
 // Structured content for AI agents (AURA) and for llms.txt readers.
 const articles=pages.filter(p=>p.item).map(p=>({lang:p.lang,type:p.item.kind==='guides'?'guide':'article',title:p.item.title,description:p.item.description,keyword:p.item.keyword||'',tags:p.item.tags||[],url:abs(p.path),translations:Object.fromEntries(Object.entries(p.alternates).filter(([l])=>l!==p.lang).map(([l,a])=>[l,abs(a)])),date:p.item.date,updated:p.item.updated||p.item.date,cover:p.item.cover?abs('/assets/img/'+p.item.cover):null,cover_alt:p.item.cover_alt||null,markdown:p.item.body.trim()}));
-await writeFile(join(OUT,'content.json'),JSON.stringify({site:abs('/'),generated:today,app:'KALIST',articles,exercises:movements.map(m=>({id:m.id,urls:Object.fromEntries(LANGS.map(l=>[l,abs(exPath(m,l))])),url_fr:abs(exPath(m,'fr')),url_en:abs(exPath(m,'en')),url_es:abs(exPath(m,'es')),url_de:abs(exPath(m,'de')),...Object.fromEntries(LANGS.map(l=>[l,{name:m[l].name,level:m[l].level,category:m[l].category,equipment:m[l].equipment,cue:m[l].cue,description:m[l].description,steps:m[l].steps,mistakes:m[l].mistakes,safety:m[l].safety,muscles:m[l].muscles,target:targetText(m,l),coach:m[l].coach.rows}]))}))},null,1));
+await writeFile(join(OUT,'content.json'),JSON.stringify({site:abs('/'),generated:today,app:'KALIST',articles,exercises:movements.map(m=>({id:m.id,urls:Object.fromEntries(LANGS.map(l=>[l,abs(exPath(m,l))])),url_fr:abs(exPath(m,'fr')),url_en:abs(exPath(m,'en')),url_es:abs(exPath(m,'es')),url_de:abs(exPath(m,'de')),...Object.fromEntries(LANGS.map(l=>[l,{name:m[l].name,level:m[l].level,category:m[l].category,equipment:m[l].equipment,cue:m[l].cue,description:m[l].description,steps:m[l].steps,mistakes:m[l].mistakes,safety:m[l].safety,muscles:m[l].muscles,target:targetText(m,l),coach:m[l].coach.rows}]))})),...(collection.index.length?{collection:collection.index}:{})},null,1));
 const line=p=>`- [${p.item?.title??p.title.replace(/ \| KALIST$/,'')}](${abs(p.path)}): ${p.description}`;
 await writeFile(join(OUT,'llms.txt'),`# KALIST
 
@@ -588,11 +597,11 @@ ${pages.filter(p=>p.item?.kind==='guides'&&p.lang==='de').map(line).join('\n')}
 ${pages.filter(p=>p.item?.kind==='blog').map(line).join('\n')}
 
 ## Reference
-${pages.filter(p=>['exercises'].includes(p.section)&&!p.item&&!p.exercise).map(line).join('\n')}
+${pages.filter(p=>['exercises'].includes(p.section)&&!p.item&&!p.exercise&&!p.collection).map(line).join('\n')}
 
 Each of the ${movements.length} exercises also has its own page in French, English, Spanish and German (technique, muscles, common mistakes, safety, the camera coach's checks and its place in the progressions): ${abs(S('fr').paths.exercises)}<slug>/, ${abs(S('en').paths.exercises)}<slug>/, ${abs(S('es').paths.exercises)}<slug>/ and ${abs(S('de').paths.exercises)}<slug>/. Full list with URLs in ${abs('/content.json')} (exercises[].urls).
 `);
 // Exercise pages reuse the library's share image (one picture per exercise would add hundreds of files).
-await writeFile(join(ROOT,'data/og-manifest.json'),JSON.stringify(pages.filter(p=>!p.noindex&&!p.exercise).map(p=>({key:ogKey(p.path),lang:p.lang,title:p.ogTitle??p.title.replace(/ \| KALIST$/,'').replace(/^KALIST — /,''),eyebrow:p.item?(p.item.kind==='guides'?S(p.lang).guide.eyebrow:S(p.lang).blog.eyebrow):p.section==='exercises'?S(p.lang).libraryBlock.eyebrow:'',image:p.item?(p.item.hero||p.item.image||paths.find(x=>x.id===p.item.skill)?.steps.at(-1)):null,cover:p.item?.cover??null})),null,1));
+if(!process.env.SITE_OUT)await writeFile(join(ROOT,'data/og-manifest.json'),JSON.stringify(pages.filter(p=>!p.noindex&&!p.exercise&&!p.collection&&!p.hub).map(p=>({key:ogKey(p.path),lang:p.lang,title:p.ogTitle??p.title.replace(/ \| KALIST$/,'').replace(/^KALIST — /,''),eyebrow:p.item?(p.item.kind==='guides'?S(p.lang).guide.eyebrow:S(p.lang).blog.eyebrow):p.section==='exercises'?S(p.lang).libraryBlock.eyebrow:'',image:p.item?(p.item.hero||p.item.image||paths.find(x=>x.id===p.item.skill)?.steps.at(-1)):null,cover:p.item?.cover??null})),null,1));
 const size=async dir=>{let t=0;for(const e of await readdir(dir,{withFileTypes:true})){const f=join(dir,e.name);t+=e.isDirectory()?await size(f):(await stat(f)).size;}return t;};
-console.log(`${pages.length} pages écrites dans ${config.out}/ (${Math.round(await size(OUT)/1e6)} Mo), ${indexed.length} dans le sitemap`);
+console.log(`${pages.length} pages écrites dans ${process.env.SITE_OUT??config.out}/ (${Math.round(await size(OUT)/1e6)} Mo), ${indexed.length} dans le sitemap`);

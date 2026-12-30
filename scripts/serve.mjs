@@ -5,7 +5,7 @@ import {resolve,dirname,join,extname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import config from '../site.config.mjs';
 
-const ROOT=resolve(dirname(fileURLToPath(import.meta.url)),'..',config.out);
+const ROOT=resolve(dirname(fileURLToPath(import.meta.url)),'..',process.env.SITE_OUT??config.out);
 const TYPES={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.json':'application/json','.xml':'application/xml','.txt':'text/plain; charset=utf-8',
   '.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.mp4':'video/mp4','.ttf':'font/ttf'};
 const port=Number(process.env.PORT||4300);
