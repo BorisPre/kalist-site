@@ -86,3 +86,25 @@ de l'article (même convention que `cover_alt`).
 - `assets/img/blog/body-chair-dips.webp` : Pexels, par Ketut Subiyanto — Licence Pexels — https://www.pexels.com/photo/a-man-doing-a-tricep-dip-4803874/
 - `assets/img/blog/body-stretching-after.webp` : Pexels, par Ketut Subiyanto — Licence Pexels — https://www.pexels.com/photo/athlete-stretching-on-floor-4804327/
 - `assets/img/blog/body-build-muscle.webp` : Pexels, par OCTAVIO VENTURA — Licence Pexels — https://www.pexels.com/photo/tattooed-man-doing-push-ups-on-fitness-mat-11873317/
+
+## Photos de couverture (lot priorités 29-35, décembre 2026)
+
+| Article | Fichier | Source (Pexels) | Licence |
+|---|---|---|---|
+| Courbatures après calisthenics (FR/EN/ES/DE) | `blog/courbatures-apres-calisthenics.webp` | https://www.pexels.com/photo/man-in-red-shirt-and-black-shorts-feeling-pain-in-his-legs-8638045/ (Kampus Production) | Licence Pexels |
+| Pistol squat : technique et progression (FR/EN/ES/DE) | `blog/pistol-squat-technique-progression.webp` | https://www.pexels.com/photo/close-up-of-man-doing-a-squat-8033009/ (MART PRODUCTION) | Licence Pexels |
+| L-sit : technique et erreurs (FR/EN/ES/DE) | `blog/l-sit-technique-erreurs.webp` | https://www.pexels.com/photo/a-man-doing-a-leg-raise-on-a-dip-bar-4803716/ (Ketut Subiyanto) | Licence Pexels |
+| Handstand : équilibre et technique (FR/EN/ES/DE) | `blog/handstand-equilibre-technique.webp` | https://www.pexels.com/photo/a-man-doing-a-handstand-under-a-clear-blue-sky-6220988/ (Caio) | Licence Pexels |
+| Tractions lestées : le guide (FR/EN/ES/DE) | `blog/tractions-lestees-guide.webp` | https://www.pexels.com/photo/man-doing-pull-ups-1865131/ (Murilo Botelho) | Licence Pexels |
+| Mobilité des hanches pour la calisthenics (FR/EN/ES/DE) | `blog/mobilite-hanches-calisthenics.webp` | https://www.pexels.com/photo/a-person-doing-a-crescent-lunge-yoga-position-8436688/ (Yan Krukau) | Licence Pexels |
+| Combien de séances de calisthenics par semaine ? (FR/EN/ES/DE) | `blog/combien-de-seances-calisthenics-par-semaine.webp` | https://www.pexels.com/photo/a-man-doing-fitness-drills-6150631/ (AirFit) | Licence Pexels |
+
+## Photos de corps d'article (lot priorités 29-35, décembre 2026)
+
+- `assets/img/blog/body-soreness.webp` : Pexels, par Ketut Subiyanto — Licence Pexels — https://www.pexels.com/photo/shallow-focus-photo-of-man-stretching-his-legs-4720284/
+- `assets/img/blog/body-pistol-squat.webp` : Pexels, par Reynaldo Yodia — Licence Pexels — https://www.pexels.com/photo/man-in-red-strainers-makes-squat-18066200/
+- `assets/img/blog/body-lsit.webp` : Pexels, par Ketut Subiyanto — Licence Pexels — https://www.pexels.com/photo/a-man-exercising-on-parallel-bars-4803701/
+- `assets/img/blog/body-handstand.webp` : Pexels, par Yogendra Singh — Licence Pexels — https://www.pexels.com/photo/person-hand-standing-3307490/
+- `assets/img/blog/body-weighted-pullups.webp` : Pexels, par Ron Lach — Licence Pexels — https://www.pexels.com/photo/9644816/
+- `assets/img/blog/body-hip-mobility.webp` : Pexels, par KoolShooters — Licence Pexels — https://www.pexels.com/photo/a-man-stretching-8520041/
+- `assets/img/blog/body-training-frequency.webp` : Pexels, par Ivan S — Licence Pexels — https://www.pexels.com/photo/man-doing-squats-4164456/
