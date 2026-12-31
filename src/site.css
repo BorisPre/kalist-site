@@ -1,9 +1,9 @@
-/* KALIST site — same identity as the app: near-black, lime logo green, violet accents, Barlow display, ivory plates. */
+/* KALIST site — same identity as the app: near-black, lime logo green, violet accents, Barlow display, the 3D athlete in a black studio. */
 @font-face{font-family:Barlow;src:url('./fonts/barlow.ttf') format('truetype');font-weight:600 900;font-display:swap}
 :root{
   --bg:#07070c;--bg2:#0b0b13;--surface:#11111b;--surface2:#181827;--line:#26243a;--line2:#34314f;
   --text:#f3f1ff;--soft:#d9d6ec;--mute:#a7a3c2;--lime:#c6f568;--lime2:#d8ff8a;--ink:#141a0c;
-  --violet:#8b5cf6;--violet2:#b9a3ff;--paper:#f2f0ed;--radius:20px;--max:1180px;
+  --violet:#8b5cf6;--violet2:#b9a3ff;--paper:#07070c;--radius:20px;--max:1180px;
   --display:Barlow,Impact,'Arial Narrow',sans-serif;
   --body:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
   color-scheme:dark
@@ -30,8 +30,9 @@ p{margin:0 0 1em}
 .top{position:sticky;top:0;z-index:50;background:rgba(7,7,12,.72);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
 .top.scrolled{border-bottom-color:var(--line)}
 .top .wrap{display:flex;align-items:center;gap:22px;height:70px}
-.brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font:900 22px/1 var(--display);letter-spacing:.12em}
-.brand svg{width:34px;height:34px;border-radius:9px}
+.brand{display:flex;align-items:center;flex:none;min-height:44px;color:var(--text);text-decoration:none}
+.brand svg{display:block;width:153px;height:34px}
+@media(max-width:400px){.top .brand svg{width:130px;height:29px}}
 .nav{display:flex;align-items:center;gap:4px;margin-left:auto}
 .nav a{color:var(--soft);text-decoration:none;font-weight:600;font-size:15px;padding:9px 12px;border-radius:10px}
 .nav a:hover,.nav a[aria-current="page"]{color:#fff;background:var(--surface2)}
@@ -61,9 +62,10 @@ p{margin:0 0 1em}
 
 /* Hero */
 .hero{position:relative;overflow:hidden;isolation:isolate;border-bottom:1px solid var(--line)}
-.hero-photo{position:absolute;inset:0;z-index:-2}
-.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:70% 35%}
-.hero::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#07070c 0%,rgba(7,7,12,.92) 36%,rgba(7,7,12,.35) 70%,rgba(7,7,12,.55) 100%),linear-gradient(0deg,#07070c 0%,rgba(7,7,12,0) 38%)}
+/* The athlete stands on the right, from head to knees, and fades into the page's black. */
+.hero-photo{position:absolute;top:0;bottom:0;right:max(-40px,calc(50% - 690px));width:620px;z-index:-2}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 14%}
+.hero::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#07070c 30%,rgba(7,7,12,0) 62%),linear-gradient(0deg,#07070c 4%,rgba(7,7,12,0) 30%),radial-gradient(520px 420px at 78% 40%,rgba(198,245,104,.07),transparent 70%)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,640px);align-items:center;min-height:min(86vh,760px);padding:72px 0 110px}
 .hero h1{margin-bottom:22px;max-width:17ch;font-size:clamp(40px,5.4vw,70px)}
 .hero h1 em{font-style:normal;color:var(--lime)}
@@ -73,9 +75,10 @@ p{margin:0 0 1em}
 .phone img{width:100%;height:100%;object-fit:cover;border-radius:33px;background:#0b0b14}
 .phone.tilt{transform:rotate(4deg)}
 @media(max-width:860px){
-  .hero .wrap{grid-template-columns:1fr;min-height:0;padding:300px 0 64px}
-  .hero-photo{bottom:auto;height:420px}
-  .hero::after{background:linear-gradient(0deg,#07070c 0%,#07070c 52%,rgba(7,7,12,.25) 85%,rgba(7,7,12,.35) 100%)}
+  .hero .wrap{grid-template-columns:1fr;min-height:0;padding:min(92vw,440px) 0 64px}
+  .hero-photo{left:0;right:0;width:auto;bottom:auto;height:min(118vw,560px)}
+  .hero-photo img{object-position:50% 16%}
+  .hero::after{bottom:auto;height:min(118vw,560px);background:linear-gradient(0deg,#07070c 20%,rgba(7,7,12,0) 46%)}
   .hero .phone{display:none}
   .hero h1{max-width:none}
 }
@@ -110,8 +113,9 @@ section.block{padding:clamp(64px,9vw,112px) 0}
 .shots figcaption{color:var(--soft);font-weight:600}
 @media(max-width:860px){.shots{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.shots figure{scroll-snap-align:center}.shots figure:nth-child(2) .phone{transform:none}}
 
-/* Ivory plates with animations */
+/* Plates with the 3D films */
 .plate{position:relative;background:var(--paper);border-radius:16px;overflow:hidden;aspect-ratio:1}
+.plate::after{content:'';position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px var(--line);pointer-events:none}
 .plate img,.plate video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .plate video{opacity:0;transition:opacity .25s}
 .plate.playing video{opacity:1}
@@ -172,9 +176,9 @@ section.block{padding:clamp(64px,9vw,112px) 0}
 .toc strong{display:block;font:800 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:14px}
 .toc a{display:block;color:var(--soft);text-decoration:none;font-size:14.5px;padding:6px 0;line-height:1.35}
 .toc a:hover{color:#fff}
-.article-hero{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:40px;align-items:center}
-.article-hero .plate{max-width:340px;width:100%}
-@media(max-width:860px){.article-hero{grid-template-columns:1fr}.article-hero .plate{max-width:280px}}
+.article-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:40px;align-items:center}
+.article-hero .plate{max-width:460px;width:100%}
+@media(max-width:860px){.article-hero{grid-template-columns:minmax(0,1fr)}}
 
 .prose{max-width:740px;overflow-wrap:break-word;font-size:18px;line-height:1.75;color:var(--soft)}
 .prose>*{margin:0}
@@ -310,10 +314,35 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 34px;margin-top:40px
 
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
+/* The 3D model of a movement: drawn over its film, or in place of its two pictures */
+.live{min-width:0;max-width:460px;width:100%}
+.live:has(.cm-pair){max-width:none}
+.live-on{margin-top:14px;width:100%;background:var(--surface);font-family:inherit}
+.live-on[hidden],.live-tip[hidden]{display:none}
+.live-on svg{width:20px;height:20px;color:var(--lime);flex:none}
+.live-on[aria-busy=true]{opacity:.75;cursor:progress}
+.live-tip{margin:10px 0 0;font-size:14px;color:var(--mute);text-align:center}
+.live-stage{position:relative;aspect-ratio:4/3;border-radius:var(--radius);overflow:hidden;background:var(--paper);box-shadow:0 0 0 1px var(--line)}
+.plate .live-stage{position:absolute;inset:0;aspect-ratio:auto;border-radius:0;box-shadow:none}
+.live:not(.is-live) .live-stage{visibility:hidden}
+.live:not(.is-live) .cm-pair+.live-stage{position:absolute;width:1px;height:1px}
+.live.is-live .cm-pair{display:none}
+.live-stage .demo-live{display:block;width:100%;height:100%;touch-action:pan-y;cursor:grab;outline-offset:-4px}
+.live-stage .demo-live:active{cursor:grabbing}
+@media(max-width:620px){.live-stage{aspect-ratio:1}}
+.live-show{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:48px;align-items:center}
+.live-show .live{max-width:520px;justify-self:end}
+.live-show h2{margin-bottom:18px}
+.live-picks{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.live-picks a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line2);border-radius:999px;color:var(--text);font-weight:700;font-size:15px;text-decoration:none}
+.live-picks a:hover{border-color:var(--violet)}
+.live-picks a[aria-current]{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+@media(max-width:860px){.live-show{grid-template-columns:minmax(0,1fr);gap:30px}.live-show .live{justify-self:stretch;max-width:none}}
+
 /* Collection pages: two moments of a movement, muscles with their share, lists of tiles */
 .cm-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .cm-pair figure{margin:0;min-width:0}
-.cm-pair img,.cm-pic img{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:var(--radius);background:#efeeea}
+.cm-pair img,.cm-pic img{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:var(--radius);background:var(--paper);box-shadow:0 0 0 1px var(--line)}
 .cm-pair figcaption{margin-top:8px;font-size:14px;color:var(--mute)}
 .prose .cm-share{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:14px;max-width:520px}
 .prose .cm-share li{margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 14px}

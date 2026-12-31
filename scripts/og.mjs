@@ -13,7 +13,7 @@ const ROOT=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 const only=process.argv.slice(2);
 const manifest=JSON.parse(await readFile(join(ROOT,'data/og-manifest.json'),'utf8')).filter(e=>!only.length||only.includes(e.key));
 const TYPES={'.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml','.ttf':'font/ttf'};
-const logo=await readFile(join(ROOT,'assets/img/icon.svg'),'utf8');
+const logo=(await readFile(join(ROOT,'assets/img/logo.svg'),'utf8')).replace(/<title[\s\S]*?<\/title>/,'');
 const page=entry=>{
   const home=['home','en','es','de'].includes(entry.key);
   const visual=entry.cover?'':entry.image?`<div class="plate"><img src="/assets/media/${entry.image}-peak.webp"></div>`:home?'':`<div class="phone"><img src="/assets/img/app-${entry.lang==='fr'?'fr':'en'}-mouvement.webp"></div>`;
@@ -23,20 +23,19 @@ const page=entry=>{
 @font-face{font-family:Barlow;src:url('/assets/fonts/barlow.ttf');font-weight:600 900}
 *{box-sizing:border-box}body{margin:0;width:1200px;height:630px;overflow:hidden;background:#07070c;color:#f3f1ff;font-family:Inter,-apple-system,'Segoe UI',sans-serif;position:relative}
 .bg{position:absolute;inset:0;background:radial-gradient(700px 420px at 92% 10%,rgba(139,92,246,.45),transparent 65%),radial-gradient(500px 300px at 0% 100%,rgba(198,245,104,.12),transparent 70%)}
-.photo{position:absolute;inset:0;background:url('/assets/img/hero-1600.webp') 75% 40%/cover}
-.photo::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#07070c 0%,rgba(7,7,12,.9) 40%,rgba(7,7,12,.2) 80%)}
+.photo{position:absolute;inset:0;background:#07070c 50% 40%/cover}.photo::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#07070c 0%,rgba(7,7,12,.9) 40%,rgba(7,7,12,.2) 80%)}.photo.home{background:#07070c url('/assets/img/hero-athlete-1152.webp') right 20px top 11%/560px auto no-repeat}.photo.home::after{background:linear-gradient(90deg,#07070c 45%,rgba(7,7,12,0) 66%),linear-gradient(0deg,#07070c 0%,rgba(7,7,12,0) 22%)}
 .content{position:absolute;left:72px;top:64px;bottom:64px;width:${visual?'640px':(home||entry.cover)?'700px':'1050px'};display:flex;flex-direction:column}
-.brand{display:flex;align-items:center;gap:16px;font:900 34px/1 Barlow,sans-serif;letter-spacing:.14em}.brand svg{width:58px;height:58px;border-radius:14px}
+.brand svg{display:block;width:252px;height:56px}
 .eyebrow{margin-top:auto;font:800 20px/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#b9a3ff;margin-bottom:18px}
 h1{font:800 ${entry.title.length>60?58:68}px/1.02 Barlow,sans-serif;margin:0;letter-spacing:-.01em}
 .foot{margin-top:28px;display:flex;align-items:center;gap:12px;color:#d9d6ec;font:600 22px/1 Inter,sans-serif}.foot i{width:12px;height:12px;border-radius:50%;background:#c6f568}
-.plate{position:absolute;right:72px;top:95px;width:440px;height:440px;border-radius:28px;background:#f2f0ed;overflow:hidden;box-shadow:0 30px 80px -20px rgba(139,92,246,.6)}
+.plate{position:absolute;right:72px;top:95px;width:440px;height:440px;border-radius:28px;background:#07070c;overflow:hidden;border:1px solid #34314f;box-shadow:0 30px 80px -20px rgba(139,92,246,.6)}
 .plate img{width:100%;height:100%;object-fit:contain}
 .phone{position:absolute;right:110px;top:70px;width:280px;height:540px;border-radius:40px;padding:10px;background:linear-gradient(145deg,#2b2940,#0e0e17)}
 .phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:32px}
-</style></head><body>${entry.cover?`<div class="photo" style="background-image:url('/assets/img/${entry.cover}')"></div>`:home?'<div class="photo"></div>':'<div class="bg"></div>'}${visual}
-<div class="content"><div class="brand">${logo.replace('<svg ','<svg ')}<span>KALIST</span></div>
-<div class="eyebrow">${esc(entry.eyebrow||tag)}</div><h1>${esc(entry.title)}</h1><div class="foot"><i></i>${esc(tag)} · ${esc(store)}</div></div></body></html>`;
+</style></head><body>${entry.cover?`<div class="photo" style="background-image:url('/assets/img/${entry.cover}')"></div>`:home?'<div class="photo home"></div>':'<div class="bg"></div>'}${visual}
+<div class="content"><div class="brand">${logo}</div>
+<div class="eyebrow">${esc(entry.eyebrow||tag)}</div><h1>${esc(entry.title.replace(/ ([:;?!»])/g,'\u00a0$1'))}</h1><div class="foot"><i></i>${esc(tag)} · ${esc(store)}</div></div></body></html>`;
 };
 const server=createServer(async(req,res)=>{
   const u=new URL(req.url,'http://x');

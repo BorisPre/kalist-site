@@ -10,7 +10,7 @@ export async function readCollectionData(root,wanted){
   const order=all.map((m,i)=>[rank.get(m.id)??1e3+m.level*1e3+i,m]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
   const list=wanted==='all'?order:order.slice(0,Number(wanted)||0);return {list,plans,total:all.length};
 }
-export function collectionPages({data,langs,S,SEO,esc,url,abs,home,crumbs,crumbsLd,imageLd,storeCta,phone,finalCta,colon,add,ICON}){
+export function collectionPages({data,langs,S,SEO,esc,url,abs,home,crumbs,crumbsLd,imageLd,storeCta,phone,finalCta,colon,add,ICON,live}){
   const {list,plans}=data,byId=new Map(list.map(m=>[m.id,m])),PIC='/assets/media/collection/';
   const path=(m,lang)=>`${S(lang).paths.exercises}${m.slug[lang]}/`,hubPath=(h,lang)=>`${S(lang).paths.exercises}${h.slug[lang]}/`,members=h=>list.filter(m=>h.has.includes(m.equipment)),hubs=HUBS.filter(h=>members(h).length);
   const facts=(m,lang)=>{const t=m[lang],main=t.muscles.filter((_,i)=>shareName(m.shares[i])===0),help=t.muscles.filter((_,i)=>shareName(m.shares[i])===1);return {name:t.name,equipment:t.equipment,none:m.equipment==='none',level:TEXT[lang].levels[m.level],main:main.length?main:t.muscles.slice(0,1),help:main.length?help:t.muscles.slice(1,3),muscles:t.muscles.slice(0,3)};};
@@ -39,7 +39,7 @@ ${crumbs(lang,trail)}
 <h1>${esc(t.name)}</h1>
 <p class="lead">${esc(X.lead(f))}</p>
 <div class="meta-row"><span class="chip lv${m.level}">${esc(f.level)}</span><span class="chip">${esc(t.equipment)}</span></div>
-</div><div class="cm-pair"><figure>${pic(m,'start',X.alt.start(f),{eager:true})}<figcaption>${esc(X.start)}</figcaption></figure><figure>${pic(m,'peak',X.alt.peak(f),{eager:true})}<figcaption>${esc(X.peak)}</figcaption></figure></div></div>
+</div>${live(m.id,lang,`<div class="cm-pair"><figure>${pic(m,'start',X.alt.start(f),{eager:true})}<figcaption>${esc(X.start)}</figcaption></figure><figure>${pic(m,'peak',X.alt.peak(f),{eager:true})}<figcaption>${esc(X.peak)}</figcaption></figure></div>`)}</div>
 </div></header>
 <div class="wrap article">
 <article class="prose">

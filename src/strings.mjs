@@ -20,7 +20,7 @@ export const STRINGS = {
       title: 'L’app de calisthenics qui vous mène de la première pompe au front lever',
       lead: `Programmes au poids du corps, ${APP.moves} mouvements animés et un coach caméra qui compte vos répétitions directement sur votre téléphone.`,
       secondary: 'Voir les guides de progression',
-      alt: 'Athlète en L-sit sur des barres parallèles dans une salle d’entraînement'
+      alt: 'Athlète de calisthenics KALIST en rendu 3D, debout de face, short vert citron, sur fond noir'
     },
     stats: [[String(APP.moves), 'mouvements animés'], [String(APP.plans), 'programmes'], ['7', 'parcours de figures'], ['5', 'langues']],
     features: {
@@ -37,6 +37,7 @@ export const STRINGS = {
       items: [['parcours', 'Le Parcours, de Beginner à Expert'], ['mouvement', 'Une fiche par mouvement, avec son animation'], ['coach', 'Le coach caméra, sur l’appareil']]
     },
     guidesBlock: { eyebrow: 'Guides de progression', title: 'Apprenez les figures de la calisthenics', lead: 'Sept parcours complets, avec chaque étape animée, l’objectif à atteindre et le moment de passer à la suivante.', all: 'Tous les guides' },
+    live: { eyebrow: 'Modèles 3D', title: 'Tournez autour de chaque mouvement', lead: `Les ${APP.moves} mouvements ont leur modèle 3D animé. Regardez le geste de face, de profil ou de dos : les muscles qui travaillent sont en rouge.`, pick: 'Choisir un mouvement', on: 'Tourner en 3D', wait: 'Préparation de la 3D…', off: 'Quitter la 3D', tip: 'Faites glisser pour tourner autour de l’athlète.', fail: 'La 3D ne fonctionne pas sur cet appareil.' },
     libraryBlock: { eyebrow: 'Bibliothèque', title: `${N} exercices au poids du corps, du débutant à l’avancé`, lead: 'Pompes, tractions, dips, gainage, jambes, anneaux et figures statiques : chaque mouvement est animé, avec ses muscles et ses repères.', cta: 'Voir tous les exercices' },
     blogBlock: { eyebrow: 'Blog', title: 'Conseils pour bien démarrer', all: 'Tous les articles' },
     privacy: { eyebrow: 'Vie privée', title: 'Votre entraînement reste sur votre téléphone', lead: 'Pas de compte à créer, pas de publicité, pas de pistage. L’analyse vidéo se fait sur l’appareil, vos séances et vos vidéos y restent. Vous exportez une sauvegarde quand vous le souhaitez.' },
@@ -90,7 +91,7 @@ export const STRINGS = {
       title: 'The calisthenics app that takes you from your first push-up to the front lever',
       lead: `Bodyweight programs, ${APP.moves} animated movements and a camera coach that counts your reps right on your phone.`,
       secondary: 'Explore the progression guides',
-      alt: 'Athlete holding an L-sit on parallel bars in a training hall'
+      alt: 'KALIST calisthenics athlete as a 3D render, standing front view, lime shorts, black background'
     },
     stats: [[String(APP.moves), 'animated movements'], [String(APP.plans), 'programs'], ['7', 'skill paths'], ['5', 'languages']],
     features: {
@@ -107,6 +108,7 @@ export const STRINGS = {
       items: [['parcours', 'The Journey, from Beginner to Expert'], ['mouvement', 'One page per movement, with its animation'], ['coach', 'The camera coach, on the device']]
     },
     guidesBlock: { eyebrow: 'Progression guides', title: 'Learn the calisthenics skills', lead: 'Seven complete paths, each step animated, with the goal to reach and when to move on.', all: 'All guides' },
+    live: { eyebrow: '3D models', title: 'Turn around every movement', lead: `All ${APP.moves} movements have an animated 3D model. See the technique from the front, the side or the back: working muscles are shown in red.`, pick: 'Choose a movement', on: 'Turn in 3D', wait: 'Preparing 3D…', off: 'Leave 3D', tip: 'Drag to turn around the athlete.', fail: '3D does not work on this device.' },
     libraryBlock: { eyebrow: 'Library', title: `${N} bodyweight exercises, from beginner to advanced`, lead: 'Push-ups, pull-ups, dips, core, legs, rings and static holds: every movement is animated, with its muscles and cues.', cta: 'See all exercises' },
     blogBlock: { eyebrow: 'Blog', title: 'Advice to get started', all: 'All articles' },
     privacy: { eyebrow: 'Privacy', title: 'Your training stays on your phone', lead: 'No account to create, no ads, no tracking. Video analysis runs on the device, and your sessions and videos stay there. Export a backup whenever you like.' },
@@ -150,7 +152,7 @@ export const STRINGS = {
     paths: { guides: '/es/guias/', exercises: '/es/ejercicios/', blog: '/es/blog/' },
     tagline: 'App de calistenia: programas con el peso corporal, rutas de figuras y entrenador con cámara en el dispositivo.',
     store: { soon: 'Muy pronto en iOS', notify: 'Avísame para iOS', notifySubject: 'Avísame del lanzamiento iOS de KALIST', googlePlay: 'Disponible en Google Play', appStore: 'Descargar en App Store' },
-    hero: { eyebrow: 'App de calistenia', title: 'La app de calistenia que te lleva de la primera flexión al front lever', lead: `Programas con el peso corporal, ${APP.moves} movimientos animados y un entrenador con cámara que cuenta tus repeticiones directamente en tu teléfono.`, secondary: 'Ver las guías de progresión', alt: 'Atleta en L-sit sobre barras paralelas en una sala de entrenamiento' },
+    hero: { eyebrow: 'App de calistenia', title: 'La app de calistenia que te lleva de la primera flexión al front lever', lead: `Programas con el peso corporal, ${APP.moves} movimientos animados y un entrenador con cámara que cuenta tus repeticiones directamente en tu teléfono.`, secondary: 'Ver las guías de progresión', alt: 'Atleta de calistenia KALIST en render 3D, de pie y de frente, pantalón corto verde lima, fondo negro' },
     stats: [[String(APP.moves), 'movimientos animados'], [String(APP.plans), 'programas'], ['7', 'rutas de figuras'], ['5', 'idiomas']],
     features: { eyebrow: 'Qué hace KALIST', title: 'Todo para progresar con el peso corporal', items: [
       ['La Ruta', 'Seis mundos, de Beginner a Expert. Cada paso fija un objetivo claro: repeticiones, serie, mantenimiento o dominio. Supéralo para desbloquear el siguiente.'],
@@ -159,6 +161,7 @@ export const STRINGS = {
       ['Un entrenador con cámara privado', 'Apoya el teléfono: el entrenador sigue tus articulaciones, cuenta las repeticiones completas y mide tus mantenimientos. Ninguna imagen sale del dispositivo.']] },
     shots: { eyebrow: 'Dentro de la app', title: 'Pensada para el teléfono, en el parque o en casa', items: [['parcours', 'La Ruta, de Beginner a Expert'], ['mouvement', 'Una ficha por movimiento, con su animación'], ['coach', 'El entrenador con cámara, en el dispositivo']] },
     guidesBlock: { eyebrow: 'Guías de progresión', title: 'Aprende las figuras de la calistenia', lead: 'Siete rutas completas, con cada paso animado, el objetivo a alcanzar y el momento de pasar al siguiente.', all: 'Todas las guías' },
+    live: { eyebrow: 'Modelos 3D', title: 'Gira alrededor de cada movimiento', lead: `Los ${APP.moves} movimientos tienen su modelo 3D animado. Mira el gesto de frente, de perfil o de espaldas: los músculos que trabajan aparecen en rojo.`, pick: 'Elegir un movimiento', on: 'Girar en 3D', wait: 'Preparando el 3D…', off: 'Salir del 3D', tip: 'Desliza para girar alrededor del atleta.', fail: 'El 3D no funciona en este dispositivo.' },
     libraryBlock: { eyebrow: 'Biblioteca', title: `${N} ejercicios con el peso corporal, de principiante a avanzado`, lead: 'Flexiones, dominadas, fondos, core, piernas, anillas y figuras estáticas: cada movimiento está animado, con sus músculos y sus claves.', cta: 'Ver todos los ejercicios' },
     blogBlock: { eyebrow: 'Blog', title: 'Consejos para empezar bien', all: 'Todos los artículos' },
     privacy: { eyebrow: 'Privacidad', title: 'Tu entrenamiento se queda en tu teléfono', lead: 'Sin cuenta que crear, sin publicidad, sin rastreo. El análisis de vídeo se hace en el dispositivo, tus sesiones y tus vídeos se quedan ahí. Exporta una copia cuando quieras.' },
@@ -188,7 +191,7 @@ export const STRINGS = {
     paths: { guides: '/de/anleitungen/', exercises: '/de/uebungen/', blog: '/de/blog/' },
     tagline: 'Calisthenics-App: Trainingspläne mit dem eigenen Körpergewicht, Skill-Pfade und Kamera-Coach auf dem Gerät.',
     store: { soon: 'Bald für iOS', notify: 'Für iOS benachrichtigen', notifySubject: 'Benachrichtige mich zum iOS-Start von KALIST', googlePlay: 'Verfügbar bei Google Play', appStore: 'Im App Store laden' },
-    hero: { eyebrow: 'Calisthenics-App', title: 'Die Calisthenics-App, die dich vom ersten Liegestütz zum Front Lever bringt', lead: `Trainingspläne mit dem eigenen Körpergewicht, ${APP.moves} animierte Bewegungen und ein Kamera-Coach, der deine Wiederholungen direkt auf deinem Handy zählt.`, secondary: 'Progressions-Anleitungen ansehen', alt: 'Athlet im L-Sit auf Parallelbarren in einer Trainingshalle' },
+    hero: { eyebrow: 'Calisthenics-App', title: 'Die Calisthenics-App, die dich vom ersten Liegestütz zum Front Lever bringt', lead: `Trainingspläne mit dem eigenen Körpergewicht, ${APP.moves} animierte Bewegungen und ein Kamera-Coach, der deine Wiederholungen direkt auf deinem Handy zählt.`, secondary: 'Progressions-Anleitungen ansehen', alt: 'KALIST Calisthenics-Athlet als 3D-Rendering, stehend von vorn, limettengrüne Shorts, schwarzer Hintergrund' },
     stats: [[String(APP.moves), 'animierte Bewegungen'], [String(APP.plans), 'Programme'], ['7', 'Skill-Pfade'], ['5', 'Sprachen']],
     features: { eyebrow: 'Was KALIST kann', title: 'Alles, um mit dem eigenen Körpergewicht stärker zu werden', items: [
       ['Der Pfad', 'Sechs Welten, von Beginner bis Expert. Jeder Schritt setzt ein klares Ziel: Wiederholungen, ein Satz, eine Haltezeit oder Beherrschung. Schaffe ihn, um den nächsten freizuschalten.'],
@@ -197,6 +200,7 @@ export const STRINGS = {
       ['Ein privater Kamera-Coach', 'Stelle das Handy ab: Der Coach verfolgt deine Gelenke, zählt vollständige Wiederholungen und misst deine Haltezeiten. Kein Bild verlässt das Gerät.']] },
     shots: { eyebrow: 'In der App', title: 'Für dein Handy gemacht, im Park wie zu Hause', items: [['parcours', 'Der Pfad, von Beginner bis Expert'], ['mouvement', 'Eine Seite pro Bewegung, mit ihrer Animation'], ['coach', 'Der Kamera-Coach, auf dem Gerät']] },
     guidesBlock: { eyebrow: 'Progressions-Anleitungen', title: 'Lerne die Calisthenics-Skills', lead: 'Sieben vollständige Pfade, jeder Schritt animiert, mit dem Ziel und dem richtigen Zeitpunkt für den nächsten Schritt.', all: 'Alle Anleitungen' },
+    live: { eyebrow: '3D-Modelle', title: 'Sieh jede Bewegung von allen Seiten', lead: `Alle ${APP.moves} Bewegungen haben ein animiertes 3D-Modell. Sieh dir die Technik von vorn, von der Seite oder von hinten an: Die arbeitenden Muskeln sind rot.`, pick: 'Bewegung wählen', on: 'In 3D drehen', wait: '3D wird vorbereitet…', off: '3D verlassen', tip: 'Ziehen, um den Athleten zu drehen.', fail: '3D funktioniert auf diesem Gerät nicht.' },
     libraryBlock: { eyebrow: 'Bibliothek', title: `${N} Körpergewichtsübungen, von Anfänger bis Fortgeschritten`, lead: 'Liegestütze, Klimmzüge, Dips, Core, Beine, Ringe und statische Skills: Jede Bewegung ist animiert, mit ihren Muskeln und Hinweisen.', cta: 'Alle Übungen ansehen' },
     blogBlock: { eyebrow: 'Blog', title: 'Tipps für einen guten Start', all: 'Alle Artikel' },
     privacy: { eyebrow: 'Privatsphäre', title: 'Dein Training bleibt auf deinem Handy', lead: 'Kein Konto nötig, keine Werbung, kein Tracking. Die Videoanalyse läuft auf dem Gerät, deine Einheiten und Videos bleiben dort. Exportiere ein Backup, wann du willst.' },

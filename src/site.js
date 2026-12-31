@@ -1,5 +1,6 @@
 // KALIST site: animations that play when visible (or on tap in the library), library filters, header shadow.
 (()=>{
+  const engine=document.currentScript?.dataset.live;
   const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
   const start=plate=>{
     const video=plate.querySelector('video');if(!video)return;
@@ -50,6 +51,38 @@
     frame.referrerPolicy='strict-origin-when-cross-origin';
     box.append(frame);link.replaceWith(box);frame.focus();
   });
+  // The 3D model: the player and its files load only when the button is pressed. Without WebGL2 the button never shows.
+  const boxes=engine&&globalThis.WebGL2RenderingContext&&globalThis.ResizeObserver?[...document.querySelectorAll('.live')]:[];
+  const seen=boxes.length&&'IntersectionObserver'in window?new IntersectionObserver(list=>list.forEach(e=>{const m=e.target.model;if(m&&!still)e.isIntersecting?m.play():m.pause();})):null;
+  boxes.forEach(box=>{
+    const button=box.querySelector('.live-on'),label=button.querySelector('span'),tip=box.querySelector('.live-tip'),plate=box.querySelector('.plate'),words=button.dataset;let turn=0;
+    const leave=()=>{turn++;box.model?.destroy();box.model=null;box.querySelector('.live-stage')?.remove();box.classList.remove('is-live');button.removeAttribute('aria-busy');label.textContent=words.on;tip.hidden=true;};
+    box.open=async()=>{
+      leave();const mine=turn;button.setAttribute('aria-busy','true');label.textContent=words.wait;
+      const stage=document.createElement('div');stage.className='live-stage';plate?plate.append(stage):box.querySelector('.cm-pair').after(stage);
+      try{
+        const {LiveDemo,canLive}=await import(engine);if(mine!==turn)return;if(!canLive())throw Error('webgl2');
+        const model=box.model=new LiveDemo(stage,box.dataset.live);model.onlost=leave;await model.ready;if(mine!==turn)return;
+        box.classList.add('is-live');button.removeAttribute('aria-busy');label.textContent=words.off;tip.hidden=false;if(plate)stop(plate);
+        if(still)model.setPhase(.5);else model.play();seen?.observe(box);
+      }catch(error){if(mine!==turn)return;console.error(error);leave();label.textContent=words.fail;button.disabled=true;}
+    };
+    button.addEventListener('click',()=>{if(button.getAttribute('aria-busy'))return;if(box.model){leave();if(plate&&!still)start(plate);}else box.open();});
+    button.hidden=false;
+  });
+  // Home page, on a computer: the model comes by itself when its section is reached. On a phone it waits for the button (about 3 MB).
+  const first=document.querySelector('.live-show .live');
+  if(first?.open&&!still&&matchMedia('(hover: hover) and (min-width: 861px)').matches&&!navigator.connection?.saveData&&'IntersectionObserver'in window){
+    const near=new IntersectionObserver(([e])=>{if(!e.isIntersecting)return;near.disconnect();if(!first.model)first.open();},{threshold:.35});near.observe(first);
+  }
+  // Home page: another movement in the same place. Without 3D, or with a modifier key, the link opens the exercise.
+  document.querySelectorAll('.live-show').forEach(show=>show.addEventListener('click',e=>{
+    const pick=e.target.closest('[data-pick]'),box=show.querySelector('.live');if(!pick||!box.open||e.metaKey||e.ctrlKey||e.shiftKey)return;
+    e.preventDefault();show.querySelectorAll('[data-pick]').forEach(a=>a===pick?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
+    const plate=box.querySelector('.plate'),image=plate.querySelector('img'),video=plate.querySelector('video');box.dataset.live=pick.dataset.pick;
+    plate.classList.remove('playing');image.removeAttribute('srcset');image.src=pick.dataset.peak;image.alt=pick.textContent;video.src=video.dataset.src=pick.dataset.video;
+    if(box.model)box.open();else if(!still)start(plate);
+  }));
   const top=document.querySelector('.top');
   const shade=()=>top&&top.classList.toggle('scrolled',scrollY>8);
   addEventListener('scroll',shade,{passive:true});shade();

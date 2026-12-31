@@ -1,4 +1,4 @@
-// Minimal headless Chrome driver (DevTools protocol) for the image scripts: posters.mjs and og.mjs.
+// Minimal headless Chrome driver (DevTools protocol) for the image scripts: og.mjs and athlete3d.mjs.
 import {spawn} from 'node:child_process';
 import {mkdtemp,rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
@@ -6,9 +6,10 @@ import {join} from 'node:path';
 
 const CHROME=process.env.CHROME_PATH??'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 
-export async function openChrome({width=1200,height=630,scale=1}={}){
+// gpu: draw with the graphics chip, for the 3D athlete (athlete3d.mjs).
+export async function openChrome({width=1200,height=630,scale=1,gpu=false}={}){
   const profile=await mkdtemp(join(tmpdir(),'kalist-site-'));
-  const chrome=spawn(CHROME,['--headless=new','--disable-gpu','--no-first-run','--no-default-browser-check','--hide-scrollbars',
+  const chrome=spawn(CHROME,['--headless=new',...(gpu?['--use-angle='+(process.platform==='darwin'?'metal':'default'),'--enable-gpu','--ignore-gpu-blocklist']:['--disable-gpu']),'--no-first-run','--no-default-browser-check','--hide-scrollbars',
     '--autoplay-policy=no-user-gesture-required',`--user-data-dir=${profile}`,'--remote-debugging-port=0','about:blank'],{stdio:['ignore','ignore','pipe']});
   const browserWs=await new Promise((ok,fail)=>{let log='';chrome.stderr.on('data',c=>{log+=c;const m=log.match(/DevTools listening on (ws:\S+)/);if(m)ok(m[1]);});chrome.on('exit',()=>fail(Error('Chrome a quitté : '+log)));});
   const port=new URL(browserWs).port;

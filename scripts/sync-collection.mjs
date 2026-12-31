@@ -1,5 +1,5 @@
 // npm run sync:collection — copies from the KALIST app the movements that joined from the open collection (weights, machines, straps, cardio…):
-// texts in four languages, muscles with their share, camera tracking and the plans that use them. Pictures: scripts/collection-images.py.
+// texts in four languages, muscles with their share, camera tracking and the plans that use them. Pictures: `npm run 3d:steps`.
 import {writeFile,readFile} from 'node:fs/promises';
 import {existsSync} from 'node:fs';
 import {resolve,dirname,join} from 'node:path';

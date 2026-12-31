@@ -31,7 +31,7 @@ const url=p=>config.basePath+p;
 const abs=p=>config.siteUrl+p;
 const today=new Date().toISOString().slice(0,10);
 const hash=async file=>createHash('sha1').update(await readFile(join(ROOT,file))).digest('hex').slice(0,8);
-const V={css:await hash('src/site.css'),js:await hash('src/site.js')};
+const V={css:await hash('src/site.css'),js:await hash('src/site.js'),live:await hash('assets/athlete3d/live.js')};
 // Real size of a WebP file, so every <img> reserves its place (no layout shift) and srcset widths are exact.
 const sizes=new Map();
 async function webpSize(file){
@@ -51,12 +51,14 @@ for(const file of await readdir(join(ROOT,'assets/img/blog')))if(file.endsWith('
 const home=lang=>lang==='fr'?'/':`/${lang}/`;
 const homeAlternates=Object.fromEntries(LANGS.map(l=>[l,home(l)]));
 
-const LOGO=(await readFile(join(ROOT,'assets/img/icon.svg'),'utf8')).replace('<svg ','<svg aria-hidden="true" focusable="false" ').replace(/ width="512" height="512"/,'');
+// The whole logo, symbol and letters, written into the page: no ids (it appears twice), its name comes from the link.
+const LOGO=(await readFile(join(ROOT,'assets/img/logo.svg'),'utf8')).replace(/<title[\s\S]*?<\/title>/,'').replace(/ (id|role|aria-labelledby)="[^"]*"/g,'').replace('<svg ','<svg aria-hidden="true" focusable="false" ').replace(/\s*\n\s*/g,'').trim();
 const ICON={
   play:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></svg>',
   arrow:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg>',
   mail:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg>',
   shield:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6zM8.5 12l2.5 2.5 4.5-5"/></svg>',
+  turn:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m12 3 7 4v8l-7 4-7-4V7zM5 7l7 4 7-4M12 11v8"/></svg>',
   phone:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10.5 18.5h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
 };
 
@@ -96,11 +98,14 @@ function plate(id,lang,{auto=false,eager=false,button=true,large=false}={}){
   const m=byId[id];if(!m)throw Error(`Mouvement inconnu : ${id}`);
   const name=m[lang].name;
   const alt=SEO[lang][large?'hero':'card'](m[lang]);
-  const src=large?`src="${url(`/assets/media/${m.id}-large.webp`)}" srcset="${url(`/assets/media/${m.media.peak}`)} ${m.media.width}w, ${url(`/assets/media/${m.id}-large.webp`)} ${m.media.largeWidth}w" sizes="(max-width:860px) 280px, 340px"`:`src="${url(`/assets/media/${m.media.peak}`)}"`;
+  const src=large?`src="${url(`/assets/media/${m.id}-large.webp`)}" srcset="${url(`/assets/media/${m.media.peak}`)} ${m.media.width}w, ${url(`/assets/media/${m.id}-large.webp`)} ${m.media.largeWidth}w" sizes="(max-width:860px) min(100vw,460px), 460px"`:`src="${url(`/assets/media/${m.media.peak}`)}"`;
   return `<div class="plate"${auto?' data-auto':''}><img ${src} alt="${esc(alt)}" width="${large?m.media.largeWidth:m.media.width}" height="${large?m.media.largeHeight:m.media.height}" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async"><video muted loop playsinline preload="none" data-src="${url(`/assets/media/${m.media.video}`)}" aria-hidden="true"></video>${button?`<button class="play" type="button" aria-label="${esc(S(lang).library.play)}${colon(lang)}${esc(name)}">${ICON.play}</button>`:''}</div>`;
 }
+// The 3D model of a movement, over its film or its pictures. The button appears only where the browser can draw it (site.js),
+// and nothing of the 3D is loaded before it is pressed.
+const live=(id,lang,inner)=>{const t=S(lang).live;return `<div class="live" data-live="${id}">${inner}<button class="btn ghost live-on" type="button" data-on="${esc(t.on)}" data-wait="${esc(t.wait)}" data-off="${esc(t.off)}" data-fail="${esc(t.fail)}" hidden>${ICON.turn}<span>${esc(t.on)}</span></button><p class="live-tip" hidden>${esc(t.tip)}</p></div>`;};
 
-// Pictures inside articles: a movement drawing links to its exercise page; photos keep their real size.
+// Pictures inside articles: a movement picture links to its exercise page; photos keep their real size.
 const mdImageSize=src=>{const size=sizes.get(src.slice(1));return size?` width="${size[0]}" height="${size[1]}"`:'';};
 const mdFigure=lang=>(src,alt)=>{
   const m=byId[src.match(/^\/assets\/media\/([\w-]+)-peak\.webp$/)?.[1]];
@@ -156,7 +161,7 @@ function faqOf(body){
 const faqLd=list=>list.length?{'@type':'FAQPage',mainEntity:list.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}:null;
 
 // ---------- Layout ----------
-const ORG={'@type':'Organization','@id':abs('/#org'),name:'KALIST',url:abs('/'),logo:abs('/assets/img/icon-512.png'),email:config.email,
+const ORG={'@type':'Organization','@id':abs('/#org'),name:'KALIST',url:abs('/'),logo:{'@type':'ImageObject','@id':abs('/#logo'),url:abs('/assets/img/kalist-logo-512.png'),contentUrl:abs('/assets/img/kalist-logo-512.png'),width:512,height:512,caption:'KALIST'},image:{'@id':abs('/#logo')},email:config.email,
   sameAs:[config.stores.googlePlay.split('&')[0],config.stores.appStore,...Object.keys(PLATFORMS).map(k=>config.social?.[k])].filter(Boolean)};
 // Every place where KALIST lives: stores first, then the accounts filled in site.config.mjs › social.
 const platforms=lang=>`<nav class="platforms" aria-label="${esc(SEO[lang].follow)}"><ul><li><a href="${esc(config.stores.googlePlay)}" rel="noopener">Google Play</a></li>${config.stores.appStore?`<li><a href="${esc(config.stores.appStore)}" rel="noopener">App Store</a></li>`:''}${Object.entries(PLATFORMS).filter(([k])=>config.social?.[k]).map(([k,name])=>`<li><a href="${esc(config.social[k])}" rel="me noopener">${name}</a></li>`).join('')}</ul></nav>`;
@@ -198,7 +203,9 @@ ${!page.noindex&&alternates.fr?`<link rel="alternate" hreflang="x-default" href=
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#07070c">
 ${config.googleSiteVerification?`<meta name="google-site-verification" content="${esc(config.googleSiteVerification)}">`:''}
-<link rel="icon" href="${url('/assets/img/icon.svg')}" type="image/svg+xml">
+<link rel="icon" href="${url('/favicon.ico')}" sizes="48x48">
+<link rel="icon" href="${url('/assets/img/icon.svg')}" sizes="any" type="image/svg+xml">
+<link rel="icon" href="${url('/assets/img/favicon-96.png')}" sizes="96x96" type="image/png">
 <link rel="icon" href="${url('/assets/img/favicon-32.png')}" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="${url('/assets/img/apple-touch-icon.png')}">
 <link rel="preload" href="${url('/assets/fonts/barlow.ttf')}" as="font" type="font/ttf" crossorigin>
@@ -210,7 +217,7 @@ ${page.preload??''}
 <body>
 <a class="skip" href="#main">${s.skip}</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="${url(home(lang))}" aria-label="KALIST — ${s.home}">${LOGO}<span>KALIST</span></a>
+<a class="brand" href="${url(home(lang))}" aria-label="KALIST — ${s.home}">${LOGO}</a>
 <nav class="nav" aria-label="${s.menu}">${links}${langLink}</nav>
 ${headerCta(lang)}
 <details class="menu"><summary aria-label="${s.menu}"><span></span></summary><nav aria-label="${s.menu}">${links}${langLink}</nav></details>
@@ -220,7 +227,7 @@ ${page.html}
 </main>
 <footer class="site"><div class="wrap">
 <div class="foot">
-<div><a class="brand" href="${url(home(lang))}">${LOGO}<span>KALIST</span></a><p>${esc(s.tagline)}</p><p><a href="mailto:${config.email}">${config.email}</a></p>${platforms(lang)}</div>
+<div><a class="brand" href="${url(home(lang))}" aria-label="KALIST — ${s.home}">${LOGO}</a><p>${esc(s.tagline)}</p><p><a href="mailto:${config.email}">${config.email}</a></p>${platforms(lang)}</div>
 <div><h2>${s.nav.guides}</h2><ul>${content[lang].guides.map(g=>`<li><a href="${url(g.path)}">${esc(g.short||g.title)}</a></li>`).join('')}</ul></div>
 <div><h2>${s.footer.site}</h2><ul><li><a href="${url(home(lang))}">${s.home}</a></li><li><a href="${url(s.paths.exercises)}">${s.nav.exercises}</a></li><li><a href="${url(s.paths.blog)}">${s.nav.blog}</a></li><li><a href="${url(home(lang))}#app">${s.nav.app}</a></li>${LANGS.filter(l=>l!==lang).map(l=>`<li><a href="${url(alternates[l]??home(l))}" hreflang="${l}" lang="${l}">${LANG_NAMES[l]}</a></li>`).join('')}</ul></div>
 <div><h2>${s.footer.legal}</h2><ul>${legalLinks.map(([k,p])=>`<li><a href="${url(p)}">${s.footer[k]}</a></li>`).join('')}</ul></div>
@@ -228,7 +235,7 @@ ${page.html}
 <p class="health">${esc(s.health)}</p>
 <div class="foot-bottom"><span>© ${new Date().getFullYear()} ${esc(config.publisher)} · ${s.footer.rights}</span><span>KALIST</span></div>
 </div></footer>
-<script src="${url('/assets/site.js')}?v=${V.js}" defer></script>
+<script src="${url('/assets/site.js')}?v=${V.js}" data-live="${url('/assets/athlete3d/live.js')}?v=${V.live}" defer></script>
 </body>
 </html>
 `;
@@ -263,10 +270,10 @@ function containers(lang,item){
 for(const lang of LANGS){
   const s=S(lang),c=content[lang];
   const guideCards=c.guides.map(g=>guideCard(g,lang)).join('');
-  const showcase=['pushup','pullup','lsit','handstand','front-lever','pistol'];
+  const showcase=['pushup','pullup','lsit','handstand','front-lever','pistol'],in3d=['squat','pushup','pullup','muscle-up','dip','handstand','lsit','front-lever'];
   const html=`
 <section class="hero">
-<div class="hero-photo"><img src="${url('/assets/img/hero-1600.webp')}" srcset="${url('/assets/img/hero-960.webp')} 960w, ${url('/assets/img/hero-1600.webp')} 1600w" sizes="100vw" alt="${esc(s.hero.alt)}" width="1600" height="900" fetchpriority="high"></div>
+<div class="hero-photo"><img src="${url('/assets/img/hero-athlete-1152.webp')}" srcset="${url('/assets/img/hero-athlete-720.webp')} 720w, ${url('/assets/img/hero-athlete-1152.webp')} 1152w" sizes="(max-width:860px) 100vw, 620px" alt="${esc(s.hero.alt)}" width="1152" height="2048" fetchpriority="high"></div>
 <div class="wrap">
 <div>
 <span class="eyebrow">${s.hero.eyebrow}</span>
@@ -278,6 +285,11 @@ for(const lang of LANGS){
 </div>
 </section>
 <div class="wrap"><div class="stats">${s.stats.map(([n,l])=>`<div><strong>${n}</strong><span>${l}</span></div>`).join('')}</div></div>
+<section class="block band" id="modeles-3d"><div class="wrap live-show">
+<div><span class="eyebrow">${s.live.eyebrow}</span><h2>${s.live.title}</h2><p class="lead">${s.live.lead}</p>
+<ul class="live-picks" aria-label="${esc(s.live.pick)}">${in3d.map((id,i)=>`<li><a href="${url(exPath(byId[id],lang))}" data-pick="${id}"${i?'':' aria-current="true"'} data-video="${url(`/assets/media/${byId[id].media.video}`)}" data-peak="${url(`/assets/media/${byId[id].media.peak}`)}">${esc(byId[id][lang].name)}</a></li>`).join('')}</ul></div>
+${live(in3d[0],lang,plate(in3d[0],lang,{auto:true,button:false,large:true}))}
+</div></section>
 <section class="block" id="app"><div class="wrap">
 <div class="block-head"><div><span class="eyebrow">${s.features.eyebrow}</span><h2>${s.features.title}</h2></div></div>
 <div class="grid four">${s.features.items.map(([t,d],i)=>`<article class="card feature"><span class="num">${i+1}</span><h3>${t}</h3><p>${d}</p></article>`).join('')}</div>
@@ -311,8 +323,8 @@ ${finalCta(lang)}`;
   add({lang,path:home(lang),alternates:homeAlternates,section:'home',
     title:{fr:'KALIST — Application de calisthenics et street workout',en:'KALIST — Calisthenics app: programs, skills and camera coach',es:'KALIST — App de calistenia con entrenador por cámara',de:'KALIST — Calisthenics-App: Skills, Pläne und Kamera-Coach'}[lang],
     description:{fr:`Application de calisthenics : programmes au poids du corps, ${movements.length} mouvements animés, parcours de figures et coach caméra sur votre téléphone.`,en:`Calisthenics app: bodyweight programs, ${movements.length} animated movements, skill paths from first pull-up to front lever, and an on-device camera coach.`,es:`App de calistenia: programas con el peso corporal, ${movements.length} movimientos animados, rutas de la primera dominada al front lever y entrenador con cámara.`,de:`Calisthenics-App: Trainingspläne mit dem Körpergewicht, ${movements.length} animierte Bewegungen, Skill-Pfade vom ersten Klimmzug zum Front Lever und Kamera-Coach.`}[lang],
-    preload:`<link rel="preload" as="image" href="${url('/assets/img/hero-1600.webp')}" imagesrcset="${url('/assets/img/hero-960.webp')} 960w, ${url('/assets/img/hero-1600.webp')} 1600w" imagesizes="100vw" fetchpriority="high">`,
-    ld:[{'@type':'MobileApplication','@id':abs('/#app'),name:'KALIST',operatingSystem:'Android',downloadUrl:config.stores.googlePlay,installUrl:config.stores.googlePlay,applicationCategory:'HealthApplication',inLanguage:['fr','en','es','de','zh'],description:s.tagline,publisher:{'@id':abs('/#org')},image:abs('/assets/img/icon-512.png'),
+    preload:`<link rel="preload" as="image" href="${url('/assets/img/hero-athlete-1152.webp')}" imagesrcset="${url('/assets/img/hero-athlete-720.webp')} 720w, ${url('/assets/img/hero-athlete-1152.webp')} 1152w" imagesizes="(max-width:860px) 100vw, 620px" fetchpriority="high">`,
+    ld:[{'@type':'MobileApplication','@id':abs('/#app'),name:'KALIST',operatingSystem:'Android',downloadUrl:config.stores.googlePlay,installUrl:config.stores.googlePlay,applicationCategory:'HealthApplication',inLanguage:['fr','en','es','de','zh'],description:s.tagline,publisher:{'@id':abs('/#org')},image:abs('/assets/img/kalist-logo-512.png'),
       offers:{'@type':'Offer',price:0,priceCurrency:'EUR'},screenshot:s.shots.items.map(([shot,cap])=>imageLd(`/assets/img/app-${lang==='fr'?'fr':'en'}-${shot}.webp`,600,1067,cap))},faqLd(s.faq),...videos.filter(v=>v.home).slice(0,4).map(v=>youtubeLd(v,lang))],
     videos:videos.filter(v=>v.home).slice(0,4),
     html});
@@ -471,7 +483,7 @@ ${crumbs(lang,trail)}
 <h1>${esc(name)}</h1>
 <p class="lead">${esc(t.description)}</p>
 <div class="meta-row">${levelChip(m,lang)}<span class="chip">${esc(t.equipment)}</span><span class="chip lime">${s.guide.target}${colon(lang)}${target}</span></div>
-</div>${plate(m.id,lang,{auto:true,eager:true,large:true})}</div>
+</div>${live(m.id,lang,plate(m.id,lang,{auto:true,eager:true,large:true}))}</div>
 </div></header>
 <div class="wrap article">
 <article class="prose">
@@ -494,7 +506,7 @@ ${related.length?`<section class="block band"><div class="wrap">
 
 // ---------- Collection: weights, machines, straps, cardio ----------
 // How many of its movements have their pages: 0, a number (the most searched first) or 'all'.
-const collection=collectionPages({data:await readCollectionData(ROOT,process.env.SITE_COLLECTION??config.collectionPages),langs:LANGS,S,SEO,esc,url,abs,home,crumbs,crumbsLd,imageLd,storeCta,phone,finalCta,colon,add,ICON});
+const collection=collectionPages({data:await readCollectionData(ROOT,process.env.SITE_COLLECTION??config.collectionPages),langs:LANGS,S,SEO,esc,url,abs,home,crumbs,crumbsLd,imageLd,storeCta,phone,finalCta,colon,add,ICON,live});
 for(const page of pages)if(LANGS.some(l=>page.path===S(l).paths.exercises))page.html+=collection.entry(page.lang);
 
 // ---------- Legal pages (same text as in the app) ----------
@@ -522,7 +534,7 @@ for(const page of pages){const old=oldDates[abs(page.path)];if(old&&existsSync(p
 const shown=new Set(pages.filter(p=>p.collection).map(p=>p.collection.id)),collectionShown=from=>{if(!/[\\/]assets[\\/](media|og)[\\/]collection/.test(from))return true;if(/collection$/.test(from))return shown.size>0;const name=from.split(/[\\/]/).at(-1).replace(/\.\w+$/,'');return shown.has(/[\\/]og[\\/]/.test(from)?name:name.replace(/-(start|peak|card)$/,''));};
 await rm(OUT,{recursive:true,force:true});
 await mkdir(join(OUT,'assets'),{recursive:true});
-for(const dir of ['img','media','fonts','og'])if(existsSync(join(ROOT,'assets',dir)))await cp(join(ROOT,'assets',dir),join(OUT,'assets',dir),{recursive:true,filter:from=>collectionShown(from)});
+for(const dir of ['img','media','fonts','og','athlete3d'])if(existsSync(join(ROOT,'assets',dir)))await cp(join(ROOT,'assets',dir),join(OUT,'assets',dir),{recursive:true,filter:from=>collectionShown(from)});
 await cp(join(ROOT,'src/site.css'),join(OUT,'assets/site.css'));
 await cp(join(ROOT,'src/site.js'),join(OUT,'assets/site.js'));
 await writeFile(join(OUT,'.nojekyll'),'');

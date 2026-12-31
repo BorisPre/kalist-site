@@ -80,9 +80,9 @@
   "media": {
    "peak": "wall-pushup-peak.webp",
    "video": "wall-pushup.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Flexión en la pared",
@@ -226,9 +226,9 @@
   "media": {
    "peak": "incline-pushup-peak.webp",
    "video": "incline-pushup.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Flexión inclinada",
@@ -370,9 +370,9 @@
   "media": {
    "peak": "knee-pushup-peak.webp",
    "video": "knee-pushup.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Flexión de rodillas",
@@ -512,9 +512,9 @@
   "media": {
    "peak": "pushup-peak.webp",
    "video": "pushup.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Flexión de brazos",
@@ -656,9 +656,9 @@
   "media": {
    "peak": "assisted-dip-peak.webp",
    "video": "assisted-dip.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Fondos con ayuda de los pies",
@@ -799,9 +799,9 @@
   "media": {
    "peak": "dead-hang-peak.webp",
    "video": "dead-hang.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.75
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.55
   },
   "es": {
    "name": "Colgarse de la barra",
@@ -942,9 +942,9 @@
   "media": {
    "peak": "active-hang-peak.webp",
    "video": "active-hang.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.75
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.78
   },
   "es": {
    "name": "Colgarse activo",
@@ -1082,9 +1082,9 @@
   "media": {
    "peak": "scapular-pullup-peak.webp",
    "video": "scapular-pullup.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.03
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Dominada escapular",
@@ -1219,9 +1219,9 @@
   "media": {
    "peak": "australian-row-peak.webp",
    "video": "australian-row.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Remo australiano",
@@ -1357,9 +1357,9 @@
   "media": {
    "peak": "negative-pullup-peak.webp",
    "video": "negative-pullup.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 1.45
+   "width": 720,
+   "height": 720,
+   "peakTime": 1.6
   },
   "es": {
    "name": "Dominada negativa",
@@ -1492,9 +1492,9 @@
   "media": {
    "peak": "plank-peak.webp",
    "video": "plank.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 3.1
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.88
   },
   "es": {
    "name": "Plancha sobre antebrazos",
@@ -1631,9 +1631,9 @@
   "media": {
    "peak": "side-plank-peak.webp",
    "video": "side-plank.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 3.1
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.62
   },
   "es": {
    "name": "Plancha lateral",
@@ -1770,9 +1770,9 @@
   "media": {
    "peak": "hollow-peak.webp",
    "video": "hollow.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 3.1
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.62
   },
   "es": {
    "name": "Hollow body",
@@ -1903,9 +1903,9 @@
   "media": {
    "peak": "dead-bug-peak.webp",
    "video": "dead-bug.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 2.63
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Dead bug",
@@ -2037,9 +2037,9 @@
   "media": {
    "peak": "squat-peak.webp",
    "video": "squat.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Sentadilla con peso corporal",
@@ -2179,9 +2179,9 @@
   "media": {
    "peak": "lunge-peak.webp",
    "video": "lunge.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Zancada inversa",
@@ -2325,9 +2325,9 @@
   "media": {
    "peak": "split-squat-peak.webp",
    "video": "split-squat.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Sentadilla dividida",
@@ -2457,9 +2457,9 @@
   "media": {
    "peak": "calf-raise-peak.webp",
    "video": "calf-raise.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Elevación de gemelo a una pierna",
@@ -2588,9 +2588,9 @@
   "media": {
    "peak": "glute-bridge-peak.webp",
    "video": "glute-bridge.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Puente de glúteos",
@@ -2730,9 +2730,9 @@
   "media": {
    "peak": "frog-peak.webp",
    "video": "frog.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 3.1
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.67
   },
   "es": {
    "name": "Postura de la rana",
@@ -2878,9 +2878,9 @@
   "media": {
    "peak": "tuck-lsit-peak.webp",
    "video": "tuck-lsit.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 3.1
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.62
   },
   "es": {
    "name": "L-sit agrupado",
@@ -3025,9 +3025,9 @@
   "media": {
    "peak": "ring-row-peak.webp",
    "video": "ring-row.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Remo en anillas",
@@ -3157,9 +3157,9 @@
   "media": {
    "peak": "wrist-prep-peak.webp",
    "video": "wrist-prep.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 2.9
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.2
   },
   "es": {
    "name": "Preparación de muñecas",
@@ -3284,9 +3284,9 @@
   "media": {
    "peak": "shoulder-circles-peak.webp",
    "video": "shoulder-circles.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.55
   },
   "es": {
    "name": "Círculos de hombros",
@@ -3414,9 +3414,9 @@
   "media": {
    "peak": "scap-pushup-peak.webp",
    "video": "scap-pushup.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Flexión escapular",
@@ -3544,9 +3544,9 @@
   "media": {
    "peak": "pike-stretch-peak.webp",
    "video": "pike-stretch.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 3.1
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.63
   },
   "es": {
    "name": "Estiramiento en pica sentado",
@@ -3677,9 +3677,9 @@
   "media": {
    "peak": "deep-squat-peak.webp",
    "video": "deep-squat.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 3.1
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.65
   },
   "es": {
    "name": "Sentadilla profunda mantenida",
@@ -3806,9 +3806,9 @@
   "media": {
    "peak": "thoracic-peak.webp",
    "video": "thoracic.mp4",
-   "width": 640,
-   "height": 640,
-   "peakTime": 2.25
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.4
   },
   "es": {
    "name": "Rotación torácica",
@@ -3940,9 +3940,9 @@
   "media": {
    "peak": "assisted-pullup-peak.webp",
    "video": "assisted-pullup.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Dominada asistida con banda",
@@ -4080,9 +4080,9 @@
   "media": {
    "peak": "assisted-squat-peak.webp",
    "video": "assisted-squat.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Sentadilla asistida",
@@ -4220,9 +4220,9 @@
   "media": {
    "peak": "forward-lunge-peak.webp",
    "video": "forward-lunge.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Zancada hacia delante",
@@ -4359,9 +4359,9 @@
   "media": {
    "peak": "lying-leg-raise-peak.webp",
    "video": "lying-leg-raise.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Elevación de piernas tumbado",
@@ -4487,9 +4487,9 @@
   "media": {
    "peak": "ankle-rocks-peak.webp",
    "video": "ankle-rocks.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 2.53
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.55
   },
   "es": {
    "name": "Balanceo de tobillo rodilla sobre dedos",
@@ -4610,9 +4610,9 @@
   "media": {
    "peak": "cat-cow-peak.webp",
    "video": "cat-cow.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 3.05
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.1
   },
   "es": {
    "name": "Gato-vaca",
@@ -4735,9 +4735,9 @@
   "media": {
    "peak": "hip-flexor-stretch-peak.webp",
    "video": "hip-flexor-stretch.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 2.9
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.98
   },
   "es": {
    "name": "Estiramiento del flexor de cadera en semiarrodillado",
@@ -4860,9 +4860,9 @@
   "media": {
    "peak": "supine-figure-four-peak.webp",
    "video": "supine-figure-four.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 2.9
+   "width": 720,
+   "height": 720,
+   "peakTime": 4.18
   },
   "es": {
    "name": "Estiramiento del piriforme tumbado (figura 4)",
@@ -4985,9 +4985,9 @@
   "media": {
    "peak": "open-book-peak.webp",
    "video": "open-book.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 3.33
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.4
   },
   "es": {
    "name": "Libro abierto tumbado de lado",
@@ -5110,9 +5110,9 @@
   "media": {
    "peak": "adductor-rockback-peak.webp",
    "video": "adductor-rockback.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 2.53
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.55
   },
   "es": {
    "name": "Balanceo de aductores",
@@ -5235,9 +5235,9 @@
   "media": {
    "peak": "wall-slides-peak.webp",
    "video": "wall-slides.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.53
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.55
   },
   "es": {
    "name": "Deslizamiento de hombros en la pared",
@@ -5357,9 +5357,9 @@
   "media": {
    "peak": "calf-wall-stretch-peak.webp",
    "video": "calf-wall-stretch.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 2.9
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.8
   },
   "es": {
    "name": "Estiramiento de gemelo con rodilla recta",
@@ -5489,9 +5489,9 @@
   "media": {
    "peak": "diamond-pushup-peak.webp",
    "video": "diamond-pushup.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Flexión diamante",
@@ -5631,9 +5631,9 @@
   "media": {
    "peak": "wide-pushup-peak.webp",
    "video": "wide-pushup.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Flexión ancha",
@@ -5773,9 +5773,9 @@
   "media": {
    "peak": "decline-pushup-peak.webp",
    "video": "decline-pushup.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Flexión declinada",
@@ -5917,9 +5917,9 @@
   "media": {
    "peak": "pike-pushup-peak.webp",
    "video": "pike-pushup.mp4",
-   "width": 640,
-   "height": 640,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Flexión en pica",
@@ -6061,9 +6061,9 @@
   "media": {
    "peak": "dip-peak.webp",
    "video": "dip.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Fondos en barras paralelas",
@@ -6203,9 +6203,9 @@
   "media": {
    "peak": "pullup-peak.webp",
    "video": "pullup.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Dominada",
@@ -6347,9 +6347,9 @@
   "media": {
    "peak": "chinup-peak.webp",
    "video": "chinup.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Dominada supina",
@@ -6491,9 +6491,9 @@
   "media": {
    "peak": "wide-pullup-peak.webp",
    "video": "wide-pullup.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Dominada con agarre ancho",
@@ -6633,9 +6633,9 @@
   "media": {
    "peak": "knee-raise-peak.webp",
    "video": "knee-raise.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Elevación de rodillas colgado",
@@ -6777,9 +6777,9 @@
   "media": {
    "peak": "leg-raise-peak.webp",
    "video": "leg-raise.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Elevación de piernas colgado",
@@ -6917,9 +6917,9 @@
   "media": {
    "peak": "compression-peak.webp",
    "video": "compression.mp4",
-   "width": 640,
-   "height": 640,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Compresión sentado",
@@ -7057,9 +7057,9 @@
   "media": {
    "peak": "cossack-peak.webp",
    "video": "cossack.mp4",
-   "width": 640,
-   "height": 640,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Sentadilla cosaca",
@@ -7203,9 +7203,9 @@
   "media": {
    "peak": "assisted-pistol-peak.webp",
    "video": "assisted-pistol.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Sentadilla pistol asistida",
@@ -7351,9 +7351,9 @@
   "media": {
    "peak": "wall-handstand-peak.webp",
    "video": "wall-handstand.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 3.4
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.77
   },
   "es": {
    "name": "Parada de manos en la pared",
@@ -7501,9 +7501,9 @@
   "media": {
    "peak": "chest-wall-peak.webp",
    "video": "chest-wall.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 3.4
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.52
   },
   "es": {
    "name": "Parada de manos pecho a la pared",
@@ -7651,9 +7651,9 @@
   "media": {
    "peak": "one-leg-lsit-peak.webp",
    "video": "one-leg-lsit.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 3.1
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.63
   },
   "es": {
    "name": "L-sit a una pierna",
@@ -7803,9 +7803,9 @@
   "media": {
    "peak": "lsit-peak.webp",
    "video": "lsit.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 3.1
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.63
   },
   "es": {
    "name": "L-sit",
@@ -7955,9 +7955,9 @@
   "media": {
    "peak": "planche-lean-peak.webp",
    "video": "planche-lean.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 3.1
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.63
   },
   "es": {
    "name": "Inclinación planche",
@@ -8105,9 +8105,9 @@
   "media": {
    "peak": "tuck-front-peak.webp",
    "video": "tuck-front.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 3.1
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.05
   },
   "es": {
    "name": "Front lever agrupado",
@@ -8257,9 +8257,9 @@
   "media": {
    "peak": "ring-support-peak.webp",
    "video": "ring-support.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 3.1
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.88
   },
   "es": {
    "name": "Apoyo en anillas",
@@ -8405,9 +8405,9 @@
   "media": {
    "peak": "ring-pushup-peak.webp",
    "video": "ring-pushup.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Flexión en anillas",
@@ -8538,9 +8538,9 @@
   "media": {
    "peak": "false-grip-peak.webp",
    "video": "false-grip.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.9
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.5
   },
   "es": {
    "name": "Colgarse con agarre falso",
@@ -8672,9 +8672,9 @@
   "media": {
    "peak": "bulgarian-split-peak.webp",
    "video": "bulgarian-split.mp4",
-   "width": 640,
-   "height": 640,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Sentadilla dividida búlgara",
@@ -8812,9 +8812,9 @@
   "media": {
    "peak": "jump-squat-peak.webp",
    "video": "jump-squat.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 1.18
   },
   "es": {
    "name": "Sentadilla con salto",
@@ -8952,9 +8952,9 @@
   "media": {
    "peak": "crow-peak.webp",
    "video": "crow.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 3.1
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.67
   },
   "es": {
    "name": "Postura del cuervo",
@@ -9082,9 +9082,9 @@
   "media": {
    "peak": "wrist-extension-rocks-peak.webp",
    "video": "wrist-extension-rocks.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 2.53
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.55
   },
   "es": {
    "name": "Balanceos de muñeca con brazos rectos",
@@ -9202,9 +9202,9 @@
   "media": {
    "peak": "reverse-wrist-rocks-peak.webp",
    "video": "reverse-wrist-rocks.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 2.53
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.55
   },
   "es": {
    "name": "Balanceos de muñeca con dedos hacia atrás",
@@ -9325,9 +9325,9 @@
   "media": {
    "peak": "prone-swimmers-peak.webp",
    "video": "prone-swimmers.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 3.33
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.4
   },
   "es": {
    "name": "Nadadores de hombros boca abajo",
@@ -9450,9 +9450,9 @@
   "media": {
    "peak": "lat-bench-stretch-peak.webp",
    "video": "lat-bench-stretch.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 2.9
+   "width": 720,
+   "height": 720,
+   "peakTime": 3
   },
   "es": {
    "name": "Estiramiento de dorsales en banco",
@@ -9575,9 +9575,9 @@
   "media": {
    "peak": "puppy-stretch-peak.webp",
    "video": "puppy-stretch.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 2.9
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.95
   },
   "es": {
    "name": "Estiramiento de hombros en postura del cachorro",
@@ -9700,9 +9700,9 @@
   "media": {
    "peak": "hip-90-90-switch-peak.webp",
    "video": "hip-90-90-switch.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 3.33
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.4
   },
   "es": {
    "name": "Cambios de cadera 90/90",
@@ -9825,9 +9825,9 @@
   "media": {
    "peak": "hip-90-90-fold-peak.webp",
    "video": "hip-90-90-fold.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 2.9
+   "width": 720,
+   "height": 720,
+   "peakTime": 3
   },
   "es": {
    "name": "Flexión hacia delante 90/90",
@@ -9950,9 +9950,9 @@
   "media": {
    "peak": "half-split-peak.webp",
    "video": "half-split.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 2.9
+   "width": 720,
+   "height": 720,
+   "peakTime": 3
   },
   "es": {
    "name": "Estiramiento de isquiotibiales en medio split",
@@ -10075,9 +10075,9 @@
   "media": {
    "peak": "lizard-stretch-peak.webp",
    "video": "lizard-stretch.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 2.9
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.03
   },
   "es": {
    "name": "Zancada del lagarto con apoyo",
@@ -10197,9 +10197,9 @@
   "media": {
    "peak": "squat-pry-peak.webp",
    "video": "squat-pry.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 2.53
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.55
   },
   "es": {
    "name": "Desplazamientos de peso en sentadilla profunda",
@@ -10320,9 +10320,9 @@
   "media": {
    "peak": "squat-to-stand-peak.webp",
    "video": "squat-to-stand.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 3.33
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.4
   },
   "es": {
    "name": "Flujo de sentadilla a de pie",
@@ -10445,9 +10445,9 @@
   "media": {
    "peak": "standing-hip-cars-peak.webp",
    "video": "standing-hip-cars.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 3.33
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.52
   },
   "es": {
    "name": "Círculos controlados de cadera con apoyo",
@@ -10567,9 +10567,9 @@
   "media": {
    "peak": "soleus-wall-stretch-peak.webp",
    "video": "soleus-wall-stretch.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 2.9
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.78
   },
   "es": {
    "name": "Estiramiento de gemelos con rodilla flexionada",
@@ -10690,9 +10690,9 @@
   "media": {
    "peak": "pancake-fold-peak.webp",
    "video": "pancake-fold.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 2.9
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.98
   },
   "es": {
    "name": "Flexión sentada con piernas abiertas",
@@ -10815,9 +10815,9 @@
   "media": {
    "peak": "wall-shoulder-liftoff-peak.webp",
    "video": "wall-shoulder-liftoff.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.53
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.47
   },
   "es": {
    "name": "Despegues de hombros en la pared",
@@ -10940,9 +10940,9 @@
   "media": {
    "peak": "seated-straddle-lift-peak.webp",
    "video": "seated-straddle-lift.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.9
   },
   "es": {
    "name": "Elevación de una pierna en apertura sentada",
@@ -11074,9 +11074,9 @@
   "media": {
    "peak": "archer-pushup-peak.webp",
    "video": "archer-pushup.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.7
   },
   "es": {
    "name": "Flexión del arquero",
@@ -11218,9 +11218,9 @@
   "media": {
    "peak": "pseudo-pushup-peak.webp",
    "video": "pseudo-pushup.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Flexión pseudo plancha",
@@ -11364,9 +11364,9 @@
   "media": {
    "peak": "straight-dip-peak.webp",
    "video": "straight-dip.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Fondos en barra recta",
@@ -11510,9 +11510,9 @@
   "media": {
    "peak": "handstand-pushup-peak.webp",
    "video": "handstand-pushup.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.32
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Flexión en pino contra la pared",
@@ -11656,9 +11656,9 @@
   "media": {
    "peak": "one-arm-pushup-peak.webp",
    "video": "one-arm-pushup.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.95
   },
   "es": {
    "name": "Flexión a un brazo",
@@ -11800,9 +11800,9 @@
   "media": {
    "peak": "archer-pullup-peak.webp",
    "video": "archer-pullup.mp4",
-   "width": 640,
-   "height": 640,
-   "peakTime": 2.25
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.45
   },
   "es": {
    "name": "Dominada del arquero",
@@ -11938,9 +11938,9 @@
   "media": {
    "peak": "explosive-pullup-peak.webp",
    "video": "explosive-pullup.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 1.08
+   "width": 720,
+   "height": 720,
+   "peakTime": 1.13
   },
   "es": {
    "name": "Dominada explosiva",
@@ -12070,9 +12070,9 @@
   "media": {
    "peak": "muscle-up-peak.webp",
    "video": "muscle-up.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.85
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.13
   },
   "es": {
    "name": "Muscle-up estricto",
@@ -12200,9 +12200,9 @@
   "media": {
    "peak": "one-arm-negative-peak.webp",
    "video": "one-arm-negative.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.48
   },
   "es": {
    "name": "Dominada negativa a un brazo",
@@ -12338,9 +12338,9 @@
   "media": {
    "peak": "toes-to-bar-peak.webp",
    "video": "toes-to-bar.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Pies a la barra",
@@ -12473,9 +12473,9 @@
   "media": {
    "peak": "dragon-negative-peak.webp",
    "video": "dragon-negative.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 4.15
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.35
   },
   "es": {
    "name": "Dragon flag negativo",
@@ -12609,9 +12609,9 @@
   "media": {
    "peak": "pistol-peak.webp",
    "video": "pistol.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Sentadilla pistol",
@@ -12755,9 +12755,9 @@
   "media": {
    "peak": "handstand-peak.webp",
    "video": "handstand.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 3.4
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.77
   },
   "es": {
    "name": "Pino libre",
@@ -12893,9 +12893,9 @@
   "media": {
    "peak": "handstand-taps-peak.webp",
    "video": "handstand-taps.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.48
   },
   "es": {
    "name": "Toques de hombro en pino contra la pared",
@@ -13031,9 +13031,9 @@
   "media": {
    "peak": "vsit-peak.webp",
    "video": "vsit.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 3.1
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.05
   },
   "es": {
    "name": "V-sit",
@@ -13179,9 +13179,9 @@
   "media": {
    "peak": "tuck-planche-peak.webp",
    "video": "tuck-planche.mp4",
-   "width": 640,
-   "height": 640,
-   "peakTime": 3.1
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.95
   },
   "es": {
    "name": "Plancha en tuck",
@@ -13327,9 +13327,9 @@
   "media": {
    "peak": "advanced-tuck-peak.webp",
    "video": "advanced-tuck.mp4",
-   "width": 640,
-   "height": 640,
-   "peakTime": 3.1
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.9
   },
   "es": {
    "name": "Plancha en tuck avanzado",
@@ -13473,9 +13473,9 @@
   "media": {
    "peak": "straddle-planche-peak.webp",
    "video": "straddle-planche.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 2.9
+   "width": 720,
+   "height": 720,
+   "peakTime": 3
   },
   "es": {
    "name": "Plancha en apertura",
@@ -13621,9 +13621,9 @@
   "media": {
    "peak": "full-planche-peak.webp",
    "video": "full-planche.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 3.1
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.75
   },
   "es": {
    "name": "Plancha completa",
@@ -13771,9 +13771,9 @@
   "media": {
    "peak": "advanced-front-peak.webp",
    "video": "advanced-front.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 3.1
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.95
   },
   "es": {
    "name": "Front lever en tuck avanzado",
@@ -13919,9 +13919,9 @@
   "media": {
    "peak": "one-leg-front-peak.webp",
    "video": "one-leg-front.mp4",
-   "width": 640,
-   "height": 640,
-   "peakTime": 3.1
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.05
   },
   "es": {
    "name": "Front lever a una pierna",
@@ -14067,9 +14067,9 @@
   "media": {
    "peak": "front-lever-peak.webp",
    "video": "front-lever.mp4",
-   "width": 640,
-   "height": 640,
-   "peakTime": 3.1
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.05
   },
   "es": {
    "name": "Front lever",
@@ -14217,9 +14217,9 @@
   "media": {
    "peak": "back-lever-peak.webp",
    "video": "back-lever.mp4",
-   "width": 640,
-   "height": 640,
-   "peakTime": 3.1
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.77
   },
   "es": {
    "name": "Back lever",
@@ -14357,9 +14357,9 @@
   "media": {
    "peak": "human-flag-peak.webp",
    "video": "human-flag.mp4",
-   "width": 640,
-   "height": 640,
-   "peakTime": 3.1
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.73
   },
   "es": {
    "name": "Bandera humana",
@@ -14495,9 +14495,9 @@
   "media": {
    "peak": "ring-dip-peak.webp",
    "video": "ring-dip.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Fondos en anillas",
@@ -14633,9 +14633,9 @@
   "media": {
    "peak": "ring-muscleup-peak.webp",
    "video": "ring-muscleup.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.85
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.22
   },
   "es": {
    "name": "Muscle-up en anillas",
@@ -14769,9 +14769,9 @@
   "media": {
    "peak": "elevated-pike-peak.webp",
    "video": "elevated-pike.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Flexión en pica elevada",
@@ -14905,9 +14905,9 @@
   "media": {
    "peak": "hspu-negative-peak.webp",
    "video": "hspu-negative.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 4.15
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.35
   },
   "es": {
    "name": "Negativo de flexión en pino contra la pared",
@@ -15041,9 +15041,9 @@
   "media": {
    "peak": "chest-to-bar-peak.webp",
    "video": "chest-to-bar.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.3
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Dominada pecho a la barra",
@@ -15177,9 +15177,9 @@
   "media": {
    "peak": "low-bar-transition-peak.webp",
    "video": "low-bar-transition.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.85
+   "width": 720,
+   "height": 720,
+   "peakTime": 1.42
   },
   "es": {
    "name": "Transición de muscle-up en barra baja",
@@ -15307,9 +15307,9 @@
   "media": {
    "peak": "banded-muscle-up-peak.webp",
    "video": "banded-muscle-up.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.85
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.2
   },
   "es": {
    "name": "Muscle-up asistido con banda",
@@ -15441,9 +15441,9 @@
   "media": {
    "peak": "shrimp-squat-peak.webp",
    "video": "shrimp-squat.mp4",
-   "width": 640,
-   "height": 640,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Sentadilla shrimp",
@@ -15572,9 +15572,9 @@
   "media": {
    "peak": "tuck-dragon-peak.webp",
    "video": "tuck-dragon.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 4.9
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Dragon flag en tuck",
@@ -15697,9 +15697,9 @@
   "media": {
    "peak": "dragon-flag-peak.webp",
    "video": "dragon-flag.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.15
   },
   "es": {
    "name": "Dragon flag",
@@ -15833,9 +15833,9 @@
   "media": {
    "peak": "tuck-back-peak.webp",
    "video": "tuck-back.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.9
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.02
   },
   "es": {
    "name": "Back lever en tuck",
@@ -15971,9 +15971,9 @@
   "media": {
    "peak": "flag-support-peak.webp",
    "video": "flag-support.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.9
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.75
   },
   "es": {
    "name": "Mantenimiento de apoyo para bandera humana",
@@ -16101,9 +16101,9 @@
   "media": {
    "peak": "flag-tuck-peak.webp",
    "video": "flag-tuck.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.9
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.75
   },
   "es": {
    "name": "Bandera humana en tuck",
@@ -16228,9 +16228,9 @@
   "media": {
    "peak": "hip-90-90-liftoff-peak.webp",
    "video": "hip-90-90-liftoff.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.9
   },
   "es": {
    "name": "Despegue del pie trasero 90/90",
@@ -16353,9 +16353,9 @@
   "media": {
    "peak": "hip-90-90-rise-peak.webp",
    "video": "hip-90-90-rise.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 3.33
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.4
   },
   "es": {
    "name": "De 90/90 a arrodillado alto",
@@ -16478,9 +16478,9 @@
   "media": {
    "peak": "cossack-flow-peak.webp",
    "video": "cossack-flow.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 3.33
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.4
   },
   "es": {
    "name": "Transiciones cosacas bajas",
@@ -16603,9 +16603,9 @@
   "media": {
    "peak": "supported-hip-airplane-peak.webp",
    "video": "supported-hip-airplane.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 2.53
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.75
   },
   "es": {
    "name": "Avión de cadera con apoyo",
@@ -16728,9 +16728,9 @@
   "media": {
    "peak": "active-straight-leg-raise-peak.webp",
    "video": "active-straight-leg-raise.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 2.53
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.65
   },
   "es": {
    "name": "Elevación activa de pierna recta",
@@ -16853,9 +16853,9 @@
   "media": {
    "peak": "pancake-liftoff-peak.webp",
    "video": "pancake-liftoff.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 2.53
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.6
   },
   "es": {
    "name": "Elevación de ambas piernas en apertura",
@@ -16975,9 +16975,9 @@
   "media": {
    "peak": "bear-wrist-rocks-peak.webp",
    "video": "bear-wrist-rocks.mp4",
-   "width": 640,
-   "height": 480,
-   "peakTime": 2.53
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.55
   },
   "es": {
    "name": "Balanceos de muñeca en posición del oso",
@@ -17098,9 +17098,9 @@
   "media": {
    "peak": "front-split-prep-peak.webp",
    "video": "front-split-prep.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 2.9
+   "width": 720,
+   "height": 720,
+   "peakTime": 3
   },
   "es": {
    "name": "Preparación para split frontal con apoyo",
@@ -17223,9 +17223,9 @@
   "media": {
    "peak": "middle-split-prep-peak.webp",
    "video": "middle-split-prep.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 2.9
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.98
   },
   "es": {
    "name": "Preparación para split lateral con apoyo",
@@ -17348,9 +17348,9 @@
   "media": {
    "peak": "prone-shoulder-liftoff-peak.webp",
    "video": "prone-shoulder-liftoff.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 0
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.9
   },
   "es": {
    "name": "Despegue por encima de la cabeza boca abajo",
@@ -17473,9 +17473,9 @@
   "media": {
    "peak": "bridge-hold-peak.webp",
    "video": "bridge-hold.mp4",
-   "width": 640,
-   "height": 360,
-   "peakTime": 2.9
+   "width": 720,
+   "height": 720,
+   "peakTime": 3.2
   },
   "es": {
    "name": "Puente en el suelo controlado",
@@ -17598,9 +17598,9 @@
   "media": {
    "peak": "standing-front-leg-hold-peak.webp",
    "video": "standing-front-leg-hold.mp4",
-   "width": 640,
-   "height": 800,
-   "peakTime": 2.9
+   "width": 720,
+   "height": 720,
+   "peakTime": 2.93
   },
   "es": {
    "name": "Mantenimiento activo de pierna al frente con apoyo",
