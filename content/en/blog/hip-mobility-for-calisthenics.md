@@ -59,5 +59,5 @@ No: a range you cannot control under strength stays fragile. Every new angle ear
 They can contribute: when the hip stops flexing, the lower back compensates. But back pain has many causes; if yours persists, get it assessed rather than blaming the hips for everything.
 
 ::: cta Your hip mobility, tracked in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
 :::

@@ -90,5 +90,5 @@ Wood generally offers a pleasant, low-slip grip; plastic is often cheaper and ea
 No: the inclined ring row builds pulling strength precisely, as a complement to the [first pull-up guide](/en/guides/first-pull-up/). Strict pull-ups become necessary for advanced ring exercises.
 
 ::: cta Your ring exercises in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device, without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device, without sending any image.
 :::

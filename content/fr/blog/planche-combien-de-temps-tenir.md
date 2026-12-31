@@ -78,5 +78,5 @@ Deux à quatre fois par semaine, en séries courtes, suffit largement. Le gainag
 Quand votre planche de 45 secondes est stable et que vous savez tenir la rétroversion du bassin sans y penser : le hollow body reprend exactement ce réglage, allongé sur le dos.
 
 ::: cta Votre gainage suivi, dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

@@ -98,5 +98,5 @@ Zwei sehr stabile Stühle, eine solide Arbeitsplattenecke oder unterstützte Dip
 Ein komfortabler Anhaltspunkt liegt bei etwa zehn sauberen Dips, verbunden mit 8 bis 10 Klimmzügen. Das ist keine Pflichtschwelle: Die technische Transition zählt genauso viel wie die Zahlen.
 
 ::: cta Deine Dips, gezählt vom Kamera-Coach
-KALIST vereint 130 Bewegungen, 24 Programme, davon 4 kostenlos, und 7 Fähigkeitspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt, in 5 Sprachen.
+KALIST vereint 750 Bewegungen, 46 Programme, davon 4 kostenlos, und 7 Fähigkeitspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt, in 5 Sprachen.
 :::

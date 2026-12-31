@@ -63,5 +63,5 @@ Pueden aliviar temporalmente la sensación de dolor, lo que ayuda a moverte mejo
 Porque el trabajo de piernas con peso corporal —sentadillas profundas, zancadas, descensos controlados— solicita masas musculares grandes en amplitudes amplias, a menudo en excéntrico. Las primeras sesiones de piernas suelen ser las más memorables.
 
 ::: cta Tu recuperación, seguida en KALIST
-KALIST reúne 130 movimientos animados, 24 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

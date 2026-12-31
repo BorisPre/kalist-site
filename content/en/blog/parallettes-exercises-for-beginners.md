@@ -97,5 +97,5 @@ Not through a full range: your feet touch the floor. Low parallettes are for dee
 Neither to start. Clean hands and wiped bars are enough; chalk becomes useful when holds get longer and hands start to slip.
 
 ::: cta Your parallettes exercises in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device, without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device, without sending any image.
 :::

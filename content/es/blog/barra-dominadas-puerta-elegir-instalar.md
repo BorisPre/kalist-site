@@ -95,5 +95,5 @@ Lo bastante alta para colgarte con las piernas dobladas sin tocar el suelo y pas
 Empieza por los cuelgues, las dominadas escapulares y las negativas, como en la [guía de la primera dominada](/es/guias/primera-dominada/). La barra sirve desde el primer día, incluso sin dominada completa.
 
 ::: cta Tus dominadas seguidas en KALIST
-KALIST reúne 130 movimientos animados, 24 programas (4 de ellos gratuitos) y 7 rutas, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas (4 de ellos gratuitos) y 7 rutas, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

@@ -97,5 +97,5 @@ No con recorrido completo: los pies tocan el suelo. Las paralelas bajas sirven p
 Ni lo uno ni lo otro para empezar. Unas manos limpias y unas barras limpiadas bastan; el magnesio se vuelve útil cuando las sujeciones se alargan y las manos resbalan.
 
 ::: cta Tus ejercicios en paralelas bajas en KALIST
-KALIST reúne 130 movimientos animados, 24 programas (4 de ellos gratuitos) y 7 rutas, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas (4 de ellos gratuitos) y 7 rutas, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

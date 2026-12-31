@@ -105,5 +105,5 @@ Meist ist der Zug nicht hoch genug oder die Transition nicht gelernt. Arbeite an
 Ein paar frische Versuche, ein- bis zweimal pro Woche, reichen für die meisten Trainierenden. Die übrige Zeit baust du Kraft auf und wiederholst die Phasen getrennt.
 
 ::: cta Dein Weg zum Muscle-Up, in KALIST
-KALIST bietet 130 Bewegungen, 24 Programme, davon 4 kostenlos, und 7 Progressionspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt.
+KALIST bietet 750 Bewegungen, 46 Programme, davon 4 kostenlos, und 7 Progressionspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt.
 :::

@@ -80,5 +80,5 @@ Sí, si el movimiento se mantiene controlado y sin dolor: en la versión «cuád
 La zancada estática, y después la zancada inversa, aportan gran parte del beneficio con más estabilidad. Vuelve a la búlgara con apoyo de mano cuando tengas la fuerza.
 
 ::: cta Tus piernas, seguidas en KALIST
-KALIST reúne 130 movimientos animados, 24 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

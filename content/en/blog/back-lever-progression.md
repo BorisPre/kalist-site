@@ -95,5 +95,5 @@ Both exist. Underhand loads the biceps and elbows more; many athletes start over
 It depends on your pulling base and consistency, with no guaranteed timeline. Validate each step in the table before moving to the next, as with the [front lever](/en/guides/front-lever-progression/).
 
 ::: cta Your back lever progression in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device, without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device, without sending any image.
 :::

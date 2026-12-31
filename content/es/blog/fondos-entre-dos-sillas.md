@@ -84,5 +84,5 @@ Sí, para empezar: manos en la silla, pies en el suelo, piernas flexionadas y lu
 Principalmente los tríceps, con pectorales y parte anterior de los hombros como apoyo, y un trabajo ligero del core para mantener el torso. La inclinación del torso regula el reparto: recto para tríceps, inclinado para pectorales.
 
 ::: cta Tus fondos en casa, seguidos en KALIST
-KALIST reúne 130 movimientos animados, 24 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

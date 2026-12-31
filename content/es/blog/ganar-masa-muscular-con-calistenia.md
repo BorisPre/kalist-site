@@ -87,5 +87,5 @@ Las referencias que usan habitualmente los practicantes rondan de 1,4 a 2 g por 
 Si empiezas, por ninguno de los dos: entrena duro, come normal y equilibrado, duerme. Los primeros meses, el cuerpo construye músculo y pierde grasa en paralelo. Las fases dedicadas vienen después, cuando esa recomposición se frena.
 
 ::: cta Tu ganancia de masa, programada en KALIST
-KALIST reúne 130 movimientos animados, 24 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

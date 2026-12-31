@@ -59,5 +59,5 @@ No: the handstand push-up is a different, much later skill. Balance is trained w
 Almost always because the correction comes too late or too hard. Think in permanent fingertip micro-corrections, and shrink your attempts: small imbalance, small correction.
 
 ::: cta Your handstand, tracked in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
 :::

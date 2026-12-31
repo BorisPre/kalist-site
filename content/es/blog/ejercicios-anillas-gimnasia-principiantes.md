@@ -90,5 +90,5 @@ La madera ofrece en general un agarre agradable y poco resbaladizo; el plástico
 No: el remo en anillas inclinado construye precisamente la fuerza de tirón, como complemento de la [guía de la primera dominada](/es/guias/primera-dominada/). Las dominadas estrictas se vuelven necesarias para los ejercicios avanzados en anillas.
 
 ::: cta Tus ejercicios en anillas en KALIST
-KALIST reúne 130 movimientos animados, 24 programas (4 de ellos gratuitos) y 7 rutas, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas (4 de ellos gratuitos) y 7 rutas, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

@@ -73,5 +73,5 @@ Cuenta en semanas: con tres rutinas por semana, la mayoría nota una diferencia 
 Antes: movilidad dinámica y calentamiento específico, no estiramientos largos. Después: sí, es el momento de trabajar la apertura de hombro y el cierre, con los tejidos calientes y sin necesidad de fuerza.
 
 ::: cta Tu movilidad seguida como tus figuras, en KALIST
-KALIST reúne 130 movimientos animados, 24 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

@@ -59,5 +59,5 @@ Walk, gentle mobility, light stretching: active recovery keeps circulation going
 After 40, tendon recovery slows: many trainees keep three sessions but space identical efforts further apart, as described in [calisthenics over 40](/en/blog/calisthenics-over-40-how-to-start/). Listen to the delays your body imposes, not to a table.
 
 ::: cta Your training rhythm, tracked in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
 :::

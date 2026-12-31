@@ -59,5 +59,5 @@ Caminar, movilidad suave, estiramientos ligeros: la recuperación activa mantien
 Después de los 40, la recuperación tendinosa se ralentiza: muchos practicantes mantienen tres sesiones pero espacian más los esfuerzos idénticos, como describe [calistenia después de los 40](/es/blog/calistenia-despues-de-los-40/). Escucha los plazos que tu cuerpo te impone, no una tabla.
 
 ::: cta Tu ritmo de entrenamiento, seguido en KALIST
-KALIST reúne 130 movimientos animados, 24 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

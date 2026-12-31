@@ -80,5 +80,5 @@ Fortalecen y pueden desarrollar pectorales, tríceps y hombros, sobre todo al pr
 La fuerza suele mejorar desde las primeras semanas, a razón de una o dos repeticiones más por serie. Los cambios visibles llevan más tiempo y dependen del conjunto: entrenamiento, alimentación y sueño. El artículo [cuánto tiempo para ver resultados en calistenia](/es/blog/cuanto-tiempo-resultados-calistenia/) detalla los plazos realistas.
 
 ::: cta Tus flexiones contadas, día tras día, en KALIST
-KALIST reúne 130 movimientos animados, 24 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

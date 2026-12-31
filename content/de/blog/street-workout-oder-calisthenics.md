@@ -75,5 +75,5 @@ Nein. Zu Hause reicht für den Anfang, und ein Park oder eine Klimmzugstange bri
 Beides baut Kraft auf. Calisthenics ergänzt Körperkontrolle, Balance und Fähigkeiten zum Lernen; Krafttraining mit Gewichten erlaubt es, jeden Muskel präzise zu beladen. Viele kombinieren beides.
 
 ::: cta Calisthenics, vom Park in deine Tasche
-Die KALIST Journey führt dich vom Anfänger zum Experten, mit 130 animierten Bewegungen und sieben Fähigkeitspfaden.
+Die KALIST Journey führt dich vom Anfänger zum Experten, mit 750 animierten Bewegungen und sieben Fähigkeitspfaden.
 :::

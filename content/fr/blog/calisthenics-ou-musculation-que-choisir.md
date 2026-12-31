@@ -80,5 +80,5 @@ Par la pratique à laquelle vous avez accès dès cette semaine. Un [programme d
 Oui, et c'est fréquent : gardez une structure claire — par exemple deux séances de calisthenics et une séance de charges — plutôt que de tout mélanger au hasard, pour pouvoir mesurer votre progression.
 
 ::: cta Un programme au poids du corps, dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

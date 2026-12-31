@@ -91,5 +91,5 @@ Nicht unbedingt. Ein sehr weiter Griff verkürzt den Weg und belastet bei vielen
 Überhaupt nicht: Der Neutralgriff ist eine ausgezeichnete Option, oft die von den Ellbogen am besten vertragene. Machen Sie darauf Fortschritte und testen Sie die anderen Griffe, sobald Sie Zugang zu einer geraden Stange haben.
 
 ::: cta Beide Griffe, verfolgt in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme – davon 4 kostenlos – und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme – davon 4 kostenlos – und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
 :::

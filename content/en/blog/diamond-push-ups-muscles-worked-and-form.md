@@ -100,5 +100,5 @@ It is not required. Lower as far as you can while keeping alignment and staying 
 They strengthen the triceps and core, which indirectly serves pressing skills. For a specific goal, follow the [handstand progression guide](/en/guides/handstand-progression/) or the [planche progression guide](/en/guides/planche-progression/) instead, which detail the specific prerequisites.
 
 ::: cta Guided variations, in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device, without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device, without sending any image.
 :::

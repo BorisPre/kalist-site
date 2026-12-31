@@ -97,5 +97,5 @@ El brazo de arriba no tira bastante, o las caderas se abren. Vuelve a la bandera
 Depende de tu base de empuje, tirón y core, sin plazo garantizado. Valida cada etapa de la tabla en ambos lados antes de pasar a la siguiente.
 
 ::: cta Tu progresión de bandera humana en KALIST
-KALIST reúne 130 movimientos animados, 24 programas (4 de ellos gratuitos) y 7 rutas, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas (4 de ellos gratuitos) y 7 rutas, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

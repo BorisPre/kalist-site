@@ -115,5 +115,5 @@ La pronación es la referencia más transferible hacia la dominada. La supinaci�
 Una referencia habitual: 3 series de 12 repeticiones limpias en un ángulo dado. Endurece entonces un punto —piernas extendidas y después pies elevados— en lugar de alargar las series sin fin. Las variantes están reunidas en la [biblioteca de ejercicios](/es/ejercicios/).
 
 ::: cta Tu tirón seguido sesión tras sesión
-KALIST ofrece 130 movimientos, 24 programas (4 de ellos gratuitos) y 7 rutas de progresión, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo.
+KALIST ofrece 750 movimientos, 46 programas (4 de ellos gratuitos) y 7 rutas de progresión, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo.
 :::

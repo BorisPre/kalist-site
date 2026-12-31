@@ -97,5 +97,5 @@ Le bras du haut ne tire pas assez, ou les hanches s'ouvrent. Revenez au drapeau 
 Cela dépend de votre base de poussée, de tirage et de gainage, sans délai garanti. Validez chaque étape du tableau des deux côtés avant de passer à la suivante.
 
 ::: cta Votre progression drapeau humain dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

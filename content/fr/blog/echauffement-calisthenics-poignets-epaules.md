@@ -106,5 +106,5 @@ Des craquements sans douleur sont fréquents et généralement bénins. En revan
 Oui : les jours de repos, la routine en version douce, prolongée par de la mobilité, fait une excellente séance légère sans charge.
 
 ::: cta Un échauffement guidé avant chaque séance
-KALIST propose 130 mouvements, 24 programmes dont 4 gratuits et 7 parcours de progression, avec un coach caméra qui compte vos répétitions sur votre appareil.
+KALIST propose 750 mouvements, 46 programmes dont 4 gratuits et 7 parcours de progression, avec un coach caméra qui compte vos répétitions sur votre appareil.
 :::

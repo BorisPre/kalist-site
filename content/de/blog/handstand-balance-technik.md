@@ -59,5 +59,5 @@ Nein: Der Handstand Push-up ist eine andere, deutlich spätere Fähigkeit. Das G
 Fast immer, weil die Korrektur zu spät oder zu stark kommt. Denken Sie in ständigen Mikrokorrekturen der Finger und verkleinern Sie Ihre Versuche: kleines Ungleichgewicht, kleine Korrektur.
 
 ::: cta Ihr Handstand, verfolgt in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme, davon 4 gratis, und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme, davon 4 gratis, und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
 :::

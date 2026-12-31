@@ -100,5 +100,5 @@ Das ist nicht Pflicht. Senke dich so tief, wie du es mit gehaltener Ausrichtung 
 Sie stärken Trizeps und Rumpfspannung, was Druck-Fähigkeiten indirekt dient. Für ein genaues Ziel folge eher der [Handstand-Anleitung](/de/anleitungen/handstand-progression/) oder der [Planche-Anleitung](/de/anleitungen/planche-progression/), die die spezifischen Voraussetzungen erklären.
 
 ::: cta Angeleitete Varianten, in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme, davon 4 kostenlos, und 7 Fähigkeitspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt – ohne Bilder zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme, davon 4 kostenlos, und 7 Fähigkeitspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt – ohne Bilder zu senden.
 :::

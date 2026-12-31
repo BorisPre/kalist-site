@@ -59,5 +59,5 @@ Marcher, mobilité douce, étirements légers : la récupération active entreti
 Après 40 ans, la récupération tendineuse ralentit : beaucoup de pratiquants gardent trois séances mais espacent davantage les sollicitations identiques, comme le décrit [calisthenics après 40 ans](/blog/calisthenics-apres-40-ans/). Écoutez les délais que votre corps vous impose, pas un tableau.
 
 ::: cta Votre rythme d'entraînement, suivi dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

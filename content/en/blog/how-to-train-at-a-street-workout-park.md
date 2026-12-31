@@ -81,5 +81,5 @@ Forty-five minutes to an hour is enough for a full session. Beyond that, the qua
 Yes, with thin gloves for cold metal, a longer warm-up and layers you can remove. Avoid explosive movements on frozen or soaked ground.
 
 ::: cta Your park sessions, tracked in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
 :::

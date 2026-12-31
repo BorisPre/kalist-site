@@ -100,5 +100,5 @@ No es obligatorio. Baja todo lo que puedas manteniendo la alineación y sin dolo
 Refuerzan los tríceps y el core, lo que sirve indirectamente a los ejercicios de empuje. Para un objetivo preciso, sigue mejor la [guía del handstand](/es/guias/progresion-handstand/) o la [guía de la planche](/es/guias/progresion-planche/), que detallan los requisitos específicos.
 
 ::: cta Variantes guiadas, en KALIST
-KALIST reúne 130 movimientos animados, 24 programas (4 de ellos gratuitos) y 7 rutas, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas (4 de ellos gratuitos) y 7 rutas, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

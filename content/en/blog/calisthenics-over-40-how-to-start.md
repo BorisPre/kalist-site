@@ -114,5 +114,5 @@ Two complete sessions beat four sloppy ones. Move to three when you recover well
 Walk, mobilise gently and wait for the soreness to fade before the next session. If sharp or localised joint pain persists for several days, consult a health professional.
 
 ::: cta A program matched to your rhythm
-KALIST offers 130 movements, 24 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device, in 5 languages.
+KALIST offers 750 movements, 46 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device, in 5 languages.
 :::

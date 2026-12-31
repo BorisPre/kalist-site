@@ -74,5 +74,5 @@ It depends on your weight, age and consistency, but with two sessions a week man
 No, but the strength-to-weight ratio counts: every extra kilo is a kilo to lift. Heavy, muscular trainees post excellent scores — they simply built the strength that matches their frame.
 
 ::: cta Your pull-up score, tracked in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
 :::

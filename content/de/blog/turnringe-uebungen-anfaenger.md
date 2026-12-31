@@ -90,5 +90,5 @@ Holz bietet in der Regel einen angenehmen, rutschfesten Griff, Kunststoff ist of
 Nein: Das geneigte Rudern an den Ringen baut deine Zugkraft gerade auf, ergänzend zur Anleitung zum [ersten Klimmzug](/de/anleitungen/erster-klimmzug/). Strikte Klimmzüge werden erst für fortgeschrittene Übungen an den Ringen nötig.
 
 ::: cta Deine Übungen an den Ringen in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme, davon 4 kostenlos, und 7 Fähigkeitspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt – ohne Bilder zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme, davon 4 kostenlos, und 7 Fähigkeitspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt – ohne Bilder zu senden.
 :::

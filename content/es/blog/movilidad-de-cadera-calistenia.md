@@ -59,5 +59,5 @@ No: una amplitud que no controlas con fuerza sigue siendo frágil. Cada ángulo 
 Pueden contribuir: cuando la cadera deja de flexionarse, la zona lumbar compensa. Pero un dolor de espalda tiene muchas causas; si el tuyo persiste, hazlo evaluar en lugar de atribuirlo todo a las caderas.
 
 ::: cta Tu movilidad de cadera, seguido en KALIST
-KALIST reúne 130 movimientos animados, 24 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

@@ -84,5 +84,5 @@ Ja, für den Einstieg: Hände auf den Stuhl, Füße am Boden, Beine gebeugt, dan
 Hauptsächlich der Trizeps, mit Brust und vorderer Schulter als Unterstützung, plus leichte Rumpfarbeit für den aufrechten Oberkörper. Der Oberkörperwinkel regelt die Verteilung: aufrecht für den Trizeps, vorgebeugt für die Brust.
 
 ::: cta Ihre Dips zu Hause, verfolgt in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme – davon 4 kostenlos – und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme – davon 4 kostenlos – und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
 :::

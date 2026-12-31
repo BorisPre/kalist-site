@@ -105,5 +105,5 @@ Sí, principalmente los abdominales profundos y el transverso, en coordinación 
 La palanca de las piernas extendidas tira de la pelvis hacia delante. Vuelve a una versión más fácil —rodillas dobladas o piernas más altas— y refuerza el control antes de volver a bajar las piernas. La [guía de la primera dominada](/es/guias/primera-dominada/) usa la misma lógica de progresión por palanca.
 
 ::: cta Tu core seguido en KALIST
-KALIST reúne 130 movimientos animados, 24 programas (4 de ellos gratuitos) y 7 rutas, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas (4 de ellos gratuitos) y 7 rutas, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

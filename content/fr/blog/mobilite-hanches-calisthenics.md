@@ -59,5 +59,5 @@ Non : une amplitude que vous ne contrôlez pas en force reste fragile. Chaque no
 Elles peuvent y contribuer : quand la hanche ne fléchit plus, le bas du dos compense. Mais un mal de dos a de nombreuses causes ; si le vôtre persiste, faites-le évaluer plutôt que de tout attribuer aux hanches.
 
 ::: cta Votre mobilité des hanches, suivi dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

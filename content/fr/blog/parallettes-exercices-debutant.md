@@ -97,5 +97,5 @@ Pas en amplitude complète : les pieds touchent le sol. Les parallettes basses s
 Ni l'un ni l'autre pour débuter. Des mains propres et des barres essuyées suffisent ; la magnésie devient utile quand les tenues s'allongent et que les mains glissent.
 
 ::: cta Vos exercices sur parallettes dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

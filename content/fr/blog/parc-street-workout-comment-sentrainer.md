@@ -81,5 +81,5 @@ Quarante-cinq minutes à une heure suffisent pour une séance complète. Au-del�
 Oui, avec des gants fins pour le contact avec le métal froid, un échauffement plus long et des vêtements en couches. Évitez les mouvements explosifs sur sol gelé ou détrempé.
 
 ::: cta Vos séances de parc, suivies dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

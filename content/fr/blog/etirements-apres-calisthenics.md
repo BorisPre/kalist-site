@@ -73,5 +73,5 @@ Comptez en semaines : avec trois routines par semaine, la plupart des pratiquant
 Avant : mobilité dynamique et échauffement spécifique, pas d'étirements longs. Après : oui, c'est le moment de travailler l'ouverture d'épaule et la fermeture, quand les tissus sont chauds et que la force n'est plus requise.
 
 ::: cta Votre mobilité suivie comme vos figures, dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

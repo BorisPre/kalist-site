@@ -90,5 +90,5 @@ Le bois offre en général une prise agréable et peu glissante, le plastique es
 Non : le tirage aux anneaux incliné construit justement la force de tirage, en complément du [guide première traction](/guides/premiere-traction/). Les tractions strictes deviennent nécessaires pour les exercices avancés aux anneaux.
 
 ::: cta Vos exercices aux anneaux dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

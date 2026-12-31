@@ -91,5 +91,5 @@ Not necessarily. A very wide grip shortens the range and stresses many people's 
 Not at all: the neutral grip is an excellent option, often the best tolerated by elbows. Progress on it, and test the other grips when you get access to a straight bar.
 
 ::: cta Both grips, tracked in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
 :::

@@ -78,5 +78,5 @@ La banda ayuda a repetir la subida completa con asistencia; las negativas constr
 Empieza con el agarre supino si el prono es demasiado duro: el bíceps ayuda más. El comparativo [dominadas supinas o pronas](/es/blog/dominadas-supinas-o-pronas-diferencias/) te ayuda a elegir, y después transfiere poco a poco al prono.
 
 ::: cta Tus descensos, cronometrados en KALIST
-KALIST reúne 130 movimientos animados, 24 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

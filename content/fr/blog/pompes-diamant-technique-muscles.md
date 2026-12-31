@@ -100,5 +100,5 @@ Ce n'est pas obligatoire. Descendez aussi bas que vous le pouvez en gardant l'al
 Elles renforcent les triceps et le gainage, ce qui sert indirectement aux figures de poussée. Pour un objectif précis, suivez plutôt le [guide handstand](/guides/handstand/) ou le [guide planche](/guides/planche/), qui détaillent les prérequis spécifiques.
 
 ::: cta Des variantes guidées, dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

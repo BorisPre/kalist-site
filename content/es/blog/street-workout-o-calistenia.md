@@ -75,5 +75,5 @@ No. Casa basta para empezar, y un parque o una barra de dominadas te permite ir 
 Ambos construyen fuerza. La calistenia añade control corporal, equilibrio y habilidades que aprender; el entrenamiento con pesas te permite cargar cada músculo con precisión. Mucha gente combina los dos.
 
 ::: cta Calistenia, del parque a tu bolsillo
-El Recorrido de KALIST te lleva de Principiante a Experto, con 130 movimientos animados y siete rutas de habilidades.
+El Recorrido de KALIST te lleva de Principiante a Experto, con 750 movimientos animados y siete rutas de habilidades.
 :::

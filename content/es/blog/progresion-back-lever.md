@@ -95,5 +95,5 @@ Ambos existen. La supinación solicita más los bíceps y los codos; muchos prac
 Depende de tu base de tirón y de tu regularidad, sin plazo garantizado. Valida cada etapa de la tabla antes de pasar a la siguiente, como para el [front lever](/es/guias/progresion-front-lever/).
 
 ::: cta Tu progresión de back lever en KALIST
-KALIST reúne 130 movimientos animados, 24 programas (4 de ellos gratuitos) y 7 rutas, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas (4 de ellos gratuitos) y 7 rutas, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

@@ -82,5 +82,5 @@ Two well-built sessions beat five improvised ones. Three regular sessions a week
 If it helps you stay consistent, yes — but sparingly: once a week is enough. Session-by-session performance notes remain the most reliable, least misleading indicator.
 
 ::: cta Your progress, tracked in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
 :::

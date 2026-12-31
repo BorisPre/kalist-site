@@ -105,5 +105,5 @@ Two to three sessions, with at least one rest day between each. That is the rhyt
 Incline push-ups and the squat, in easy versions, plus a passive hang if you have a bar. Find all the versions in the [exercise library](/en/exercises/).
 
 ::: cta Your beginner program in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device, without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device, without sending any image.
 :::

@@ -59,5 +59,5 @@ Nein: Ein Umfang, den Sie nicht unter Kraft kontrollieren, bleibt fragil. Jeder 
 Sie können dazu beitragen: Wenn die Hüfte nicht mehr beugt, kompensiert der untere Rücken. Aber Rückenschmerz hat viele Ursachen; wenn Ihrer anhält, lassen Sie ihn abklären, statt alles den Hüften zuzuschreiben.
 
 ::: cta Ihre Hüftmobilität, verfolgt in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme, davon 4 gratis, und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme, davon 4 gratis, und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
 :::

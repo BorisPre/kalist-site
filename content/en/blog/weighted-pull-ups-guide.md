@@ -59,5 +59,5 @@ Yes, given enough volume and suitable food: the load shifts work toward shorter,
 It is the classic companion, with the same rules: full range first, small load second, and never both movements at maximum on the same day at the start.
 
 ::: cta Your weighted pull-ups, tracked in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
 :::

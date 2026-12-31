@@ -59,5 +59,5 @@ Oui, à condition d'un volume suffisant et d'une alimentation adaptée : le lest
 C'est le complément classique, avec les mêmes règles : amplitude complète d'abord, petite charge ensuite, jamais les deux mouvements au maximum le même jour au début.
 
 ::: cta Vos tractions lestées, suivi dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

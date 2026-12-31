@@ -84,5 +84,5 @@ Oui pour débuter : mains sur la chaise, pieds au sol, jambes fléchies puis ten
 Principalement les triceps, avec les pectoraux et l'avant des épaules en renfort, et un gainage léger pour tenir le buste. L'inclinaison du buste règle la répartition : droit pour les triceps, penché pour les pectoraux.
 
 ::: cta Vos dips maison suivis, dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

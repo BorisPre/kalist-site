@@ -106,5 +106,5 @@ Los crujidos sin dolor son frecuentes y generalmente benignos. En cambio, el dol
 Sí: los días de descanso, la rutina en versión suave, prolongada con movilidad, hace una excelente sesión ligera sin carga.
 
 ::: cta Un calentamiento guiado antes de cada sesión
-KALIST ofrece 130 movimientos, 24 programas (4 de ellos gratuitos) y 7 rutas de progresión, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo.
+KALIST ofrece 750 movimientos, 46 programas (4 de ellos gratuitos) y 7 rutas de progresión, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo.
 :::

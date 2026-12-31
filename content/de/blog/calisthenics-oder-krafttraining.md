@@ -80,5 +80,5 @@ Mit der Praxis, zu der Sie noch diese Woche Zugang haben. Ein [Anfängerprogramm
 Ja, und es ist üblich: Halten Sie eine klare Struktur – etwa zwei Calisthenics-Einheiten und eine Einheit mit Gewichten –, statt alles zufällig zu mischen, damit Sie Ihren Fortschritt messen können.
 
 ::: cta Ein Körpergewichts-Programm, in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme – davon 4 kostenlos – und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme – davon 4 kostenlos – und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
 :::

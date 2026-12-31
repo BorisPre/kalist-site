@@ -59,5 +59,5 @@ Zehn saubere Sekunden, Beine gestreckt und Schultern tief, sind für die meisten
 Er belastet den geraden Bauchmuskel und die Hüftbeuger stark, aber ein kompletter Rumpf braucht auch Antirotations- und Rückenarbeit. Sehen Sie ihn als zentrales Stück, nicht als Programm für sich.
 
 ::: cta Ihr L-Sit, verfolgt in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme, davon 4 gratis, und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme, davon 4 gratis, und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
 :::

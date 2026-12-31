@@ -81,5 +81,5 @@ De cuarenta y cinco minutos a una hora basta para una sesión completa. Más all
 Sí, con guantes finos para el contacto con el metal frío, un calentamiento más largo y ropa por capas. Evita los movimientos explosivos sobre suelo helado o empapado.
 
 ::: cta Tus sesiones de parque, seguidas en KALIST
-KALIST reúne 130 movimientos animados, 24 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

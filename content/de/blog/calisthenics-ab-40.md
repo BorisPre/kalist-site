@@ -114,5 +114,5 @@ Zwei vollständige Einheiten sind besser als vier schlampige. Gehe zu drei über
 Gehe spazieren, mobilisiere sanft und warte, bis der Muskelkater abklingt, bevor du die nächste Einheit machst. Hält ein stechender oder lokaler Gelenkschmerz mehrere Tage an, wende dich an eine Fachperson aus dem Gesundheitsbereich.
 
 ::: cta Ein Programm in deinem Rhythmus
-KALIST bietet 130 Bewegungen, 24 Programme, davon 4 kostenlos, und 7 Progressionspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt, in 5 Sprachen.
+KALIST bietet 750 Bewegungen, 46 Programme, davon 4 kostenlos, und 7 Progressionspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt, in 5 Sprachen.
 :::

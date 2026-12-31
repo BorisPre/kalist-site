@@ -61,5 +61,5 @@ Schrittweise aufgebaut, mit dem Knie in Fussrichtung und ohne Schmerz, bleibt er
 Beim Shrimp Squat bleibt das freie Bein hinter Ihnen gebeugt, der Fuss in der Hand: Er verlangt weniger Dehnfähigkeit, aber mehr Gleichgewicht. Beide ergänzen sich in derselben Beinprogression gut.
 
 ::: cta Ihr Pistol Squat, verfolgt in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme, davon 4 gratis, und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme, davon 4 gratis, und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
 :::

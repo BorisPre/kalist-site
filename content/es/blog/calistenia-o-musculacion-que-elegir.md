@@ -80,5 +80,5 @@ Por la práctica a la que tengas acceso esta misma semana. Un [programa para pri
 Sí, y es frecuente: mantén una estructura clara —por ejemplo, dos sesiones de calistenia y una de cargas— en lugar de mezclarlo todo al azar, para poder medir tu progreso.
 
 ::: cta Un programa con peso corporal, en KALIST
-KALIST reúne 130 movimientos animados, 24 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

@@ -105,5 +105,5 @@ Ja, hauptsächlich die tiefen Bauchmuskeln und den Transversus, in Koordination 
 Der Hebel der gestreckten Beine zieht das Becken nach vorn. Gehe zu einer leichteren Variante zurück – Knie gebeugt oder Beine höher – und stärke die Kontrolle, bevor du die Beine wieder senkst. Die Anleitung zum [ersten Klimmzug](/de/anleitungen/erster-klimmzug/) nutzt dieselbe Logik der Progression über den Hebel.
 
 ::: cta Dein Rumpftraining, verfolgt in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme, davon 4 kostenlos, und 7 Fähigkeitspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt – ohne Bilder zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme, davon 4 kostenlos, und 7 Fähigkeitspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt – ohne Bilder zu senden.
 :::

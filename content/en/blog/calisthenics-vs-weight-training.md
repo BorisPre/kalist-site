@@ -80,5 +80,5 @@ With whichever practice you can access this week. A [beginner program](/en/blog/
 Yes, and it is common: keep a clear structure — for example two calisthenics sessions and one lifting session — rather than mixing randomly, so you can measure your progress.
 
 ::: cta A bodyweight program, in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
 :::

@@ -84,5 +84,5 @@ Yes, to start: hands on the chair, feet on the floor, legs bent then straight. T
 Mainly the triceps, with the chest and front shoulders assisting, plus light core work to hold the torso. Torso angle sets the split: upright for triceps, leaning for chest.
 
 ::: cta Your home dips, tracked in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
 :::

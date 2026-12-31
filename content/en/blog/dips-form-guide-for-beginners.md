@@ -98,5 +98,5 @@ Two very stable chairs, a solid countertop corner or feet-assisted dips work to 
 A comfortable benchmark is around ten clean dips, combined with 8 to 10 pull-ups. It is not a mandatory threshold: transition technique counts as much as the numbers.
 
 ::: cta Your dips counted by the camera coach
-KALIST brings together 130 movements, 24 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device, in 5 languages.
+KALIST brings together 750 movements, 46 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device, in 5 languages.
 :::

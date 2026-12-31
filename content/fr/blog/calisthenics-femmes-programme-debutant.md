@@ -105,5 +105,5 @@ Deux à trois séances, avec au moins un jour de repos entre chacune. C'est le r
 Par les pompes inclinées et le squat, en versions faciles, plus une suspension passive si vous avez une barre. Retrouvez toutes les versions dans la [bibliothèque d'exercices](/exercices/).
 
 ::: cta Votre programme débutant dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

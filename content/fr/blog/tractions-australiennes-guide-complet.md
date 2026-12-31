@@ -115,5 +115,5 @@ La pronation est la référence la plus transférable vers la traction. La supin
 Un repère courant : 3 séries de 12 répétitions propres à un angle donné. Durcissez alors d'un cran — jambes tendues, puis pieds surélevés — plutôt que d'allonger les séries sans fin. Les variantes sont réunies dans la [bibliothèque d'exercices](/exercices/).
 
 ::: cta Votre tirage suivi séance après séance
-KALIST propose 130 mouvements, 24 programmes dont 4 gratuits et 7 parcours de progression, avec un coach caméra qui compte vos répétitions sur votre appareil.
+KALIST propose 750 mouvements, 46 programmes dont 4 gratuits et 7 parcours de progression, avec un coach caméra qui compte vos répétitions sur votre appareil.
 :::

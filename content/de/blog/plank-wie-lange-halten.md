@@ -78,5 +78,5 @@ Zwei- bis viermal pro Woche in kurzen Sätzen genügt völlig. Rumpfarbeit erhol
 Wenn Ihre 45-Sekunden-Plank stabil ist und Sie die Becken-Rückneigung halten, ohne daran zu denken: Der Hollow Body übernimmt exakt diese Einstellung, auf dem Rücken liegend.
 
 ::: cta Ihr Rumpf, verfolgt in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme – davon 4 kostenlos – und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme – davon 4 kostenlos – und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
 :::

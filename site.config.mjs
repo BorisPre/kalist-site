@@ -7,7 +7,7 @@ export default {
   out: 'docs',
   // Pages of the collection (weights, machines, straps, cardio…): 0 = none, a number = the most searched first, 'all' = the 620 movements.
   // Try them first: `npm run preview:build`, then `npm run preview` (folder preview/, never published).
-  collectionPages: 0,
+  collectionPages: 'all',
   defaultLang: 'fr',
   // Store pages. Google Play is live (UTM-tagged for site attribution); appStore stays empty until iOS is published, so the site only says iOS is coming soon.
   stores: { googlePlay: 'https://play.google.com/store/apps/details?id=app.kalist.training&utm_source=kalist.fr&utm_medium=website&utm_campaign=google-play', appStore: '' },

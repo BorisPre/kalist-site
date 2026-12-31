@@ -59,5 +59,5 @@ Built up progressively, with the knee tracking over the foot and no pain, it rem
 The shrimp squat keeps the free leg bent behind you, foot held in your hand: it needs less hamstring flexibility but more balance. The two complement each other well in the same leg progression.
 
 ::: cta Your pistol squat, tracked in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
 :::

@@ -105,5 +105,5 @@ Oui, principalement les abdominaux profonds et le transverse, en coordination av
 Le levier des jambes tendues tire le bassin en avant. Revenez à une version plus facile — genoux pliés ou jambes plus hautes — et renforcez le contrôle avant de redescendre les jambes. Le [guide première traction](/guides/premiere-traction/) utilise la même logique de progression par levier.
 
 ::: cta Votre gainage suivi dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

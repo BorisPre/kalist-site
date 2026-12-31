@@ -1,6 +1,7 @@
 // Interface copy, French, English, Spanish and German. Page content lives in content/.
 import movements from '../data/movements.json' with { type: 'json' };
-const N = movements.length;
+const N = movements.length; // the bodyweight library of the site
+const APP = { moves: 750, plans: 46 }; // what the app holds (1.20.0): change these two with each release
 export const STRINGS = {
   fr: {
     locale: 'fr_FR', skip: 'Aller au contenu', menu: 'Menu', home: 'Accueil',
@@ -17,17 +18,17 @@ export const STRINGS = {
     hero: {
       eyebrow: 'Application de calisthenics',
       title: 'L’app de calisthenics qui vous mène de la première pompe au front lever',
-      lead: `Programmes au poids du corps, ${N} mouvements animés et un coach caméra qui compte vos répétitions directement sur votre téléphone.`,
+      lead: `Programmes au poids du corps, ${APP.moves} mouvements animés et un coach caméra qui compte vos répétitions directement sur votre téléphone.`,
       secondary: 'Voir les guides de progression',
       alt: 'Athlète en L-sit sur des barres parallèles dans une salle d’entraînement'
     },
-    stats: [[String(N), 'mouvements animés'], ['24', 'programmes'], ['7', 'parcours de figures'], ['5', 'langues']],
+    stats: [[String(APP.moves), 'mouvements animés'], [String(APP.plans), 'programmes'], ['7', 'parcours de figures'], ['5', 'langues']],
     features: {
       eyebrow: 'Ce que fait KALIST', title: 'Tout pour progresser au poids du corps',
       items: [
         ['Le Parcours', 'Six mondes, de Beginner à Expert. Chaque étape fixe un objectif clair : répétitions, série, maintien ou maîtrise. Réussissez-la pour débloquer la suivante.'],
-        [`${N} mouvements animés`, 'Chaque variante a son animation anatomique, ses muscles, ses repères techniques et ses erreurs à éviter. Du gainage au front lever.'],
-        ['24 programmes', 'Huit programmes par niveau, en cycles de six semaines : échauffement, séries, fourchettes de répétitions et repos. La cible monte quand vous êtes prêt.'],
+        [`${APP.moves} mouvements animés`, 'Chaque variante a son animation anatomique, ses muscles, ses repères techniques et ses erreurs à éviter. Du gainage au front lever.'],
+        [`${APP.plans} programmes`, 'Du débutant au niveau avancé, au poids du corps ou en salle, en cycles de six semaines : échauffement, séries, fourchettes de répétitions et repos. La cible monte quand vous êtes prêt.'],
         ['Un coach caméra privé', 'Posez le téléphone : le coach suit vos articulations, compte les répétitions complètes et mesure vos maintiens. Aucune image ne quitte l’appareil.']
       ]
     },
@@ -42,7 +43,7 @@ export const STRINGS = {
     faqTitle: 'Questions fréquentes',
     faq: [
       ['Qu’est-ce que la calisthenics ?', 'La calisthenics (ou callisthénie) est l’entraînement au poids du corps : pompes, tractions, dips, squats, gainage, puis des figures comme le muscle-up, le handstand, le front lever ou la planche. Elle se pratique avec peu de matériel, au parc de street workout comme à la maison.'],
-      ['KALIST est-elle gratuite ?', 'Oui. La version gratuite comprend toute la bibliothèque de mouvements, le suivi des séances, le Parcours, quatre programmes et trois analyses caméra par mois. KALIST Premium, en abonnement, débloque les 24 programmes, la création de séances et les analyses sans limite.'],
+      ['KALIST est-elle gratuite ?', 'Oui. La version gratuite comprend toute la bibliothèque de mouvements, le suivi des séances, le Parcours, quatre programmes et trois analyses caméra par mois. KALIST Premium, en abonnement, débloque les 46 programmes, la création de séances et les analyses sans limite.'],
       ['Faut-il du matériel ?', 'Non pour commencer : de nombreux mouvements se font sans matériel. Une barre de traction, des barres parallèles (parallettes) ou des anneaux ouvrent ensuite les figures de tirage et d’équilibre. Chaque fiche indique le matériel utile.'],
       ['Mes vidéos sont-elles envoyées sur internet ?', 'Non. Le coach analyse l’image de la caméra directement sur votre téléphone. Les vidéos ne sont enregistrées que si vous l’activez, et elles ne quittent l’appareil que si vous les partagez vous-même.'],
       ['Où télécharger KALIST ?', 'KALIST est disponible sur Google Play pour Android. La version iOS arrive bientôt. Une question : kalist.support@gmail.com.']
@@ -87,17 +88,17 @@ export const STRINGS = {
     hero: {
       eyebrow: 'Calisthenics app',
       title: 'The calisthenics app that takes you from your first push-up to the front lever',
-      lead: `Bodyweight programs, ${N} animated movements and a camera coach that counts your reps right on your phone.`,
+      lead: `Bodyweight programs, ${APP.moves} animated movements and a camera coach that counts your reps right on your phone.`,
       secondary: 'Explore the progression guides',
       alt: 'Athlete holding an L-sit on parallel bars in a training hall'
     },
-    stats: [[String(N), 'animated movements'], ['24', 'programs'], ['7', 'skill paths'], ['5', 'languages']],
+    stats: [[String(APP.moves), 'animated movements'], [String(APP.plans), 'programs'], ['7', 'skill paths'], ['5', 'languages']],
     features: {
       eyebrow: 'What KALIST does', title: 'Everything you need to progress with bodyweight training',
       items: [
         ['The Journey', 'Six worlds from Beginner to Expert. Every step sets a clear goal: reps, a set, a hold or mastery. Clear it to unlock the next one.'],
-        [`${N} animated movements`, 'Every variation has an anatomical animation, the muscles it works, technique cues and mistakes to avoid. From planks to the front lever.'],
-        ['24 programs', 'Eight programs per level in six-week cycles: warm-up, sets, rep ranges and rest. Your target rises when you are ready.'],
+        [`${APP.moves} animated movements`, 'Every variation has an anatomical animation, the muscles it works, technique cues and mistakes to avoid. From planks to the front lever.'],
+        [`${APP.plans} programs`, 'From beginner to advanced, bodyweight or gym, in six-week cycles: warm-up, sets, rep ranges and rest. Your target rises when you are ready.'],
         ['A private camera coach', 'Set your phone down: the coach tracks your joints, counts full reps and times your holds. No image ever leaves the device.']
       ]
     },
@@ -112,7 +113,7 @@ export const STRINGS = {
     faqTitle: 'Frequently asked questions',
     faq: [
       ['What is calisthenics?', 'Calisthenics is bodyweight training: push-ups, pull-ups, dips, squats and core work, then skills such as the muscle-up, handstand, front lever and planche. It needs little equipment and works at a street workout park or at home.'],
-      ['Is KALIST free?', 'Yes. The free version includes the full movement library, workout tracking, the Journey, four programs and three camera analyses per month. KALIST Premium, a subscription, unlocks all 24 programs, custom workouts and unlimited analyses.'],
+      ['Is KALIST free?', 'Yes. The free version includes the full movement library, workout tracking, the Journey, four programs and three camera analyses per month. KALIST Premium, a subscription, unlocks all 46 programs, custom workouts and unlimited analyses.'],
       ['Do I need equipment?', 'Not to start: many movements need nothing at all. A pull-up bar, parallettes or rings then open up the pulling and balance skills. Every exercise page lists the equipment it uses.'],
       ['Are my videos uploaded?', 'No. The coach analyses the camera image directly on your phone. Videos are only recorded if you turn recording on, and they only leave the device if you share them yourself.'],
       ['Where can I download KALIST?', 'KALIST is available on Google Play for Android. The iOS version is coming soon. Questions: kalist.support@gmail.com.']
@@ -149,12 +150,12 @@ export const STRINGS = {
     paths: { guides: '/es/guias/', exercises: '/es/ejercicios/', blog: '/es/blog/' },
     tagline: 'App de calistenia: programas con el peso corporal, rutas de figuras y entrenador con cámara en el dispositivo.',
     store: { soon: 'Muy pronto en iOS', notify: 'Avísame para iOS', notifySubject: 'Avísame del lanzamiento iOS de KALIST', googlePlay: 'Disponible en Google Play', appStore: 'Descargar en App Store' },
-    hero: { eyebrow: 'App de calistenia', title: 'La app de calistenia que te lleva de la primera flexión al front lever', lead: `Programas con el peso corporal, ${N} movimientos animados y un entrenador con cámara que cuenta tus repeticiones directamente en tu teléfono.`, secondary: 'Ver las guías de progresión', alt: 'Atleta en L-sit sobre barras paralelas en una sala de entrenamiento' },
-    stats: [[String(N), 'movimientos animados'], ['24', 'programas'], ['7', 'rutas de figuras'], ['5', 'idiomas']],
+    hero: { eyebrow: 'App de calistenia', title: 'La app de calistenia que te lleva de la primera flexión al front lever', lead: `Programas con el peso corporal, ${APP.moves} movimientos animados y un entrenador con cámara que cuenta tus repeticiones directamente en tu teléfono.`, secondary: 'Ver las guías de progresión', alt: 'Atleta en L-sit sobre barras paralelas en una sala de entrenamiento' },
+    stats: [[String(APP.moves), 'movimientos animados'], [String(APP.plans), 'programas'], ['7', 'rutas de figuras'], ['5', 'idiomas']],
     features: { eyebrow: 'Qué hace KALIST', title: 'Todo para progresar con el peso corporal', items: [
       ['La Ruta', 'Seis mundos, de Beginner a Expert. Cada paso fija un objetivo claro: repeticiones, serie, mantenimiento o dominio. Supéralo para desbloquear el siguiente.'],
-      [`${N} movimientos animados`, 'Cada variante tiene su animación anatómica, sus músculos, sus claves técnicas y los errores a evitar. De la plancha al front lever.'],
-      ['24 programas', 'Ocho programas por nivel en ciclos de seis semanas: calentamiento, series, rangos de repeticiones y descanso. El objetivo sube cuando estás listo.'],
+      [`${APP.moves} movimientos animados`, 'Cada variante tiene su animación anatómica, sus músculos, sus claves técnicas y los errores a evitar. De la plancha al front lever.'],
+      [`${APP.plans} programas`, 'De principiante a avanzado, con el peso corporal o en el gimnasio, en ciclos de seis semanas: calentamiento, series, rangos de repeticiones y descanso. El objetivo sube cuando estás listo.'],
       ['Un entrenador con cámara privado', 'Apoya el teléfono: el entrenador sigue tus articulaciones, cuenta las repeticiones completas y mide tus mantenimientos. Ninguna imagen sale del dispositivo.']] },
     shots: { eyebrow: 'Dentro de la app', title: 'Pensada para el teléfono, en el parque o en casa', items: [['parcours', 'La Ruta, de Beginner a Expert'], ['mouvement', 'Una ficha por movimiento, con su animación'], ['coach', 'El entrenador con cámara, en el dispositivo']] },
     guidesBlock: { eyebrow: 'Guías de progresión', title: 'Aprende las figuras de la calistenia', lead: 'Siete rutas completas, con cada paso animado, el objetivo a alcanzar y el momento de pasar al siguiente.', all: 'Todas las guías' },
@@ -164,7 +165,7 @@ export const STRINGS = {
     faqTitle: 'Preguntas frecuentes',
     faq: [
       ['¿Qué es la calistenia?', 'La calistenia es el entrenamiento con el peso corporal: flexiones, dominadas, fondos, sentadillas, core y después figuras como el muscle-up, el handstand, el front lever o la planche. Se practica con poco material, en un parque de street workout o en casa.'],
-      ['¿KALIST es gratis?', 'Sí. La versión gratuita incluye toda la biblioteca de movimientos, el seguimiento de sesiones, la Ruta, cuatro programas y tres análisis con cámara al mes. KALIST Premium, por suscripción, desbloquea los 24 programas, la creación de sesiones y los análisis sin límite.'],
+      ['¿KALIST es gratis?', 'Sí. La versión gratuita incluye toda la biblioteca de movimientos, el seguimiento de sesiones, la Ruta, cuatro programas y tres análisis con cámara al mes. KALIST Premium, por suscripción, desbloquea los 46 programas, la creación de sesiones y los análisis sin límite.'],
       ['¿Hace falta material?', 'No para empezar: muchos movimientos se hacen sin material. Una barra de dominadas, unas paralelas o unas anillas abren después las figuras de tirón y equilibrio. Cada ficha indica el material útil.'],
       ['¿Mis vídeos se envían a internet?', 'No. El entrenador analiza la imagen de la cámara directamente en tu teléfono. Los vídeos solo se graban si lo activas, y solo salen del dispositivo si tú los compartes.'],
       ['¿Dónde descargar KALIST?', 'KALIST está disponible en Google Play para Android. La versión iOS llegará muy pronto. Preguntas: kalist.support@gmail.com.']],
@@ -187,12 +188,12 @@ export const STRINGS = {
     paths: { guides: '/de/anleitungen/', exercises: '/de/uebungen/', blog: '/de/blog/' },
     tagline: 'Calisthenics-App: Trainingspläne mit dem eigenen Körpergewicht, Skill-Pfade und Kamera-Coach auf dem Gerät.',
     store: { soon: 'Bald für iOS', notify: 'Für iOS benachrichtigen', notifySubject: 'Benachrichtige mich zum iOS-Start von KALIST', googlePlay: 'Verfügbar bei Google Play', appStore: 'Im App Store laden' },
-    hero: { eyebrow: 'Calisthenics-App', title: 'Die Calisthenics-App, die dich vom ersten Liegestütz zum Front Lever bringt', lead: `Trainingspläne mit dem eigenen Körpergewicht, ${N} animierte Bewegungen und ein Kamera-Coach, der deine Wiederholungen direkt auf deinem Handy zählt.`, secondary: 'Progressions-Anleitungen ansehen', alt: 'Athlet im L-Sit auf Parallelbarren in einer Trainingshalle' },
-    stats: [[String(N), 'animierte Bewegungen'], ['24', 'Programme'], ['7', 'Skill-Pfade'], ['5', 'Sprachen']],
+    hero: { eyebrow: 'Calisthenics-App', title: 'Die Calisthenics-App, die dich vom ersten Liegestütz zum Front Lever bringt', lead: `Trainingspläne mit dem eigenen Körpergewicht, ${APP.moves} animierte Bewegungen und ein Kamera-Coach, der deine Wiederholungen direkt auf deinem Handy zählt.`, secondary: 'Progressions-Anleitungen ansehen', alt: 'Athlet im L-Sit auf Parallelbarren in einer Trainingshalle' },
+    stats: [[String(APP.moves), 'animierte Bewegungen'], [String(APP.plans), 'Programme'], ['7', 'Skill-Pfade'], ['5', 'Sprachen']],
     features: { eyebrow: 'Was KALIST kann', title: 'Alles, um mit dem eigenen Körpergewicht stärker zu werden', items: [
       ['Der Pfad', 'Sechs Welten, von Beginner bis Expert. Jeder Schritt setzt ein klares Ziel: Wiederholungen, ein Satz, eine Haltezeit oder Beherrschung. Schaffe ihn, um den nächsten freizuschalten.'],
-      [`${N} animierte Bewegungen`, 'Jede Variante hat ihre anatomische Animation, ihre Muskeln, Technik-Hinweise und Fehler, die du vermeiden solltest. Vom Plank bis zum Front Lever.'],
-      ['24 Programme', 'Acht Programme pro Level in Sechs-Wochen-Zyklen: Aufwärmen, Sätze, Wiederholungsbereiche und Pausen. Das Ziel steigt, wenn du bereit bist.'],
+      [`${APP.moves} animierte Bewegungen`, 'Jede Variante hat ihre anatomische Animation, ihre Muskeln, Technik-Hinweise und Fehler, die du vermeiden solltest. Vom Plank bis zum Front Lever.'],
+      [`${APP.plans} Programme`, 'Vom Anfänger bis zum Fortgeschrittenen, mit dem Körpergewicht oder im Studio, in Sechs-Wochen-Zyklen: Aufwärmen, Sätze, Wiederholungsbereiche und Pausen. Das Ziel steigt, wenn du bereit bist.'],
       ['Ein privater Kamera-Coach', 'Stelle das Handy ab: Der Coach verfolgt deine Gelenke, zählt vollständige Wiederholungen und misst deine Haltezeiten. Kein Bild verlässt das Gerät.']] },
     shots: { eyebrow: 'In der App', title: 'Für dein Handy gemacht, im Park wie zu Hause', items: [['parcours', 'Der Pfad, von Beginner bis Expert'], ['mouvement', 'Eine Seite pro Bewegung, mit ihrer Animation'], ['coach', 'Der Kamera-Coach, auf dem Gerät']] },
     guidesBlock: { eyebrow: 'Progressions-Anleitungen', title: 'Lerne die Calisthenics-Skills', lead: 'Sieben vollständige Pfade, jeder Schritt animiert, mit dem Ziel und dem richtigen Zeitpunkt für den nächsten Schritt.', all: 'Alle Anleitungen' },
@@ -202,7 +203,7 @@ export const STRINGS = {
     faqTitle: 'Häufige Fragen',
     faq: [
       ['Was ist Calisthenics?', 'Calisthenics ist Training mit dem eigenen Körpergewicht: Liegestütze, Klimmzüge, Dips, Kniebeugen, Core und danach Skills wie Muscle-up, Handstand, Front Lever oder Planche. Es braucht wenig Ausrüstung und funktioniert im Street-Workout-Park wie zu Hause.'],
-      ['Ist KALIST kostenlos?', 'Ja. Die kostenlose Version enthält die ganze Bewegungsbibliothek, Trainings-Tracking, den Pfad, vier Programme und drei Kamera-Analysen pro Monat. KALIST Premium, als Abo, schaltet alle 24 Programme, eigene Workouts und unbegrenzte Analysen frei.'],
+      ['Ist KALIST kostenlos?', 'Ja. Die kostenlose Version enthält die ganze Bewegungsbibliothek, Trainings-Tracking, den Pfad, vier Programme und drei Kamera-Analysen pro Monat. KALIST Premium, als Abo, schaltet alle 46 Programme, eigene Workouts und unbegrenzte Analysen frei.'],
       ['Brauche ich Ausrüstung?', 'Nicht zum Start: Viele Bewegungen gehen ganz ohne. Eine Klimmzugstange, Parallettes oder Ringe öffnen danach die Zug- und Balance-Skills. Jede Übungsseite nennt die nötige Ausrüstung.'],
       ['Werden meine Videos hochgeladen?', 'Nein. Der Coach analysiert das Kamerabild direkt auf deinem Handy. Videos werden nur aufgenommen, wenn du das einschaltest, und verlassen das Gerät nur, wenn du sie selbst teilst.'],
       ['Wo kann ich KALIST laden?', 'KALIST ist bei Google Play für Android verfügbar. Die iOS-Version kommt bald. Fragen: kalist.support@gmail.com.']],

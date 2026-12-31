@@ -59,5 +59,5 @@ Ja, bei genügend Umfang und passender Ernährung: Die Last verschiebt die Arbei
 Das ist der klassische Begleiter, mit denselben Regeln: zuerst voller Umfang, dann kleine Last, und anfangs nie beide Bewegungen am selben Tag maximal.
 
 ::: cta Ihre Klimmzüge mit Gewicht, verfolgt in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme, davon 4 gratis, und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme, davon 4 gratis, und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
 :::

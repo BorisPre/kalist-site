@@ -110,7 +110,7 @@ Les comptes officiels (YouTube, Instagram, TikTok…) se remplissent dans `site.
 - **800 à 1 500 mots**, des H2 qui répondent chacun à une sous-question, des listes et des tableaux pour les programmes.
 - **Liens internes** : au moins un guide de progression, la page d’un exercice (`/exercices/#id` : le build le remplace par l’adresse de sa page, `/exercices/<slug>/`) et un autre article.
 - **Santé** : conseils généraux, jamais de promesse de résultat chiffrée ni de diagnostic. Formulations prudentes (« souvent », « selon votre point de départ »), rappel de s’arrêter en cas de douleur.
-- **Vérité sur l’app** : 130 mouvements, 24 programmes (4 gratuits), 7 parcours, coach caméra sur l’appareil, aucune image envoyée, 5 langues. Pas de prix tant qu’ils ne sont pas fixés dans les stores. Pas de communauté ni de ligues (masquées dans l’app pour l’instant).
+- **Vérité sur l’app** : 750 mouvements (130 au poids du corps, 620 en salle ou avec matériel), 46 programmes (4 gratuits), 7 parcours, coach caméra sur l’appareil, aucune image envoyée, 5 langues. Pas de prix tant qu’ils ne sont pas fixés dans les stores. Pas de communauté ni de ligues (masquées dans l’app pour l’instant).
 - **Anglais, espagnol, allemand** : adapter, pas traduire mot à mot. URLs : ES `/es/`, `/es/guias/`, `/es/ejercicios/`, `/es/blog/` ; DE `/de/`, `/de/anleitungen/`, `/de/uebungen/`, `/de/blog/`. Chaque version traduite garde le même `ref`.
 - **Anglais** : adapter, pas traduire mot à mot. Les recherches anglaises utilisent d’autres formulations (« progression », « for beginners », « how to »).
 - **Ton** : tutoiement interdit en français (vouvoiement, comme dans l’app), phrases courtes, concret.

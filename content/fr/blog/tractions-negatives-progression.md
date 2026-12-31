@@ -78,5 +78,5 @@ L'élastique aide à répéter la montée complète avec assistance, les négati
 Commencez par la supination si la pronation est trop dure : les biceps aident davantage. Le comparatif [tractions supination ou pronation](/blog/tractions-supination-ou-pronation/) vous aide à choisir, puis transférez progressivement vers la pronation.
 
 ::: cta Vos descentes chronométrées, dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

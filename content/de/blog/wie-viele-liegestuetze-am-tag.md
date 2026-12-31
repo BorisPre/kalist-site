@@ -80,5 +80,5 @@ Sie kräftigen und können Brust, Trizeps und Schultern entwickeln, besonders am
 Die Kraft steigt oft schon in den ersten Wochen, um ein bis zwei Wiederholungen pro Satz. Sichtbare Veränderungen brauchen länger und hängen vom Gesamtbild ab: Training, Ernährung, Schlaf. Der Artikel [wie lange bis zu Ergebnissen im Calisthenics](/de/blog/calisthenics-ergebnisse-wie-lange/) beschreibt realistische Zeiträume.
 
 ::: cta Ihre Liegestütze, Tag für Tag gezählt, in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme – davon 4 kostenlos – und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme – davon 4 kostenlos – und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
 :::

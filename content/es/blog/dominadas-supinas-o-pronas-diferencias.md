@@ -91,5 +91,5 @@ No necesariamente. Un agarre muy ancho reduce el recorrido y carga los hombros d
 Ninguno: el agarre neutro es una opción excelente, a menudo la mejor tolerada por los codos. Progresa con él y prueba los demás agarres cuando tengas acceso a una barra recta.
 
 ::: cta Tus dos agarres, seguidos en KALIST
-KALIST reúne 130 movimientos animados, 24 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

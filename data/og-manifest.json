@@ -88,6 +88,62 @@
   "cover": null
  },
  {
+  "key": "blog-combien-de-seances-calisthenics-par-semaine",
+  "lang": "fr",
+  "title": "Combien de séances de calisthenics par semaine ?",
+  "eyebrow": "Blog calisthenics",
+  "image": "squat",
+  "cover": "blog/combien-de-seances-calisthenics-par-semaine.webp"
+ },
+ {
+  "key": "blog-courbatures-apres-calisthenics",
+  "lang": "fr",
+  "title": "Courbatures après la calisthenics : normales ou pas ?",
+  "eyebrow": "Blog calisthenics",
+  "image": "pike-stretch",
+  "cover": "blog/courbatures-apres-calisthenics.webp"
+ },
+ {
+  "key": "blog-handstand-equilibre-technique",
+  "lang": "fr",
+  "title": "Handstand : équilibre et technique pour débuter",
+  "eyebrow": "Blog calisthenics",
+  "image": "handstand",
+  "cover": "blog/handstand-equilibre-technique.webp"
+ },
+ {
+  "key": "blog-l-sit-technique-erreurs",
+  "lang": "fr",
+  "title": "L-sit : technique, erreurs et progression",
+  "eyebrow": "Blog calisthenics",
+  "image": "lsit",
+  "cover": "blog/l-sit-technique-erreurs.webp"
+ },
+ {
+  "key": "blog-mobilite-hanches-calisthenics",
+  "lang": "fr",
+  "title": "Mobilité des hanches pour la calisthenics",
+  "eyebrow": "Blog calisthenics",
+  "image": "hip-90-90-switch",
+  "cover": "blog/mobilite-hanches-calisthenics.webp"
+ },
+ {
+  "key": "blog-pistol-squat-technique-progression",
+  "lang": "fr",
+  "title": "Pistol squat : technique et progression complète",
+  "eyebrow": "Blog calisthenics",
+  "image": "pistol",
+  "cover": "blog/pistol-squat-technique-progression.webp"
+ },
+ {
+  "key": "blog-tractions-lestees-guide",
+  "lang": "fr",
+  "title": "Tractions lestées : quand et comment se lester",
+  "eyebrow": "Blog calisthenics",
+  "image": "pullup",
+  "cover": "blog/tractions-lestees-guide.webp"
+ },
+ {
   "key": "blog-combien-de-pompes-par-jour",
   "lang": "fr",
   "title": "Combien de pompes par jour pour progresser ?",
@@ -390,6 +446,62 @@
   "eyebrow": "Progression guide",
   "image": "pistol",
   "cover": null
+ },
+ {
+  "key": "en-blog-handstand-balance-technique",
+  "lang": "en",
+  "title": "Handstand: balance and technique for beginners",
+  "eyebrow": "Calisthenics blog",
+  "image": "handstand",
+  "cover": "blog/handstand-equilibre-technique.webp"
+ },
+ {
+  "key": "en-blog-hip-mobility-for-calisthenics",
+  "lang": "en",
+  "title": "Hip mobility for calisthenics: full routine",
+  "eyebrow": "Calisthenics blog",
+  "image": "hip-90-90-switch",
+  "cover": "blog/mobilite-hanches-calisthenics.webp"
+ },
+ {
+  "key": "en-blog-how-many-calisthenics-workouts-per-week",
+  "lang": "en",
+  "title": "How many calisthenics workouts per week?",
+  "eyebrow": "Calisthenics blog",
+  "image": "squat",
+  "cover": "blog/combien-de-seances-calisthenics-par-semaine.webp"
+ },
+ {
+  "key": "en-blog-l-sit-form-and-common-mistakes",
+  "lang": "en",
+  "title": "L-sit: form, common mistakes and progression",
+  "eyebrow": "Calisthenics blog",
+  "image": "lsit",
+  "cover": "blog/l-sit-technique-erreurs.webp"
+ },
+ {
+  "key": "en-blog-muscle-soreness-after-calisthenics",
+  "lang": "en",
+  "title": "Muscle soreness after calisthenics: normal or not?",
+  "eyebrow": "Calisthenics blog",
+  "image": "pike-stretch",
+  "cover": "blog/courbatures-apres-calisthenics.webp"
+ },
+ {
+  "key": "en-blog-pistol-squat-form-and-progressions",
+  "lang": "en",
+  "title": "Pistol squat: form and complete progression",
+  "eyebrow": "Calisthenics blog",
+  "image": "pistol",
+  "cover": "blog/pistol-squat-technique-progression.webp"
+ },
+ {
+  "key": "en-blog-weighted-pull-ups-guide",
+  "lang": "en",
+  "title": "Weighted pull-ups: when and how to add weight",
+  "eyebrow": "Calisthenics blog",
+  "image": "pullup",
+  "cover": "blog/tractions-lestees-guide.webp"
  },
  {
   "key": "en-blog-build-muscle-with-calisthenics",
@@ -696,6 +808,62 @@
   "cover": null
  },
  {
+  "key": "es-blog-agujetas-despues-de-calistenia",
+  "lang": "es",
+  "title": "Agujetas después de la calistenia: ¿es normal?",
+  "eyebrow": "Blog de calistenia",
+  "image": "pike-stretch",
+  "cover": "blog/courbatures-apres-calisthenics.webp"
+ },
+ {
+  "key": "es-blog-cuantas-sesiones-de-calistenia-por-semana",
+  "lang": "es",
+  "title": "¿Cuántas sesiones de calistenia por semana?",
+  "eyebrow": "Blog de calistenia",
+  "image": "squat",
+  "cover": "blog/combien-de-seances-calisthenics-par-semaine.webp"
+ },
+ {
+  "key": "es-blog-dominadas-lastradas-guia",
+  "lang": "es",
+  "title": "Dominadas lastradas: cuándo y cómo añadir peso",
+  "eyebrow": "Blog de calistenia",
+  "image": "pullup",
+  "cover": "blog/tractions-lestees-guide.webp"
+ },
+ {
+  "key": "es-blog-handstand-equilibrio-tecnica",
+  "lang": "es",
+  "title": "Handstand: equilibrio y técnica para empezar",
+  "eyebrow": "Blog de calistenia",
+  "image": "handstand",
+  "cover": "blog/handstand-equilibre-technique.webp"
+ },
+ {
+  "key": "es-blog-l-sit-tecnica-errores",
+  "lang": "es",
+  "title": "L-sit: técnica, errores y progresión",
+  "eyebrow": "Blog de calistenia",
+  "image": "lsit",
+  "cover": "blog/l-sit-technique-erreurs.webp"
+ },
+ {
+  "key": "es-blog-movilidad-de-cadera-calistenia",
+  "lang": "es",
+  "title": "Movilidad de cadera para la calistenia",
+  "eyebrow": "Blog de calistenia",
+  "image": "hip-90-90-switch",
+  "cover": "blog/mobilite-hanches-calisthenics.webp"
+ },
+ {
+  "key": "es-blog-pistol-squat-tecnica-progresion",
+  "lang": "es",
+  "title": "Pistol squat: técnica y progresión completa",
+  "eyebrow": "Blog de calistenia",
+  "image": "pistol",
+  "cover": "blog/pistol-squat-technique-progression.webp"
+ },
+ {
   "key": "es-blog-cuantas-dominadas-puede-hacer-un-hombre-promedio",
   "lang": "es",
   "title": "¿Cuántas dominadas puede hacer un hombre promedio?",
@@ -998,6 +1166,62 @@
   "eyebrow": "Progressions-Anleitung",
   "image": "pistol",
   "cover": null
+ },
+ {
+  "key": "de-blog-handstand-balance-technik",
+  "lang": "de",
+  "title": "Handstand: Gleichgewicht und Technik für Anfänger",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "handstand",
+  "cover": "blog/handstand-equilibre-technique.webp"
+ },
+ {
+  "key": "de-blog-hueftmobilitaet-calisthenics",
+  "lang": "de",
+  "title": "Hüftmobilität für Calisthenics: Routine",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "hip-90-90-switch",
+  "cover": "blog/mobilite-hanches-calisthenics.webp"
+ },
+ {
+  "key": "de-blog-klimmzuege-mit-zusatzgewicht",
+  "lang": "de",
+  "title": "Klimmzüge mit Zusatzgewicht: wann und wie",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "pullup",
+  "cover": "blog/tractions-lestees-guide.webp"
+ },
+ {
+  "key": "de-blog-l-sit-technik-fehler",
+  "lang": "de",
+  "title": "L-Sit: Technik, Fehler und Progression",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "lsit",
+  "cover": "blog/l-sit-technique-erreurs.webp"
+ },
+ {
+  "key": "de-blog-muskelkater-nach-calisthenics",
+  "lang": "de",
+  "title": "Muskelkater nach Calisthenics: normal oder nicht?",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "pike-stretch",
+  "cover": "blog/courbatures-apres-calisthenics.webp"
+ },
+ {
+  "key": "de-blog-pistol-squat-technik-progression",
+  "lang": "de",
+  "title": "Pistol Squat: Technik und komplette Progression",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "pistol",
+  "cover": "blog/pistol-squat-technique-progression.webp"
+ },
+ {
+  "key": "de-blog-wie-oft-calisthenics-pro-woche",
+  "lang": "de",
+  "title": "Wie oft Calisthenics pro Woche trainieren?",
+  "eyebrow": "Calisthenics-Blog",
+  "image": "squat",
+  "cover": "blog/combien-de-seances-calisthenics-par-semaine.webp"
  },
  {
   "key": "de-blog-dehnen-nach-calisthenics",
@@ -1363,6 +1587,14 @@
   "key": "legal-support",
   "lang": "fr",
   "title": "Assistance / Support",
+  "eyebrow": "",
+  "image": null,
+  "cover": null
+ },
+ {
+  "key": "legal-licences",
+  "lang": "fr",
+  "title": "Licences libres / Open-source licences",
   "eyebrow": "",
   "image": null,
   "cover": null

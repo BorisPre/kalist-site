@@ -80,5 +80,5 @@ Elles renforcent et peuvent développer pectoraux, triceps et épaules, surtout 
 La force progresse souvent dès les premières semaines, à raison d'une à deux répétitions gagnées par série. Les changements visibles prennent plus de temps et dépendent de l'ensemble : entraînement, alimentation, sommeil. L'article [combien de temps pour voir des résultats](/blog/combien-de-temps-resultats-calisthenics/) détaille les délais réalistes.
 
 ::: cta Vos pompes comptées, jour après jour, dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

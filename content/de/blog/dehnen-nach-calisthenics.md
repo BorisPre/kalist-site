@@ -73,5 +73,5 @@ Rechnen Sie in Wochen: Mit drei Routinen pro Woche spüren die meisten innerhalb
 Davor: dynamische Mobilität und spezifisches Aufwärmen, keine langen Dehnungen. Danach: ja, das ist der Moment für Schulteröffnung und Vorbeuge, wenn das Gewebe warm ist und keine Kraft mehr gebraucht wird.
 
 ::: cta Ihre Mobilität, verfolgt wie Ihre Figuren, in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme – davon 4 kostenlos – und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme – davon 4 kostenlos – und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
 :::

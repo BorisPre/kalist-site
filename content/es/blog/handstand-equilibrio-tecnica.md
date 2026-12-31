@@ -59,5 +59,5 @@ No: el handstand push-up es otra habilidad, mucho más tardía. El equilibrio se
 Casi siempre porque la corrección llega demasiado tarde o demasiado fuerte. Piensa en microcorrecciones permanentes de los dedos y reduce la amplitud de tus intentos: pequeño desequilibrio, pequeña corrección.
 
 ::: cta Tu handstand, seguido en KALIST
-KALIST reúne 130 movimientos animados, 24 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

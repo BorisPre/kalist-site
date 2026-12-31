@@ -498,11 +498,11 @@ const collection=collectionPages({data:await readCollectionData(ROOT,process.env
 for(const page of pages)if(LANGS.some(l=>page.path===S(l).paths.exercises))page.html+=collection.entry(page.lang);
 
 // ---------- Legal pages (same text as in the app) ----------
-for(const file of ['privacy','terms','support']){
+for(const file of ['privacy','terms','support','licences']){
   const raw=await readFile(join(ROOT,'content/legal',file+'.html'),'utf8');
   const title=raw.match(/<title>([^<]+)<\/title>/)[1];
   const articles=[...raw.matchAll(/<article[\s\S]*?<\/article>/g)].map((m,i)=>(i?m[0].replace(/<(\/?)h1>/g,'<$1h2 class="h1">').replace(/<h2 class="h1">/,'<h2 class="h1">'):m[0]).replace(/href="\.\/(\w+)\.html/g,(_,f)=>`href="${url('/legal/'+f+'.html')}`)).join('\n');
-  const desc={privacy:'Politique de confidentialité de KALIST : données conservées sur l’appareil, caméra analysée localement, abonnements via RevenueCat.',terms:'Conditions d’utilisation et mentions légales de KALIST, application de calisthenics éditée par Boris Prempain — EI.',support:'Assistance KALIST : une question, un problème ou une idée ? Écrivez-nous à kalist.support@gmail.com, nous vous répondons.'}[file];
+  const desc={privacy:'Politique de confidentialité de KALIST : données conservées sur l’appareil, caméra analysée localement, abonnements via RevenueCat.',terms:'Conditions d’utilisation et mentions légales de KALIST, application de calisthenics éditée par Boris Prempain — EI.',support:'Assistance KALIST : une question, un problème ou une idée ? Écrivez-nous à kalist.support@gmail.com, nous vous répondons.',licences:'Licences libres utilisées par KALIST : projets open source TalktoFit 3D Exercises et gym3d, sous licence MIT, avec le texte complet.'}[file];
   const trail=[[S('fr').home,'/'],[title.split(/ [|—·/] /).find(x=>x!=='KALIST')??title,`/legal/${file}.html`]];
   add({lang:'fr',ld:[crumbsLd(trail)],path:`/legal/${file}.html`,alternates:{fr:`/legal/${file}.html`},title,description:desc,
     html:`<div class="wrap legal">${crumbs('fr',trail)}<p class="langs"><a href="#fr">Français</a> · <a href="#en">English</a></p>${articles}</div>${finalCta('fr')}`});

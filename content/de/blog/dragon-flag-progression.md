@@ -97,5 +97,5 @@ Immer mit dem Hollow Body. Die Dragon Flag ist seine geneigte und viel stärker 
 Das hängt von deinem Ausgangspunkt und deiner Regelmäßigkeit ab, ohne garantierte Frist. Gehe Stufe für Stufe durch die Tabelle oben: Jede saubere Variante bringt dich der nächsten näher, wie in der [Front-Lever-Anleitung](/de/anleitungen/front-lever-progression/).
 
 ::: cta Deine Dragon-Flag-Progression in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme, davon 4 kostenlos, und 7 Fähigkeitspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt – ohne Bilder zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme, davon 4 kostenlos, und 7 Fähigkeitspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt – ohne Bilder zu senden.
 :::

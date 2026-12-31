@@ -59,5 +59,5 @@ Ten clean seconds, legs straight and shoulders down, is already a solid goal for
 It loads the rectus abdominis and hip flexors hard, but a complete trunk also needs anti-rotation core work and back training. Treat it as a centrepiece, not a program on its own.
 
 ::: cta Your L-sit, tracked in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
 :::

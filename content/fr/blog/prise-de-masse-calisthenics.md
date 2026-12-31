@@ -87,5 +87,5 @@ Les repères couramment utilisés par les pratiquants tournent autour de 1,4 à 
 Si vous débutez, ni l'un ni l'autre : entraînez-vous dur, mangez normalement et équilibré, dormez. Les premiers mois, le corps construit du muscle et perd du gras en parallèle. Les phases dédiées viennent ensuite, quand cette recomposition ralentit.
 
 ::: cta Votre prise de masse programmée, dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

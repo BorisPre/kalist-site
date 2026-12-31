@@ -81,5 +81,5 @@ Fünfundvierzig Minuten bis eine Stunde genügen für eine komplette Einheit. Da
 Ja, mit dünnen Handschuhen für das kalte Metall, längerem Aufwärmen und Schichten zum Ausziehen. Vermeiden Sie explosive Bewegungen auf gefrorenem oder durchnässtem Boden.
 
 ::: cta Ihre Park-Einheiten, verfolgt in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme – davon 4 kostenlos – und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme – davon 4 kostenlos – und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
 :::

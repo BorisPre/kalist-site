@@ -82,5 +82,5 @@ Deux séances bien construites valent mieux que cinq séances improvisées. Troi
 Si cela vous aide à rester régulier, oui, mais à distance : une mesure par semaine suffit. Les performances notées séance par séance restent l'indicateur le plus fiable et le moins trompeur.
 
 ::: cta Vos progrès suivis, dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

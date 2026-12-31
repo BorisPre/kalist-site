@@ -82,5 +82,5 @@ Dos sesiones bien construidas valen más que cinco improvisadas. Tres sesiones r
 Si te ayuda a ser constante, sí, pero con distancia: una medición por semana basta. El rendimiento anotado sesión a sesión sigue siendo el indicador más fiable y menos engañoso.
 
 ::: cta Tu progreso, seguido en KALIST
-KALIST reúne 130 movimientos animados, 24 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

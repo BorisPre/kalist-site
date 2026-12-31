@@ -102,5 +102,5 @@ Durante mucho tiempo, sí, siempre que cambies de variante cuando la carga deje 
 No es necesario. Dos o tres sesiones por semana, con al menos un día de descanso entre sesiones de empuje, dan tiempo a músculos y articulaciones para recuperarse.
 
 ::: cta Tus variantes, con seguimiento en KALIST
-KALIST reúne 130 movimientos animados, 24 programas, 4 de ellos gratuitos, y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas, 4 de ellos gratuitos, y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

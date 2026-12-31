@@ -79,5 +79,5 @@ Les deux outils n'apprennent pas la même chose. L'élastique allège la tractio
 Deux fois par semaine, en début de séance quand vous êtes frais : la transition est un apprentissage technique, pas un exercice de fatigue. Cinq à dix minutes de répétitions propres valent mieux qu'une demi-heure de passages forcés.
 
 ::: cta Votre transition répétée proprement, dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

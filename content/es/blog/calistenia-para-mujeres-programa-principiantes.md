@@ -105,5 +105,5 @@ Dos o tres sesiones, con al menos un día de descanso entre cada una. Es el ritm
 Por las flexiones inclinadas y la sentadilla, en versiones fáciles, más un cuelgue pasivo si tienes una barra. Encuentra todas las versiones en la [biblioteca de ejercicios](/es/ejercicios/).
 
 ::: cta Tu programa para principiantes en KALIST
-KALIST reúne 130 movimientos animados, 24 programas (4 de ellos gratuitos) y 7 rutas, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas (4 de ellos gratuitos) y 7 rutas, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

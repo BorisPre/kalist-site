@@ -98,5 +98,5 @@ Deux chaises très stables, un coin de plan de travail solide ou des dips assist
 Un repère confortable se situe autour d'une dizaine de dips propres, associés à 8 à 10 tractions. Ce n'est pas un seuil obligatoire : la transition technique compte autant que les chiffres.
 
 ::: cta Vos dips comptés par le coach caméra
-KALIST réunit 130 mouvements, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, en 5 langues.
+KALIST réunit 750 mouvements, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, en 5 langues.
 :::

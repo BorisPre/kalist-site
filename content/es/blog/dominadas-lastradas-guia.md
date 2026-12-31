@@ -59,5 +59,5 @@ Sí, con un volumen suficiente y una alimentación adecuada: el lastre desplaza 
 Es el complemento clásico, con las mismas reglas: primero amplitud completa, después carga pequeña, y nunca ambos movimientos al máximo el mismo día al principio.
 
 ::: cta Tus dominadas lastradas, seguido en KALIST
-KALIST reúne 130 movimientos animados, 24 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

@@ -78,5 +78,5 @@ A band helps you repeat the full ascent with assistance; negatives build braking
 Start with an underhand grip if overhand is too hard: the biceps help more. The comparison [chin-ups vs pull-ups](/en/blog/chin-ups-vs-pull-ups-differences/) helps you choose, then transfer gradually to the overhand grip.
 
 ::: cta Your descents, timed in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
 :::

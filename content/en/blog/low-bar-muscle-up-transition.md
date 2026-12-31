@@ -79,5 +79,5 @@ The two tools teach different things. A band lightens the full pull; the low bar
 Twice a week, at the start of a session while you are fresh: the transition is a skill, not a fatigue exercise. Five to ten minutes of clean reps beat half an hour of forced turnovers.
 
 ::: cta Your transition, drilled cleanly in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
 :::

@@ -91,5 +91,5 @@ Pas nécessairement. Une prise très large réduit l'amplitude et stresse les é
 Aucun : la prise neutre est une excellente option, souvent la mieux tolérée par les coudes. Progressez dessus, et testez les autres prises quand vous aurez accès à une barre droite.
 
 ::: cta Vos deux prises suivies, dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

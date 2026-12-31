@@ -97,5 +97,5 @@ Nicht in vollem Umfang: Die Füße berühren den Boden. Niedrige Parallettes die
 Weder noch zum Einstieg. Saubere Hände und abgewischte Stangen reichen; Magnesia wird nützlich, wenn die Haltezeiten länger werden und die Hände rutschen.
 
 ::: cta Deine Übungen auf Parallettes in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme, davon 4 kostenlos, und 7 Fähigkeitspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt – ohne Bilder zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme, davon 4 kostenlos, und 7 Fähigkeitspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt – ohne Bilder zu senden.
 :::

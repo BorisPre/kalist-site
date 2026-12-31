@@ -80,5 +80,5 @@ They strengthen and can develop chest, triceps and shoulders, especially early o
 Strength often improves within the first weeks, at a rate of one or two extra reps per set. Visible changes take longer and depend on the whole picture: training, food and sleep. The article [how long to see calisthenics results](/en/blog/how-long-to-see-calisthenics-results/) covers realistic timelines.
 
 ::: cta Your push-ups counted, day after day, in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
 :::

@@ -105,5 +105,5 @@ Yes, mainly the deep abdominals and the transverse abdominis, in coordination wi
 The lever of straight legs pulls your pelvis forward. Go back to an easier version — knees bent or legs higher — and build control before lowering the legs again. The [first pull-up guide](/en/guides/first-pull-up/) uses the same lever-based progression logic.
 
 ::: cta Your core work tracked in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device, without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device, without sending any image.
 :::

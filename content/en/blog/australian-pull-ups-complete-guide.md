@@ -115,5 +115,5 @@ Overhand is the reference that transfers best to the pull-up. Underhand loads th
 A common benchmark: 3 sets of 12 clean reps at a given angle. Then make it one notch harder — straight legs, then elevated feet — rather than endlessly lengthening sets. The variations are gathered in the [exercise library](/en/exercises/).
 
 ::: cta Your pulling, tracked session after session
-KALIST offers 130 movements, 24 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device.
+KALIST offers 750 movements, 46 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device.
 :::

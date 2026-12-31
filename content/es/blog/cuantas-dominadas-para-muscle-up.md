@@ -105,5 +105,5 @@ La mayoría de las veces, la dominada no es lo bastante alta o la transición no
 Algunos intentos en fresco, una o dos veces por semana, bastan para la mayoría de los practicantes. El resto del tiempo, construye la fuerza y repite las fases por separado.
 
 ::: cta Tu ruta hacia el muscle-up, en KALIST
-KALIST ofrece 130 movimientos, 24 programas (4 de ellos gratuitos) y 7 rutas de progresión, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo.
+KALIST ofrece 750 movimientos, 46 programas (4 de ellos gratuitos) y 7 rutas de progresión, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo.
 :::

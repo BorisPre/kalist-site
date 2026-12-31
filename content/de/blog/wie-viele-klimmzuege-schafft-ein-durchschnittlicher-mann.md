@@ -78,5 +78,5 @@ Das hängt von Gewicht, Alter und Regelmäßigkeit ab, aber mit zwei Einheiten p
 Nein, aber das Verhältnis von Kraft zu Gewicht zählt: Jedes zusätzliche Kilo ist ein Kilo mehr zu heben. Schwere, muskulöse Trainierende erzielen ausgezeichnete Werte — sie haben schlicht die Kraft aufgebaut, die zu ihrer Statur passt.
 
 ::: cta Ihre Klimmzugzahl, verfolgt in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme – davon 4 kostenlos – und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme – davon 4 kostenlos – und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
 :::

@@ -59,5 +59,5 @@ Dix secondes propres, jambes tendues et épaules basses, constituent déjà un o
 Il sollicite fortement le grand droit et les fléchisseurs de hanche, mais un tronc complet demande aussi du gainage anti-rotation et du travail du dos. Voyez-le comme une pièce centrale, pas comme un programme à lui seul.
 
 ::: cta Votre L-sit, suivi dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

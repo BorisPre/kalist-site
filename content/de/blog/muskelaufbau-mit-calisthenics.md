@@ -87,5 +87,5 @@ Die von Trainierenden üblicherweise genutzten Richtwerte liegen bei etwa 1,4 bi
 Wenn Sie anfangen, mit keinem von beiden: Trainieren Sie hart, essen Sie normal und ausgewogen, schlafen Sie. In den ersten Monaten baut der Körper parallel Muskeln auf und Fett ab. Dedizierte Phasen kommen danach, wenn diese Rekomposition langsamer wird.
 
 ::: cta Ihr Masseaufbau, programmiert in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme – davon 4 kostenlos – und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme – davon 4 kostenlos – und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
 :::

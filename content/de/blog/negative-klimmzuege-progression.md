@@ -78,5 +78,5 @@ Ein Band hilft, den vollen Aufstieg mit Unterstützung zu wiederholen; Negative 
 Beginnen Sie mit dem Untergriff, wenn der Obergriff zu schwer ist: Der Bizeps hilft stärker mit. Der Vergleich [Klimmzüge in Supination oder Pronation](/de/blog/klimmzuege-supination-oder-pronation/) hilft bei der Wahl; danach wechseln Sie schrittweise zum Obergriff.
 
 ::: cta Ihre Abstiege, gestoppt in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme – davon 4 kostenlos – und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme – davon 4 kostenlos – und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
 :::

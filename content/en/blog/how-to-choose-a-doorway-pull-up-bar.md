@@ -95,5 +95,5 @@ High enough to hang with bent legs without touching the floor, and to get your c
 Start with hangs, scapular pull-ups and negatives, as in the [first pull-up guide](/en/guides/first-pull-up/). The bar is useful from day one, even without a full pull-up.
 
 ::: cta Your pull-ups tracked in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device, without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device, without sending any image.
 :::

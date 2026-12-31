@@ -79,5 +79,5 @@ Las dos herramientas no enseñan lo mismo. La banda aligera la tracción complet
 Dos veces por semana, al inicio de la sesión, cuando estás fresco: la transición es un aprendizaje técnico, no un ejercicio de fatiga. Cinco a diez minutos de repeticiones limpias valen más que media hora de pasos forzados.
 
 ::: cta Tu transición, repetida con limpieza, en KALIST
-KALIST reúne 130 movimientos animados, 24 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

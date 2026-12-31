@@ -73,5 +73,5 @@ Think in weeks: with three routines a week, most trainees feel a difference in r
 Before: dynamic mobility and specific warm-up, not long stretches. After: yes, that is the moment to work shoulder opening and the pike fold, when tissues are warm and force is no longer required.
 
 ::: cta Your mobility tracked like your skills, in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
 :::

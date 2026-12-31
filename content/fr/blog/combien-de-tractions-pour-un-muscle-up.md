@@ -105,5 +105,5 @@ Le plus souvent, la traction n'est pas assez haute ou la transition n'est pas ap
 Quelques tentatives fraîches, une à deux fois par semaine, suffisent pour la plupart des pratiquants. Le reste du temps, construisez la force et répétez les phases séparément.
 
 ::: cta Votre parcours vers le muscle-up, dans KALIST
-KALIST propose 130 mouvements, 24 programmes dont 4 gratuits et 7 parcours de progression, avec un coach caméra qui compte vos répétitions sur votre appareil.
+KALIST propose 750 mouvements, 46 programmes dont 4 gratuits et 7 parcours de progression, avec un coach caméra qui compte vos répétitions sur votre appareil.
 :::

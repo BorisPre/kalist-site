@@ -78,5 +78,5 @@ Two to four times a week, in short sets, is plenty. Core work recovers fast, but
 When your 45-second plank is stable and you hold the pelvic tilt without thinking about it: the hollow body uses exactly that adjustment, lying on your back.
 
 ::: cta Your core work, tracked in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
 :::

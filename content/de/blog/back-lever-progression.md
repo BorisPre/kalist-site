@@ -95,5 +95,5 @@ Beides gibt es. Der Untergriff fordert Bizeps und Ellbogen stärker; viele begin
 Das hängt von deiner Zug-Basis und deiner Regelmäßigkeit ab, ohne garantierte Frist. Bestätige jede Stufe der Tabelle, bevor du zur nächsten gehst, wie beim [Front Lever](/de/anleitungen/front-lever-progression/).
 
 ::: cta Deine Back-Lever-Progression in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme, davon 4 kostenlos, und 7 Fähigkeitspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt – ohne Bilder zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme, davon 4 kostenlos, und 7 Fähigkeitspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt – ohne Bilder zu senden.
 :::

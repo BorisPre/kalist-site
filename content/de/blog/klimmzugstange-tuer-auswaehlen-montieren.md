@@ -95,5 +95,5 @@ Hoch genug, um mit gebeugten Beinen zu hängen, ohne den Boden zu berühren, und
 Beginne mit Hängen, Scapula Pull-Ups und Negativen, wie in der Anleitung zum [ersten Klimmzug](/de/anleitungen/erster-klimmzug/). Die Stange ist ab dem ersten Tag nützlich, auch ohne vollen Klimmzug.
 
 ::: cta Deine Klimmzüge, verfolgt in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme, davon 4 kostenlos, und 7 Fähigkeitspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt – ohne Bilder zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme, davon 4 kostenlos, und 7 Fähigkeitspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt – ohne Bilder zu senden.
 :::

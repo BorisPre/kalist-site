@@ -78,5 +78,5 @@ De dos a cuatro veces por semana, en series cortas, es más que suficiente. El c
 Cuando tu plancha de 45 segundos sea estable y mantengas la retroversión de la pelvis sin pensar en ello: el hollow body retoma exactamente ese ajuste, tumbado boca arriba.
 
 ::: cta Tu core, seguido en KALIST
-KALIST reúne 130 movimientos animados, 24 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

@@ -80,5 +80,5 @@ Yes, if the movement stays controlled and pain-free: in the "quads" version the 
 The static split squat, then the reverse lunge, give much of the benefit with more stability. Come back to the Bulgarian version with a hand support once the strength is there.
 
 ::: cta Your leg work, tracked in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
 :::

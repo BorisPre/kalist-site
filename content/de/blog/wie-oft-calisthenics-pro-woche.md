@@ -59,5 +59,5 @@ Gehen, sanfte Mobilität, leichtes Dehnen: Aktive Erholung hält den Kreislauf i
 Nach 40 verlangsamt sich die Sehnenerholung: Viele behalten drei Einheiten, verteilen identische Beanspruchungen aber weiter auseinander, wie [Calisthenics ab 40](/de/blog/calisthenics-ab-40/) beschreibt. Hören Sie auf die Abstände, die Ihr Körper Ihnen vorgibt, nicht auf eine Tabelle.
 
 ::: cta Ihr Trainingsrhythmus, verfolgt in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme, davon 4 gratis, und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme, davon 4 gratis, und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
 :::

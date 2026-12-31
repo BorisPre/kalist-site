@@ -97,5 +97,5 @@ Der obere Arm zieht nicht genug, oder die Hüfte öffnet sich. Gehe zurück zur 
 Das hängt von deiner Druck-, Zug- und Rumpfbasis ab, ohne garantierte Frist. Bestätige jede Stufe der Tabelle auf beiden Seiten, bevor du zur nächsten gehst.
 
 ::: cta Deine Human-Flag-Progression in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme, davon 4 kostenlos, und 7 Fähigkeitspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt – ohne Bilder zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme, davon 4 kostenlos, und 7 Fähigkeitspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt – ohne Bilder zu senden.
 :::

@@ -106,5 +106,5 @@ Knacken ohne Schmerz ist häufig und in der Regel harmlos. Schmerz, Schwellung o
 Ja: An Ruhetagen macht die Routine in sanfter Version, verlängert durch Beweglichkeit, eine ausgezeichnete leichte Einheit ohne Last.
 
 ::: cta Ein angeleitetes Aufwärmen vor jeder Einheit
-KALIST bietet 130 Bewegungen, 24 Programme, davon 4 kostenlos, und 7 Progressionspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt.
+KALIST bietet 750 Bewegungen, 46 Programme, davon 4 kostenlos, und 7 Progressionspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt.
 :::

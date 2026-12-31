@@ -87,5 +87,5 @@ The benchmarks trainees commonly use sit around 1.4 to 2 g per kilo of bodyweigh
 If you are a beginner, neither: train hard, eat normally and balanced, sleep. In the first months, the body builds muscle and loses fat in parallel. Dedicated phases come later, when that recomposition slows down.
 
 ::: cta Your muscle program, laid out in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
 :::

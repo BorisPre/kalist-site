@@ -114,5 +114,5 @@ Deux séances complètes valent mieux que quatre séances bâclées. Passez à t
 Marchez, mobilisez en douceur et attendez que les courbatures s'estompent avant la séance suivante. Si une douleur articulaire vive ou localisée persiste plusieurs jours, consultez un professionnel de santé.
 
 ::: cta Un programme adapté à votre rythme
-KALIST propose 130 mouvements, 24 programmes dont 4 gratuits et 7 parcours de progression, avec un coach caméra qui compte vos répétitions sur votre appareil, en 5 langues.
+KALIST propose 750 mouvements, 46 programmes dont 4 gratuits et 7 parcours de progression, avec un coach caméra qui compte vos répétitions sur votre appareil, en 5 langues.
 :::

@@ -80,5 +80,5 @@ Ja, wenn die Bewegung kontrolliert und schmerzfrei bleibt: In der „Oberschenke
 Der statische Ausfallschritt, dann der Rückwärts-Ausfallschritt, liefern einen großen Teil des Nutzens mit mehr Stabilität. Kehren Sie mit Handstütze zur bulgarischen Variante zurück, sobald die Kraft da ist.
 
 ::: cta Ihre Beine, verfolgt in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme – davon 4 kostenlos – und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme – davon 4 kostenlos – und 7 Fähigkeitswege, mit einem Kamera-Coach, der Ihre Wiederholungen auf Ihrem Gerät zählt, ohne ein Bild zu senden.
 :::

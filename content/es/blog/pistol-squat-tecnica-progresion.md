@@ -59,5 +59,5 @@ Construido de forma progresiva, con la rodilla siguiendo la dirección del pie y
 El shrimp squat mantiene la pierna libre doblada detrás, con el pie sujeto en la mano: pide menos flexibilidad de isquiotibiales, pero más equilibrio. Ambos se complementan bien en una misma progresión de piernas.
 
 ::: cta Tu pistol squat, seguido en KALIST
-KALIST reúne 130 movimientos animados, 24 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

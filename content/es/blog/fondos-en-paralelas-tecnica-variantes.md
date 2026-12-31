@@ -98,5 +98,5 @@ Dos sillas muy estables, una esquina de encimera sólida o fondos asistidos con 
 Una referencia cómoda está en torno a diez fondos limpios, combinados con 8 a 10 dominadas. No es un umbral obligatorio: la transición técnica cuenta tanto como las cifras.
 
 ::: cta Tus fondos contados por el entrenador con cámara
-KALIST reúne 130 movimientos, 24 programas (4 de ellos gratuitos) y 7 rutas, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, en 5 idiomas.
+KALIST reúne 750 movimientos, 46 programas (4 de ellos gratuitos) y 7 rutas, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, en 5 idiomas.
 :::

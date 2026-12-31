@@ -59,5 +59,5 @@ Diez segundos limpios, piernas extendidas y hombros bajos, ya constituyen un obj
 Solicita con fuerza el recto abdominal y los flexores de cadera, pero un tronco completo también necesita trabajo antirrotación y de espalda. Míralo como una pieza central, no como un programa en sí mismo.
 
 ::: cta Tu L-sit, seguido en KALIST
-KALIST reúne 130 movimientos animados, 24 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas —4 de ellos gratuitos— y 7 rutas de habilidades, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

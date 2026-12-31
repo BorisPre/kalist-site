@@ -114,5 +114,5 @@ Dos sesiones completas valen más que cuatro sesiones hechas de cualquier manera
 Camina, moviliza con suavidad y espera a que las agujetas se atenúen antes de la sesión siguiente. Si un dolor articular agudo o localizado persiste varios días, consulta a un profesional de la salud.
 
 ::: cta Un programa adaptado a tu ritmo
-KALIST ofrece 130 movimientos, 24 programas (4 de ellos gratuitos) y 7 rutas de progresión, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, en 5 idiomas.
+KALIST ofrece 750 movimientos, 46 programas (4 de ellos gratuitos) y 7 rutas de progresión, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, en 5 idiomas.
 :::

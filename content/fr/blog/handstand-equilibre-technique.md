@@ -59,5 +59,5 @@ Non : le handstand push-up est une autre compétence, bien plus tardive. L'équi
 Presque toujours parce que la correction arrive trop tard ou trop fort. Pensez en micro-corrections permanentes des doigts, et réduisez l'amplitude de vos essais : petit déséquilibre, petite correction.
 
 ::: cta Votre handstand, suivi dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

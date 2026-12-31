@@ -97,5 +97,5 @@ The upper arm is not pulling enough, or your hips are opening. Go back to the tu
 It depends on your pushing, pulling and core base, with no guaranteed timeline. Validate each step in the table on both sides before moving to the next.
 
 ::: cta Your human flag progression in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device, without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device, without sending any image.
 :::

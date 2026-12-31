@@ -105,5 +105,5 @@ Zwei bis drei Einheiten, mit mindestens einem Ruhetag dazwischen. Das ist der Rh
 Mit Liegestützen mit erhöhten Händen und der Kniebeuge, in leichten Versionen, plus passivem Hängen, wenn du eine Stange hast. Alle Versionen findest du in der [Übungsbibliothek](/de/uebungen/).
 
 ::: cta Dein Trainingsplan für Anfängerinnen in KALIST
-KALIST vereint 130 animierte Bewegungen, 24 Programme, davon 4 kostenlos, und 7 Fähigkeitspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt – ohne Bilder zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme, davon 4 kostenlos, und 7 Fähigkeitspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt – ohne Bilder zu senden.
 :::

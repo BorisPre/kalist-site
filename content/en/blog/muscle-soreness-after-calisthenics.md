@@ -63,5 +63,5 @@ They can ease the feeling of pain for a while, which helps you move better after
 Because bodyweight leg work — deep squats, lunges, controlled descents — loads large muscle masses through long ranges of motion, often eccentrically. The first leg sessions are therefore often the most memorable ones.
 
 ::: cta Your recovery, tracked in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 skill paths, with an on-device camera coach that counts your reps without sending any image.
 :::

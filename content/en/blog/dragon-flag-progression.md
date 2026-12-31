@@ -97,5 +97,5 @@ The hollow body, always. The dragon flag is its inclined, far more loaded versio
 It depends on your starting point and consistency, with no guaranteed timeline. Advance step by step through the table above: each clean version brings you closer to the next, as in the [front lever progression guide](/en/guides/front-lever-progression/).
 
 ::: cta Your dragon flag progression in KALIST
-KALIST brings together 130 animated movements, 24 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device, without sending any image.
+KALIST brings together 750 animated movements, 46 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device, without sending any image.
 :::

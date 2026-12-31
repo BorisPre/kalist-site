@@ -102,5 +102,5 @@ Longtemps, oui, à condition de changer de variante quand la charge ne suffit pl
 Ce n'est pas nécessaire. Deux à trois séances par semaine, avec au moins un jour de repos entre deux séances de poussée, laissent aux muscles et aux articulations le temps de récupérer.
 
 ::: cta Vos variantes suivies, dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

@@ -105,5 +105,5 @@ Most often, the pull-up is not high enough or the transition has not been learne
 A few fresh attempts, once or twice a week, are enough for most athletes. The rest of the time, build strength and practise the phases separately.
 
 ::: cta Your muscle-up progression path, in KALIST
-KALIST offers 130 movements, 24 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device.
+KALIST offers 750 movements, 46 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device.
 :::

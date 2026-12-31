@@ -106,5 +106,5 @@ Painless cracking is common and generally benign. Pain, swelling or loss of mobi
 Yes: on rest days, the routine in its gentle version, extended with mobility work, makes an excellent light session with no load.
 
 ::: cta A guided warm-up before every session
-KALIST offers 130 movements, 24 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device.
+KALIST offers 750 movements, 46 programs including 4 free ones and 7 progression paths, with a camera coach that counts your reps on your device.
 :::

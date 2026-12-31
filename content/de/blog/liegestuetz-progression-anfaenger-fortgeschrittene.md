@@ -102,5 +102,5 @@ Lange Zeit ja, solange du die Variante wechselst, sobald die Last nicht mehr rei
 Das ist nicht nötig. Zwei bis drei Einheiten pro Woche, mit mindestens einem Ruhetag zwischen zwei Drück-Einheiten, geben Muskeln und Gelenken Zeit zur Erholung.
 
 ::: cta Deine Varianten, in KALIST verfolgt
-KALIST vereint 130 animierte Bewegungen, 24 Programme, davon 4 kostenlos, und 7 Skill-Pfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt, ohne ein Bild zu senden.
+KALIST vereint 750 animierte Bewegungen, 46 Programme, davon 4 kostenlos, und 7 Skill-Pfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt, ohne ein Bild zu senden.
 :::

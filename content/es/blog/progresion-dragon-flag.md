@@ -97,5 +97,5 @@ Por el hollow body, siempre. El dragon flag es su versión inclinada y mucho má
 Depende de tu punto de partida y de tu regularidad, sin plazo garantizado. Avanza etapa por etapa en la tabla anterior: cada versión limpia acerca a la siguiente, como en la [guía del front lever](/es/guias/progresion-front-lever/).
 
 ::: cta Tu progresión de dragon flag en KALIST
-KALIST reúne 130 movimientos animados, 24 programas (4 de ellos gratuitos) y 7 rutas, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
+KALIST reúne 750 movimientos animados, 46 programas (4 de ellos gratuitos) y 7 rutas, con un entrenador con cámara que cuenta tus repeticiones en tu dispositivo, sin enviar ninguna imagen.
 :::

@@ -63,5 +63,5 @@ Ils peuvent soulager temporairement la sensation de douleur, ce qui aide à mieu
 Parce que les mouvements de jambes au poids du corps — squats profonds, fentes, descentes contrôlées — sollicitent de grosses masses musculaires sur de grandes amplitudes, souvent en excentrique. Les premières séances de jambes sont donc souvent les plus mémorables.
 
 ::: cta Vos récupérations, suivies dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

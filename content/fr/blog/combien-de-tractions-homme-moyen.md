@@ -74,5 +74,5 @@ Cela dépend de votre poids, de votre âge et de votre régularité, mais avec d
 Non, mais le rapport force/poids compte : chaque kilo superflu est un kilo à soulever. Les pratiquants lourds et musclés font d'excellents scores — ils ont simplement construit la force qui correspond à leur gabarit.
 
 ::: cta Votre score de tractions, suivi dans KALIST
-KALIST réunit 130 mouvements animés, 24 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
+KALIST réunit 750 mouvements animés, 46 programmes dont 4 gratuits et 7 parcours, avec un coach caméra qui compte vos répétitions sur votre appareil, sans envoyer d'image.
 :::

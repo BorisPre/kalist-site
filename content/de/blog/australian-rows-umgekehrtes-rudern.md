@@ -115,5 +115,5 @@ Der Obergriff ist die Referenz, die sich am besten auf den Klimmzug überträgt.
 Ein üblicher Anhaltspunkt: 3 Sätze mit 12 sauberen Wiederholungen bei einem gegebenen Winkel. Mache es dann eine Stufe schwerer – Beine gestreckt, dann Füße erhöht –, statt die Sätze endlos zu verlängern. Die Varianten sind in der [Übungsbibliothek](/de/uebungen/) versammelt.
 
 ::: cta Dein Ziehen, Einheit für Einheit verfolgt
-KALIST bietet 130 Bewegungen, 24 Programme, davon 4 kostenlos, und 7 Progressionspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt.
+KALIST bietet 750 Bewegungen, 46 Programme, davon 4 kostenlos, und 7 Progressionspfade, mit einem Kamera-Coach, der deine Wiederholungen auf deinem Gerät zählt.
 :::
