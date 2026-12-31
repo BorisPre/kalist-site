@@ -1,4 +1,6 @@
 // Everything that changes when the site moves (own domain) or the app goes live.
+// A push of several hundred files (new pictures for every movement) does not start the rebuild: GitHub reads only the first
+// ones to decide. Push a small change of this file, of src/ or of content/ right after it.
 export default {
   // Public address, without a trailing slash. Back to GitHub's address: 'https://borispre.github.io/kalist-site' and basePath '/kalist-site'.
   // An own domain also writes docs/CNAME at build time.
