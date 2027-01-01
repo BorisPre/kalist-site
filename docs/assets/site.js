@@ -1,6 +1,6 @@
-// KALIST site: animations that play when visible (or on tap in the library), library filters, header shadow.
+// KALIST site: white or black design, animations that play when visible (or on tap in the library), library filters, header shadow.
 (()=>{
-  const engine=document.currentScript?.dataset.live;
+  const script=document.currentScript?.dataset,dark=()=>document.documentElement.dataset.design==='dark',engine=script?.live&&(()=>dark()&&script.liveNight||script.live);
   const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
   const start=plate=>{
     const video=plate.querySelector('video');if(!video)return;
@@ -61,7 +61,7 @@
       leave();const mine=turn;button.setAttribute('aria-busy','true');label.textContent=words.wait;
       const stage=document.createElement('div');stage.className='live-stage';plate?plate.append(stage):box.querySelector('.cm-pair').after(stage);
       try{
-        const {LiveDemo,canLive}=await import(engine);if(mine!==turn)return;if(!canLive())throw Error('webgl2');
+        const {LiveDemo,canLive}=await import(engine());if(mine!==turn)return;if(!canLive())throw Error('webgl2');
         const model=box.model=new LiveDemo(stage,box.dataset.live);model.onlost=leave;await model.ready;if(mine!==turn)return;
         box.classList.add('is-live');button.removeAttribute('aria-busy');label.textContent=words.off;tip.hidden=false;if(plate)stop(plate);
         if(still)model.setPhase(.5);else model.play();seen?.observe(box);
@@ -83,6 +83,22 @@
     plate.classList.remove('playing');image.removeAttribute('srcset');image.src=pick.dataset.peak;image.alt=pick.textContent;video.src=video.dataset.src=pick.dataset.video;
     if(box.model)box.open();else if(!still)start(plate);
   }));
+  // The design button (the choice is read before the page is drawn, by the small script of the head).
+  const look=document.querySelector('.look'),D=window.kalistDesign;
+  if(look&&D){
+    const name=()=>{const text=dark()?look.dataset.light:look.dataset.dark;look.setAttribute('aria-label',text);look.title=text;};
+    const change=()=>{
+      const on=!dark();D.set(on);name();try{localStorage.setItem('kalist-design',on?'dark':'light');}catch{}
+      const moving=[...document.querySelectorAll('.plate')].filter(p=>p.querySelector('video[src]'));
+      moving.forEach(p=>{const v=p.querySelector('video');p.again=!v.paused;v.pause();v.removeAttribute('src');v.load();p.classList.remove('playing');});
+      D.all(document,on);moving.forEach(p=>p.again&&start(p));
+      boxes.forEach(box=>box.model&&box.open());
+    };
+    look.addEventListener('click',()=>document.startViewTransition&&!still?document.startViewTransition(change):change());name();
+    // The same choice in every open tab, and on a page brought back by the « back » button.
+    const follow=()=>{try{if((localStorage.getItem('kalist-design')==='dark')!==dark())change();}catch{}};
+    addEventListener('storage',e=>{if(e.key==='kalist-design')follow();});addEventListener('pageshow',e=>{if(e.persisted)follow();});
+  }
   const top=document.querySelector('.top');
   const shade=()=>top&&top.classList.toggle('scrolled',scrollY>8);
   addEventListener('scroll',shade,{passive:true});shade();

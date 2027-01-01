@@ -1,5 +1,5 @@
 // Works out the key poses away from the screen, so nothing the athlete touches ever stutters.
-import {Body,readPack} from './mesh.js?v=2db2464a';
+import {Body,readPack} from './mesh.js?v=c1a29145';
 let body=null,turn=0;
 const buffers=o=>Object.values(o).flatMap(v=>ArrayBuffer.isView(v)?[v.buffer]:v&&typeof v==='object'&&!Array.isArray(v)?buffers(v):[]);
 onmessage=async({data})=>{

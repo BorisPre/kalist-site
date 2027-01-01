@@ -1,8 +1,32 @@
 {
  "site": "https://kalist.fr/",
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "app": "KALIST",
  "articles": [
+  {
+   "lang": "fr",
+   "type": "guide",
+   "title": "Réussir sa première pompe : la progression depuis le mur",
+   "description": "Réussir sa première pompe en 5 étapes : gainage, pompe au mur, pompe inclinée, pompe sur les genoux puis pompe complète. Objectifs et erreurs à éviter.",
+   "keyword": "première pompe",
+   "tags": [
+    "pompes",
+    "débutant",
+    "sans matériel",
+    "poussée"
+   ],
+   "url": "https://kalist.fr/guides/premiere-pompe/",
+   "translations": {
+    "en": "https://kalist.fr/en/guides/first-push-up/",
+    "es": "https://kalist.fr/es/guias/primera-flexion/",
+    "de": "https://kalist.fr/de/anleitungen/erster-liegestuetz/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "Une **première pompe** complète, c’est soulever un peu plus de 60 % de son poids en gardant le corps droit. Si vous n’y arrivez pas encore, vous n’êtes pas « trop faible » : vous avez seulement besoin d’une version à votre niveau, puis d’une suite logique.\n\nLe principe tient en une phrase : plus vos mains sont hautes, plus la pompe est facile. On part donc du mur, on descend vers le sol, et on garde la même technique du début à la fin.\n\n## Avant de commencer\n\nPlacez les mains un peu plus larges que les épaules, doigts écartés. Descendez avec les coudes à 30–60° du buste, jamais ouverts à angle droit. Si vos poignets sont sensibles, commencez par cet [échauffement des poignets et des épaules](/blog/echauffement-calisthenics-poignets-epaules/) ou tenez des poignées.\n\n## La progression en 5 étapes\n\n::: step plank\nAvant de pousser, apprenez à tenir droit. Serrez les fessiers et les abdominaux, gardez la tête dans l’alignement. C’est exactement la position que vous devrez garder pendant toute la pompe.\n:::\n\n::: step wall-pushup\nMains au mur à hauteur de poitrine, reculez les pieds d’un pas. Approchez la poitrine du mur, puis repoussez-le. Reculez encore les pieds quand 12 répétitions deviennent faciles.\n:::\n\n::: step incline-pushup\nMains sur une table solide, puis un banc, puis une marche. Chaque support plus bas ajoute de la charge. C’est l’étape la plus utile de toutes : elle garde la vraie position de la pompe.\n:::\n\n::: step knee-pushup\nGenoux au sol, corps aligné des genoux à la tête. Ne laissez pas les hanches en arrière. Cette version prépare la poussée au sol, surtout le bas du mouvement.\n:::\n\n::: step pushup\nCorps droit, poitrine vers le sol, puis poussez le sol loin de vous. Si vous restez bloqué en bas, faites des descentes de 3 à 5 secondes, posez les genoux et remontez.\n:::\n\n## Comment s’entraîner\n\n| Bloc | Exercice | Volume |\n|---|---|---|\n| Échauffement | Poignets, épaules, pompes au mur | 5 minutes |\n| Force | Étape en cours | 3 séries, 2 répétitions en réserve |\n| Descente | Descentes lentes de l’étape suivante | 3 séries de 3 à 5 |\n| Tronc | Gainage avant | 2 × 20 à 40 secondes |\n\nTrois séances par semaine suffisent, avec un jour de repos entre deux. Passez à l’étape suivante quand vous atteignez l’objectif affiché, sur trois séries propres.\n\n## Les erreurs fréquentes\n\n- **Hanches qui tombent.** Le gainage lâche avant les bras : revenez à un support plus haut.\n- **Coudes grands ouverts.** L’épaule travaille dans une mauvaise position. Rapprochez-les du buste.\n- **Demi-répétitions.** Mieux vaut une pompe inclinée complète qu’une pompe au sol à moitié.\n- **Aller à l’échec chaque jour.** Les muscles progressent pendant le repos.\n\n## Questions fréquentes\n\n### Combien de temps pour réussir une première pompe ?\n\nSouvent quelques semaines à trois séances par semaine, mais cela dépend de votre poids, de votre force de départ et de votre régularité. Mesurez vos progrès à la hauteur du support : quand elle baisse, vous avancez.\n\n### Faut-il passer par les pompes sur les genoux ?\n\nElles aident, mais ne suffisent pas. Les pompes inclinées ressemblent davantage à la pompe complète, car tout le corps reste gainé. Combinez les deux.\n\n### Peut-on faire des pompes tous les jours ?\n\nCe n’est pas nécessaire pour débuter. Le sujet est détaillé dans l’article [combien de pompes par jour](/blog/combien-de-pompes-par-jour/).\n\n::: cta Ces cinq mouvements dans KALIST\nChaque étape est animée, vos séries sont enregistrées et le coach caméra compte vos répétitions en vérifiant votre alignement.\n:::\n\nVotre première pompe est acquise ? Continuez avec les [10 variantes de pompes](/blog/pompes-10-variantes-debutant-avance/), ou visez la [pompe à un bras](/guides/pompe-a-un-bras/)."
+  },
   {
    "lang": "fr",
    "type": "guide",
@@ -170,6 +194,150 @@
    "cover": null,
    "cover_alt": null,
    "markdown": "Le **pistol squat** est le squat sur une jambe, l’autre tendue devant soi. C’est la figure de référence pour les jambes en calisthenics : force, équilibre et mobilité réunis, sans aucun matériel.\n\nSi vous n’arrivez pas à descendre ou à remonter, ce n’est généralement pas un manque de force pure : la mobilité de cheville, l’équilibre et le contrôle en bas du mouvement comptent autant. La progression du parcours « Pistol squat » de KALIST travaille les trois, en six étapes.\n\n## Avant de commencer\n\nTestez votre **mobilité de cheville** : pied à plat à environ 10 cm d’un mur, pouvez-vous toucher le mur avec le genou sans décoller le talon ? Si non, le talon se soulèvera en bas du pistol. Travaillez la cheville en parallèle, et utilisez un support pour vous aider pendant la progression.\n\n## La progression en 6 étapes\n\n::: step squat\nPieds largeur d’épaules, genoux dans l’axe des orteils, descendez aussi bas que votre mobilité le permet en gardant les talons au sol. Un squat profond et contrôlé est la base de tout.\n:::\n\n::: step lunge\nPas en arrière, les deux genoux fléchissent, puis poussez sur le pied avant pour revenir. La fente arrière introduit le travail sur une jambe avec un appui de sécurité.\n:::\n\n::: step split-squat\nPieds fixes en position de fente, descendez verticalement et remontez sur le pied avant. Plus de contrôle que la fente, et un excellent exercice de force unilatérale.\n:::\n\n::: step cossack\nPieds très écartés, transférez le poids sur une jambe en gardant l’autre tendue sur le côté. Le squat cosaque développe la mobilité de hanche et de cheville en position basse.\n:::\n\n::: step assisted-pistol\nTenez un support fixe (cadre de porte, barre, poteau) et descendez sur une jambe, l’autre tendue devant. Aidez-vous des mains autant que nécessaire, puis réduisez l’aide séance après séance.\n:::\n\n::: step pistol\nSans aide : bras devant pour l’équilibre, descendez sous contrôle sur un pied, puis remontez sans élan. Revenez à la version assistée si le talon se lève ou si le genou part vers l’intérieur.\n:::\n\n## Comment s’entraîner\n\n| Bloc | Exercice | Volume |\n|---|---|---|\n| Échauffement | Mobilité de cheville et de hanche, squats | 5 minutes |\n| Force | Étape en cours, chaque jambe | 3 séries |\n| Contrôle | Descentes lentes sur une jambe vers une chaise | 3 séries de 5 par jambe |\n| Mobilité | Squat profond tenu | 2 × 30 secondes |\n\nLes **descentes vers une chaise** sont très efficaces : asseyez-vous lentement sur une jambe, puis relevez-vous avec les deux. Baissez la hauteur du support au fil des semaines.\n\n## Les erreurs fréquentes\n\n- **Talon qui décolle.** Signe d’une cheville raide : travaillez la mobilité et gardez l’aide d’un support.\n- **Genou qui rentre.** Gardez le genou dans l’axe des orteils, même en bas.\n- **Tomber en bas du mouvement.** Contrôlez la descente : la remontée commence par une position basse stable.\n- **Travailler un seul côté.** Entraînez toujours les deux jambes, en commençant par la plus faible.\n\n## Questions fréquentes\n\n### Pourquoi je tombe en arrière en pistol squat ?\n\nSouvent à cause d’une mobilité de cheville insuffisante ou d’un buste trop droit. Tendez les bras devant vous, penchez légèrement le buste et entraînez-vous avec un support ou un petit poids tenu devant.\n\n### Le pistol squat est-il mauvais pour les genoux ?\n\nPratiqué progressivement, avec le genou dans l’axe et sans douleur, c’est un excellent exercice. En cas de douleur au genou, revenez au split squat et demandez l’avis d’un professionnel.\n\n### Combien de temps pour réussir un pistol squat ?\n\nAvec une bonne mobilité, quelques semaines de travail régulier suffisent souvent. Si la cheville limite, comptez davantage, le temps de gagner en amplitude.\n\n::: cta Le parcours « Pistol squat » dans KALIST\nLes six étapes animées, vos séries par jambe enregistrées et le coach caméra pour suivre la profondeur de vos squats.\n:::\n\nPour compléter le travail des jambes, découvrez le [shrimp squat](/exercices/#shrimp-squat) et toutes les variantes dans la [bibliothèque d’exercices](/exercices/)."
+  },
+  {
+   "lang": "fr",
+   "type": "guide",
+   "title": "Handstand push-up : la progression vers la pompe en équilibre",
+   "description": "Apprendre le handstand push-up en 5 étapes : pompe pike, pike surélevée, équilibre au mur, descente contrôlée puis pompe complète. Sécurité et erreurs.",
+   "keyword": "handstand push-up progression",
+   "tags": [
+    "handstand push-up",
+    "épaules",
+    "poussée",
+    "avancé"
+   ],
+   "url": "https://kalist.fr/guides/handstand-push-up/",
+   "translations": {
+    "en": "https://kalist.fr/en/guides/handstand-push-up-progression/",
+    "es": "https://kalist.fr/es/guias/progresion-handstand-push-up/",
+    "de": "https://kalist.fr/de/anleitungen/handstand-liegestuetz-progression/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "Le **handstand push-up** est une pompe réalisée à la verticale, tête en bas, talons contre un mur. C’est l’équivalent au poids du corps du développé militaire : les épaules et les triceps soulèvent presque tout votre poids.\n\nLa difficulté augmente avec l’inclinaison du buste. La progression consiste donc à verticaliser la pompe petit à petit, puis à maîtriser la descente avant la remontée.\n\n## Avant de commencer\n\nVisez d’abord 12 pompes propres et un équilibre au mur de 20 secondes. Dégagez l’espace autour de vous, posez un tapis fin sous la tête et échauffez poignets et épaules. En cas de douleur au cou, à l’épaule ou au poignet, arrêtez la séance. En cas d’hypertension ou de problème aux yeux, demandez un avis médical avant de travailler la tête en bas.\n\n## La progression en 5 étapes\n\n::: step pike-pushup\nHanches hautes, corps en V inversé. Amenez la tête devant les mains, pas entre elles : tête et mains forment un triangle. C’est déjà la trajectoire du mouvement final.\n:::\n\n::: step elevated-pike\nPieds sur une chaise ou un banc stable, hanches au-dessus des épaules. Plus le support est haut, plus vous vous rapprochez de la charge du handstand push-up.\n:::\n\n::: step wall-handstand\nTenez l’équilibre contre le mur, bras tendus, épaules poussées vers les oreilles. Apprenez aussi à redescendre calmement, un pied après l’autre.\n:::\n\n::: step hspu-negative\nDepuis l’équilibre au mur, descendez en 3 à 5 secondes jusqu’à poser la tête sans choc, puis redescendez les pieds. La descente construit la force qui manque encore à la montée.\n:::\n\n::: step handstand-pushup\nDescendez sous contrôle, effleurez le tapis, puis poussez le sol jusqu’à tendre les bras. Gardez les côtes rentrées pour éviter de creuser le dos.\n:::\n\n## Comment s’entraîner\n\n| Bloc | Exercice | Volume |\n|---|---|---|\n| Échauffement | Poignets, épaules, pompes scapulaires | 8 minutes |\n| Technique | Équilibre au mur | 3 × 20 secondes |\n| Force | Étape en cours | 4 séries de 3 à 6 |\n| Renfort | Pompes ou dips | 2 à 3 séries |\n\nDeux séances par semaine conviennent à la plupart des pratiquants. Placez ce travail en début de séance, quand les épaules sont fraîches, et gardez une répétition en réserve.\n\n## Les erreurs fréquentes\n\n- **Tête entre les mains.** Les coudes partent vers l’extérieur et l’épaule se coince. Cherchez le triangle.\n- **Tomber dans le bas du mouvement.** Si vous ne freinez pas, revenez à la pompe pike surélevée.\n- **Dos très creusé.** Serrez les fessiers et rapprochez les mains du mur, à environ une largeur de main.\n- **Sauter les étapes.** Le cou ne doit jamais amortir une chute.\n\n## Questions fréquentes\n\n### Faut-il savoir tenir un handstand libre ?\n\nNon. Le mur gère l’équilibre et vous laisse travailler la force. Le [guide du handstand](/guides/handstand/) se travaille en parallèle.\n\n### Quels muscles travaille le handstand push-up ?\n\nSurtout les épaules et les triceps, avec le haut des pectoraux, les trapèzes et tout le tronc pour garder la ligne.\n\n### Comment augmenter l’amplitude ?\n\nQuand 5 répétitions au sol sont faciles, placez les mains sur deux supports stables de même hauteur. La tête descend alors plus bas que les mains. Ajoutez quelques centimètres à la fois.\n\n::: cta Ces cinq mouvements dans KALIST\nLes étapes sont animées sous le bon angle, vos séries sont enregistrées et le coach caméra suit l’amplitude de vos pompes.\n:::\n\nPour équilibrer ce travail de poussée, ajoutez du tirage : commencez par la [première traction](/guides/premiere-traction/)."
+  },
+  {
+   "lang": "fr",
+   "type": "guide",
+   "title": "Pompe à un bras : la progression pour y arriver proprement",
+   "description": "Réussir la pompe à un bras en 5 étapes : pompe classique, diamant, déclinée, archer puis pompe à un bras. Placement, volume et erreurs fréquentes.",
+   "keyword": "pompe à un bras",
+   "tags": [
+    "pompe à un bras",
+    "poussée",
+    "unilatéral",
+    "sans matériel"
+   ],
+   "url": "https://kalist.fr/guides/pompe-a-un-bras/",
+   "translations": {
+    "en": "https://kalist.fr/en/guides/one-arm-push-up-progression/",
+    "es": "https://kalist.fr/es/guias/progresion-flexion-a-una-mano/",
+    "de": "https://kalist.fr/de/anleitungen/einarmiger-liegestuetz-progression/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "La **pompe à un bras** demande de la force de poussée, mais surtout de la résistance à la rotation : le corps veut pivoter, et le tronc doit l’en empêcher. C’est pour cela que des personnes capables de 40 pompes n’en réussissent pas une seule sur un bras.\n\nLa bonne progression augmente donc deux choses : la charge sur un côté et le gainage contre la torsion.\n\n## Avant de commencer\n\nVisez 20 à 25 pompes strictes d’affilée. Si vous n’y êtes pas encore, le guide de la [première pompe](/guides/premiere-pompe/) vous donne une base solide. Le poignet et le coude reçoivent beaucoup de charge : échauffez-les à chaque séance.\n\n## La progression en 5 étapes\n\n::: step pushup\nCommencez par une pompe irréprochable : corps droit, poitrine proche du sol, deux secondes de descente. La qualité d’ici décide de la suite.\n:::\n\n::: step diamond-pushup\nMains proches sous la poitrine, coudes le long du corps. Les triceps prennent davantage de travail, comme sur un bras.\n:::\n\n::: step decline-pushup\nPieds surélevés sur un support stable, corps gainé. La charge sur les mains augmente sans changer la technique.\n:::\n\n::: step archer-pushup\nMains très écartées : descendez vers un bras pendant que l’autre reste presque tendu. Le bras tendu aide de moins en moins au fil des semaines.\n:::\n\n::: step one-arm-pushup\nPieds écartés, main sous l’épaule, l’autre main sur la cuisse ou dans le dos. Descendez lentement, hanches parallèles au sol, puis poussez d’un bloc.\n:::\n\n## Comment s’entraîner\n\n| Bloc | Exercice | Volume |\n|---|---|---|\n| Échauffement | Poignets, épaules, pompes classiques | 8 minutes |\n| Force | Étape en cours, par côté | 4 séries de 3 à 6 |\n| Inclinée | Pompe à un bras, main sur un support haut | 3 séries de 3 à 5 par côté |\n| Tronc | Gainage latéral | 2 × 30 secondes par côté |\n\nLa **pompe à un bras inclinée** est le raccourci le plus utile : main sur une table, puis un banc, puis une marche. Elle garde le vrai mouvement avec moins de charge. Entraînez-vous deux fois par semaine.\n\n## Les erreurs fréquentes\n\n- **Hanches qui pivotent.** Écartez davantage les pieds et serrez la cuisse opposée.\n- **Coude qui s’ouvre.** Gardez-le proche du corps pour protéger l’épaule.\n- **Travailler seulement le bon côté.** Commencez par le bras faible et faites le même nombre de l’autre côté.\n- **Amplitude réduite.** Montez le support plutôt que de raccourcir la descente.\n\n## Questions fréquentes\n\n### Combien de pompes faut-il savoir faire avant d’essayer ?\n\nUne vingtaine de pompes strictes donne une bonne base. Au-delà, ajouter des répétitions aide moins que passer à une variante plus dure.\n\n### Pieds écartés ou serrés ?\n\nÉcartés pour apprendre : la base est plus large et le corps tourne moins. Rapprochez-les ensuite pour augmenter la difficulté.\n\n### Est-ce dangereux pour l’épaule ?\n\nAvec une progression lente et le coude près du corps, le mouvement est bien toléré par la plupart des gens. Une douleur vive à l’avant de l’épaule est un signal d’arrêt.\n\n::: cta Ces cinq mouvements dans KALIST\nLes variantes sont animées, vos séries sont enregistrées et le coach caméra vérifie la profondeur et l’alignement de vos pompes.\n:::\n\nPour renforcer les triceps en parallèle, lisez l’article sur les [pompes diamant](/blog/pompes-diamant-technique-muscles/)."
+  },
+  {
+   "lang": "fr",
+   "type": "guide",
+   "title": "Muscle-up aux anneaux : la progression en 6 étapes",
+   "description": "Apprendre le muscle-up aux anneaux : tirage, support, false grip, tractions, dips puis transition. Six étapes animées, prérequis et erreurs à éviter.",
+   "keyword": "muscle-up aux anneaux",
+   "tags": [
+    "muscle-up",
+    "anneaux",
+    "tirage",
+    "avancé"
+   ],
+   "url": "https://kalist.fr/guides/muscle-up-anneaux/",
+   "translations": {
+    "en": "https://kalist.fr/en/guides/ring-muscle-up-progression/",
+    "es": "https://kalist.fr/es/guias/progresion-muscle-up-anillas/",
+    "de": "https://kalist.fr/de/anleitungen/ring-muscle-up-progression/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "Le **muscle-up aux anneaux** relie une traction et un dip par une transition lente, au ras du corps. Contrairement à la barre, les anneaux tournent et s’écartent : on ne peut pas tricher avec l’élan, mais on peut passer les mains autour du buste, ce qui rend la transition plus naturelle.\n\nDeux compétences font la différence : le **false grip**, qui place déjà le poignet au-dessus de l’anneau, et un support parfaitement stable.\n\n## Avant de commencer\n\nVisez 8 tractions strictes et 8 dips aux barres. Vérifiez vos anneaux : sangles à la même hauteur, point d’accroche solide, boucles bien fermées. Si vous découvrez ce matériel, commencez par nos [exercices aux anneaux pour débuter](/blog/anneaux-gymnastique-exercices-debuter/).\n\n## La progression en 6 étapes\n\n::: step ring-row\nCorps gainé, tirez les anneaux vers les côtes en gardant les coudes près du corps. Ce tirage bas prépare la trajectoire de la transition.\n:::\n\n::: step ring-support\nBras tendus, anneaux collés aux hanches, paumes légèrement tournées vers l’avant. Tant que les anneaux tremblent beaucoup, restez ici.\n:::\n\n::: step pullup\nLa force de tirage de base. Montez la poitrine, pas seulement le menton : vous aurez besoin de cette hauteur.\n:::\n\n::: step false-grip\nPosez le pli du poignet sur l’anneau et refermez la main. La prise est inconfortable au début : accumulez de courtes suspensions.\n:::\n\n::: step ring-dip\nDescendez les épaules sous les coudes sans laisser les anneaux s’écarter, puis remontez jusqu’aux bras tendus.\n:::\n\n::: step ring-muscleup\nEn false grip, tirez les anneaux vers le bas de la poitrine, passez la tête et les épaules devant, gardez les coudes serrés, puis finissez en dip.\n:::\n\n## Comment s’entraîner\n\n| Bloc | Exercice | Volume |\n|---|---|---|\n| Échauffement | Poignets, épaules, tirage aux anneaux | 10 minutes |\n| Technique | Transition pieds au sol, anneaux bas | 4 séries de 4 |\n| Force | Étape en cours | 4 séries de 3 à 6 |\n| Stabilité | Support aux anneaux | 3 × 15 à 20 secondes |\n\nLa **transition pieds au sol** est votre meilleur outil : réglez les anneaux à hauteur de poitrine et aidez-vous des jambes juste assez pour passer. Deux séances par semaine suffisent, car les coudes ont besoin de temps.\n\n## Les erreurs fréquentes\n\n- **Perdre le false grip en tirant.** Serrez fort et travaillez des tractions courtes dans cette prise.\n- **Anneaux loin du corps.** Ils doivent frôler la poitrine pendant la transition.\n- **Coudes qui s’ouvrent.** Gardez-les le long des côtes.\n- **Négliger le dip profond.** La transition se termine dans la position la plus basse du dip.\n\n## Questions fréquentes\n\n### Muscle-up à la barre ou aux anneaux : lequel est le plus facile ?\n\nCela dépend de votre profil. La barre demande plus d’explosivité, les anneaux plus de stabilité et de technique. Le [guide du muscle-up à la barre](/guides/muscle-up/) détaille l’autre voie.\n\n### Le false grip est-il obligatoire ?\n\nPour un muscle-up strict et lent, oui dans la grande majorité des cas. Sans lui, il faut faire tourner la main au pire moment.\n\n### Que faire si j’ai mal aux coudes ?\n\nRéduisez le volume, gardez les exercices sans douleur et reprenez progressivement. Si la douleur persiste, consultez un professionnel de santé.\n\n::: cta Ces six mouvements dans KALIST\nChaque étape aux anneaux est animée, vos séries et vos maintiens sont enregistrés, et vous voyez les muscles qui travaillent.\n:::\n\nAméliorez aussi la fin du mouvement avec l’article sur la [technique des dips](/blog/dips-technique-variantes-erreurs/)."
+  },
+  {
+   "lang": "fr",
+   "type": "guide",
+   "title": "Toes to bar : la progression pour toucher la barre avec les pieds",
+   "description": "Réussir les pieds à la barre (toes to bar) sans élan : relevé au sol, suspension active, genoux, compression, jambes tendues. Six étapes animées.",
+   "keyword": "toes to bar progression",
+   "tags": [
+    "toes to bar",
+    "abdominaux",
+    "barre de traction",
+    "gainage"
+   ],
+   "url": "https://kalist.fr/guides/toes-to-bar/",
+   "translations": {
+    "en": "https://kalist.fr/en/guides/toes-to-bar-progression/",
+    "es": "https://kalist.fr/es/guias/progresion-toes-to-bar/",
+    "de": "https://kalist.fr/de/anleitungen/toes-to-bar-progression/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "Le **toes to bar**, ou pieds à la barre, consiste à monter les pieds jusqu’à la barre en restant suspendu. Réalisé sans élan, c’est l’un des meilleurs exercices d’abdominaux au poids du corps, et un passage utile vers le L-sit et le front lever.\n\nTrois choses limitent le mouvement : la prise, la force de compression (rapprocher les cuisses du ventre) et la souplesse à l’arrière des jambes. La progression travaille les trois.\n\n## Avant de commencer\n\nVous devez pouvoir rester suspendu 30 secondes. Si la prise lâche avant les abdominaux, ajoutez deux suspensions en fin de séance. Vérifiez aussi que votre barre est bien fixée et que vous avez la place de tendre les jambes.\n\n## La progression en 6 étapes\n\n::: step lying-leg-raise\nSur le dos, bas du dos contre le sol, montez et descendez les jambes lentement. Arrêtez la descente dès que le dos se décolle.\n:::\n\n::: step active-hang\nSuspendu bras tendus, éloignez les épaules des oreilles. Cette position stoppe le balancement : chaque répétition en part et y revient.\n:::\n\n::: step knee-raise\nMontez les genoux au-dessus des hanches en enroulant le bassin. C’est l’enroulement qui compte, pas la vitesse.\n:::\n\n::: step compression\nAssis, jambes tendues, décollez les talons sans reculer le buste. Ce petit mouvement construit la force de la fin de course.\n:::\n\n::: step leg-raise\nJambes tendues jusqu’à l’horizontale ou plus haut, descente en trois secondes. Pliez légèrement les genoux si le balancement revient.\n:::\n\n::: step toes-to-bar\nPoussez la barre vers le bas avec les bras tendus, enroulez le bassin et amenez les pieds à la barre. Redescendez sous contrôle.\n:::\n\n## Comment s’entraîner\n\n| Bloc | Exercice | Volume |\n|---|---|---|\n| Échauffement | Suspension active, relevés au sol | 5 minutes |\n| Force | Étape en cours | 3 à 4 séries |\n| Compression | Compression assise | 3 séries de 10 |\n| Souplesse | Étirement en fermeture | 2 × 30 secondes |\n\nDeux à trois séances par semaine, après vos tractions. Gardez deux répétitions en réserve : dès que le corps balance, la série est terminée.\n\n## Les erreurs fréquentes\n\n- **Prendre de l’élan.** Marquez une seconde d’arrêt en bas, entre deux répétitions.\n- **Monter seulement les cuisses.** Sans enroulement du bassin, les abdominaux travaillent peu.\n- **Lâcher la descente.** La moitié du travail se fait en redescendant.\n- **Épaules relâchées.** Restez en suspension active du début à la fin.\n\n## Questions fréquentes\n\n### Comment arrêter de balancer ?\n\nRéduisez la vitesse, serrez les jambes et poussez légèrement la barre vers le bas. Un [hollow body](/blog/hollow-body-gainage/) solide aide beaucoup.\n\n### Faut-il être souple ?\n\nUn peu. Si vos genoux plient toujours en haut, étirez l’arrière des jambes après la séance. En attendant, des genoux légèrement fléchis restent une bonne version.\n\n### Toes to bar strict ou avec kipping ?\n\nLe strict construit la force. Le kipping est une technique de vitesse utilisée en entraînement fonctionnel : elle se travaille après, sur une base solide.\n\n::: cta Ces six mouvements dans KALIST\nLes étapes sont animées, vos séries sont enregistrées et le coach caméra suit la hauteur de vos jambes.\n:::\n\nCette force de compression ouvre la porte du [L-sit](/guides/l-sit/) et du [front lever](/guides/front-lever/)."
+  },
+  {
+   "lang": "fr",
+   "type": "guide",
+   "title": "Grand écart avant : la progression pour débutants",
+   "description": "Progresser vers le grand écart avant : fléchisseurs de hanche, ischio-jambiers, fente du lézard, force active puis descente avec appuis. Sans forcer.",
+   "keyword": "grand écart progression",
+   "tags": [
+    "grand écart",
+    "souplesse",
+    "mobilité",
+    "hanches"
+   ],
+   "url": "https://kalist.fr/guides/grand-ecart/",
+   "translations": {
+    "en": "https://kalist.fr/en/guides/front-split-progression/",
+    "es": "https://kalist.fr/es/guias/progresion-spagat/",
+    "de": "https://kalist.fr/de/anleitungen/spagat-progression/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "Le **grand écart avant**, aussi appelé grand écart latéral, place une jambe devant, l’autre derrière, bassin face à l’avant. Il dépend de deux souplesses distinctes : l’arrière de la cuisse devant et l’avant de la hanche derrière. Savoir laquelle vous freine fait gagner beaucoup de temps.\n\nLa souplesse progresse avec la régularité, pas avec la douleur. Une tension nette mais respirable suffit ; une douleur vive, au genou ou dans le pli de la hanche, demande d’arrêter.\n\n## Avant de commencer\n\nNe vous étirez jamais à froid. Marchez, faites quelques squats et des fentes pendant cinq minutes, ou placez cette séance après l’entraînement. Prévoyez deux appuis stables, des livres épais ou des briques de yoga, et un tapis sous le genou.\n\n## La progression en 5 étapes\n\n::: step hip-flexor-stretch\nÀ demi-genoux, rentrez le bassin et serrez la fesse arrière avant d’avancer. L’étirement doit se sentir devant la hanche, pas dans le bas du dos.\n:::\n\n::: step half-split\nReculez les hanches et allongez la jambe avant, dos long. Gardez le genou souple : l’étirement se place au milieu de la cuisse, pas derrière le genou.\n:::\n\n::: step lizard-stretch\nPied avant à l’extérieur de la main, laissez descendre le bassin en respirant. Cette fente basse ouvre la hanche dans plusieurs directions.\n:::\n\n::: step active-straight-leg-raise\nSur le dos, levez une jambe tendue avec vos propres muscles. Sans cette force active, la souplesse gagnée disparaît vite.\n:::\n\n::: step front-split-prep\nMains sur les appuis, faites glisser le talon avant et le genou arrière en sens opposés. Arrêtez-vous à une tension confortable et baissez les appuis au fil des semaines.\n:::\n\n## Comment s’entraîner\n\n| Bloc | Exercice | Volume |\n|---|---|---|\n| Échauffement | Marche, squats, fentes | 5 minutes |\n| Étirements | Étapes 1 à 3, chaque côté | 2 × 30 secondes |\n| Force active | Relevé de jambe tendue | 2 séries de 6 par côté |\n| Grand écart | Descente avec appuis, chaque côté | 3 × 20 à 30 secondes |\n\nTrois à quatre séances de quinze minutes par semaine valent mieux qu’une longue séance. Notez la hauteur de vos appuis : c’est la mesure la plus honnête de vos progrès.\n\n## Les erreurs fréquentes\n\n- **Bassin ouvert sur le côté.** La descente paraît plus grande, mais la hanche arrière ne s’étire plus. Gardez les deux hanches vers l’avant.\n- **Rebondir.** Les à-coups font contracter le muscle. Restez immobile et expirez longuement.\n- **Forcer sur le genou arrière.** Posez-le sur un tapis et gardez le poids dans les mains.\n- **Oublier un côté.** Commencez par le moins souple.\n\n## Questions fréquentes\n\n### Combien de temps pour faire le grand écart ?\n\nDe quelques mois à plus d’un an selon votre point de départ, votre âge et votre régularité. La forme de vos hanches compte aussi : tout le monde n’arrive pas au sol, et progresser reste utile.\n\n### Peut-on s’étirer tous les jours ?\n\nOui, si l’intensité reste douce. Gardez les séances profondes pour trois ou quatre jours et laissez une journée facile entre deux.\n\n### Est-ce utile pour la calisthenics ?\n\nOui. Des hanches mobiles facilitent le pistol squat, le L-sit et la montée en équilibre. L’article sur la [mobilité des hanches](/blog/mobilite-hanches-calisthenics/) complète ce guide.\n\n::: cta Ces cinq mouvements dans KALIST\nChaque étirement est animé, avec sa durée et ses consignes de sécurité, et trouve sa place dans vos séances de mobilité.\n:::\n\nTerminez vos séances avec ces [étirements après l’entraînement](/blog/etirements-apres-calisthenics/)."
+  },
+  {
+   "lang": "fr",
+   "type": "guide",
+   "title": "Le pont en gymnastique : la progression pour dos et épaules",
+   "description": "Apprendre le pont en 5 étapes : mobilité de la colonne, pont fessier, ouverture des épaules, glissés au mur puis pont complet. Conseils et sécurité.",
+   "keyword": "pont gymnastique progression",
+   "tags": [
+    "pont",
+    "mobilité",
+    "dos",
+    "épaules"
+   ],
+   "url": "https://kalist.fr/guides/pont-gymnastique/",
+   "translations": {
+    "en": "https://kalist.fr/en/guides/bridge-progression/",
+    "es": "https://kalist.fr/es/guias/progresion-puente-gimnasia/",
+    "de": "https://kalist.fr/de/anleitungen/bruecke-progression/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "Le **pont** consiste à pousser le corps en arc, mains et pieds au sol. Il renforce toute la chaîne arrière et compense les heures passées assis. Beaucoup de gens le ressentent dans le bas du dos, alors que la vraie limite se trouve presque toujours plus haut : des épaules et un milieu de dos raides.\n\nLa progression ouvre d’abord ces zones, puis ajoute la poussée.\n\n## Avant de commencer\n\nVos poignets doivent accepter la flexion complète sans douleur. Si vous avez une douleur de dos, une ancienne blessure ou une ostéoporose, demandez l’avis d’un professionnel de santé avant de commencer. Échauffez-vous toujours cinq à dix minutes.\n\n## La progression en 5 étapes\n\n::: step cat-cow\nÀ quatre pattes, arrondissez puis creusez le dos lentement, vertèbre après vertèbre. Vous apprenez à bouger toute la colonne et pas seulement le bas.\n:::\n\n::: step glute-bridge\nSur le dos, pieds au sol, montez le bassin en serrant les fessiers. Ce sont eux qui protègent le bas du dos dans le pont complet.\n:::\n\n::: step puppy-stretch\nÀ quatre pattes, avancez les mains et laissez descendre la poitrine, hanches au-dessus des genoux. Cherchez l’ouverture sous les bras.\n:::\n\n::: step wall-slides\nDos au mur, faites glisser les bras vers le haut sans décoller les côtes. Cette force au-dessus de la tête est celle qui ouvre le pont.\n:::\n\n::: step bridge-hold\nMains près des oreilles, doigts vers les épaules, poussez dans les pieds puis dans les mains. Avancez la poitrine au-dessus des mains et respirez.\n:::\n\n## Comment s’entraîner\n\n| Bloc | Exercice | Volume |\n|---|---|---|\n| Échauffement | Poignets, dos rond et dos creux | 5 minutes |\n| Ouverture | Étirement en chiot, glissés au mur | 2 séries de chaque |\n| Force | Pont fessier | 2 séries de 15 |\n| Pont | Étape en cours | 4 × 5 à 10 secondes |\n\nDeux à trois séances par semaine suffisent. Une étape intermédiaire aide beaucoup : poussez en pont en posant le sommet du crâne au sol, sans appuyer dessus, avant de tendre les bras.\n\n## Les erreurs fréquentes\n\n- **Tout plier dans le bas du dos.** Serrez les fessiers et pensez à avancer la poitrine.\n- **Pieds trop loin.** Rapprochez les talons du bassin, puis reculez-les avec l’expérience.\n- **Coudes qui s’ouvrent.** Gardez-les pointés vers le plafond pendant la montée.\n- **Redescendre d’un coup.** Rentrez le menton et déroulez le dos lentement.\n\n## Questions fréquentes\n\n### Pourquoi mes bras ne se tendent-ils pas ?\n\nLe plus souvent à cause d’épaules raides, pas d’un manque de force. Passez plus de temps sur l’étirement en chiot et les glissés au mur, et essayez les pieds sur une marche basse.\n\n### Le pont est-il mauvais pour le dos ?\n\nChez une personne sans problème de dos, un pont progressif et sans douleur est un exercice courant en gymnastique. Une douleur pincée dans le bas du dos est un signal pour revenir une étape en arrière.\n\n### Combien de temps tenir le pont ?\n\nDix secondes propres suffisent pour progresser. Ajoutez des répétitions avant d’ajouter de la durée.\n\n::: cta Ces cinq mouvements dans KALIST\nLes mouvements sont animés, avec les consignes de sécurité et la durée à viser, et se glissent dans vos séances de mobilité.\n:::\n\nDes épaules plus ouvertes aident aussi l’équilibre sur les mains : poursuivez avec le [guide du handstand](/guides/handstand/)."
   },
   {
    "lang": "fr",
@@ -1079,6 +1247,30 @@
   {
    "lang": "en",
    "type": "guide",
+   "title": "How to do your first push-up: the progression from the wall",
+   "description": "Get your first push-up in 5 steps: plank, wall push-up, incline push-up, knee push-up and full push-up. Clear targets, weekly plan and mistakes to avoid.",
+   "keyword": "first push-up",
+   "tags": [
+    "push-ups",
+    "beginner",
+    "no equipment",
+    "push"
+   ],
+   "url": "https://kalist.fr/en/guides/first-push-up/",
+   "translations": {
+    "fr": "https://kalist.fr/guides/premiere-pompe/",
+    "es": "https://kalist.fr/es/guias/primera-flexion/",
+    "de": "https://kalist.fr/de/anleitungen/erster-liegestuetz/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "A full **first push-up** means moving a little over 60% of your body weight while keeping your body straight. If you can't do one yet, you aren't \"too weak\": you need a version that matches your level, then a logical path forward.\n\nThe rule is simple: the higher your hands, the easier the push-up. So we start at the wall, work down to the floor, and keep the same technique all the way.\n\n## Before you start\n\nPlace your hands slightly wider than your shoulders, fingers spread. Lower with your elbows 30–60° from your torso, never flared straight out. If your wrists are sensitive, begin with this [wrist and shoulder warm-up](/en/blog/calisthenics-warm-up-wrists-shoulders/) or hold a pair of handles.\n\n## The 5-step progression\n\n::: step plank\nBefore you push, learn to stay straight. Squeeze your glutes and abs and keep your head in line. This is exactly the position you'll hold through the whole push-up.\n:::\n\n::: step wall-pushup\nHands on the wall at chest height, feet one step back. Bring your chest to the wall, then push away. Walk your feet further back once 12 reps feel easy.\n:::\n\n::: step incline-pushup\nHands on a sturdy table, then a bench, then a step. Each lower support adds load. This is the most useful step of all because it keeps the real push-up position.\n:::\n\n::: step knee-pushup\nKnees on the floor, body in line from knees to head. Don't leave your hips behind. This version prepares you to push from the floor, especially out of the bottom.\n:::\n\n::: step pushup\nBody straight, chest to the floor, then push the ground away. If you get stuck at the bottom, lower for 3 to 5 seconds, put your knees down and come back up.\n:::\n\n## How to train\n\n| Block | Exercise | Volume |\n|---|---|---|\n| Warm-up | Wrists, shoulders, wall push-ups | 5 minutes |\n| Strength | Current step | 3 sets, 2 reps in reserve |\n| Lowering | Slow negatives of the next step | 3 sets of 3 to 5 |\n| Core | Front plank | 2 × 20 to 40 seconds |\n\nThree sessions a week are enough, with a rest day in between. Move on when you reach the target shown on the step for three clean sets.\n\n## Common mistakes\n\n- **Sagging hips.** Your core gives up before your arms do: go back to a higher support.\n- **Elbows flared wide.** This puts the shoulder in a poor position. Bring them closer to your torso.\n- **Half reps.** A full incline push-up beats half a floor push-up.\n- **Training to failure every day.** Muscles get stronger while you rest.\n\n## Frequently asked questions\n\n### How long does it take to get a first push-up?\n\nOften a few weeks at three sessions a week, but it depends on your weight, starting strength and consistency. Measure progress by the height of your support: when it goes down, you're moving forward.\n\n### Do I need knee push-ups?\n\nThey help, but they aren't enough on their own. Incline push-ups are closer to the full movement because your whole body stays braced. Use both.\n\n### Can I do push-ups every day?\n\nYou don't need to as a beginner. The article on [how many push-ups a day](/en/blog/how-many-push-ups-a-day/) covers this in detail.\n\n::: cta These five movements in KALIST\nEvery step is animated, your sets are saved, and the camera coach counts your reps while checking your alignment.\n:::\n\nGot your first push-up? Keep going with the [push-up variations from beginner to advanced](/en/blog/push-up-progression-beginner-to-advanced/), or aim for the [one-arm push-up](/en/guides/one-arm-push-up-progression/)."
+  },
+  {
+   "lang": "en",
+   "type": "guide",
    "title": "How to do your first pull-up: a 5-step progression",
    "description": "Get your first pull-up in 5 steps: dead hang, active hang, Australian rows, negatives and the strict pull-up. Goals, training frequency and common mistakes.",
    "keyword": "first pull up progression",
@@ -1242,6 +1434,150 @@
    "cover": null,
    "cover_alt": null,
    "markdown": "The **pistol squat** is a squat on one leg with the other leg held straight in front of you. It’s the benchmark leg skill in calisthenics: strength, balance and mobility in one movement, with no equipment at all.\n\nIf you can’t get down or back up, it’s usually not just a lack of strength: ankle mobility, balance and control at the bottom matter just as much. This **pistol squat progression** from the \"Pistol squat\" path in KALIST trains all three in six steps.\n\n## Before you start\n\nTest your **ankle mobility**: with your foot flat about 10 cm from a wall, can you touch the wall with your knee without lifting your heel? If not, your heel will lift at the bottom of the pistol. Work on your ankles in parallel, and use a support to help you through the progression.\n\n## The 6-step progression\n\n::: step squat\nFeet shoulder-width apart, knees tracking over your toes, squat as low as your mobility allows with heels down. A deep, controlled squat is the base of everything.\n:::\n\n::: step lunge\nStep back, bend both knees, then drive through your front foot to return. The reverse lunge introduces single-leg work with a safety net.\n:::\n\n::: step split-squat\nFeet fixed in a lunge stance, lower straight down and rise through your front foot. More control than the lunge, and a great single-leg strength builder.\n:::\n\n::: step cossack\nFeet very wide, shift your weight onto one leg while keeping the other straight out to the side. The cossack squat builds hip and ankle mobility in a deep position.\n:::\n\n::: step assisted-pistol\nHold a fixed support (a door frame, bar or post) and lower on one leg with the other straight in front. Use your hands as much as you need, then reduce the help session after session.\n:::\n\n::: step pistol\nUnassisted: arms forward for balance, lower under control on one foot, then stand back up without bouncing. Go back to the assisted version if your heel lifts or your knee caves in.\n:::\n\n## How to train\n\n| Block | Exercise | Volume |\n|---|---|---|\n| Warm-up | Ankle and hip mobility, squats | 5 minutes |\n| Strength | Current step, each leg | 3 sets |\n| Control | Slow single-leg box squats to a chair | 3 sets of 5 per leg |\n| Mobility | Deep squat hold | 2 × 30 seconds |\n\n**Box squats to a chair** are very effective: sit down slowly on one leg, then stand up with both. Lower the box over the weeks.\n\n## Common mistakes\n\n- **Heel lifting.** A sign of stiff ankles: work on mobility and keep using a support.\n- **Knee caving in.** Keep your knee in line with your toes, even at the bottom.\n- **Dropping into the bottom.** Control the descent: the way up starts from a stable bottom position.\n- **Training one side only.** Always train both legs, starting with the weaker one.\n\n## Frequently asked questions\n\n### Why do I fall backwards in a pistol squat?\n\nUsually because of limited ankle mobility or an upright torso. Reach your arms forward, lean your torso slightly and practise with a support or a small weight held in front of you.\n\n### Are pistol squats bad for your knees?\n\nDone progressively, with your knee in line and no pain, they’re an excellent exercise. If your knee hurts, go back to split squats and get professional advice.\n\n### How long does it take to do a pistol squat?\n\nWith good mobility, a few weeks of regular practice is often enough. If your ankles limit you, it takes longer while you gain range.\n\n::: cta The \"Pistol squat\" path in KALIST\nAll six steps animated, your sets logged per leg, and the camera coach to track your squat depth.\n:::\n\nTo round out your leg training, try the [shrimp squat](/en/exercises/#shrimp-squat) and every other variation in the [exercise library](/en/exercises/)."
+  },
+  {
+   "lang": "en",
+   "type": "guide",
+   "title": "Handstand push-up progression: from pike push-ups to full reps",
+   "description": "Learn the handstand push-up in 5 steps: pike push-up, elevated pike, wall handstand, slow negative and full rep. Safety advice, plan and common mistakes.",
+   "keyword": "handstand push-up progression",
+   "tags": [
+    "handstand push-up",
+    "shoulders",
+    "push",
+    "advanced"
+   ],
+   "url": "https://kalist.fr/en/guides/handstand-push-up-progression/",
+   "translations": {
+    "fr": "https://kalist.fr/guides/handstand-push-up/",
+    "es": "https://kalist.fr/es/guias/progresion-handstand-push-up/",
+    "de": "https://kalist.fr/de/anleitungen/handstand-liegestuetz-progression/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "The **handstand push-up** is a vertical push-up, head down, heels against a wall. It's the bodyweight answer to the overhead press: your shoulders and triceps lift almost all of your weight.\n\nIt gets harder as your torso gets more vertical. So the progression tilts the push-up little by little, then teaches you to control the way down before the way up.\n\n## Before you start\n\nAim for 12 clean push-ups and a 20-second wall handstand first. Clear the space around you, put a thin mat under your head and warm up your wrists and shoulders. If your neck, shoulder or wrist hurts, end the session. If you have high blood pressure or an eye condition, get medical advice before training upside down.\n\n## The 5-step progression\n\n::: step pike-pushup\nHips high, body in an upside-down V. Bring your head in front of your hands, not between them: head and hands form a triangle. This is already the path of the final movement.\n:::\n\n::: step elevated-pike\nFeet on a stable chair or bench, hips above your shoulders. The higher the support, the closer you get to the load of a handstand push-up.\n:::\n\n::: step wall-handstand\nHold the handstand against the wall, arms straight, shoulders pushed toward your ears. Learn to come down calmly too, one foot after the other.\n:::\n\n::: step hspu-negative\nFrom the wall handstand, lower for 3 to 5 seconds until your head touches softly, then bring your feet down. The way down builds the strength you still lack on the way up.\n:::\n\n::: step handstand-pushup\nLower with control, brush the mat, then push the floor until your arms are straight. Keep your ribs down so your back doesn't arch.\n:::\n\n## How to train\n\n| Block | Exercise | Volume |\n|---|---|---|\n| Warm-up | Wrists, shoulders, scapular push-ups | 8 minutes |\n| Skill | Wall handstand | 3 × 20 seconds |\n| Strength | Current step | 4 sets of 3 to 6 |\n| Support work | Push-ups or dips | 2 to 3 sets |\n\nTwo sessions a week suit most people. Do this work first, while your shoulders are fresh, and keep one rep in reserve.\n\n## Common mistakes\n\n- **Head between the hands.** The elbows flare and the shoulder gets pinched. Look for the triangle.\n- **Dropping into the bottom.** If you can't slow down, go back to elevated pike push-ups.\n- **A heavily arched back.** Squeeze your glutes and set your hands about one hand-width from the wall.\n- **Skipping steps.** Your neck should never absorb a fall.\n\n## Frequently asked questions\n\n### Do I need a freestanding handstand first?\n\nNo. The wall takes care of balance and lets you train strength. You can follow the [handstand guide](/en/guides/handstand-progression/) in parallel.\n\n### What muscles do handstand push-ups work?\n\nMainly the shoulders and triceps, with help from the upper chest and traps, and your whole core to hold the line.\n\n### How do I increase the range of motion?\n\nOnce 5 reps to the floor are easy, place your hands on two stable supports of equal height so your head can drop below your hands. Add a few centimeters at a time.\n\n::: cta These five movements in KALIST\nEach step is animated from the right angle, your sets are saved, and the camera coach tracks the depth of your push-ups.\n:::\n\nBalance all this pushing with some pulling: start with your [first pull-up](/en/guides/first-pull-up/)."
+  },
+  {
+   "lang": "en",
+   "type": "guide",
+   "title": "One-arm push-up progression: how to get there with clean form",
+   "description": "Build a strict one-arm push-up in 5 steps: push-up, diamond, decline, archer and one-arm. Hand placement, training volume and common mistakes.",
+   "keyword": "one-arm push-up progression",
+   "tags": [
+    "one-arm push-up",
+    "push",
+    "unilateral",
+    "no equipment"
+   ],
+   "url": "https://kalist.fr/en/guides/one-arm-push-up-progression/",
+   "translations": {
+    "fr": "https://kalist.fr/guides/pompe-a-un-bras/",
+    "es": "https://kalist.fr/es/guias/progresion-flexion-a-una-mano/",
+    "de": "https://kalist.fr/de/anleitungen/einarmiger-liegestuetz-progression/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "The **one-arm push-up** takes pushing strength, but above all it takes resistance to rotation: your body wants to twist and your core has to stop it. That's why people who can do 40 push-ups often can't do a single one on one arm.\n\nA good progression therefore builds two things: load on one side, and a core that refuses to turn.\n\n## Before you start\n\nAim for 20 to 25 strict push-ups in a row. If you aren't there yet, the [first push-up](/en/guides/first-push-up/) guide gives you a solid base. Your wrist and elbow take a lot of load, so warm them up every session.\n\n## The 5-step progression\n\n::: step pushup\nStart with a flawless push-up: body straight, chest close to the floor, two seconds down. The quality you build here decides the rest.\n:::\n\n::: step diamond-pushup\nHands close together under your chest, elbows along your body. Your triceps take on more of the work, as they will on one arm.\n:::\n\n::: step decline-pushup\nFeet raised on a stable support, body braced. There's more load on your hands while the technique stays the same.\n:::\n\n::: step archer-pushup\nHands very wide: lower toward one arm while the other stays almost straight. Week by week, the straight arm helps less.\n:::\n\n::: step one-arm-pushup\nFeet wide, hand under your shoulder, other hand on your thigh or behind your back. Lower slowly with your hips level, then push up in one piece.\n:::\n\n## How to train\n\n| Block | Exercise | Volume |\n|---|---|---|\n| Warm-up | Wrists, shoulders, regular push-ups | 8 minutes |\n| Strength | Current step, each side | 4 sets of 3 to 6 |\n| Incline | One-arm push-up, hand on a high support | 3 sets of 3 to 5 each side |\n| Core | Side plank | 2 × 30 seconds each side |\n\nThe **incline one-arm push-up** is the most useful shortcut: hand on a table, then a bench, then a step. It keeps the real movement with less load. Train twice a week.\n\n## Common mistakes\n\n- **Twisting hips.** Widen your feet and tense the opposite thigh.\n- **Elbow flaring out.** Keep it close to your body to protect the shoulder.\n- **Training only your strong side.** Start with the weaker arm and match the reps on the other.\n- **Cutting the range short.** Raise the support rather than shortening the descent.\n\n## Frequently asked questions\n\n### How many push-ups should I be able to do first?\n\nAround twenty strict push-ups is a good base. Past that, adding reps helps less than moving to a harder variation.\n\n### Feet wide or together?\n\nWide to learn: your base is bigger and your body turns less. Bring them closer later to make it harder.\n\n### Is it bad for your shoulder?\n\nWith a slow progression and the elbow close to the body, most people tolerate it well. Sharp pain at the front of the shoulder means stop.\n\n::: cta These five movements in KALIST\nThe variations are animated, your sets are saved, and the camera coach checks the depth and alignment of your push-ups.\n:::\n\nTo build stronger triceps along the way, read about [diamond push-ups](/en/blog/diamond-push-ups-muscles-worked-and-form/)."
+  },
+  {
+   "lang": "en",
+   "type": "guide",
+   "title": "Ring muscle-up progression: 6 steps to a strict rep",
+   "description": "Learn the ring muscle-up: rows, support hold, pull-ups, false grip, ring dips and the transition. Six animated steps, requirements and mistakes to avoid.",
+   "keyword": "ring muscle-up progression",
+   "tags": [
+    "muscle-up",
+    "gymnastic rings",
+    "pull",
+    "advanced"
+   ],
+   "url": "https://kalist.fr/en/guides/ring-muscle-up-progression/",
+   "translations": {
+    "fr": "https://kalist.fr/guides/muscle-up-anneaux/",
+    "es": "https://kalist.fr/es/guias/progresion-muscle-up-anillas/",
+    "de": "https://kalist.fr/de/anleitungen/ring-muscle-up-progression/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "The **ring muscle-up** joins a pull-up and a dip with a slow transition, close to the body. Unlike a bar, rings turn and drift apart: you can't cheat with a swing, but your hands can travel around your torso, which makes the transition more natural.\n\nTwo skills make the difference: the **false grip**, which already places your wrist above the ring, and a rock-solid support hold.\n\n## Before you start\n\nAim for 8 strict pull-ups and 8 parallel bar dips. Check your rings: straps at the same height, a solid anchor point, buckles fully locked. New to rings? Start with these [ring exercises for beginners](/en/blog/gymnastic-rings-exercises-for-beginners/).\n\n## The 6-step progression\n\n::: step ring-row\nBody braced, pull the rings to your ribs with your elbows close. This low pull prepares the path of the transition.\n:::\n\n::: step ring-support\nArms straight, rings against your hips, palms turned slightly forward. Stay here for as long as the rings shake a lot.\n:::\n\n::: step pullup\nYour basic pulling strength. Bring up your chest, not only your chin: you'll need that height.\n:::\n\n::: step false-grip\nSet the crease of your wrist on the ring and close your hand. The grip is uncomfortable at first, so build it with short hangs.\n:::\n\n::: step ring-dip\nLower your shoulders below your elbows without letting the rings drift, then press back to straight arms.\n:::\n\n::: step ring-muscleup\nIn a false grip, pull the rings to your lower chest, move your head and shoulders forward, keep your elbows tight and finish with a dip.\n:::\n\n## How to train\n\n| Block | Exercise | Volume |\n|---|---|---|\n| Warm-up | Wrists, shoulders, ring rows | 10 minutes |\n| Skill | Feet-assisted transition, low rings | 4 sets of 4 |\n| Strength | Current step | 4 sets of 3 to 6 |\n| Stability | Ring support hold | 3 × 15 to 20 seconds |\n\nThe **feet-assisted transition** is your best tool: set the rings at chest height and use your legs just enough to get through. Two sessions a week are enough, because elbows need time.\n\n## Common mistakes\n\n- **Losing the false grip as you pull.** Squeeze hard and practice short pull-ups in that grip.\n- **Rings far from your body.** They should brush your chest during the transition.\n- **Elbows flaring.** Keep them along your ribs.\n- **Neglecting deep dips.** The transition ends in the lowest position of the dip.\n\n## Frequently asked questions\n\n### Is a bar or ring muscle-up easier?\n\nIt depends on your strengths. The bar asks for more explosive power, the rings for more stability and technique. The [bar muscle-up guide](/en/guides/muscle-up-progression/) covers the other route.\n\n### Is the false grip mandatory?\n\nFor a strict, slow muscle-up, almost always. Without it, you have to turn your hand over at the worst possible moment.\n\n### What if my elbows hurt?\n\nCut the volume, keep the exercises that don't hurt and build back up gradually. If the pain lasts, see a health professional.\n\n::: cta These six movements in KALIST\nEvery ring step is animated, your sets and holds are saved, and you can see which muscles are working.\n:::\n\nPolish the end of the movement too with our [dip form guide](/en/blog/dips-form-guide-for-beginners/)."
+  },
+  {
+   "lang": "en",
+   "type": "guide",
+   "title": "Toes to bar progression: strict reps without swinging",
+   "description": "Get strict toes to bar without swinging: floor leg raise, active hang, knee raise, compression, straight leg raise. Six animated steps and a weekly plan.",
+   "keyword": "toes to bar progression",
+   "tags": [
+    "toes to bar",
+    "abs",
+    "pull-up bar",
+    "core"
+   ],
+   "url": "https://kalist.fr/en/guides/toes-to-bar-progression/",
+   "translations": {
+    "fr": "https://kalist.fr/guides/toes-to-bar/",
+    "es": "https://kalist.fr/es/guias/progresion-toes-to-bar/",
+    "de": "https://kalist.fr/de/anleitungen/toes-to-bar-progression/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "**Toes to bar** means raising your feet to the bar while you hang from it. Done without momentum, it's one of the best bodyweight ab exercises, and a useful stepping stone to the L-sit and the front lever.\n\nThree things limit it: your grip, your compression strength (bringing your thighs to your belly) and the flexibility of your hamstrings. This progression trains all three.\n\n## Before you start\n\nYou should be able to hang for 30 seconds. If your grip fails before your abs, add two hangs at the end of each session. Also check that your bar is secure and that you have room to straighten your legs.\n\n## The 6-step progression\n\n::: step lying-leg-raise\nOn your back, lower back against the floor, raise and lower your legs slowly. Stop going down as soon as your back lifts.\n:::\n\n::: step active-hang\nHang with straight arms and pull your shoulders away from your ears. This position stops the swing: every rep starts and ends here.\n:::\n\n::: step knee-raise\nBring your knees above your hips by curling your pelvis. The curl is what counts, not the speed.\n:::\n\n::: step compression\nSitting with straight legs, lift your heels without leaning back. This small movement builds strength for the last part of the lift.\n:::\n\n::: step leg-raise\nLegs straight to horizontal or higher, then three seconds down. Bend your knees slightly if the swing comes back.\n:::\n\n::: step toes-to-bar\nPress the bar down with straight arms, curl your pelvis and bring your feet to the bar. Lower with control.\n:::\n\n## How to train\n\n| Block | Exercise | Volume |\n|---|---|---|\n| Warm-up | Active hang, floor leg raises | 5 minutes |\n| Strength | Current step | 3 to 4 sets |\n| Compression | Seated compression | 3 sets of 10 |\n| Flexibility | Forward fold stretch | 2 × 30 seconds |\n\nTwo to three sessions a week, after your pull-ups. Keep two reps in reserve: once your body starts swinging, the set is over.\n\n## Common mistakes\n\n- **Using momentum.** Pause for one second at the bottom between reps.\n- **Lifting only your thighs.** Without the pelvic curl, your abs do little work.\n- **Dropping your legs.** Half the work happens on the way down.\n- **Loose shoulders.** Stay in an active hang from start to finish.\n\n## Frequently asked questions\n\n### How do I stop swinging?\n\nSlow down, squeeze your legs together and press the bar down slightly. A strong [hollow body](/en/blog/hollow-body-hold-progressions/) helps a lot.\n\n### Do I need to be flexible?\n\nA little. If your knees always bend at the top, stretch your hamstrings after training. In the meantime, slightly bent knees are still a good version.\n\n### Strict or kipping toes to bar?\n\nStrict reps build strength. Kipping is a speed technique used in functional fitness: learn it later, on a solid base.\n\n::: cta These six movements in KALIST\nEach step is animated, your sets are saved, and the camera coach tracks the height of your legs.\n:::\n\nThat compression strength opens the door to the [L-sit](/en/guides/l-sit-progression/) and the [front lever](/en/guides/front-lever-progression/)."
+  },
+  {
+   "lang": "en",
+   "type": "guide",
+   "title": "Front split progression for beginners: 5 steps without forcing",
+   "description": "Work toward the front split: hip flexors, hamstrings, lizard stretch, active leg strength, then a supported slide. Weekly plan, safety and common mistakes.",
+   "keyword": "front split progression",
+   "tags": [
+    "front split",
+    "flexibility",
+    "mobility",
+    "hips"
+   ],
+   "url": "https://kalist.fr/en/guides/front-split-progression/",
+   "translations": {
+    "fr": "https://kalist.fr/guides/grand-ecart/",
+    "es": "https://kalist.fr/es/guias/progresion-spagat/",
+    "de": "https://kalist.fr/de/anleitungen/spagat-progression/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "The **front split** puts one leg in front and the other behind, with your hips facing forward. It depends on two separate kinds of flexibility: the back of the front thigh and the front of the back hip. Knowing which one holds you back saves a lot of time.\n\nFlexibility improves with consistency, not pain. A clear stretch you can breathe through is enough. Sharp pain in the knee or the hip crease means stop.\n\n## Before you start\n\nNever stretch cold. Walk, then do a few squats and lunges for five minutes, or put this session after your workout. Have two stable supports ready, such as thick books or yoga blocks, and a mat under your knee.\n\n## The 5-step progression\n\n::: step hip-flexor-stretch\nHalf-kneeling, tuck your pelvis and squeeze your back glute before moving forward. You should feel it at the front of your hip, not in your lower back.\n:::\n\n::: step half-split\nMove your hips back and lengthen your front leg, back long. Keep the knee soft: the stretch belongs in the middle of your thigh, not behind the knee.\n:::\n\n::: step lizard-stretch\nFront foot outside your hand, let your hips sink as you breathe. This low lunge opens the hip in several directions.\n:::\n\n::: step active-straight-leg-raise\nOn your back, lift one straight leg with your own muscles. Without this active strength, new flexibility fades fast.\n:::\n\n::: step front-split-prep\nHands on your supports, slide your front heel and back knee in opposite directions. Stop at a comfortable stretch and lower the supports over the weeks.\n:::\n\n## How to train\n\n| Block | Exercise | Volume |\n|---|---|---|\n| Warm-up | Walking, squats, lunges | 5 minutes |\n| Stretching | Steps 1 to 3, each side | 2 × 30 seconds |\n| Active strength | Straight leg raise | 2 sets of 6 each side |\n| Split | Supported slide, each side | 3 × 20 to 30 seconds |\n\nThree or four 15-minute sessions a week beat one long one. Write down the height of your supports: it's the most honest measure of progress.\n\n## Common mistakes\n\n- **Opening the hips to the side.** You seem to go lower, but the back hip no longer stretches. Keep both hips facing forward.\n- **Bouncing.** Jerky movement makes the muscle contract. Stay still and breathe out slowly.\n- **Forcing the back knee.** Rest it on a mat and keep weight in your hands.\n- **Forgetting one side.** Start with the tighter one.\n\n## Frequently asked questions\n\n### How long does it take to do the splits?\n\nAnywhere from a few months to more than a year, depending on your starting point, age and consistency. The shape of your hips matters too: not everyone reaches the floor, and the progress is still worth it.\n\n### Can I stretch every day?\n\nYes, if you keep it gentle. Save deep sessions for three or four days a week, with an easy day in between.\n\n### Does it help with calisthenics?\n\nYes. Mobile hips make the pistol squat, the L-sit and the handstand entry easier. The article on [hip mobility](/en/blog/hip-mobility-for-calisthenics/) completes this guide.\n\n::: cta These five movements in KALIST\nEach stretch is animated, with its duration and safety cues, and fits into your mobility sessions.\n:::\n\nFinish your sessions with these [stretches after training](/en/blog/stretching-after-calisthenics/)."
+  },
+  {
+   "lang": "en",
+   "type": "guide",
+   "title": "Bridge progression: open your shoulders and upper back",
+   "description": "Learn the gymnastics bridge in 5 steps: spine mobility, glute bridge, shoulder opening, wall slides and full bridge. Safety advice and a weekly plan.",
+   "keyword": "bridge progression",
+   "tags": [
+    "bridge",
+    "mobility",
+    "back",
+    "shoulders"
+   ],
+   "url": "https://kalist.fr/en/guides/bridge-progression/",
+   "translations": {
+    "fr": "https://kalist.fr/guides/pont-gymnastique/",
+    "es": "https://kalist.fr/es/guias/progresion-puente-gimnasia/",
+    "de": "https://kalist.fr/de/anleitungen/bruecke-progression/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "The **bridge** means pushing your body into an arch with your hands and feet on the floor. It strengthens the whole back of your body and makes up for hours of sitting. Many people feel it in the lower back, yet the real limit is almost always higher: stiff shoulders and a stiff mid-back.\n\nThis progression opens those areas first, then adds the push.\n\n## Before you start\n\nYour wrists must bend fully without pain. If you have back pain, an old injury or osteoporosis, ask a health professional before you begin. Always warm up for five to ten minutes.\n\n## The 5-step progression\n\n::: step cat-cow\nOn all fours, round then arch your back slowly, one vertebra at a time. You're learning to move the whole spine, not only the lower part.\n:::\n\n::: step glute-bridge\nOn your back, feet on the floor, lift your hips by squeezing your glutes. They protect your lower back in the full bridge.\n:::\n\n::: step puppy-stretch\nFrom all fours, walk your hands forward and let your chest sink, hips above your knees. Look for an opening under your arms.\n:::\n\n::: step wall-slides\nBack to the wall, slide your arms up without letting your ribs pop out. This overhead strength is what opens the bridge.\n:::\n\n::: step bridge-hold\nHands by your ears, fingers toward your shoulders, push through your feet, then your hands. Move your chest over your hands and breathe.\n:::\n\n## How to train\n\n| Block | Exercise | Volume |\n|---|---|---|\n| Warm-up | Wrists, cat-cow | 5 minutes |\n| Opening | Puppy stretch, wall slides | 2 sets of each |\n| Strength | Glute bridge | 2 sets of 15 |\n| Bridge | Current step | 4 × 5 to 10 seconds |\n\nTwo to three sessions a week are enough. One in-between step helps a lot: push up with the top of your head resting lightly on the floor, without loading it, before you straighten your arms.\n\n## Common mistakes\n\n- **Bending only in the lower back.** Squeeze your glutes and think of moving your chest forward.\n- **Feet too far away.** Bring your heels close to your hips, then move them out with experience.\n- **Elbows splaying.** Keep them pointing at the ceiling as you push up.\n- **Dropping down.** Tuck your chin and roll your back down slowly.\n\n## Frequently asked questions\n\n### Why can't I straighten my arms?\n\nUsually because of stiff shoulders, not a lack of strength. Spend more time on the puppy stretch and wall slides, and try placing your feet on a low step.\n\n### Is the bridge bad for your back?\n\nFor someone without back problems, a gradual, pain-free bridge is a common gymnastics exercise. A pinching pain in the lower back is your signal to go back one step.\n\n### How long should I hold a bridge?\n\nTen clean seconds are enough to improve. Add reps before you add time.\n\n::: cta These five movements in KALIST\nThe movements are animated, with safety cues and target times, and fit into your mobility sessions.\n:::\n\nMore open shoulders also help you balance on your hands: continue with the [handstand guide](/en/guides/handstand-progression/)."
   },
   {
    "lang": "en",
@@ -2150,6 +2486,30 @@
   {
    "lang": "es",
    "type": "guide",
+   "title": "Tu primera flexión: la progresión desde la pared",
+   "description": "Consigue tu primera flexión en 5 pasos: plancha, flexión en pared, inclinada, de rodillas y completa. Objetivos claros, plan semanal y errores que evitar.",
+   "keyword": "primera flexión",
+   "tags": [
+    "flexiones",
+    "principiante",
+    "sin material",
+    "empuje"
+   ],
+   "url": "https://kalist.fr/es/guias/primera-flexion/",
+   "translations": {
+    "fr": "https://kalist.fr/guides/premiere-pompe/",
+    "en": "https://kalist.fr/en/guides/first-push-up/",
+    "de": "https://kalist.fr/de/anleitungen/erster-liegestuetz/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "Una **primera flexión** completa consiste en mover algo más del 60 % de tu peso con el cuerpo recto. Si todavía no te sale, no es que seas «demasiado débil»: necesitas una versión a tu nivel y, después, un camino lógico.\n\nLa regla es sencilla: cuanto más altas están las manos, más fácil es la flexión. Por eso empezamos en la pared, bajamos hacia el suelo y mantenemos la misma técnica de principio a fin.\n\n## Antes de empezar\n\nColoca las manos un poco más abiertas que los hombros, con los dedos separados. Baja con los codos a 30–60° del torso, nunca abiertos en ángulo recto. Si tienes las muñecas sensibles, empieza con este [calentamiento de muñecas y hombros](/es/blog/calentamiento-calistenia-munecas-hombros/) o usa unos agarres.\n\n## La progresión en 5 pasos\n\n::: step plank\nAntes de empujar, aprende a mantenerte recto. Aprieta glúteos y abdomen y alinea la cabeza. Es justo la posición que tendrás que conservar durante toda la flexión.\n:::\n\n::: step wall-pushup\nManos en la pared a la altura del pecho y pies un paso atrás. Acerca el pecho y empuja. Aleja más los pies cuando 12 repeticiones te resulten fáciles.\n:::\n\n::: step incline-pushup\nManos en una mesa firme, luego en un banco y luego en un escalón. Cada apoyo más bajo añade carga. Es el paso más útil, porque conserva la posición real de la flexión.\n:::\n\n::: step knee-pushup\nRodillas en el suelo y cuerpo alineado de las rodillas a la cabeza. No dejes la cadera atrás. Esta versión prepara el empuje desde el suelo, sobre todo la parte baja.\n:::\n\n::: step pushup\nCuerpo recto, pecho hacia el suelo y empuja el suelo lejos de ti. Si te quedas bloqueado abajo, baja en 3 a 5 segundos, apoya las rodillas y vuelve a subir.\n:::\n\n## Cómo entrenar\n\n| Bloque | Ejercicio | Volumen |\n|---|---|---|\n| Calentamiento | Muñecas, hombros, flexiones en pared | 5 minutos |\n| Fuerza | Paso actual | 3 series, 2 repeticiones en reserva |\n| Bajada | Negativas lentas del paso siguiente | 3 series de 3 a 5 |\n| Core | Plancha frontal | 2 × 20 a 40 segundos |\n\nBastan tres sesiones por semana, con un día de descanso entre ellas. Pasa al siguiente paso cuando alcances el objetivo indicado en tres series limpias.\n\n## Errores frecuentes\n\n- **Cadera hundida.** El abdomen cede antes que los brazos: vuelve a un apoyo más alto.\n- **Codos muy abiertos.** El hombro trabaja en mala posición. Acércalos al torso.\n- **Medias repeticiones.** Vale más una flexión inclinada completa que media flexión en el suelo.\n- **Ir al fallo cada día.** Los músculos mejoran mientras descansas.\n\n## Preguntas frecuentes\n\n### ¿Cuánto se tarda en conseguir la primera flexión?\n\nA menudo unas semanas con tres sesiones semanales, pero depende de tu peso, tu fuerza inicial y tu constancia. Mide el progreso por la altura del apoyo: si baja, avanzas.\n\n### ¿Hay que hacer flexiones de rodillas?\n\nAyudan, pero no bastan por sí solas. Las inclinadas se parecen más a la flexión completa porque todo el cuerpo sigue firme. Combina las dos.\n\n### ¿Se pueden hacer flexiones todos los días?\n\nPara empezar no hace falta. Lo explicamos en el artículo sobre [cuántas flexiones al día](/es/blog/cuantas-flexiones-al-dia/).\n\n::: cta Estos cinco movimientos en KALIST\nCada paso está animado, tus series quedan guardadas y el entrenador por cámara cuenta las repeticiones y comprueba tu alineación.\n:::\n\n¿Ya tienes tu primera flexión? Sigue con la [progresión de flexiones de principiante a avanzado](/es/blog/progresion-flexiones-principiante-avanzado/) o apunta a la [flexión a una mano](/es/guias/progresion-flexion-a-una-mano/)."
+  },
+  {
+   "lang": "es",
+   "type": "guide",
    "title": "Cómo conseguir tu primera dominada: progresión en 5 pasos",
    "description": "Progresión para tu primera dominada en 5 pasos: cuelgue pasivo y activo, remo australiano, negativas y dominada estricta. Objetivos y errores frecuentes.",
    "keyword": "progresión primera dominada",
@@ -2313,6 +2673,150 @@
    "cover": null,
    "cover_alt": null,
    "markdown": "La **pistol squat** es una sentadilla sobre una pierna, con la otra pierna estirada delante de ti. Es la habilidad de piernas de referencia en calistenia: fuerza, equilibrio y movilidad en un solo movimiento, sin ningún material.\n\nSi no puedes bajar o volver a subir, normalmente no es solo falta de fuerza: la movilidad del tobillo, el equilibrio y el control abajo importan igual. Esta **progresión de la pistol squat**, de la ruta «Pistol squat» de KALIST, entrena las tres cosas en seis pasos.\n\n## Antes de empezar\n\nComprueba tu **movilidad de tobillo**: con el pie plano a unos 10 cm de una pared, ¿puedes tocar la pared con la rodilla sin levantar el talón? Si no, tu talón se levantará abajo del todo en la pistol. Trabaja tus tobillos en paralelo y usa un apoyo para ayudarte en la progresión.\n\n## La progresión en 6 pasos\n\n::: step squat\nPies a la anchura de los hombros, rodillas siguiendo la dirección de tus dedos, baja en sentadilla todo lo que permita tu movilidad con los talones en el suelo. Una sentadilla profunda y controlada es la base de todo.\n:::\n\n::: step lunge\nDa un paso atrás, dobla ambas rodillas y empuja con tu pie delantero para volver. La zancada inversa introduce el trabajo a una pierna con una red de seguridad.\n:::\n\n::: step split-squat\nPies fijos en posición de zancada, baja en línea recta y sube empujando con tu pie delantero. Más control que la zancada y un gran constructor de fuerza a una pierna.\n:::\n\n::: step cossack\nPies muy separados, desplaza tu peso sobre una pierna manteniendo la otra estirada hacia un lado. La cossack squat construye movilidad de cadera y tobillo en una posición profunda.\n:::\n\n::: step assisted-pistol\nSujeta un apoyo fijo (el marco de una puerta, una barra o un poste) y baja sobre una pierna con la otra estirada delante. Usa las manos todo lo que necesites y reduce la ayuda sesión tras sesión.\n:::\n\n::: step pistol\nSin ayuda: brazos hacia delante para equilibrarte, baja con control sobre un pie y vuelve a ponerte de pie sin rebotar. Vuelve a la versión asistida si tu talón se levanta o tu rodilla se mete hacia dentro.\n:::\n\n## Cómo entrenar\n\n| Bloque | Ejercicio | Volumen |\n|---|---|---|\n| Calentamiento | Movilidad de tobillo y cadera, sentadillas | 5 minutos |\n| Fuerza | Paso actual, cada pierna | 3 series |\n| Control | Sentadillas lentas a una pierna en una silla | 3 series de 5 por pierna |\n| Movilidad | Mantenimiento de sentadilla profunda | 2 × 30 segundos |\n\nLas **sentadillas en una silla** son muy eficaces: siéntate despacio sobre una pierna y ponte de pie con las dos. Baja la altura de la silla con las semanas.\n\n## Errores frecuentes\n\n- **Talón que se levanta.** Señal de tobillos rígidos: trabaja la movilidad y sigue usando un apoyo.\n- **Rodilla que se mete hacia dentro.** Mantén tu rodilla en línea con tus dedos, incluso abajo del todo.\n- **Dejarte caer abajo.** Controla la bajada: la subida empieza desde una posición baja estable.\n- **Entrenar un solo lado.** Entrena siempre ambas piernas, empezando por la más débil.\n\n## Preguntas frecuentes\n\n### ¿Por qué me caigo hacia atrás en una pistol squat?\n\nNormalmente, por una movilidad de tobillo limitada o un torso demasiado vertical. Extiende los brazos hacia delante, inclina ligeramente el torso y practica con un apoyo o un pequeño peso sostenido delante de ti.\n\n### ¿Las pistol squats son malas para las rodillas?\n\nHechas de forma progresiva, con la rodilla en línea y sin dolor, son un ejercicio excelente. Si te duele la rodilla, vuelve a las split squats y busca consejo profesional.\n\n### ¿Cuánto se tarda en conseguir una pistol squat?\n\nCon buena movilidad, unas semanas de práctica regular suelen ser suficientes. Si tus tobillos te limitan, lleva más tiempo mientras ganas rango.\n\n::: cta La ruta «Pistol squat» en KALIST\nLos seis pasos animados, tus series registradas por pierna y el entrenador con cámara para seguir la profundidad de tu sentadilla.\n:::\n\nPara completar tu entrenamiento de piernas, prueba la [shrimp squat](/es/ejercicios/#shrimp-squat) y todas las demás variantes en la [biblioteca de ejercicios](/es/ejercicios/)."
+  },
+  {
+   "lang": "es",
+   "type": "guide",
+   "title": "Handstand push-up: progresión hacia la flexión en pino",
+   "description": "Aprende el handstand push-up en 5 pasos: flexión en pica, pica elevada, pino en la pared, bajada lenta y flexión completa. Seguridad, plan y errores.",
+   "keyword": "handstand push-up progresión",
+   "tags": [
+    "handstand push-up",
+    "hombros",
+    "empuje",
+    "avanzado"
+   ],
+   "url": "https://kalist.fr/es/guias/progresion-handstand-push-up/",
+   "translations": {
+    "fr": "https://kalist.fr/guides/handstand-push-up/",
+    "en": "https://kalist.fr/en/guides/handstand-push-up-progression/",
+    "de": "https://kalist.fr/de/anleitungen/handstand-liegestuetz-progression/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "El **handstand push-up** es una flexión en vertical, cabeza abajo y con los talones en la pared. Es el equivalente del press militar con el peso corporal: hombros y tríceps levantan casi todo tu peso.\n\nLa dificultad sube a medida que el torso se pone vertical. Por eso la progresión inclina la flexión poco a poco y enseña a controlar la bajada antes que la subida.\n\n## Antes de empezar\n\nBusca primero 12 flexiones limpias y 20 segundos de pino en la pared. Despeja el espacio, pon una esterilla fina bajo la cabeza y calienta muñecas y hombros. Si te duele el cuello, el hombro o la muñeca, termina la sesión. Si tienes hipertensión o un problema ocular, consulta a un médico antes de entrenar cabeza abajo.\n\n## La progresión en 5 pasos\n\n::: step pike-pushup\nCadera alta y cuerpo en V invertida. Lleva la cabeza por delante de las manos, no entre ellas: cabeza y manos forman un triángulo. Ya es la trayectoria del movimiento final.\n:::\n\n::: step elevated-pike\nPies en una silla o un banco estable y cadera sobre los hombros. Cuanto más alto el apoyo, más te acercas a la carga del handstand push-up.\n:::\n\n::: step wall-handstand\nMantén el pino contra la pared con los brazos rectos y los hombros empujando hacia las orejas. Aprende también a bajar con calma, un pie tras otro.\n:::\n\n::: step hspu-negative\nDesde el pino en la pared, baja en 3 a 5 segundos hasta apoyar la cabeza con suavidad y después baja los pies. La bajada crea la fuerza que aún falta en la subida.\n:::\n\n::: step handstand-pushup\nBaja con control, roza la esterilla y empuja el suelo hasta estirar los brazos. Mantén las costillas recogidas para no arquear la espalda.\n:::\n\n## Cómo entrenar\n\n| Bloque | Ejercicio | Volumen |\n|---|---|---|\n| Calentamiento | Muñecas, hombros, flexiones escapulares | 8 minutos |\n| Técnica | Pino en la pared | 3 × 20 segundos |\n| Fuerza | Paso actual | 4 series de 3 a 6 |\n| Refuerzo | Flexiones o fondos | 2 a 3 series |\n\nDos sesiones por semana van bien a la mayoría. Haz este trabajo al principio, con los hombros frescos, y guarda una repetición en reserva.\n\n## Errores frecuentes\n\n- **Cabeza entre las manos.** Los codos se abren y el hombro se pinza. Busca el triángulo.\n- **Dejarse caer abajo.** Si no puedes frenar, vuelve a la flexión en pica elevada.\n- **Espalda muy arqueada.** Aprieta los glúteos y coloca las manos a un palmo de la pared.\n- **Saltarse pasos.** El cuello nunca debe amortiguar una caída.\n\n## Preguntas frecuentes\n\n### ¿Necesito dominar el pino libre?\n\nNo. La pared se encarga del equilibrio y te deja trabajar la fuerza. Puedes seguir la [guía del handstand](/es/guias/progresion-handstand/) en paralelo.\n\n### ¿Qué músculos trabaja el handstand push-up?\n\nSobre todo hombros y tríceps, con ayuda del pecho superior y los trapecios, y todo el core para mantener la línea.\n\n### ¿Cómo aumento el recorrido?\n\nCuando 5 repeticiones hasta el suelo sean fáciles, pon las manos en dos apoyos estables de la misma altura para que la cabeza baje por debajo de las manos. Añade unos centímetros cada vez.\n\n::: cta Estos cinco movimientos en KALIST\nLos pasos están animados desde el ángulo adecuado, tus series quedan guardadas y el entrenador por cámara sigue el recorrido de tus flexiones.\n:::\n\nEquilibra tanto empuje con tracción: empieza por tu [primera dominada](/es/guias/primera-dominada/)."
+  },
+  {
+   "lang": "es",
+   "type": "guide",
+   "title": "Flexión a una mano: progresión para lograrla con buena técnica",
+   "description": "Consigue la flexión a una mano en 5 pasos: clásica, diamante, declinada, arquero y a una mano. Colocación, volumen de entrenamiento y errores frecuentes.",
+   "keyword": "flexión a una mano",
+   "tags": [
+    "flexión a una mano",
+    "empuje",
+    "unilateral",
+    "sin material"
+   ],
+   "url": "https://kalist.fr/es/guias/progresion-flexion-a-una-mano/",
+   "translations": {
+    "fr": "https://kalist.fr/guides/pompe-a-un-bras/",
+    "en": "https://kalist.fr/en/guides/one-arm-push-up-progression/",
+    "de": "https://kalist.fr/de/anleitungen/einarmiger-liegestuetz-progression/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "La **flexión a una mano** pide fuerza de empuje, pero sobre todo resistencia a la rotación: el cuerpo quiere girar y el core tiene que impedirlo. Por eso hay personas que hacen 40 flexiones y no logran ni una con un solo brazo.\n\nUna buena progresión aumenta dos cosas: la carga en un lado y la firmeza contra el giro.\n\n## Antes de empezar\n\nBusca 20 a 25 flexiones estrictas seguidas. Si aún no llegas, la guía de la [primera flexión](/es/guias/primera-flexion/) te da una base sólida. La muñeca y el codo reciben mucha carga: caliéntalos en cada sesión.\n\n## La progresión en 5 pasos\n\n::: step pushup\nEmpieza con una flexión impecable: cuerpo recto, pecho cerca del suelo y dos segundos de bajada. La calidad de aquí decide el resto.\n:::\n\n::: step diamond-pushup\nManos juntas bajo el pecho y codos pegados al cuerpo. Los tríceps asumen más trabajo, igual que con un solo brazo.\n:::\n\n::: step decline-pushup\nPies elevados en un apoyo estable y cuerpo firme. Aumenta la carga en las manos sin cambiar la técnica.\n:::\n\n::: step archer-pushup\nManos muy separadas: baja hacia un brazo mientras el otro queda casi recto. Con las semanas, el brazo recto ayuda cada vez menos.\n:::\n\n::: step one-arm-pushup\nPies separados, mano bajo el hombro y la otra en el muslo o en la espalda. Baja despacio con la cadera paralela al suelo y empuja en bloque.\n:::\n\n## Cómo entrenar\n\n| Bloque | Ejercicio | Volumen |\n|---|---|---|\n| Calentamiento | Muñecas, hombros, flexiones clásicas | 8 minutos |\n| Fuerza | Paso actual, por lado | 4 series de 3 a 6 |\n| Inclinada | Flexión a una mano con apoyo alto | 3 series de 3 a 5 por lado |\n| Core | Plancha lateral | 2 × 30 segundos por lado |\n\nLa **flexión a una mano inclinada** es el atajo más útil: mano en una mesa, luego en un banco y luego en un escalón. Mantiene el movimiento real con menos carga. Entrena dos veces por semana.\n\n## Errores frecuentes\n\n- **Cadera que gira.** Separa más los pies y aprieta el muslo contrario.\n- **Codo abierto.** Mantenlo cerca del cuerpo para proteger el hombro.\n- **Entrenar solo el lado fuerte.** Empieza por el brazo débil e iguala las repeticiones.\n- **Recorrido corto.** Sube el apoyo antes que recortar la bajada.\n\n## Preguntas frecuentes\n\n### ¿Cuántas flexiones debo hacer antes de intentarlo?\n\nUnas veinte flexiones estrictas son una buena base. A partir de ahí, sumar repeticiones ayuda menos que pasar a una variante más difícil.\n\n### ¿Pies separados o juntos?\n\nSeparados para aprender: la base es más ancha y el cuerpo gira menos. Júntalos después para aumentar la dificultad.\n\n### ¿Es mala para el hombro?\n\nCon una progresión lenta y el codo cerca del cuerpo, la mayoría la tolera bien. Un dolor agudo en la parte delantera del hombro es señal de parar.\n\n::: cta Estos cinco movimientos en KALIST\nLas variantes están animadas, tus series quedan guardadas y el entrenador por cámara comprueba la profundidad y la alineación de tus flexiones.\n:::\n\nPara reforzar los tríceps en paralelo, lee el artículo sobre las [flexiones diamante](/es/blog/flexiones-diamante-tecnica-musculos/)."
+  },
+  {
+   "lang": "es",
+   "type": "guide",
+   "title": "Muscle-up en anillas: la progresión en 6 pasos",
+   "description": "Aprende el muscle-up en anillas: remo, soporte, dominadas, false grip, fondos y transición. Seis pasos animados, requisitos previos y errores que evitar.",
+   "keyword": "muscle-up en anillas",
+   "tags": [
+    "muscle-up",
+    "anillas",
+    "tracción",
+    "avanzado"
+   ],
+   "url": "https://kalist.fr/es/guias/progresion-muscle-up-anillas/",
+   "translations": {
+    "fr": "https://kalist.fr/guides/muscle-up-anneaux/",
+    "en": "https://kalist.fr/en/guides/ring-muscle-up-progression/",
+    "de": "https://kalist.fr/de/anleitungen/ring-muscle-up-progression/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "El **muscle-up en anillas** une una dominada y un fondo con una transición lenta, pegada al cuerpo. A diferencia de la barra, las anillas giran y se separan: no puedes hacer trampa con el impulso, pero las manos pasan alrededor del torso y la transición resulta más natural.\n\nDos habilidades marcan la diferencia: el **false grip**, que ya coloca la muñeca por encima de la anilla, y un soporte totalmente estable.\n\n## Antes de empezar\n\nBusca 8 dominadas estrictas y 8 fondos en paralelas. Revisa las anillas: correas a la misma altura, anclaje sólido y hebillas bien cerradas. Si es material nuevo para ti, empieza por estos [ejercicios en anillas para principiantes](/es/blog/ejercicios-anillas-gimnasia-principiantes/).\n\n## La progresión en 6 pasos\n\n::: step ring-row\nCon el cuerpo firme, lleva las anillas a las costillas y mantén los codos cerca. Este tirón bajo prepara la trayectoria de la transición.\n:::\n\n::: step ring-support\nBrazos rectos, anillas pegadas a la cadera y palmas giradas un poco hacia delante. Quédate aquí mientras las anillas tiemblen mucho.\n:::\n\n::: step pullup\nTu fuerza de tracción básica. Sube el pecho, no solo la barbilla: necesitarás esa altura.\n:::\n\n::: step false-grip\nApoya el pliegue de la muñeca en la anilla y cierra la mano. Al principio es incómodo: acumula suspensiones cortas.\n:::\n\n::: step ring-dip\nBaja los hombros por debajo de los codos sin que se separen las anillas y vuelve a estirar los brazos.\n:::\n\n::: step ring-muscleup\nEn false grip, lleva las anillas a la parte baja del pecho, adelanta cabeza y hombros, mantén los codos cerrados y termina con un fondo.\n:::\n\n## Cómo entrenar\n\n| Bloque | Ejercicio | Volumen |\n|---|---|---|\n| Calentamiento | Muñecas, hombros, remo en anillas | 10 minutos |\n| Técnica | Transición con pies en el suelo, anillas bajas | 4 series de 4 |\n| Fuerza | Paso actual | 4 series de 3 a 6 |\n| Estabilidad | Soporte en anillas | 3 × 15 a 20 segundos |\n\nLa **transición con los pies en el suelo** es tu mejor herramienta: pon las anillas a la altura del pecho y ayúdate de las piernas lo justo para pasar. Dos sesiones por semana bastan, porque los codos necesitan tiempo.\n\n## Errores frecuentes\n\n- **Perder el false grip al tirar.** Aprieta fuerte y practica dominadas cortas con ese agarre.\n- **Anillas lejos del cuerpo.** Deben rozar el pecho en la transición.\n- **Codos abiertos.** Mantenlos junto a las costillas.\n- **Descuidar el fondo profundo.** La transición acaba en la posición más baja del fondo.\n\n## Preguntas frecuentes\n\n### ¿Es más fácil el muscle-up en barra o en anillas?\n\nDepende de tus puntos fuertes. La barra pide más explosividad; las anillas, más estabilidad y técnica. La [guía del muscle-up en barra](/es/guias/progresion-muscle-up/) explica la otra vía.\n\n### ¿Es obligatorio el false grip?\n\nPara un muscle-up estricto y lento, casi siempre. Sin él, hay que girar la mano en el peor momento.\n\n### ¿Qué hago si me duelen los codos?\n\nReduce el volumen, conserva los ejercicios que no duelen y vuelve poco a poco. Si el dolor persiste, consulta a un profesional de la salud.\n\n::: cta Estos seis movimientos en KALIST\nCada paso en anillas está animado, tus series y tiempos quedan guardados y ves qué músculos trabajan.\n:::\n\nMejora también el final del movimiento con el artículo sobre la [técnica de fondos](/es/blog/fondos-en-paralelas-tecnica-variantes/)."
+  },
+  {
+   "lang": "es",
+   "type": "guide",
+   "title": "Toes to bar: progresión para tocar la barra sin balanceo",
+   "description": "Consigue los pies a la barra (toes to bar) sin impulso: elevación en el suelo, suspensión activa, rodillas, compresión y piernas rectas. Plan semanal.",
+   "keyword": "toes to bar progresión",
+   "tags": [
+    "toes to bar",
+    "abdominales",
+    "barra de dominadas",
+    "core"
+   ],
+   "url": "https://kalist.fr/es/guias/progresion-toes-to-bar/",
+   "translations": {
+    "fr": "https://kalist.fr/guides/toes-to-bar/",
+    "en": "https://kalist.fr/en/guides/toes-to-bar-progression/",
+    "de": "https://kalist.fr/de/anleitungen/toes-to-bar-progression/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "El **toes to bar**, o pies a la barra, consiste en subir los pies hasta la barra mientras cuelgas de ella. Hecho sin impulso, es uno de los mejores ejercicios de abdominales con el peso corporal y un paso útil hacia el L-sit y el front lever.\n\nTres cosas lo limitan: el agarre, la fuerza de compresión (acercar los muslos al abdomen) y la flexibilidad de la parte posterior de las piernas. Esta progresión trabaja las tres.\n\n## Antes de empezar\n\nDebes poder colgarte 30 segundos. Si el agarre falla antes que el abdomen, añade dos suspensiones al final de la sesión. Comprueba también que la barra está bien fijada y que tienes espacio para estirar las piernas.\n\n## La progresión en 6 pasos\n\n::: step lying-leg-raise\nBoca arriba, con la zona lumbar contra el suelo, sube y baja las piernas despacio. Detén la bajada en cuanto la espalda se despegue.\n:::\n\n::: step active-hang\nCuelga con los brazos rectos y aleja los hombros de las orejas. Esta posición frena el balanceo: cada repetición sale de aquí y vuelve aquí.\n:::\n\n::: step knee-raise\nSube las rodillas por encima de la cadera enrollando la pelvis. Lo que cuenta es ese giro, no la velocidad.\n:::\n\n::: step compression\nSentado con las piernas rectas, despega los talones sin echar el torso atrás. Este pequeño gesto crea la fuerza del tramo final.\n:::\n\n::: step leg-raise\nPiernas rectas hasta la horizontal o más arriba y tres segundos de bajada. Dobla un poco las rodillas si vuelve el balanceo.\n:::\n\n::: step toes-to-bar\nEmpuja la barra hacia abajo con los brazos rectos, enrolla la pelvis y lleva los pies a la barra. Baja con control.\n:::\n\n## Cómo entrenar\n\n| Bloque | Ejercicio | Volumen |\n|---|---|---|\n| Calentamiento | Suspensión activa, elevaciones en el suelo | 5 minutos |\n| Fuerza | Paso actual | 3 a 4 series |\n| Compresión | Compresión sentado | 3 series de 10 |\n| Flexibilidad | Flexión hacia delante | 2 × 30 segundos |\n\nDos o tres sesiones por semana, después de las dominadas. Guarda dos repeticiones en reserva: en cuanto el cuerpo se balancea, la serie ha terminado.\n\n## Errores frecuentes\n\n- **Usar impulso.** Haz una pausa de un segundo abajo entre repeticiones.\n- **Subir solo los muslos.** Sin enrollar la pelvis, el abdomen trabaja poco.\n- **Soltar la bajada.** La mitad del trabajo está al bajar.\n- **Hombros sueltos.** Mantén la suspensión activa de principio a fin.\n\n## Preguntas frecuentes\n\n### ¿Cómo dejo de balancearme?\n\nBaja la velocidad, junta las piernas y empuja un poco la barra hacia abajo. Un [hollow body](/es/blog/hollow-body-posicion-hueca/) sólido ayuda mucho.\n\n### ¿Hace falta ser flexible?\n\nUn poco. Si las rodillas siempre se doblan arriba, estira la parte posterior de las piernas después de entrenar. Mientras tanto, unas rodillas algo flexionadas siguen siendo una buena versión.\n\n### ¿Toes to bar estricto o con kipping?\n\nEl estricto crea fuerza. El kipping es una técnica de velocidad del entrenamiento funcional: se aprende después, sobre una base sólida.\n\n::: cta Estos seis movimientos en KALIST\nLos pasos están animados, tus series quedan guardadas y el entrenador por cámara sigue la altura de tus piernas.\n:::\n\nEsa fuerza de compresión abre la puerta del [L-sit](/es/guias/progresion-l-sit/) y del [front lever](/es/guias/progresion-front-lever/)."
+  },
+  {
+   "lang": "es",
+   "type": "guide",
+   "title": "Spagat frontal: progresión para principiantes sin forzar",
+   "description": "Avanza hacia el spagat frontal: flexores de cadera, isquiotibiales, zancada del lagarto, fuerza activa y bajada con apoyos. Plan semanal y seguridad.",
+   "keyword": "spagat progresión",
+   "tags": [
+    "spagat",
+    "flexibilidad",
+    "movilidad",
+    "caderas"
+   ],
+   "url": "https://kalist.fr/es/guias/progresion-spagat/",
+   "translations": {
+    "fr": "https://kalist.fr/guides/grand-ecart/",
+    "en": "https://kalist.fr/en/guides/front-split-progression/",
+    "de": "https://kalist.fr/de/anleitungen/spagat-progression/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "El **spagat frontal** coloca una pierna delante y otra detrás, con la pelvis mirando al frente. Depende de dos flexibilidades distintas: la parte posterior del muslo delantero y la parte frontal de la cadera trasera. Saber cuál te frena ahorra mucho tiempo.\n\nLa flexibilidad mejora con constancia, no con dolor. Basta una tensión clara que te deje respirar. Un dolor agudo en la rodilla o en el pliegue de la cadera significa parar.\n\n## Antes de empezar\n\nNo estires nunca en frío. Camina y haz unas sentadillas y zancadas durante cinco minutos, o coloca esta sesión después del entrenamiento. Prepara dos apoyos estables, como libros gruesos o bloques de yoga, y una esterilla bajo la rodilla.\n\n## La progresión en 5 pasos\n\n::: step hip-flexor-stretch\nCon una rodilla en el suelo, mete la pelvis y aprieta el glúteo de atrás antes de avanzar. Debes notarlo delante de la cadera, no en la zona lumbar.\n:::\n\n::: step half-split\nLleva la cadera atrás y alarga la pierna delantera con la espalda larga. Mantén la rodilla suelta: el estiramiento va en la mitad del muslo, no detrás de la rodilla.\n:::\n\n::: step lizard-stretch\nPie delantero por fuera de la mano, deja bajar la pelvis mientras respiras. Esta zancada baja abre la cadera en varias direcciones.\n:::\n\n::: step active-straight-leg-raise\nBoca arriba, levanta una pierna recta con tus propios músculos. Sin esta fuerza activa, la flexibilidad ganada se pierde pronto.\n:::\n\n::: step front-split-prep\nManos en los apoyos, desliza el talón delantero y la rodilla trasera en sentidos opuestos. Párate en una tensión cómoda y baja los apoyos con las semanas.\n:::\n\n## Cómo entrenar\n\n| Bloque | Ejercicio | Volumen |\n|---|---|---|\n| Calentamiento | Caminar, sentadillas, zancadas | 5 minutos |\n| Estiramientos | Pasos 1 a 3, cada lado | 2 × 30 segundos |\n| Fuerza activa | Elevación de pierna recta | 2 series de 6 por lado |\n| Spagat | Bajada con apoyos, cada lado | 3 × 20 a 30 segundos |\n\nTres o cuatro sesiones de quince minutos por semana rinden más que una larga. Apunta la altura de los apoyos: es la medida más honesta de tu progreso.\n\n## Errores frecuentes\n\n- **Abrir la pelvis hacia un lado.** Parece que bajas más, pero la cadera trasera deja de estirarse. Mantén las dos caderas al frente.\n- **Rebotar.** Los tirones hacen que el músculo se contraiga. Quédate quieto y suelta el aire despacio.\n- **Forzar la rodilla trasera.** Apóyala en una esterilla y reparte peso en las manos.\n- **Olvidar un lado.** Empieza por el menos flexible.\n\n## Preguntas frecuentes\n\n### ¿Cuánto se tarda en hacer el spagat?\n\nDe unos meses a más de un año, según tu punto de partida, tu edad y tu constancia. La forma de la cadera también cuenta: no todo el mundo llega al suelo, y avanzar sigue siendo útil.\n\n### ¿Puedo estirar todos los días?\n\nSí, si la intensidad es suave. Reserva las sesiones profundas para tres o cuatro días y deja un día fácil entre ellas.\n\n### ¿Sirve para la calistenia?\n\nSí. Unas caderas móviles facilitan la pistol squat, el L-sit y la entrada al pino. El artículo sobre [movilidad de cadera](/es/blog/movilidad-de-cadera-calistenia/) completa esta guía.\n\n::: cta Estos cinco movimientos en KALIST\nCada estiramiento está animado, con su duración y sus consejos de seguridad, y encaja en tus sesiones de movilidad.\n:::\n\nTermina tus sesiones con estos [estiramientos después de entrenar](/es/blog/estiramientos-despues-de-calistenia/)."
+  },
+  {
+   "lang": "es",
+   "type": "guide",
+   "title": "El puente de gimnasia: progresión para espalda y hombros",
+   "description": "Aprende el puente en 5 pasos: movilidad de columna, puente de glúteos, apertura de hombros, deslizamientos en pared y puente completo. Con consejos.",
+   "keyword": "puente gimnasia progresión",
+   "tags": [
+    "puente",
+    "movilidad",
+    "espalda",
+    "hombros"
+   ],
+   "url": "https://kalist.fr/es/guias/progresion-puente-gimnasia/",
+   "translations": {
+    "fr": "https://kalist.fr/guides/pont-gymnastique/",
+    "en": "https://kalist.fr/en/guides/bridge-progression/",
+    "de": "https://kalist.fr/de/anleitungen/bruecke-progression/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "El **puente** consiste en empujar el cuerpo en arco con manos y pies en el suelo. Refuerza toda la cadena posterior y compensa las horas que pasas sentado. Mucha gente lo nota en la zona lumbar, pero el límite real casi siempre está más arriba: hombros y espalda media rígidos.\n\nEsta progresión abre primero esas zonas y después añade el empuje.\n\n## Antes de empezar\n\nLas muñecas deben doblarse por completo sin dolor. Si tienes dolor de espalda, una lesión antigua u osteoporosis, consulta a un profesional de la salud antes de empezar. Calienta siempre de cinco a diez minutos.\n\n## La progresión en 5 pasos\n\n::: step cat-cow\nA cuatro patas, redondea y arquea la espalda despacio, vértebra a vértebra. Aprendes a mover toda la columna y no solo la parte baja.\n:::\n\n::: step glute-bridge\nBoca arriba, con los pies en el suelo, sube la cadera apretando los glúteos. Son ellos los que protegen la zona lumbar en el puente completo.\n:::\n\n::: step puppy-stretch\nA cuatro patas, avanza las manos y deja bajar el pecho con la cadera sobre las rodillas. Busca la apertura bajo los brazos.\n:::\n\n::: step wall-slides\nEspalda en la pared, desliza los brazos hacia arriba sin que las costillas se abran. Esta fuerza por encima de la cabeza es la que abre el puente.\n:::\n\n::: step bridge-hold\nManos junto a las orejas, dedos hacia los hombros, empuja con los pies y luego con las manos. Lleva el pecho sobre las manos y respira.\n:::\n\n## Cómo entrenar\n\n| Bloque | Ejercicio | Volumen |\n|---|---|---|\n| Calentamiento | Muñecas, gato-vaca | 5 minutos |\n| Apertura | Estiramiento del cachorro, deslizamientos en pared | 2 series de cada |\n| Fuerza | Puente de glúteos | 2 series de 15 |\n| Puente | Paso actual | 4 × 5 a 10 segundos |\n\nBastan dos o tres sesiones por semana. Un paso intermedio ayuda mucho: empuja en puente con la coronilla apoyada en el suelo, sin cargar peso en ella, antes de estirar los brazos.\n\n## Errores frecuentes\n\n- **Doblar solo la zona lumbar.** Aprieta los glúteos y piensa en llevar el pecho hacia delante.\n- **Pies demasiado lejos.** Acerca los talones a la cadera y aléjalos con la experiencia.\n- **Codos que se abren.** Mantenlos apuntando al techo mientras subes.\n- **Bajar de golpe.** Mete la barbilla y desenrolla la espalda despacio.\n\n## Preguntas frecuentes\n\n### ¿Por qué no consigo estirar los brazos?\n\nCasi siempre por hombros rígidos, no por falta de fuerza. Dedica más tiempo al estiramiento del cachorro y a los deslizamientos en pared, y prueba con los pies en un escalón bajo.\n\n### ¿El puente es malo para la espalda?\n\nEn una persona sin problemas de espalda, un puente progresivo y sin dolor es un ejercicio habitual en gimnasia. Un pinchazo en la zona lumbar es la señal para volver un paso atrás.\n\n### ¿Cuánto tiempo hay que aguantar?\n\nDiez segundos limpios bastan para progresar. Añade repeticiones antes que tiempo.\n\n::: cta Estos cinco movimientos en KALIST\nLos movimientos están animados, con consejos de seguridad y el tiempo que debes buscar, y encajan en tus sesiones de movilidad.\n:::\n\nUnos hombros más abiertos también ayudan a equilibrarte sobre las manos: sigue con la [guía del handstand](/es/guias/progresion-handstand/)."
   },
   {
    "lang": "es",
@@ -3221,6 +3725,30 @@
   {
    "lang": "de",
    "type": "guide",
+   "title": "Der erste Liegestütz: die Progression von der Wand zum Boden",
+   "description": "Dein erster Liegestütz in 5 Schritten: Unterarmstütz, Wand, erhöhte Hände, Knie und voller Liegestütz. Klare Ziele, Wochenplan und typische Fehler.",
+   "keyword": "erster Liegestütz",
+   "tags": [
+    "Liegestütze",
+    "Anfänger",
+    "ohne Geräte",
+    "Drücken"
+   ],
+   "url": "https://kalist.fr/de/anleitungen/erster-liegestuetz/",
+   "translations": {
+    "fr": "https://kalist.fr/guides/premiere-pompe/",
+    "en": "https://kalist.fr/en/guides/first-push-up/",
+    "es": "https://kalist.fr/es/guias/primera-flexion/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "Beim **ersten Liegestütz** bewegst du etwas mehr als 60 % deines Körpergewichts und hältst den Körper dabei gerade. Wenn es noch nicht klappt, bist du nicht „zu schwach“: Du brauchst eine Variante auf deinem Niveau und danach einen logischen Weg.\n\nDie Regel ist einfach: Je höher deine Hände, desto leichter der Liegestütz. Deshalb beginnen wir an der Wand, arbeiten uns zum Boden vor und behalten die ganze Zeit dieselbe Technik.\n\n## Bevor du anfängst\n\nSetz die Hände etwas weiter als schulterbreit auf, Finger gespreizt. Senk dich mit den Ellbogen 30–60° vom Oberkörper ab, nie im rechten Winkel nach außen. Bei empfindlichen Handgelenken hilft dieses [Aufwärmen für Handgelenke und Schultern](/de/blog/calisthenics-aufwaermen-handgelenke-schultern/), oder du nimmst Liegestützgriffe.\n\n## Die Progression in 5 Schritten\n\n::: step plank\nLerne erst, gerade zu bleiben. Spann Gesäß und Bauch an und halte den Kopf in einer Linie. Genau diese Position brauchst du im ganzen Liegestütz.\n:::\n\n::: step wall-pushup\nHände auf Brusthöhe an die Wand, Füße einen Schritt zurück. Brust zur Wand, dann wegdrücken. Stell die Füße weiter nach hinten, sobald 12 Wiederholungen leicht sind.\n:::\n\n::: step incline-pushup\nHände auf einen stabilen Tisch, dann auf eine Bank, dann auf eine Stufe. Jede tiefere Stütze bringt mehr Last. Das ist der nützlichste Schritt, weil die echte Liegestützposition bleibt.\n:::\n\n::: step knee-pushup\nKnie am Boden, Körper von den Knien bis zum Kopf gerade. Lass die Hüfte nicht zurück. Diese Variante bereitet das Drücken vom Boden vor, vor allem ganz unten.\n:::\n\n::: step pushup\nKörper gerade, Brust zum Boden, dann den Boden wegdrücken. Bleibst du unten hängen, senk dich 3 bis 5 Sekunden ab, setz die Knie auf und komm wieder hoch.\n:::\n\n## So trainierst du\n\n| Block | Übung | Umfang |\n|---|---|---|\n| Aufwärmen | Handgelenke, Schultern, Wandliegestütze | 5 Minuten |\n| Kraft | Aktueller Schritt | 3 Sätze, 2 Wiederholungen in Reserve |\n| Absenken | Langsame Negative des nächsten Schritts | 3 Sätze mit 3 bis 5 |\n| Rumpf | Unterarmstütz | 2 × 20 bis 40 Sekunden |\n\nDrei Einheiten pro Woche reichen, mit einem Ruhetag dazwischen. Geh weiter, wenn du das angegebene Ziel in drei sauberen Sätzen erreichst.\n\n## Typische Fehler\n\n- **Durchhängende Hüfte.** Der Rumpf gibt vor den Armen nach: Geh zurück zu einer höheren Stütze.\n- **Ellbogen weit außen.** Das bringt die Schulter in eine schlechte Position. Führ sie näher am Körper.\n- **Halbe Wiederholungen.** Ein voller erhöhter Liegestütz ist besser als ein halber am Boden.\n- **Jeden Tag bis zum Versagen.** Muskeln werden in der Pause stärker.\n\n## Häufige Fragen\n\n### Wie lange dauert es bis zum ersten Liegestütz?\n\nOft einige Wochen bei drei Einheiten pro Woche. Es hängt aber von Gewicht, Ausgangskraft und Regelmäßigkeit ab. Miss den Fortschritt an der Höhe der Stütze: Wird sie niedriger, kommst du voran.\n\n### Brauche ich Liegestütze auf den Knien?\n\nSie helfen, reichen allein aber nicht. Erhöhte Liegestütze sind näher am vollen Liegestütz, weil der ganze Körper gespannt bleibt. Nutze beide.\n\n### Kann ich jeden Tag Liegestütze machen?\n\nAm Anfang ist das nicht nötig. Mehr dazu im Artikel [wie viele Liegestütze am Tag](/de/blog/wie-viele-liegestuetze-am-tag/).\n\n::: cta Diese fünf Übungen in KALIST\nJeder Schritt ist animiert, deine Sätze werden gespeichert, und der Kamera-Coach zählt mit und prüft deine Körperlinie.\n:::\n\nDer erste Liegestütz sitzt? Weiter geht es mit der [Liegestütz-Progression für Anfänger und Fortgeschrittene](/de/blog/liegestuetz-progression-anfaenger-fortgeschrittene/) oder dem [einarmigen Liegestütz](/de/anleitungen/einarmiger-liegestuetz-progression/)."
+  },
+  {
+   "lang": "de",
+   "type": "guide",
    "title": "Erster Klimmzug lernen: die Progression in 5 Schritten",
    "description": "Ersten Klimmzug lernen in 5 Schritten: Dead Hang, Active Hang, Australian Rows, negative und strikte Klimmzüge. Mit Zielen und typischen Fehlern.",
    "keyword": "ersten klimmzug lernen",
@@ -3384,6 +3912,150 @@
    "cover": null,
    "cover_alt": null,
    "markdown": "Der **Pistol Squat** ist eine Kniebeuge auf einem Bein, das andere Bein gestreckt vor dir gehalten. Er ist die Maßstab-Fähigkeit für die Beine im Calisthenics: Kraft, Balance und Mobilität in einer Bewegung, ganz ohne Geräte.\n\nWenn du nicht herunter- oder wieder hochkommst, liegt es meist nicht nur an fehlender Kraft: Sprunggelenk-Mobilität, Balance und Kontrolle in der tiefen Position zählen genauso. Diese **Pistol Squat Progression** aus dem Pfad „Pistol Squat“ in KALIST trainiert alle drei in sechs Schritten.\n\n## Bevor du anfängst\n\nTeste deine **Sprunggelenk-Mobilität**: Fuß flach etwa 10 cm vor einer Wand – kannst du die Wand mit dem Knie berühren, ohne die Ferse anzuheben? Wenn nicht, wird sich deine Ferse in der tiefen Pistol-Position heben. Arbeite parallel an deinen Sprunggelenken und nutze eine Stütze, die dir durch die Progression hilft.\n\n## Die Progression in 6 Schritten\n\n::: step squat\nFüße schulterbreit, Knie in Richtung der Zehen, gehe so tief in die Kniebeuge, wie deine Mobilität es mit Fersen am Boden erlaubt. Eine tiefe, kontrollierte Kniebeuge ist die Basis von allem.\n:::\n\n::: step lunge\nMache einen Schritt zurück, beuge beide Knie und drücke dich dann über den vorderen Fuß zurück. Der Reverse Lunge führt die einbeinige Arbeit mit Sicherheitsnetz ein.\n:::\n\n::: step split-squat\nFüße fest in Ausfallschritt-Stellung, senke dich gerade nach unten ab und steige über den vorderen Fuß wieder auf. Mehr Kontrolle als beim Lunge und ein großartiger Kraftaufbau für ein Bein.\n:::\n\n::: step cossack\nFüße sehr weit auseinander, verlagere dein Gewicht auf ein Bein und halte das andere gestreckt zur Seite. Der Cossack Squat baut Hüft- und Sprunggelenk-Mobilität in tiefer Position auf.\n:::\n\n::: step assisted-pistol\nHalte dich an einer festen Stütze fest (Türrahmen, Stange oder Pfosten) und senke dich auf einem Bein ab, das andere gestreckt nach vorn. Nutze die Hände so viel wie nötig und reduziere die Hilfe Einheit für Einheit.\n:::\n\n::: step pistol\nOhne Hilfe: Arme nach vorn für die Balance, senke dich kontrolliert auf einem Fuß ab und stehe dann ohne Federn wieder auf. Gehe zur unterstützten Variante zurück, wenn sich deine Ferse hebt oder dein Knie nach innen kippt.\n:::\n\n## So trainierst du\n\n| Block | Übung | Umfang |\n|---|---|---|\n| Aufwärmen | Sprunggelenk- und Hüftmobilität, Kniebeugen | 5 Minuten |\n| Kraft | Aktueller Schritt, jedes Bein | 3 Sätze |\n| Kontrolle | Langsame einbeinige Box Squats auf einen Stuhl | 3 Sätze à 5 pro Bein |\n| Mobilität | Tiefe Kniebeuge halten | 2 × 30 Sekunden |\n\n**Box Squats auf einen Stuhl** sind sehr effektiv: Setze dich langsam auf einem Bein hin und stehe dann mit beiden auf. Senke die Box über die Wochen ab.\n\n## Typische Fehler\n\n- **Ferse hebt sich.** Ein Zeichen steifer Sprunggelenke: Arbeite an der Mobilität und nutze weiterhin eine Stütze.\n- **Knie kippt nach innen.** Halte dein Knie in einer Linie mit den Zehen, auch in der tiefen Position.\n- **In die tiefe Position fallen.** Kontrolliere das Absenken: Der Weg nach oben beginnt aus einer stabilen tiefen Position.\n- **Nur eine Seite trainieren.** Trainiere immer beide Beine und beginne mit dem schwächeren.\n\n## Häufige Fragen\n\n### Warum falle ich beim Pistol Squat nach hinten?\n\nMeist wegen eingeschränkter Sprunggelenk-Mobilität oder eines zu aufrechten Oberkörpers. Strecke die Arme nach vorn, neige den Oberkörper leicht und übe mit einer Stütze oder einem kleinen Gewicht vor dir.\n\n### Sind Pistol Squats schlecht für die Knie?\n\nProgressiv ausgeführt, mit Knie in einer Linie und ohne Schmerz, sind sie eine hervorragende Übung. Wenn dein Knie schmerzt, gehe zurück zu Split Squats und hole dir professionellen Rat.\n\n### Wie lange dauert es, einen Pistol Squat zu lernen?\n\nBei guter Mobilität reichen oft wenige Wochen regelmäßigen Übens. Begrenzen dich deine Sprunggelenke, dauert es länger, während du Bewegungsumfang gewinnst.\n\n::: cta Der Pfad „Pistol Squat“ in KALIST\nAlle sechs Schritte animiert, deine Sätze pro Bein protokolliert und der Kamera-Coach zur Kontrolle deiner Kniebeuge-Tiefe.\n:::\n\nUm dein Beintraining abzurunden, probiere den [Shrimp Squat](/de/uebungen/#shrimp-squat) und alle anderen Varianten in der [Übungsbibliothek](/de/uebungen/)."
+  },
+  {
+   "lang": "de",
+   "type": "guide",
+   "title": "Handstand-Liegestütz: Progression vom Pike bis zur vollen Wiederholung",
+   "description": "Handstand-Liegestütz lernen in 5 Schritten: Pike, erhöhter Pike, Handstand an der Wand, langsames Absenken, volle Wiederholung. Sicherheit und Plan.",
+   "keyword": "Handstand Liegestütz Progression",
+   "tags": [
+    "Handstand-Liegestütz",
+    "Schultern",
+    "Drücken",
+    "Fortgeschrittene"
+   ],
+   "url": "https://kalist.fr/de/anleitungen/handstand-liegestuetz-progression/",
+   "translations": {
+    "fr": "https://kalist.fr/guides/handstand-push-up/",
+    "en": "https://kalist.fr/en/guides/handstand-push-up-progression/",
+    "es": "https://kalist.fr/es/guias/progresion-handstand-push-up/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "Der **Handstand-Liegestütz** ist ein senkrechter Liegestütz, Kopf nach unten, Fersen an der Wand. Er ist das Gegenstück zum Schulterdrücken mit dem eigenen Körper: Schultern und Trizeps heben fast dein ganzes Gewicht.\n\nJe senkrechter der Oberkörper, desto schwerer wird es. Die Progression richtet den Liegestütz deshalb Stück für Stück auf und übt das Absenken vor dem Hochdrücken.\n\n## Bevor du anfängst\n\nZiel sind zuerst 12 saubere Liegestütze und 20 Sekunden Handstand an der Wand. Schaff Platz, leg eine dünne Matte unter den Kopf und wärme Handgelenke und Schultern auf. Bei Schmerzen in Nacken, Schulter oder Handgelenk beende die Einheit. Bei Bluthochdruck oder Augenerkrankungen hol dir ärztlichen Rat, bevor du kopfüber trainierst.\n\n## Die Progression in 5 Schritten\n\n::: step pike-pushup\nHüfte hoch, Körper wie ein umgedrehtes V. Führ den Kopf vor die Hände, nicht dazwischen: Kopf und Hände bilden ein Dreieck. Das ist schon der Weg der fertigen Bewegung.\n:::\n\n::: step elevated-pike\nFüße auf einen stabilen Stuhl oder eine Bank, Hüfte über den Schultern. Je höher die Stütze, desto näher kommst du der Last des Handstand-Liegestützes.\n:::\n\n::: step wall-handstand\nHalte den Handstand an der Wand, Arme gestreckt, Schultern Richtung Ohren geschoben. Übe auch das ruhige Herunterkommen, ein Fuß nach dem anderen.\n:::\n\n::: step hspu-negative\nSenk dich aus dem Wandhandstand in 3 bis 5 Sekunden ab, bis der Kopf sanft aufsetzt, und nimm dann die Füße herunter. Das Absenken baut die Kraft auf, die nach oben noch fehlt.\n:::\n\n::: step handstand-pushup\nKontrolliert absenken, die Matte leicht berühren, dann den Boden wegdrücken, bis die Arme gestreckt sind. Halte die Rippen unten, damit der Rücken nicht ins Hohlkreuz geht.\n:::\n\n## So trainierst du\n\n| Block | Übung | Umfang |\n|---|---|---|\n| Aufwärmen | Handgelenke, Schultern, Schulterblatt-Liegestütze | 8 Minuten |\n| Technik | Handstand an der Wand | 3 × 20 Sekunden |\n| Kraft | Aktueller Schritt | 4 Sätze mit 3 bis 6 |\n| Ergänzung | Liegestütze oder Dips | 2 bis 3 Sätze |\n\nZwei Einheiten pro Woche passen für die meisten. Trainiere das am Anfang, mit frischen Schultern, und behalte eine Wiederholung in Reserve.\n\n## Typische Fehler\n\n- **Kopf zwischen den Händen.** Die Ellbogen weichen aus und die Schulter klemmt. Such das Dreieck.\n- **Unten fallen lassen.** Kannst du nicht bremsen, geh zurück zum erhöhten Pike.\n- **Starkes Hohlkreuz.** Spann das Gesäß an und setz die Hände etwa eine Handbreit vor die Wand.\n- **Schritte überspringen.** Der Nacken darf nie einen Sturz abfangen.\n\n## Häufige Fragen\n\n### Muss ich den freien Handstand können?\n\nNein. Die Wand übernimmt das Gleichgewicht, du trainierst die Kraft. Die [Handstand-Anleitung](/de/anleitungen/handstand-progression/) kannst du parallel nutzen.\n\n### Welche Muskeln trainiert der Handstand-Liegestütz?\n\nVor allem Schultern und Trizeps, dazu obere Brust und Trapez, und den ganzen Rumpf für die gerade Linie.\n\n### Wie vergrößere ich den Bewegungsumfang?\n\nWenn 5 Wiederholungen bis zum Boden leicht sind, setz die Hände auf zwei stabile, gleich hohe Stützen, damit der Kopf unter die Hände sinken kann. Steigere dich um wenige Zentimeter.\n\n::: cta Diese fünf Übungen in KALIST\nDie Schritte sind aus dem richtigen Blickwinkel animiert, deine Sätze werden gespeichert, und der Kamera-Coach verfolgt die Tiefe deiner Liegestütze.\n:::\n\nGleiche das viele Drücken mit Ziehen aus: Fang mit dem [ersten Klimmzug](/de/anleitungen/erster-klimmzug/) an."
+  },
+  {
+   "lang": "de",
+   "type": "guide",
+   "title": "Einarmiger Liegestütz: die Progression mit sauberer Technik",
+   "description": "Der einarmige Liegestütz in 5 Schritten: klassisch, Diamant, Füße erhöht, Archer und einarmig. Handposition, Trainingsumfang und typische Fehler.",
+   "keyword": "einarmiger Liegestütz",
+   "tags": [
+    "einarmiger Liegestütz",
+    "Drücken",
+    "einseitig",
+    "ohne Geräte"
+   ],
+   "url": "https://kalist.fr/de/anleitungen/einarmiger-liegestuetz-progression/",
+   "translations": {
+    "fr": "https://kalist.fr/guides/pompe-a-un-bras/",
+    "en": "https://kalist.fr/en/guides/one-arm-push-up-progression/",
+    "es": "https://kalist.fr/es/guias/progresion-flexion-a-una-mano/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "Der **einarmige Liegestütz** verlangt Druckkraft, vor allem aber Widerstand gegen Drehung: Der Körper will kippen, und der Rumpf muss das verhindern. Darum schaffen Menschen mit 40 Liegestützen oft keinen einzigen auf einem Arm.\n\nEine gute Progression steigert also zwei Dinge: die Last auf einer Seite und die Spannung gegen das Verdrehen.\n\n## Bevor du anfängst\n\nZiel sind 20 bis 25 strikte Liegestütze am Stück. Bist du noch nicht so weit, gibt dir die Anleitung zum [ersten Liegestütz](/de/anleitungen/erster-liegestuetz/) eine solide Basis. Handgelenk und Ellbogen tragen viel Last: Wärm sie in jeder Einheit auf.\n\n## Die Progression in 5 Schritten\n\n::: step pushup\nBeginne mit einem tadellosen Liegestütz: Körper gerade, Brust nah am Boden, zwei Sekunden absenken. Die Qualität hier entscheidet über den Rest.\n:::\n\n::: step diamond-pushup\nHände eng unter der Brust, Ellbogen am Körper. Der Trizeps übernimmt mehr Arbeit, wie später auf einem Arm.\n:::\n\n::: step decline-pushup\nFüße auf einer stabilen Erhöhung, Körper fest. Auf den Händen liegt mehr Last, die Technik bleibt gleich.\n:::\n\n::: step archer-pushup\nHände sehr weit: Senk dich zu einem Arm ab, der andere bleibt fast gestreckt. Woche für Woche hilft der gestreckte Arm weniger.\n:::\n\n::: step one-arm-pushup\nFüße weit, Hand unter der Schulter, andere Hand am Oberschenkel oder auf dem Rücken. Langsam absenken, Hüfte parallel zum Boden, dann als Einheit hochdrücken.\n:::\n\n## So trainierst du\n\n| Block | Übung | Umfang |\n|---|---|---|\n| Aufwärmen | Handgelenke, Schultern, klassische Liegestütze | 8 Minuten |\n| Kraft | Aktueller Schritt, pro Seite | 4 Sätze mit 3 bis 6 |\n| Erhöht | Einarmig, Hand auf hoher Stütze | 3 Sätze mit 3 bis 5 pro Seite |\n| Rumpf | Seitstütz | 2 × 30 Sekunden pro Seite |\n\nDer **einarmige Liegestütz mit erhöhter Hand** ist die nützlichste Abkürzung: Hand auf einen Tisch, dann auf eine Bank, dann auf eine Stufe. So übst du die echte Bewegung mit weniger Last. Trainiere zweimal pro Woche.\n\n## Typische Fehler\n\n- **Verdrehte Hüfte.** Stell die Füße weiter und spann den gegenüberliegenden Oberschenkel an.\n- **Ellbogen weit außen.** Halte ihn nah am Körper, das schützt die Schulter.\n- **Nur die starke Seite trainieren.** Beginne mit dem schwächeren Arm und mach auf der anderen Seite gleich viele.\n- **Zu kurzer Weg.** Erhöhe lieber die Stütze, statt weniger tief zu gehen.\n\n## Häufige Fragen\n\n### Wie viele Liegestütze sollte ich vorher schaffen?\n\nRund zwanzig strikte Liegestütze sind eine gute Basis. Danach bringen mehr Wiederholungen weniger als eine schwerere Variante.\n\n### Füße weit oder eng?\n\nZum Lernen weit: Die Basis ist breiter und der Körper dreht weniger. Später stellst du sie enger, um es schwerer zu machen.\n\n### Ist die Übung schlecht für die Schulter?\n\nMit langsamer Steigerung und dem Ellbogen nah am Körper vertragen die meisten sie gut. Stechender Schmerz vorne in der Schulter heißt aufhören.\n\n::: cta Diese fünf Übungen in KALIST\nDie Varianten sind animiert, deine Sätze werden gespeichert, und der Kamera-Coach prüft Tiefe und Körperlinie deiner Liegestütze.\n:::\n\nFür mehr Trizepskraft lies den Artikel über [Diamant-Liegestütze](/de/blog/diamond-liegestuetze-technik-muskeln/)."
+  },
+  {
+   "lang": "de",
+   "type": "guide",
+   "title": "Ring-Muscle-up: die Progression in 6 Schritten",
+   "description": "Ring-Muscle-up lernen: Rudern, Stütz, Klimmzüge, False Grip, Ring-Dips und Übergang. Sechs animierte Schritte, Voraussetzungen und typische Fehler.",
+   "keyword": "Ring Muscle-up Progression",
+   "tags": [
+    "Muscle-up",
+    "Turnringe",
+    "Ziehen",
+    "Fortgeschrittene"
+   ],
+   "url": "https://kalist.fr/de/anleitungen/ring-muscle-up-progression/",
+   "translations": {
+    "fr": "https://kalist.fr/guides/muscle-up-anneaux/",
+    "en": "https://kalist.fr/en/guides/ring-muscle-up-progression/",
+    "es": "https://kalist.fr/es/guias/progresion-muscle-up-anillas/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "Der **Ring-Muscle-up** verbindet Klimmzug und Dip mit einem langsamen Übergang nah am Körper. Anders als die Stange drehen sich Ringe und driften auseinander: Mit Schwung schummeln geht nicht, dafür können die Hände um den Oberkörper wandern. Das macht den Übergang natürlicher.\n\nZwei Fähigkeiten machen den Unterschied: der **False Grip**, bei dem das Handgelenk schon über dem Ring liegt, und ein völlig stabiler Stütz.\n\n## Bevor du anfängst\n\nZiel sind 8 strikte Klimmzüge und 8 Dips am Barren. Prüf deine Ringe: Gurte gleich lang, stabile Aufhängung, Schnallen fest geschlossen. Sind Ringe neu für dich, fang mit diesen [Turnringe-Übungen für Anfänger](/de/blog/turnringe-uebungen-anfaenger/) an.\n\n## Die Progression in 6 Schritten\n\n::: step ring-row\nKörper fest, zieh die Ringe zu den Rippen und halte die Ellbogen nah. Dieser tiefe Zug bereitet den Weg des Übergangs vor.\n:::\n\n::: step ring-support\nArme gestreckt, Ringe an der Hüfte, Handflächen leicht nach vorn gedreht. Bleib hier, solange die Ringe stark zittern.\n:::\n\n::: step pullup\nDeine grundlegende Zugkraft. Zieh die Brust hoch, nicht nur das Kinn: Diese Höhe wirst du brauchen.\n:::\n\n::: step false-grip\nLeg die Falte des Handgelenks auf den Ring und schließ die Hand. Der Griff ist anfangs unangenehm: Sammle kurze Hänge.\n:::\n\n::: step ring-dip\nSenk die Schultern unter die Ellbogen, ohne dass die Ringe auseinandergehen, und drück dich zurück in den gestreckten Stütz.\n:::\n\n::: step ring-muscleup\nZieh die Ringe im False Grip zur unteren Brust, bring Kopf und Schultern nach vorn, halte die Ellbogen eng und beende die Bewegung mit einem Dip.\n:::\n\n## So trainierst du\n\n| Block | Übung | Umfang |\n|---|---|---|\n| Aufwärmen | Handgelenke, Schultern, Ringrudern | 10 Minuten |\n| Technik | Übergang mit Fußhilfe, tiefe Ringe | 4 Sätze mit 4 |\n| Kraft | Aktueller Schritt | 4 Sätze mit 3 bis 6 |\n| Stabilität | Ringstütz | 3 × 15 bis 20 Sekunden |\n\nDer **Übergang mit Fußhilfe** ist dein bestes Werkzeug: Häng die Ringe auf Brusthöhe und hilf mit den Beinen nur so viel wie nötig. Zwei Einheiten pro Woche reichen, denn Ellbogen brauchen Zeit.\n\n## Typische Fehler\n\n- **False Grip beim Ziehen verlieren.** Greif fest zu und übe kurze Klimmzüge in diesem Griff.\n- **Ringe weit vom Körper.** Beim Übergang sollen sie die Brust streifen.\n- **Ellbogen nach außen.** Halte sie an den Rippen.\n- **Tiefe Dips vernachlässigen.** Der Übergang endet in der tiefsten Position des Dips.\n\n## Häufige Fragen\n\n### Was ist leichter: Muscle-up an der Stange oder an Ringen?\n\nDas hängt von deinen Stärken ab. Die Stange verlangt mehr Explosivkraft, die Ringe mehr Stabilität und Technik. Die [Anleitung zum Muscle-up an der Stange](/de/anleitungen/muscle-up-progression/) zeigt den anderen Weg.\n\n### Ist der False Grip Pflicht?\n\nFür einen strikten, langsamen Muscle-up fast immer. Ohne ihn musst du die Hand im ungünstigsten Moment umsetzen.\n\n### Was tun, wenn die Ellbogen schmerzen?\n\nVerringere den Umfang, behalte schmerzfreie Übungen bei und steigere dich langsam wieder. Bleibt der Schmerz, lass dich medizinisch beraten.\n\n::: cta Diese sechs Übungen in KALIST\nJeder Schritt an den Ringen ist animiert, Sätze und Haltezeiten werden gespeichert, und du siehst, welche Muskeln arbeiten.\n:::\n\nVerbessere auch das Ende der Bewegung mit dem Artikel zur [Dips-Technik](/de/blog/dips-technik-varianten-fehler/)."
+  },
+  {
+   "lang": "de",
+   "type": "guide",
+   "title": "Toes to Bar: Progression ohne Schwung bis zur Stange",
+   "description": "Strikte Toes to Bar ohne Schwung: Beinheben am Boden, aktiver Hang, Knieheben, Kompression und gestreckte Beine. Sechs animierte Schritte mit Wochenplan.",
+   "keyword": "Toes to Bar Progression",
+   "tags": [
+    "Toes to Bar",
+    "Bauchmuskeln",
+    "Klimmzugstange",
+    "Rumpf"
+   ],
+   "url": "https://kalist.fr/de/anleitungen/toes-to-bar-progression/",
+   "translations": {
+    "fr": "https://kalist.fr/guides/toes-to-bar/",
+    "en": "https://kalist.fr/en/guides/toes-to-bar-progression/",
+    "es": "https://kalist.fr/es/guias/progresion-toes-to-bar/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "Bei **Toes to Bar** hängst du an der Stange und hebst die Füße bis zu ihr hoch. Ohne Schwung ist das eine der besten Bauchübungen mit dem eigenen Körpergewicht und ein nützlicher Schritt Richtung L-Sit und Front Lever.\n\nDrei Dinge begrenzen dich: der Griff, die Kompressionskraft (Oberschenkel zum Bauch ziehen) und die Beweglichkeit der Beinrückseite. Diese Progression trainiert alle drei.\n\n## Bevor du anfängst\n\nDu solltest 30 Sekunden hängen können. Gibt der Griff vor dem Bauch nach, häng am Ende der Einheit zweimal zusätzlich. Prüf auch, ob die Stange fest sitzt und genug Platz für gestreckte Beine da ist.\n\n## Die Progression in 6 Schritten\n\n::: step lying-leg-raise\nAuf dem Rücken, unterer Rücken am Boden, Beine langsam heben und senken. Stopp das Absenken, sobald sich der Rücken löst.\n:::\n\n::: step active-hang\nHäng mit gestreckten Armen und zieh die Schultern von den Ohren weg. Diese Position stoppt das Schwingen: Jede Wiederholung beginnt und endet hier.\n:::\n\n::: step knee-raise\nHeb die Knie über die Hüfte, indem du das Becken einrollst. Das Einrollen zählt, nicht das Tempo.\n:::\n\n::: step compression\nSitz mit gestreckten Beinen und heb die Fersen, ohne dich zurückzulehnen. Diese kleine Bewegung baut Kraft für das letzte Stück auf.\n:::\n\n::: step leg-raise\nGestreckte Beine bis zur Waagerechten oder höher, dann drei Sekunden absenken. Beug die Knie leicht, wenn du wieder schwingst.\n:::\n\n::: step toes-to-bar\nDrück die Stange mit gestreckten Armen nach unten, roll das Becken ein und bring die Füße zur Stange. Kontrolliert absenken.\n:::\n\n## So trainierst du\n\n| Block | Übung | Umfang |\n|---|---|---|\n| Aufwärmen | Aktiver Hang, Beinheben am Boden | 5 Minuten |\n| Kraft | Aktueller Schritt | 3 bis 4 Sätze |\n| Kompression | Kompression im Sitzen | 3 Sätze mit 10 |\n| Beweglichkeit | Vorbeuge | 2 × 30 Sekunden |\n\nZwei bis drei Einheiten pro Woche, nach den Klimmzügen. Behalte zwei Wiederholungen in Reserve: Sobald der Körper schwingt, ist der Satz vorbei.\n\n## Typische Fehler\n\n- **Schwung holen.** Mach unten zwischen den Wiederholungen eine Sekunde Pause.\n- **Nur die Oberschenkel heben.** Ohne Einrollen des Beckens arbeitet der Bauch kaum.\n- **Beine fallen lassen.** Die halbe Arbeit steckt im Absenken.\n- **Lockere Schultern.** Bleib von Anfang bis Ende im aktiven Hang.\n\n## Häufige Fragen\n\n### Wie höre ich auf zu schwingen?\n\nWerde langsamer, press die Beine zusammen und drück die Stange leicht nach unten. Ein starker [Hollow Body](/de/blog/hollow-body-hold-uebung/) hilft sehr.\n\n### Muss ich beweglich sein?\n\nEin wenig. Beugen sich die Knie oben immer, dehne die Beinrückseite nach dem Training. Bis dahin sind leicht gebeugte Knie eine gute Variante.\n\n### Strikt oder mit Kipping?\n\nStrikte Wiederholungen bauen Kraft auf. Kipping ist eine Tempotechnik aus dem Functional Fitness: Lern sie später, auf einer soliden Basis.\n\n::: cta Diese sechs Übungen in KALIST\nDie Schritte sind animiert, deine Sätze werden gespeichert, und der Kamera-Coach verfolgt die Höhe deiner Beine.\n:::\n\nDiese Kompressionskraft öffnet dir die Tür zum [L-Sit](/de/anleitungen/l-sit-progression/) und zum [Front Lever](/de/anleitungen/front-lever-progression/)."
+  },
+  {
+   "lang": "de",
+   "type": "guide",
+   "title": "Spagat lernen: Progression für Anfänger ohne Zwang",
+   "description": "Schritt für Schritt zum Längsspagat: Hüftbeuger, Beinrückseite, Eidechse, aktive Kraft und Absenken mit Stützen. Wochenplan und Sicherheitstipps.",
+   "keyword": "Spagat Progression",
+   "tags": [
+    "Spagat",
+    "Beweglichkeit",
+    "Mobilität",
+    "Hüfte"
+   ],
+   "url": "https://kalist.fr/de/anleitungen/spagat-progression/",
+   "translations": {
+    "fr": "https://kalist.fr/guides/grand-ecart/",
+    "en": "https://kalist.fr/en/guides/front-split-progression/",
+    "es": "https://kalist.fr/es/guias/progresion-spagat/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "Beim **Längsspagat**, auch Frontspagat genannt, zeigt ein Bein nach vorn, das andere nach hinten, und das Becken schaut geradeaus. Dafür brauchst du zwei verschiedene Arten von Beweglichkeit: die Rückseite des vorderen Oberschenkels und die Vorderseite der hinteren Hüfte. Zu wissen, was dich bremst, spart viel Zeit.\n\nBeweglichkeit wächst durch Regelmäßigkeit, nicht durch Schmerz. Eine deutliche Dehnung, in die du atmen kannst, genügt. Stechender Schmerz im Knie oder in der Leiste heißt aufhören.\n\n## Bevor du anfängst\n\nDehne nie kalt. Geh fünf Minuten, mach ein paar Kniebeugen und Ausfallschritte, oder leg diese Einheit nach das Training. Halte zwei stabile Stützen bereit, etwa dicke Bücher oder Yogablöcke, und eine Matte für das Knie.\n\n## Die Progression in 5 Schritten\n\n::: step hip-flexor-stretch\nIm Halbkniestand das Becken einrollen und das hintere Gesäß anspannen, erst dann nach vorn. Du solltest es vorne an der Hüfte spüren, nicht im unteren Rücken.\n:::\n\n::: step half-split\nSchieb die Hüfte zurück und streck das vordere Bein, Rücken lang. Halte das Knie locker: Die Dehnung gehört in die Mitte des Oberschenkels, nicht in die Kniekehle.\n:::\n\n::: step lizard-stretch\nVorderer Fuß außen neben der Hand, lass das Becken beim Atmen sinken. Dieser tiefe Ausfallschritt öffnet die Hüfte in mehrere Richtungen.\n:::\n\n::: step active-straight-leg-raise\nHeb auf dem Rücken ein gestrecktes Bein aus eigener Kraft. Ohne diese aktive Kraft geht neue Beweglichkeit schnell wieder verloren.\n:::\n\n::: step front-split-prep\nHände auf die Stützen, schieb die vordere Ferse und das hintere Knie auseinander. Halte bei angenehmer Spannung an und mach die Stützen über die Wochen niedriger.\n:::\n\n## So trainierst du\n\n| Block | Übung | Umfang |\n|---|---|---|\n| Aufwärmen | Gehen, Kniebeugen, Ausfallschritte | 5 Minuten |\n| Dehnen | Schritte 1 bis 3, jede Seite | 2 × 30 Sekunden |\n| Aktive Kraft | Gestrecktes Bein heben | 2 Sätze mit 6 pro Seite |\n| Spagat | Absenken mit Stützen, jede Seite | 3 × 20 bis 30 Sekunden |\n\nDrei bis vier Einheiten von 15 Minuten pro Woche bringen mehr als eine lange. Notier die Höhe deiner Stützen: Das ist das ehrlichste Maß für deinen Fortschritt.\n\n## Typische Fehler\n\n- **Becken zur Seite öffnen.** Du kommst scheinbar tiefer, aber die hintere Hüfte wird nicht mehr gedehnt. Halte beide Hüftseiten nach vorn.\n- **Wippen.** Ruckartige Bewegungen lassen den Muskel anspannen. Bleib ruhig und atme lange aus.\n- **Druck auf das hintere Knie.** Leg es auf eine Matte und behalte Gewicht auf den Händen.\n- **Eine Seite vergessen.** Beginne mit der steiferen.\n\n## Häufige Fragen\n\n### Wie lange dauert es bis zum Spagat?\n\nEinige Monate bis über ein Jahr, je nach Ausgangspunkt, Alter und Regelmäßigkeit. Auch die Form der Hüfte spielt mit: Nicht jeder kommt bis zum Boden, und der Fortschritt lohnt sich trotzdem.\n\n### Kann ich jeden Tag dehnen?\n\nJa, wenn es sanft bleibt. Leg tiefe Einheiten auf drei bis vier Tage und lass einen leichten Tag dazwischen.\n\n### Hilft das bei Calisthenics?\n\nJa. Bewegliche Hüften erleichtern Pistol Squat, L-Sit und den Weg in den Handstand. Der Artikel zur [Hüftmobilität](/de/blog/hueftmobilitaet-calisthenics/) ergänzt diese Anleitung.\n\n::: cta Diese fünf Übungen in KALIST\nJede Dehnung ist animiert, mit Dauer und Sicherheitshinweisen, und passt in deine Mobilitätseinheiten.\n:::\n\nBeende deine Einheiten mit diesen [Dehnübungen nach dem Training](/de/blog/dehnen-nach-calisthenics/)."
+  },
+  {
+   "lang": "de",
+   "type": "guide",
+   "title": "Die Brücke: Progression für Rücken und Schultern",
+   "description": "Die Brücke lernen in 5 Schritten: bewegliche Wirbelsäule, Glute Bridge, Schulteröffnung, Wandgleiten und volle Brücke. Mit Sicherheitstipps und Plan.",
+   "keyword": "Brücke turnen Progression",
+   "tags": [
+    "Brücke",
+    "Mobilität",
+    "Rücken",
+    "Schultern"
+   ],
+   "url": "https://kalist.fr/de/anleitungen/bruecke-progression/",
+   "translations": {
+    "fr": "https://kalist.fr/guides/pont-gymnastique/",
+    "en": "https://kalist.fr/en/guides/bridge-progression/",
+    "es": "https://kalist.fr/es/guias/progresion-puente-gimnasia/"
+   },
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "cover": null,
+   "cover_alt": null,
+   "markdown": "Bei der **Brücke** drückst du den Körper in einen Bogen, Hände und Füße am Boden. Sie kräftigt die ganze Rückseite und gleicht langes Sitzen aus. Viele spüren sie im unteren Rücken, doch die wahre Grenze liegt fast immer höher: steife Schultern und ein steifer mittlerer Rücken.\n\nDiese Progression öffnet zuerst diese Bereiche und fügt dann das Drücken hinzu.\n\n## Bevor du anfängst\n\nDeine Handgelenke müssen sich schmerzfrei ganz beugen lassen. Bei Rückenschmerzen, einer alten Verletzung oder Osteoporose frag vorher medizinisches Fachpersonal. Wärm dich immer fünf bis zehn Minuten auf.\n\n## Die Progression in 5 Schritten\n\n::: step cat-cow\nIm Vierfüßlerstand den Rücken langsam runden und strecken, Wirbel für Wirbel. So lernst du, die ganze Wirbelsäule zu bewegen und nicht nur den unteren Teil.\n:::\n\n::: step glute-bridge\nAuf dem Rücken, Füße am Boden, Becken heben und das Gesäß anspannen. Es schützt in der vollen Brücke den unteren Rücken.\n:::\n\n::: step puppy-stretch\nGeh aus dem Vierfüßlerstand mit den Händen nach vorn und lass die Brust sinken, Hüfte über den Knien. Such die Öffnung unter den Armen.\n:::\n\n::: step wall-slides\nRücken an die Wand, Arme nach oben gleiten lassen, ohne dass die Rippen vorstehen. Diese Kraft über Kopf öffnet die Brücke.\n:::\n\n::: step bridge-hold\nHände neben die Ohren, Finger zu den Schultern, drück erst in die Füße, dann in die Hände. Schieb die Brust über die Hände und atme.\n:::\n\n## So trainierst du\n\n| Block | Übung | Umfang |\n|---|---|---|\n| Aufwärmen | Handgelenke, Katze-Kuh | 5 Minuten |\n| Öffnen | Welpenstreckung, Wandgleiten | je 2 Sätze |\n| Kraft | Glute Bridge | 2 Sätze mit 15 |\n| Brücke | Aktueller Schritt | 4 × 5 bis 10 Sekunden |\n\nZwei bis drei Einheiten pro Woche reichen. Ein Zwischenschritt hilft sehr: Drück dich hoch und leg den Scheitel leicht auf den Boden, ohne ihn zu belasten, bevor du die Arme streckst.\n\n## Typische Fehler\n\n- **Nur im unteren Rücken beugen.** Spann das Gesäß an und denk daran, die Brust nach vorn zu schieben.\n- **Füße zu weit weg.** Stell die Fersen nah ans Becken und mit mehr Erfahrung weiter weg.\n- **Ellbogen nach außen.** Lass sie beim Hochdrücken zur Decke zeigen.\n- **Herunterfallen.** Zieh das Kinn ein und roll den Rücken langsam ab.\n\n## Häufige Fragen\n\n### Warum kann ich die Arme nicht strecken?\n\nMeist wegen steifer Schultern, nicht wegen fehlender Kraft. Nimm dir mehr Zeit für Welpenstreckung und Wandgleiten und stell die Füße auf eine niedrige Stufe.\n\n### Ist die Brücke schlecht für den Rücken?\n\nFür Menschen ohne Rückenprobleme ist eine langsam aufgebaute, schmerzfreie Brücke eine übliche Turnübung. Kneift es im unteren Rücken, geh einen Schritt zurück.\n\n### Wie lange soll ich die Brücke halten?\n\nZehn saubere Sekunden reichen für Fortschritte. Steigere erst die Wiederholungen, dann die Zeit.\n\n::: cta Diese fünf Übungen in KALIST\nDie Übungen sind animiert, mit Sicherheitshinweisen und Zielzeiten, und passen in deine Mobilitätseinheiten.\n:::\n\nOffene Schultern helfen auch beim Balancieren auf den Händen: Weiter geht es mit der [Handstand-Anleitung](/de/anleitungen/handstand-progression/)."
   },
   {
    "lang": "de",

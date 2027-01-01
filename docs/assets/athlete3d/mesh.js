@@ -1,6 +1,6 @@
 // The athlete's body worked out on the device: bones move a light skin, the skin is smoothed and refined, muscles swell when they shorten.
 // Same steps as mobile/animation/athlete/pose.py, which made the data. No drawing here: it runs in a worker and in the tests.
-import {makeOutfit,poseOutfit,stillOutfit} from './outfit.js?v=2db2464a';
+import {makeOutfit,poseOutfit,stillOutfit} from './outfit.js?v=c1a29145';
 const TYPES={b:Int8Array,B:Uint8Array,h:Int16Array,H:Uint16Array,I:Uint32Array,f:Float32Array};
 export const PLACE=1000; // skin places are kept in thousandths of 10 cm
 export function readPack(buffer){
