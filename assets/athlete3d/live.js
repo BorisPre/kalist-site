@@ -1,13 +1,13 @@
 // The Pro demonstration: the athlete in real 3D, moving, turned with a finger or with the angle buttons.
 // One drawing surface serves every player on the page; it follows the one being watched.
-import {readPack,pathAt,gear} from './mesh.js?v=2db2464a';
-import {View} from './view.js?v=2db2464a';
+import {readPack,pathAt,gear} from './mesh.js?v=c1a29145';
+import {View} from './view.js?v=c1a29145';
 const LANG=['en','fr','es','de'].indexOf(document.documentElement.lang),local=texts=>texts[Math.max(0,LANG)];
-const FILES=new URL('./data/',import.meta.url),LAYERS=['slope-u','slope-v','hollow','tendon','owner'];
-const read=async(name,signal)=>{const r=await fetch(new URL(name,FILES),{signal});if(!r.ok)throw Error(name);return r.arrayBuffer();};
+const FILES=new URL('./data/',import.meta.url),LAYERS=['slope-u','slope-v','hollow','tendon','owner','cloth'];
+const read=async(name,signal)=>{const r=await fetch(new URL(name+(name.includes('/')||!/^(body|slope-u|slope-v|hollow|tendon|owner|cloth)\./.test(name)?'':'?v=c1a29145'),FILES),{signal});if(!r.ok)throw Error(name);return r.arrayBuffer();};
 const picture=async name=>{ // unpacked away from the page, once, exactly as stored
   if(globalThis.createImageBitmap)try{return await createImageBitmap(new Blob([await read(`${name}.webp`)],{type:'image/webp'}),{premultiplyAlpha:'none',colorSpaceConversion:'none'});}catch{/* the older way */}
-  const i=new Image();i.src=new URL(`${name}.webp`,FILES).href;await i.decode();return i;
+  const i=new Image();i.src=new URL(`${name}.webp?v=c1a29145`,FILES).href;await i.decode();return i;
 };
 // Equipment is shared by many movements: the last ones stay at hand.
 const objects=new Map();
@@ -21,12 +21,12 @@ class Engine{
   async open(){
     const pictures=Promise.all(LAYERS.map(picture)),buffer=await read('body.bin');
     try{
-      this.worker=new Worker(new URL('./worker.js?v=2db2464a',import.meta.url),{type:'module'});
+      this.worker=new Worker(new URL('./worker.js?v=c1a29145',import.meta.url),{type:'module'});
       const still=new Promise((ok,no)=>{this.worker.onerror=e=>{e.preventDefault?.();no(Error('worker'));};this.worker.onmessage=({data})=>data.still?ok(data.still):no(Error(data.error));});
       this.worker.postMessage({body:buffer});this.view.body(await still,await pictures);
       this.worker.onerror=()=>this.fail?.(Error('worker'));this.worker.onmessage=({data})=>{if(data.job===this.job)data.error?this.fail?.(Error(data.error)):this.take(data.key,data.pose);};
     }catch{ // no module worker here: the same work, in small steps on the page
-      this.worker?.terminate();this.worker=null;const {Body}=await import('./mesh.js?v=2db2464a');this.body=new Body(buffer);this.view.body(this.body.still(),await pictures);
+      this.worker?.terminate();this.worker=null;const {Body}=await import('./mesh.js?v=c1a29145');this.body=new Body(buffer);this.view.body(this.body.still(),await pictures);
     }
   }
   take(key,pose){this.view.key(key,pose);if(this.view.done===this.view.move.keys)this.full?.();}

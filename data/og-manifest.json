@@ -1598,5 +1598,229 @@
   "eyebrow": "",
   "image": null,
   "cover": null
+ },
+ {
+  "key": "guides-grand-ecart",
+  "lang": "fr",
+  "title": "Grand écart avant : la progression pour débutants",
+  "eyebrow": "Guide de progression",
+  "image": "front-split-prep",
+  "cover": null
+ },
+ {
+  "key": "guides-handstand-push-up",
+  "lang": "fr",
+  "title": "Handstand push-up : la progression vers la pompe en équilibre",
+  "eyebrow": "Guide de progression",
+  "image": "handstand-pushup",
+  "cover": null
+ },
+ {
+  "key": "guides-muscle-up-anneaux",
+  "lang": "fr",
+  "title": "Muscle-up aux anneaux : la progression en 6 étapes",
+  "eyebrow": "Guide de progression",
+  "image": "ring-muscleup",
+  "cover": null
+ },
+ {
+  "key": "guides-pompe-a-un-bras",
+  "lang": "fr",
+  "title": "Pompe à un bras : la progression pour y arriver proprement",
+  "eyebrow": "Guide de progression",
+  "image": "one-arm-pushup",
+  "cover": null
+ },
+ {
+  "key": "guides-pont-gymnastique",
+  "lang": "fr",
+  "title": "Le pont en gymnastique : la progression pour dos et épaules",
+  "eyebrow": "Guide de progression",
+  "image": "bridge-hold",
+  "cover": null
+ },
+ {
+  "key": "guides-premiere-pompe",
+  "lang": "fr",
+  "title": "Réussir sa première pompe : la progression depuis le mur",
+  "eyebrow": "Guide de progression",
+  "image": "pushup",
+  "cover": null
+ },
+ {
+  "key": "guides-toes-to-bar",
+  "lang": "fr",
+  "title": "Toes to bar : la progression pour toucher la barre avec les pieds",
+  "eyebrow": "Guide de progression",
+  "image": "toes-to-bar",
+  "cover": null
+ },
+ {
+  "key": "en-guides-bridge-progression",
+  "lang": "en",
+  "title": "Bridge progression: open your shoulders and upper back",
+  "eyebrow": "Progression guide",
+  "image": "bridge-hold",
+  "cover": null
+ },
+ {
+  "key": "en-guides-first-push-up",
+  "lang": "en",
+  "title": "How to do your first push-up: the progression from the wall",
+  "eyebrow": "Progression guide",
+  "image": "pushup",
+  "cover": null
+ },
+ {
+  "key": "en-guides-front-split-progression",
+  "lang": "en",
+  "title": "Front split progression for beginners: 5 steps without forcing",
+  "eyebrow": "Progression guide",
+  "image": "front-split-prep",
+  "cover": null
+ },
+ {
+  "key": "en-guides-handstand-push-up-progression",
+  "lang": "en",
+  "title": "Handstand push-up progression: from pike push-ups to full reps",
+  "eyebrow": "Progression guide",
+  "image": "handstand-pushup",
+  "cover": null
+ },
+ {
+  "key": "en-guides-one-arm-push-up-progression",
+  "lang": "en",
+  "title": "One-arm push-up progression: how to get there with clean form",
+  "eyebrow": "Progression guide",
+  "image": "one-arm-pushup",
+  "cover": null
+ },
+ {
+  "key": "en-guides-ring-muscle-up-progression",
+  "lang": "en",
+  "title": "Ring muscle-up progression: 6 steps to a strict rep",
+  "eyebrow": "Progression guide",
+  "image": "ring-muscleup",
+  "cover": null
+ },
+ {
+  "key": "en-guides-toes-to-bar-progression",
+  "lang": "en",
+  "title": "Toes to bar progression: strict reps without swinging",
+  "eyebrow": "Progression guide",
+  "image": "toes-to-bar",
+  "cover": null
+ },
+ {
+  "key": "es-guias-primera-flexion",
+  "lang": "es",
+  "title": "Tu primera flexión: la progresión desde la pared",
+  "eyebrow": "Guía de progresión",
+  "image": "pushup",
+  "cover": null
+ },
+ {
+  "key": "es-guias-progresion-flexion-a-una-mano",
+  "lang": "es",
+  "title": "Flexión a una mano: progresión para lograrla con buena técnica",
+  "eyebrow": "Guía de progresión",
+  "image": "one-arm-pushup",
+  "cover": null
+ },
+ {
+  "key": "es-guias-progresion-handstand-push-up",
+  "lang": "es",
+  "title": "Handstand push-up: progresión hacia la flexión en pino",
+  "eyebrow": "Guía de progresión",
+  "image": "handstand-pushup",
+  "cover": null
+ },
+ {
+  "key": "es-guias-progresion-muscle-up-anillas",
+  "lang": "es",
+  "title": "Muscle-up en anillas: la progresión en 6 pasos",
+  "eyebrow": "Guía de progresión",
+  "image": "ring-muscleup",
+  "cover": null
+ },
+ {
+  "key": "es-guias-progresion-puente-gimnasia",
+  "lang": "es",
+  "title": "El puente de gimnasia: progresión para espalda y hombros",
+  "eyebrow": "Guía de progresión",
+  "image": "bridge-hold",
+  "cover": null
+ },
+ {
+  "key": "es-guias-progresion-spagat",
+  "lang": "es",
+  "title": "Spagat frontal: progresión para principiantes sin forzar",
+  "eyebrow": "Guía de progresión",
+  "image": "front-split-prep",
+  "cover": null
+ },
+ {
+  "key": "es-guias-progresion-toes-to-bar",
+  "lang": "es",
+  "title": "Toes to bar: progresión para tocar la barra sin balanceo",
+  "eyebrow": "Guía de progresión",
+  "image": "toes-to-bar",
+  "cover": null
+ },
+ {
+  "key": "de-anleitungen-bruecke-progression",
+  "lang": "de",
+  "title": "Die Brücke: Progression für Rücken und Schultern",
+  "eyebrow": "Progressions-Anleitung",
+  "image": "bridge-hold",
+  "cover": null
+ },
+ {
+  "key": "de-anleitungen-einarmiger-liegestuetz-progression",
+  "lang": "de",
+  "title": "Einarmiger Liegestütz: die Progression mit sauberer Technik",
+  "eyebrow": "Progressions-Anleitung",
+  "image": "one-arm-pushup",
+  "cover": null
+ },
+ {
+  "key": "de-anleitungen-erster-liegestuetz",
+  "lang": "de",
+  "title": "Der erste Liegestütz: die Progression von der Wand zum Boden",
+  "eyebrow": "Progressions-Anleitung",
+  "image": "pushup",
+  "cover": null
+ },
+ {
+  "key": "de-anleitungen-handstand-liegestuetz-progression",
+  "lang": "de",
+  "title": "Handstand-Liegestütz: Progression vom Pike bis zur vollen Wiederholung",
+  "eyebrow": "Progressions-Anleitung",
+  "image": "handstand-pushup",
+  "cover": null
+ },
+ {
+  "key": "de-anleitungen-ring-muscle-up-progression",
+  "lang": "de",
+  "title": "Ring-Muscle-up: die Progression in 6 Schritten",
+  "eyebrow": "Progressions-Anleitung",
+  "image": "ring-muscleup",
+  "cover": null
+ },
+ {
+  "key": "de-anleitungen-spagat-progression",
+  "lang": "de",
+  "title": "Spagat lernen: Progression für Anfänger ohne Zwang",
+  "eyebrow": "Progressions-Anleitung",
+  "image": "front-split-prep",
+  "cover": null
+ },
+ {
+  "key": "de-anleitungen-toes-to-bar-progression",
+  "lang": "de",
+  "title": "Toes to Bar: Progression ohne Schwung bis zur Stange",
+  "eyebrow": "Progressions-Anleitung",
+  "image": "toes-to-bar",
+  "cover": null
  }
 ]

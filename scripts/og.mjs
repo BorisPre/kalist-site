@@ -16,7 +16,7 @@ const TYPES={'.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml','.tt
 const logo=(await readFile(join(ROOT,'assets/img/logo.svg'),'utf8')).replace(/<title[\s\S]*?<\/title>/,'');
 const page=entry=>{
   const home=['home','en','es','de'].includes(entry.key);
-  const visual=entry.cover?'':entry.image?`<div class="plate"><img src="/assets/media/${entry.image}-peak.webp"></div>`:home?'':`<div class="phone"><img src="/assets/img/app-${entry.lang==='fr'?'fr':'en'}-mouvement.webp"></div>`;
+  const visual=entry.cover?'':entry.image?`<div class="plate"><img src="/assets/media/nuit/${entry.image}-peak.webp"></div>`:home?'':`<div class="phone"><img src="/assets/img/app-${entry.lang==='fr'?'fr':'en'}-mouvement.webp"></div>`;
   const tag={fr:'Application de calisthenics',en:'Calisthenics app',es:'App de calistenia',de:'Calisthenics-App'}[entry.lang];
   const store={fr:'Disponible sur Google Play · iOS bientôt',en:'Available on Google Play · iOS coming soon',es:'Disponible en Google Play · iOS muy pronto',de:'Verfügbar bei Google Play · iOS bald'}[entry.lang]||'Google Play';
   return `<!doctype html><html><head><meta charset="utf-8"><style>
@@ -24,7 +24,7 @@ const page=entry=>{
 *{box-sizing:border-box}body{margin:0;width:1200px;height:630px;overflow:hidden;background:#07070c;color:#f3f1ff;font-family:Inter,-apple-system,'Segoe UI',sans-serif;position:relative}
 .bg{position:absolute;inset:0;background:radial-gradient(700px 420px at 92% 10%,rgba(139,92,246,.45),transparent 65%),radial-gradient(500px 300px at 0% 100%,rgba(198,245,104,.12),transparent 70%)}
 .photo{position:absolute;inset:0;background:#07070c 50% 40%/cover}.photo::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#07070c 0%,rgba(7,7,12,.9) 40%,rgba(7,7,12,.2) 80%)}.photo.home{background:#07070c url('/assets/img/hero-athlete-1152.webp') right 20px top 11%/560px auto no-repeat}.photo.home::after{background:linear-gradient(90deg,#07070c 45%,rgba(7,7,12,0) 66%),linear-gradient(0deg,#07070c 0%,rgba(7,7,12,0) 22%)}
-.content{position:absolute;left:72px;top:64px;bottom:64px;width:${visual?'640px':(home||entry.cover)?'700px':'1050px'};display:flex;flex-direction:column}
+.content{position:absolute;left:72px;top:64px;bottom:64px;width:${visual?'592px':(home||entry.cover)?'700px':'1050px'};display:flex;flex-direction:column}
 .brand svg{display:block;width:252px;height:56px}
 .eyebrow{margin-top:auto;font:800 20px/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#b9a3ff;margin-bottom:18px}
 h1{font:800 ${entry.title.length>60?58:68}px/1.02 Barlow,sans-serif;margin:0;letter-spacing:-.01em}

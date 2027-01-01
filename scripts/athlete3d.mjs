@@ -5,6 +5,8 @@
 // "0 2" makes the first half only, "1 2" the second. One run at a time: two of them slow each other down on the graphics chip.
 // STILLS=1 redoes the pictures of the 130 without their films.
 // RESUME=1 keeps what is newer than the look (athlete3d-look.mjs) and makes the rest.
+// The site has two designs, each with its own pictures and films: the white one in assets/media/ (made by default), the black one
+// in assets/media/nuit/ (NIGHT=1, which also makes the share pictures: they stay black). Same names in both folders.
 // Needs the app next to the site (site.config.mjs › appPath), Chrome, and for the films FFMPEG=<path of ffmpeg>.
 import {createServer} from 'node:http';
 import {readFile,writeFile,mkdir,readdir,copyFile,rm,stat} from 'node:fs/promises';
@@ -14,9 +16,13 @@ import {resolve,dirname,join,extname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import config from '../site.config.mjs';
 import {openChrome} from './chrome.mjs';
-import {nightView,nightMesh,siteLive,versioned,PAPER} from './athlete3d-look.mjs';
+import {nightView,nightMesh,siteLive,versioned,STUDIOS} from './athlete3d-look.mjs';
 
 const ROOT=resolve(dirname(fileURLToPath(import.meta.url)),'..'),DIST=join(resolve(ROOT,config.appPath),'dist'),TO=join(ROOT,'assets/athlete3d');
+// The athlete himself belongs to the site: body, clothes and skin made from the picture of the home page (athlete3d-body/).
+// Two movements are there too, corrected for this body: the elastic of the glute bridge around the thighs, the hand flat on the wall.
+const OWN=join(ROOT,'scripts/athlete3d-body'),own=new Set(await readdir(OWN));
+const NIGHT=Boolean(process.env.NIGHT),DESIGN=NIGHT?'night':'day',MEDIA=join(ROOT,'assets/media',NIGHT?'nuit':'');
 const [mode,part='0',parts='1',only='']=process.argv.slice(2);
 const json=async file=>JSON.parse(await readFile(join(ROOT,file),'utf8'));
 const age=file=>stat(file).then(s=>s.mtimeMs,()=>0),look=await age(join(ROOT,'scripts/athlete3d-look.mjs')),kept=async file=>Boolean(process.env.RESUME)&&await age(file)>look;
@@ -24,14 +30,14 @@ const mine=list=>(only?list.filter(m=>only.split(',').includes(m.id)):list).filt
 
 if(mode==='sync'){
   const code=Object.fromEntries(await Promise.all(['mesh','view','worker','live'].map(async n=>[n,await readFile(join(DIST,'game/athlete3d',n+'.mjs'),'utf8')])));
-  code.view=nightView(code.view);code.mesh=nightMesh(code.mesh);code.outfit=await readFile(join(ROOT,'scripts/athlete3d-outfit.mjs'),'utf8');const version=createHash('sha256').update(Object.values(code).join('')).digest('hex').slice(0,8);
+  code['view-nuit']=nightView(code.view,'night');code.view=nightView(code.view,'day');code.mesh=nightMesh(code.mesh);code.outfit=await readFile(join(ROOT,'scripts/athlete3d-outfit.mjs'),'utf8');const hash=createHash('sha256').update(Object.values(code).join(''));for(const f of [...own].sort())hash.update(await readFile(join(OWN,f)));const version=hash.digest('hex').slice(0,8);
   await mkdir(join(TO,'data/gear'),{recursive:true});
-  for(const n of ['mesh','view','worker','outfit'])await writeFile(join(TO,n+'.js'),versioned(code[n],version));
-  await writeFile(join(TO,'live.js'),siteLive(code.live,version));
+  for(const n of ['mesh','view','view-nuit','worker','outfit'])await writeFile(join(TO,n+'.js'),versioned(code[n],version));
+  const live=siteLive(code.live,version);await writeFile(join(TO,'live.js'),live);await writeFile(join(TO,'live-nuit.js'),live.replaceAll('./view.js?','./view-nuit.js?'));
   // Only what the pages use: the body, its textures, one file per movement, the gym equipment.
   const ids=[...(await json('data/movements.json')),...(await json('data/collection.json'))].map(m=>m.id),from=join(DIST,'media/athlete');
-  const gear=(await readdir(join(from,'gear'))).map(f=>'gear/'+f),files=['body.bin','slope-u.webp','slope-v.webp','hollow.webp','tendon.webp','owner.webp',...ids.map(id=>id+'.bin'),...gear],keep=new Set(files);
-  for(const f of files)await copyFile(join(from,f),join(TO,'data',f));
+  const gear=(await readdir(join(from,'gear'))).map(f=>'gear/'+f),files=[...own,...ids.map(id=>id+'.bin'),...gear],keep=new Set(files);
+  for(const f of files)await copyFile(join(own.has(f)?OWN:from,f),join(TO,'data',f));
   for(const f of [...(await readdir(join(TO,'data'))).filter(f=>f!=='gear'),...(await readdir(join(TO,'data/gear'))).map(f=>'gear/'+f)])if(!keep.has(f))await rm(join(TO,'data',f));
   console.log(`${ids.length} mouvements en 3D et ${gear.length} objets copiés dans assets/athlete3d/`);process.exit(0);
 }
@@ -43,20 +49,20 @@ const server=createServer(async(req,res)=>{
   if(req.method==='POST'){const chunks=[];for await(const c of req)chunks.push(c);uploads.set(path,Buffer.concat(chunks));return res.end();}
   if(path==='/'){res.setHeader('content-type',TYPES['.html']);return res.end('<!doctype html><title>athlete</title>');}
   try{
-    let body=await readFile(path==='/logo.svg'?join(ROOT,'assets/img/logo.svg'):path==='/game/athlete3d/outfit.mjs'?join(ROOT,'scripts/athlete3d-outfit.mjs'):join(DIST,path));
-    if(path==='/game/athlete3d/view.mjs')body=nightView(body.toString());if(path==='/game/athlete3d/mesh.mjs')body=nightMesh(body.toString());
+    let body=await readFile(path==='/logo.svg'?join(ROOT,'assets/img/logo.svg'):path==='/game/athlete3d/outfit.mjs'?join(ROOT,'scripts/athlete3d-outfit.mjs'):own.has(path.split('/').pop())?join(OWN,path.split('/').pop()):join(DIST,path));
+    if(path==='/game/athlete3d/view.mjs')body=nightView(body.toString(),DESIGN);if(path==='/game/athlete3d/mesh.mjs')body=nightMesh(body.toString());
     res.setHeader('content-type',TYPES[extname(path)]??'application/octet-stream');res.end(body);
   }catch{res.statusCode=404;res.end();}
 });
 await new Promise(ok=>server.listen(0,'127.0.0.1',ok));
 const chrome=await openChrome({width:1000,height:1000,gpu:true}),call=(name,...args)=>chrome.evaluate(`${name}(${args.map(a=>JSON.stringify(a)).join(',')})`),bytes=url=>Buffer.from(url.split(',')[1],'base64');
 await chrome.load(`http://127.0.0.1:${server.address().port}/`);
-await chrome.evaluate(`(${setup})(${JSON.stringify(PAPER)})`);
+await chrome.evaluate(`(${setup})(${JSON.stringify(STUDIOS[DESIGN].paper)})`);
 
 // Everything below runs in the page.
 async function setup(paper){
   const {Body,readPack,pathAt,gear}=await import('/game/athlete3d/mesh.mjs'),{View}=await import('/game/athlete3d/view.mjs'),bin=async u=>{const r=await fetch('/media/athlete/'+u);if(!r.ok)throw Error(u);return r.arrayBuffer();};
-  const body=new Body(await bin('body.bin')),view=new View(),images=await Promise.all(['slope-u','slope-v','hollow','tendon','owner'].map(async n=>createImageBitmap(new Blob([await bin(n+'.webp')],{type:'image/webp'}),{premultiplyAlpha:'none',colorSpaceConversion:'none'})));
+  const body=new Body(await bin('body.bin')),view=new View(),images=await Promise.all(['slope-u','slope-v','hollow','tendon','owner','cloth'].map(async n=>createImageBitmap(new Blob([await bin(n+'.webp')],{type:'image/webp'}),{premultiplyAlpha:'none',colorSpaceConversion:'none'})));
   view.body(body.still(),images);const store=new Map(),object=n=>{if(!store.has(n))store.set(n,bin(`gear/${n}.bin`).then(gear));return store.get(n);};
   const logo=new Image();logo.src='/logo.svg';await logo.decode();
   const canvas=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c;};let move;
@@ -105,23 +111,23 @@ async function setup(paper){
   };
 }
 
-const MEDIA=join(ROOT,'assets/media'),failed=[];let done=0;
+await mkdir(join(MEDIA,'collection'),{recursive:true});const failed=[];let done=0;
 try{
   if(mode==='films'){
     const FFMPEG=process.env.FFMPEG??'ffmpeg',SIZE=960,share=join(ROOT,'assets/og/exercices'),all=await json('data/movements.json'),wide=async()=>writeFile(join(ROOT,'data/movements.json'),JSON.stringify(all,null,1)+'\n');await mkdir(share,{recursive:true});
     const encode=(raw,to)=>new Promise((ok,no)=>{const p=spawn(FFMPEG,['-y','-loglevel','error','-f','h264','-framerate','60','-i','pipe:0','-an','-c:v','libx264','-threads','4','-preset','slow','-crf','23','-tune','animation','-pix_fmt','yuv420p','-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709','-g','120','-movflags','+faststart',to],{stdio:['pipe','inherit','inherit']});p.on('error',no);p.on('exit',code=>code?no(Error('ffmpeg '+code)):ok());p.stdin.on('error',()=>{});p.stdin.end(raw);});
     let last=Promise.resolve();
-    for(const m of mine(all))if(!await kept(join(share,m.id+'.jpg')))try{
+    for(const m of mine(all))if(!await kept(join(MEDIA,m.id+'-large.webp')))try{
       if(!process.env.STILLS){await call('film',m.id,SIZE,60);const raw=uploads.get('/film/'+m.id);uploads.delete('/film/'+m.id);await last;last=encode(raw,join(MEDIA,m.id+'.mp4')).catch(e=>failed.push(m.id+' '+e.message));}
       const [at,small,large,og]=await call('stills',m.id,720,1200);
-      await writeFile(join(MEDIA,m.id+'-peak.webp'),bytes(small));await writeFile(join(MEDIA,m.id+'-large.webp'),bytes(large));await writeFile(join(share,m.id+'.jpg'),bytes(og));
+      await writeFile(join(MEDIA,m.id+'-peak.webp'),bytes(small));await writeFile(join(MEDIA,m.id+'-large.webp'),bytes(large));if(NIGHT)await writeFile(join(share,m.id+'.jpg'),bytes(og));
       m.media={peak:`${m.id}-peak.webp`,video:`${m.id}.mp4`,width:720,height:720,peakTime:Math.round(at*100)/100};await wide();done++;
     }catch(e){failed.push(m.id+' '+e.message);}
     await last;
   }
   if(mode==='steps'){
     const to=join(MEDIA,'collection'),share=join(ROOT,'assets/og/collection');await mkdir(to,{recursive:true});await mkdir(share,{recursive:true});
-    for(const m of mine(await json('data/collection.json')))if(!await kept(join(share,m.id+'.jpg')))try{const p=await call('steps',m.id,800);for(const [i,k] of ['start','peak','card'].entries())await writeFile(join(to,`${m.id}-${k}.webp`),bytes(p[i]));await writeFile(join(share,m.id+'.jpg'),bytes(p[3]));done++;}catch(e){failed.push(m.id+' '+e.message);}
+    for(const m of mine(await json('data/collection.json')))if(!await kept(join(to,m.id+'-card.webp')))try{const p=await call('steps',m.id,800);for(const [i,k] of ['start','peak','card'].entries())await writeFile(join(to,`${m.id}-${k}.webp`),bytes(p[i]));if(NIGHT)await writeFile(join(share,m.id+'.jpg'),bytes(p[3]));done++;}catch(e){failed.push(m.id+' '+e.message);}
   }
 }finally{await chrome.close();server.close();}
 console.log(`${done} mouvements faits${failed.length?`, ${failed.length} en erreur :\n${failed.join('\n')}`:''}`);process.exit(failed.length?1:0);

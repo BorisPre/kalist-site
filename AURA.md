@@ -132,6 +132,13 @@ Les volumes ne sont pas mesurés ici : ce sont des estimations d’après la str
 | Guide handstand | apprendre le handstand | Apprendre |
 | Guide L-sit | L-sit progression | Apprendre |
 | Guide pistol squat | pistol squat progression | Apprendre |
+| Guide première pompe | première pompe | Apprendre |
+| Guide handstand push-up | handstand push-up progression | Apprendre |
+| Guide pompe à un bras | pompe à un bras | Apprendre |
+| Guide muscle-up aux anneaux | muscle-up aux anneaux | Apprendre |
+| Guide toes to bar | toes to bar progression | Apprendre |
+| Guide grand écart avant | grand écart progression | Apprendre |
+| Guide pont | pont gymnastique progression | Apprendre |
 | Bibliothèque FR | exercices calisthenics | Liste |
 | Programme débutant | programme calisthenics débutant | Plan d’entraînement |
 | Maison sans matériel | calisthenics maison sans matériel | Plan d’entraînement |

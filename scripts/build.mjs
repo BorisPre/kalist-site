@@ -31,7 +31,7 @@ const url=p=>config.basePath+p;
 const abs=p=>config.siteUrl+p;
 const today=new Date().toISOString().slice(0,10);
 const hash=async file=>createHash('sha1').update(await readFile(join(ROOT,file))).digest('hex').slice(0,8);
-const V={css:await hash('src/site.css'),js:await hash('src/site.js'),live:await hash('assets/athlete3d/live.js')};
+const V={css:await hash('src/site.css'),js:await hash('src/site.js'),live:await hash('assets/athlete3d/live.js'),night:await hash('assets/athlete3d/live-nuit.js')};
 // Real size of a WebP file, so every <img> reserves its place (no layout shift) and srcset widths are exact.
 const sizes=new Map();
 async function webpSize(file){
@@ -57,6 +57,8 @@ const ICON={
   play:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></svg>',
   arrow:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg>',
   mail:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg>',
+  moon:'<svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M20 14.2A8.2 8.2 0 0 1 9.8 4 8.2 8.2 0 1 0 20 14.2z"/></svg>',
+  sun:'<svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.8v2M12 19.2v2M2.8 12h2M19.2 12h2M5.5 5.5l1.4 1.4M17.1 17.1l1.4 1.4M18.5 5.5l-1.4 1.4M6.9 17.1l-1.4 1.4"/></g></svg>',
   shield:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6zM8.5 12l2.5 2.5 4.5-5"/></svg>',
   turn:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m12 3 7 4v8l-7 4-7-4V7zM5 7l7 4 7-4M12 11v8"/></svg>',
   phone:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10.5 18.5h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
@@ -78,6 +80,8 @@ const content={};
 for(const lang of LANGS)content[lang]={guides:await readCollection(lang,'guides'),blog:await readCollection(lang,'blog')};
 for(const lang of LANGS)content[lang].guides.sort((a,b)=>Number(a.order??99)-Number(b.order??99));
 const all=LANGS.flatMap(l=>[...content[l].guides,...content[l].blog]);
+// The steps of a guide: those of its path in the app, or the « ::: step » blocks of its text.
+for(const g of LANGS.flatMap(l=>content[l].guides)){g.skillPath=paths.find(p=>p.id===g.skill);g.steps=g.skillPath?g.skillPath.steps:[...g.body.matchAll(/^::: step (.+)$/gm)].map(x=>x[1].trim());for(const id of g.steps)if(!byId[id])throw Error(`${g.path} : mouvement inconnu « ${id} »`);}
 const twins=item=>all.filter(x=>x.ref&&x.ref===item.ref);
 
 // ---------- Small pieces ----------
@@ -168,6 +172,16 @@ const platforms=lang=>`<nav class="platforms" aria-label="${esc(SEO[lang].follow
 const ogKey=path=>path.replace(/\.html$/,'').replace(/^\/|\/$/g,'').replace(/\//g,'-')||'home';
 const ogImage=(path,lang)=>{const key=ogKey(path);return existsSync(join(ROOT,'assets/og',key+'.jpg'))?`/assets/og/${key}.jpg`:`/assets/og/${lang==='fr'?'home':'en'}.jpg`;};
 const pages=[];
+// White or black: runs before anything is drawn, so a visitor who chose black never sees a white flash. The pages are written in white;
+// in black, every picture, film and 3D link added to the page takes its twin of the black studio (/assets/media/nuit/, same names).
+const DESIGN=`<script>(()=>{const h=document.documentElement,A=['src','srcset','data-src','data-video','data-peak'],Q='img,video,[data-video]';
+const fix=(e,dark)=>{for(const a of A){const v=e.getAttribute(a);if(!v)continue;const w=(dark?v.replace(/\\/assets\\/media\\/(?!nuit\\/)/g,'/assets/media/nuit/').replace(/hero-jour-/g,'hero-athlete-'):v.replace(/\\/assets\\/media\\/nuit\\//g,'/assets/media/').replace(/hero-athlete-/g,'hero-jour-'));if(w!==v)e.setAttribute(a,w);}};
+const all=(root,dark)=>{if(root.matches?.(Q))fix(root,dark);root.querySelectorAll?.(Q).forEach(e=>fix(e,dark));};
+const set=dark=>{h.dataset.design=dark?'dark':'light';document.querySelector('meta[name=theme-color]').content=dark?'#07070c':'#ffffff';};
+let dark=false;try{dark=localStorage.getItem('kalist-design')==='dark';}catch{}
+set(dark);window.kalistDesign={set,all};
+if(dark){const o=new MutationObserver(l=>l.forEach(m=>m.addedNodes.forEach(n=>n.nodeType===1&&all(n,true))));o.observe(h,{childList:true,subtree:true});addEventListener('DOMContentLoaded',()=>{o.disconnect();all(document,true);});}
+})()</script>`;
 function layout(page){
   const {lang}=page,s=S(lang);
   const alternates=page.alternates??{[lang]:page.path};
@@ -201,7 +215,8 @@ ${!page.noindex&&alternates.fr?`<link rel="alternate" hreflang="x-default" href=
 <meta name="twitter:image" content="${image}">
 <meta name="twitter:image:alt" content="${esc(page.imageAlt??page.ogTitle??page.title)}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#07070c">
+<meta name="theme-color" content="#ffffff">
+${DESIGN}
 ${config.googleSiteVerification?`<meta name="google-site-verification" content="${esc(config.googleSiteVerification)}">`:''}
 <link rel="icon" href="${url('/favicon.ico')}" sizes="48x48">
 <link rel="icon" href="${url('/assets/img/icon.svg')}" sizes="any" type="image/svg+xml">
@@ -219,6 +234,7 @@ ${page.preload??''}
 <header class="top"><div class="wrap">
 <a class="brand" href="${url(home(lang))}" aria-label="KALIST — ${s.home}">${LOGO}</a>
 <nav class="nav" aria-label="${s.menu}">${links}${langLink}</nav>
+<button class="look" type="button" data-dark="${esc(s.toDark)}" data-light="${esc(s.toLight)}" aria-label="${esc(s.toDark)}" title="${esc(s.toDark)}">${ICON.moon}${ICON.sun}</button>
 ${headerCta(lang)}
 <details class="menu"><summary aria-label="${s.menu}"><span></span></summary><nav aria-label="${s.menu}">${links}${langLink}</nav></details>
 </div></header>
@@ -235,7 +251,7 @@ ${page.html}
 <p class="health">${esc(s.health)}</p>
 <div class="foot-bottom"><span>© ${new Date().getFullYear()} ${esc(config.publisher)} · ${s.footer.rights}</span><span>KALIST</span></div>
 </div></footer>
-<script src="${url('/assets/site.js')}?v=${V.js}" data-live="${url('/assets/athlete3d/live.js')}?v=${V.live}" defer></script>
+<script src="${url('/assets/site.js')}?v=${V.js}" data-live="${url('/assets/athlete3d/live.js')}?v=${V.live}" data-live-night="${url('/assets/athlete3d/live-nuit.js')}?v=${V.night}" defer></script>
 </body>
 </html>
 `;
@@ -269,11 +285,11 @@ function containers(lang,item){
 // ---------- Home ----------
 for(const lang of LANGS){
   const s=S(lang),c=content[lang];
-  const guideCards=c.guides.map(g=>guideCard(g,lang)).join('');
+  const guideCards=c.guides.slice(0,8).map(g=>guideCard(g,lang)).join('');
   const showcase=['pushup','pullup','lsit','handstand','front-lever','pistol'],in3d=['squat','pushup','pullup','muscle-up','dip','handstand','lsit','front-lever'];
   const html=`
 <section class="hero">
-<div class="hero-photo"><img src="${url('/assets/img/hero-athlete-1152.webp')}" srcset="${url('/assets/img/hero-athlete-720.webp')} 720w, ${url('/assets/img/hero-athlete-1152.webp')} 1152w" sizes="(max-width:860px) 100vw, 620px" alt="${esc(s.hero.alt)}" width="1152" height="2048" fetchpriority="high"></div>
+<div class="hero-photo"><img src="${url('/assets/img/hero-jour-1152.webp')}" srcset="${url('/assets/img/hero-jour-720.webp')} 720w, ${url('/assets/img/hero-jour-1152.webp')} 1152w" sizes="(max-width:860px) 100vw, 620px" alt="${esc(s.hero.alt)}" width="1152" height="2048" fetchpriority="high"></div>
 <div class="wrap">
 <div>
 <span class="eyebrow">${s.hero.eyebrow}</span>
@@ -323,7 +339,7 @@ ${finalCta(lang)}`;
   add({lang,path:home(lang),alternates:homeAlternates,section:'home',
     title:{fr:'KALIST — Application de calisthenics et street workout',en:'KALIST — Calisthenics app: programs, skills and camera coach',es:'KALIST — App de calistenia con entrenador por cámara',de:'KALIST — Calisthenics-App: Skills, Pläne und Kamera-Coach'}[lang],
     description:{fr:`Application de calisthenics : programmes au poids du corps, ${movements.length} mouvements animés, parcours de figures et coach caméra sur votre téléphone.`,en:`Calisthenics app: bodyweight programs, ${movements.length} animated movements, skill paths from first pull-up to front lever, and an on-device camera coach.`,es:`App de calistenia: programas con el peso corporal, ${movements.length} movimientos animados, rutas de la primera dominada al front lever y entrenador con cámara.`,de:`Calisthenics-App: Trainingspläne mit dem Körpergewicht, ${movements.length} animierte Bewegungen, Skill-Pfade vom ersten Klimmzug zum Front Lever und Kamera-Coach.`}[lang],
-    preload:`<link rel="preload" as="image" href="${url('/assets/img/hero-athlete-1152.webp')}" imagesrcset="${url('/assets/img/hero-athlete-720.webp')} 720w, ${url('/assets/img/hero-athlete-1152.webp')} 1152w" imagesizes="(max-width:860px) 100vw, 620px" fetchpriority="high">`,
+    preload:`<link rel="preload" as="image" href="${url('/assets/img/hero-jour-1152.webp')}" imagesrcset="${url('/assets/img/hero-jour-720.webp')} 720w, ${url('/assets/img/hero-jour-1152.webp')} 1152w" imagesizes="(max-width:860px) 100vw, 620px" fetchpriority="high">`,
     ld:[{'@type':'MobileApplication','@id':abs('/#app'),name:'KALIST',operatingSystem:'Android',downloadUrl:config.stores.googlePlay,installUrl:config.stores.googlePlay,applicationCategory:'HealthApplication',inLanguage:['fr','en','es','de','zh'],description:s.tagline,publisher:{'@id':abs('/#org')},image:abs('/assets/img/kalist-logo-512.png'),
       offers:{'@type':'Offer',price:0,priceCurrency:'EUR'},screenshot:s.shots.items.map(([shot,cap])=>imageLd(`/assets/img/app-${lang==='fr'?'fr':'en'}-${shot}.webp`,600,1067,cap))},faqLd(s.faq),...videos.filter(v=>v.home).slice(0,4).map(v=>youtubeLd(v,lang))],
     videos:videos.filter(v=>v.home).slice(0,4),
@@ -331,10 +347,8 @@ ${finalCta(lang)}`;
 }
 
 function guideCard(g,lang,tag='h3'){
-  const s=S(lang),p=paths.find(x=>x.id===g.skill);
-  const steps=p?p.steps.length:0,last=g.hero||p?.steps.at(-1);
-  const levels=p?[...new Set(p.steps.map(id=>byId[id].level))]:[];
-  return `<a class="guide-card" href="${url(g.path)}">${plate(last,lang,{button:false})}<div class="meta"><span class="chip lime">${steps} ${s.guide.steps}</span>${levels.length?`<span class="chip">${esc(byId[p.steps[0]][lang].level)} → ${esc(byId[p.steps.at(-1)][lang].level)}</span>`:''}</div><${tag}>${esc(g.short||g.title)}</${tag}><p>${esc(g.summary||g.description)}</p></a>`;
+  const s=S(lang),steps=g.steps.length,first=byId[g.steps[0]],top=byId[g.steps.at(-1)],last=g.hero||g.image||top.id;
+  return `<a class="guide-card" href="${url(g.path)}">${plate(last,lang,{button:false})}<div class="meta"><span class="chip lime">${steps} ${s.guide.steps}</span><span class="chip">${first.level===top.level?esc(top[lang].level):`${esc(first[lang].level)} → ${esc(top[lang].level)}`}</span></div><${tag}>${esc(g.short||g.title)}</${tag}><p>${esc(g.summary||g.description)}</p></a>`;
 }
 function postCard(p,lang,tag='h2'){
   const s=S(lang);
@@ -353,12 +367,11 @@ for(const lang of LANGS){
       const trail=[[s.home,home(lang)],[s.crumbs[section],s.paths[section]],[item.short||item.title,item.path]];
       const hero=item.hero||item.image||(paths.find(x=>x.id===item.skill)?.steps.at(-1))||'pushup';
       const minutes=readMinutes(md.words);
-      const p=paths.find(x=>x.id===item.skill);
       const toc=md.headings.filter(h=>h.level===2);
-      // Blog : articles proches d'abord (tags communs), puis les plus récents. Guides : les autres guides.
+      // Blog : articles proches d'abord (tags communs), puis les plus récents. Guides : même famille d'abord (tags communs), puis les suivants de la liste.
       const sharedTags=x=>(x.tags||[]).filter(t=>(item.tags||[]).includes(t)).length;
       const related=kind==='guides'
-        ? content[lang].guides.filter(g=>g!==item).slice(0,3)
+        ? [...content[lang].guides.slice(content[lang].guides.indexOf(item)+1),...content[lang].guides.slice(0,content[lang].guides.indexOf(item))].sort((a,b)=>sharedTags(b)-sharedTags(a)).slice(0,3)
         : content[lang].blog.filter(x=>x!==item).sort((a,b)=>sharedTags(b)-sharedTags(a)).slice(0,3);
       // Précédent / suivant dans la collection (blog trié du plus récent au plus ancien).
       const coll=content[lang][kind],idx=coll.indexOf(item);
@@ -371,7 +384,7 @@ ${crumbs(lang,trail)}
 <span class="eyebrow">${kind==='guides'?s.guide.eyebrow:s.blog.eyebrow}</span>
 <h1>${esc(item.title)}</h1>
 <p class="lead">${esc(item.description)}</p>
-<div class="meta-row">${p?`<span class="chip lime">${p.steps.length} ${s.guide.steps}</span>`:''}<span class="chip">${minutes} ${s.guide.read}</span><span class="chip"><span>${s.guide.updated} <time datetime="${item.updated||item.date}">${s.date(item.updated||item.date)}</time></span></span></div>
+<div class="meta-row">${item.steps?`<span class="chip lime">${item.steps.length} ${s.guide.steps}</span>`:''}<span class="chip">${minutes} ${s.guide.read}</span><span class="chip"><span>${s.guide.updated} <time datetime="${item.updated||item.date}">${s.date(item.updated||item.date)}</time></span></span></div>
 </div>${item.cover?cover(item,{eager:true,credit:true}):plate(hero,lang,{auto:true,eager:true,large:true})}</div>
 </div></header>
 <div class="wrap article">
@@ -395,16 +408,19 @@ ${crumbs(lang,trail)}
 }
 
 // ---------- Guide and blog indexes ----------
+const MORE=['back-lever-progression','dragon-flag-progression','drapeau-humain-progression']; // progressions told in the blog (French slugs)
 for(const lang of LANGS){
   const s=S(lang);
   const gp=s.paths.guides,bp=s.paths.blog;
+  const more=MORE.map(slug=>content.fr.blog.find(x=>x.slug===slug)).flatMap(x=>x?twins(x).filter(y=>y.lang===lang):[]);
   const gTrail=[[s.home,home(lang)],[s.crumbs.guides,gp]],bTrail=[[s.home,home(lang)],[s.crumbs.blog,bp]];
   add({lang,path:gp,alternates:Object.fromEntries(LANGS.map(l=>[l,STRINGS[l].paths.guides])),section:'guides',
     title:{fr:'Guides de progression calisthenics | KALIST',en:'Calisthenics progression guides | KALIST',es:'Guías de progresión de calistenia | KALIST',de:'Calisthenics-Progressions-Anleitungen | KALIST'}[lang],
-    description:{fr:'Sept progressions complètes et animées : première traction, muscle-up, front lever, planche, handstand, L-sit et pistol squat.',en:'Seven complete, animated progressions: first pull-up, muscle-up, front lever, planche, handstand, L-sit and pistol squat.',es:'Siete progresiones completas y animadas: primera dominada, muscle-up, front lever, planche, handstand, L-sit y pistol squat.',de:'Sieben vollständige, animierte Progressionen: erster Klimmzug, Muscle-up, Front Lever, Planche, Handstand, L-Sit und Pistol Squat.'}[lang],
-    ld:[crumbsLd(gTrail),{'@type':'CollectionPage',name:s.guidesBlock.title,inLanguage:lang,url:abs(gp)}],
+    description:{fr:'Quatorze progressions animées : première pompe, première traction, muscle-up, front lever, planche, handstand, L-sit, pistol squat, grand écart et plus.',en:'Fourteen animated progressions: first push-up, first pull-up, muscle-up, front lever, planche, handstand, L-sit, pistol squat, front split and more.',es:'Catorce progresiones animadas: primera flexión, primera dominada, muscle-up, front lever, planche, handstand, L-sit, pistol squat, spagat y más.',de:'Vierzehn animierte Progressionen: erster Liegestütz, erster Klimmzug, Muscle-up, Front Lever, Planche, Handstand, L-Sit, Pistol Squat, Spagat und mehr.'}[lang],
+    ld:[crumbsLd(gTrail),{'@type':'CollectionPage',name:s.guidesBlock.title,inLanguage:lang,url:abs(gp),mainEntity:{'@type':'ItemList',numberOfItems:content[lang].guides.length,itemListElement:content[lang].guides.map((g,i)=>({'@type':'ListItem',position:i+1,name:g.title,url:abs(g.path)}))}}],
     html:`<header class="page-head"><div class="wrap">${crumbs(lang,gTrail)}<span class="eyebrow">${s.guidesBlock.eyebrow}</span><h1>${{fr:'Guides de progression calisthenics',en:'Calisthenics progression guides',es:'Guías de progresión de calistenia',de:'Calisthenics-Progressions-Anleitungen'}[lang]}</h1><p class="lead">${s.guidesBlock.lead}</p></div></header>
-<section class="block"><div class="wrap"><div class="grid four">${content[lang].guides.map(g=>guideCard(g,lang,'h2')).join('')}</div></div></section>${finalCta(lang)}`});
+<section class="block"><div class="wrap"><div class="grid four">${content[lang].guides.map(g=>guideCard(g,lang,'h2')).join('')}</div></div></section>
+${more.length?`<section class="block band"><div class="wrap"><div class="block-head"><div><h2>${s.guidesBlock.more}</h2><p class="lead">${s.guidesBlock.moreLead}</p></div><a class="btn ghost" href="${url(bp)}">${s.blogBlock.all}${ICON.arrow}</a></div><div class="grid three">${more.map(x=>postCard(x,lang,'h3')).join('')}</div></div></section>`:''}${finalCta(lang)}`});
   add({lang,path:bp,alternates:Object.fromEntries(LANGS.map(l=>[l,STRINGS[l].paths.blog])),section:'blog',
     title:{fr:'Blog calisthenics et street workout | KALIST',en:'Calisthenics blog: advice and programs | KALIST',es:'Blog de calistenia y street workout | KALIST',de:'Calisthenics-Blog: Tipps und Trainingspläne | KALIST'}[lang],
     description:{fr:'Conseils de calisthenics et de street workout : débuter, s’entraîner à la maison sans matériel, réussir ses tractions et progresser au poids du corps.',en:'Calisthenics and street workout advice: get started, train at home without equipment, master pull-ups and progress with bodyweight training.',es:'Consejos de calistenia y street workout: empezar, entrenar en casa sin material, lograr tus dominadas y progresar con el peso corporal.',de:'Tipps zu Calisthenics und Street Workout: Einstieg, Training zu Hause ohne Geräte, Klimmzüge lernen und mit dem Körpergewicht besser werden.'}[lang],
@@ -418,7 +434,7 @@ for(const lang of LANGS){
   const s=S(lang),L=s.library,path=s.paths.exercises;
   const trail=[[s.home,home(lang)],[s.crumbs.exercises,path]];
   const cats=[...new Set(movements.map(m=>m.category))];
-  const guideFor=id=>{const p=paths.find(x=>x.steps.includes(id));const g=p&&content[lang].guides.find(x=>x.skill===p.id);return g;};
+  const guideFor=id=>{const p=paths.find(x=>x.steps.includes(id));const g=p&&content[lang].guides.find(x=>x.skill===p.id);return g??content[lang].guides.find(x=>!x.skillPath&&x.steps.includes(id));};
   const levelNames=[0,1,2].map(l=>movements.find(m=>m.level===l)[lang].level);
   const cards=[0,1,2].map(level=>`<div class="level-head" data-level="${level}"><h2>${esc(levelNames[level])}</h2><span class="chip">${movements.filter(m=>m.level===level).length} ${L.count}</span></div>`+
     movements.filter(m=>m.level===level).map(m=>{const g=guideFor(m.id);return `<article class="move" id="${m.id}" data-cat="${m.category}" data-level="${m.level}">${plate(m.id,lang)}<h3><a href="${url(exPath(m,lang))}">${esc(m[lang].name)}</a></h3><div class="meta">${levelChip(m,lang)}<span class="chip">${esc(m[lang].category)}</span><span class="chip">${esc(m[lang].equipment)}</span></div><p>${esc(m[lang].cue)}</p><p class="muscles">${L.target}${colon(lang)}${targetText(m,lang)} · ${s.guide.muscles}${colon(lang)}${esc(m[lang].muscles.join(', '))}</p><a class="more" href="${url(exPath(m,lang))}">${s.exercise.see} →</a>${g?`<a class="more" href="${url(g.path)}">${L.partOf}${colon(lang)}${esc(g.short||g.title)} →</a>`:''}</article>`;}).join('')).join('');
@@ -459,7 +475,9 @@ for(const lang of LANGS){
     const target=targetText(m,lang),muscles=t.muscles.map(x=>x.toLowerCase()).join(', ');
     const steps=t.steps;
     const inPaths=paths.filter(p=>p.steps.includes(m.id)).map(p=>{const i=p.steps.indexOf(m.id);return {p,i,prev:p.steps[i-1],next:p.steps[i+1],guide:content[lang].guides.find(g=>g.skill===p.id)};});
-    const near=new Set([m.id,...inPaths.flatMap(x=>[x.prev,x.next])]);
+    const inGuides=content[lang].guides.filter(g=>!g.skillPath&&g.steps.includes(m.id)).map(g=>{const i=g.steps.indexOf(m.id);return {g,i,prev:inPaths.length?null:g.steps[i-1],next:inPaths.length?null:g.steps[i+1]};});
+    for(const x of inGuides.slice(1))x.prev=x.next=null; // one pair of neighbours is enough
+    const near=new Set([m.id,...inGuides.flatMap(x=>[x.prev,x.next]),...inPaths.flatMap(x=>[x.prev,x.next])]);
     const at=movements.indexOf(m);
     const related=movements.filter(x=>x.category===m.category&&!near.has(x.id))
       .sort((a,b)=>Math.abs(a.level-m.level)-Math.abs(b.level-m.level)||Math.abs(movements.indexOf(a)-at)-Math.abs(movements.indexOf(b)-at)).slice(0,3);
@@ -470,7 +488,7 @@ for(const lang of LANGS){
       ['muscles',E.muscles,`<p>${esc(E.musclesLead)}</p><ul>${t.muscles.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`],
       ['mistakes',E.mistakes,`<ul>${t.mistakes.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="note"><p><strong>${E.safety}</strong> ${esc(t.safety)}</p></div>`],
       coach?['coach',E.coach,`<p>${esc(E.coachLead)}</p><p>${esc(t.coach.intro)}</p><ul class="coach-rows">${t.coach.rows.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`]:null,
-      inPaths.length?['progression',E.progression,inPaths.map(x=>`<p>${E.inPath(x.guide?`<a href="${url(x.guide.path)}">${esc(x.p[lang])}</a>`:esc(x.p[lang]),x.i+1,x.p.steps.length)}</p>${x.prev||x.next?`<div class="grid three moves-inline">${x.prev?moveCard(x.prev,lang,E.before):''}${x.next?moveCard(x.next,lang,E.after):''}</div>`:''}`).join('')]:null,
+      inPaths.length||inGuides.length?['progression',E.progression,inPaths.map(x=>`<p>${E.inPath(x.guide?`<a href="${url(x.guide.path)}">${esc(x.p[lang])}</a>`:esc(x.p[lang]),x.i+1,x.p.steps.length)}</p>${x.prev||x.next?`<div class="grid three moves-inline">${x.prev?moveCard(x.prev,lang,E.before):''}${x.next?moveCard(x.next,lang,E.after):''}</div>`:''}`).join('')+inGuides.map(x=>`<p>${E.inGuide(`<a href="${url(x.g.path)}">${esc(x.g.short)}</a>`,x.i+1,x.g.steps.length)}</p>${x.prev||x.next?`<div class="grid three moves-inline">${x.prev?moveCard(x.prev,lang,E.before):''}${x.next?moveCard(x.next,lang,E.after):''}</div>`:''}`).join('')]:null,
       clips.length?['videos',SEO[lang].videos.of(name),`<div class="yt-grid">${clips.map(v=>videoCard(v,lang)).join('')}</div>`]:null,
       about.length?['articles',SEO[lang].articles,`<ul>${about.map(a=>`<li><a href="${url(a.path)}">${esc(lang==='fr'?a.title.replace(/ ([:;?!»])/g,'\u00a0$1'):a.title)}</a></li>`).join('')}</ul>`]:null
     ].filter(Boolean);
